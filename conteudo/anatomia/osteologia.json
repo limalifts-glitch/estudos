@@ -1,0 +1,180 @@
+{
+  "id": "anatomia-osteologia",
+  "materia": "Anatomia",
+  "tema": "Osteologia (generalidades)",
+  "modulo": "M1",
+  "fonte": "Pacote de exemplo — generalidades de anatomia (M1)",
+  "criadoEm": "2026-11-27",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["classificação dos ossos"],
+      "enunciado": "Assinale a associação **correta** entre o osso e sua classificação morfológica.",
+      "alternativas": [
+        { "texto": "Patela — sesamoide", "correta": true, "comentario": "A patela se desenvolve dentro do tendão do quadríceps femoral." },
+        { "texto": "Vértebra — plano", "correta": false, "comentario": "As vértebras são ossos irregulares." },
+        { "texto": "Ossos do carpo — longos", "correta": false, "comentario": "Os ossos do carpo e do tarso são curtos." },
+        { "texto": "Úmero — curto", "correta": false, "comentario": "O úmero é um osso longo." },
+        { "texto": "Esterno — irregular", "correta": false, "comentario": "O esterno é um osso plano." }
+      ],
+      "explicacao": "| Tipo | Exemplos |\n|---|---|\n| Longo | fêmur, úmero, falanges |\n| Curto | carpo, tarso |\n| Plano | parietal, esterno, escápula |\n| Irregular | vértebras, esfenoide |\n| Sesamoide | patela |\n| Pneumático | frontal, maxila, esfenoide, etmoide |"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["osso longo", "crescimento"],
+      "enunciado": "O crescimento em **comprimento** de um osso longo ocorre principalmente na:",
+      "alternativas": [
+        { "texto": "Cartilagem articular", "correta": false },
+        { "texto": "Lâmina (cartilagem) epifisial", "correta": true },
+        { "texto": "Camada fibrosa do periósteo", "correta": false, "comentario": "O periósteo participa do crescimento em espessura (aposição), não em comprimento." },
+        { "texto": "Cavidade medular", "correta": false }
+      ],
+      "explicacao": "A lâmina epifisial fica na metáfise, entre a diáfise e a epífise. Quando o crescimento termina, ela se ossifica e deixa a **linha epifisial**."
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["ossificação"],
+      "enunciado": "Os ossos planos da calvária (como o parietal) se formam predominantemente por ossificação:",
+      "alternativas": [
+        { "texto": "Endocondral, a partir de um molde de cartilagem hialina", "correta": false, "comentario": "É o padrão da maioria dos ossos longos, das vértebras e da base do crânio." },
+        { "texto": "Intramembranosa, diretamente a partir do mesênquima", "correta": true },
+        { "texto": "Heterotópica", "correta": false, "comentario": "Ossificação heterotópica é patológica: osso formado fora do esqueleto." },
+        { "texto": "Por aposição sobre fibrocartilagem", "correta": false }
+      ],
+      "explicacao": "**Intramembranosa:** o mesênquima se diferencia direto em osso (calvária, parte da clavícula e da mandíbula).\n**Endocondral:** um molde de cartilagem hialina é substituído por osso (ossos longos)."
+    },
+    {
+      "id": "q04",
+      "tipo": "certo_errado",
+      "dificuldade": "facil",
+      "tags": ["periósteo"],
+      "enunciado": "O periósteo reveste toda a superfície externa do osso, inclusive as superfícies articulares.",
+      "resposta": false,
+      "explicacao": "As superfícies articulares são cobertas por **cartilagem articular (hialina)**, não por periósteo."
+    },
+    {
+      "id": "q05",
+      "tipo": "certo_errado",
+      "dificuldade": "medio",
+      "tags": ["medula óssea"],
+      "enunciado": "No adulto, a medula óssea vermelha (hematopoética) se concentra principalmente nos ossos do esqueleto axial (vértebras, esterno, costelas, ossos do quadril e crânio) e nas epífises proximais do úmero e do fêmur.",
+      "resposta": true,
+      "explicacao": "Na criança quase toda a medula é vermelha. Com a idade, a diáfise dos ossos longos passa a ter **medula amarela** (tecido adiposo)."
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["funções do esqueleto"],
+      "enunciado": "São funções do esqueleto, **EXCETO**:",
+      "alternativas": [
+        { "texto": "Sustentação e proteção de órgãos", "correta": false },
+        { "texto": "Hematopoese", "correta": false },
+        { "texto": "Reserva de cálcio e fósforo", "correta": false },
+        { "texto": "Produção de hormônios tireoidianos", "correta": true, "comentario": "Os hormônios tireoidianos são produzidos pela glândula tireoide." },
+        { "texto": "Alavanca para os músculos (movimento)", "correta": false }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "Funções do esqueleto: sustentação, proteção, movimento (alavancas), hematopoese e reserva mineral."
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["classificação dos ossos"],
+      "enunciado": "Qual dos ossos abaixo é classificado como **pneumático**?",
+      "alternativas": [
+        { "texto": "Fêmur", "correta": false },
+        { "texto": "Maxila", "correta": true, "comentario": "Contém o seio maxilar." },
+        { "texto": "Patela", "correta": false },
+        { "texto": "Escafoide", "correta": false },
+        { "texto": "Costela", "correta": false }
+      ],
+      "explicacao": "Ossos pneumáticos têm cavidades revestidas por mucosa e cheias de ar (os **seios paranasais**): frontal, maxila, esfenoide e etmoide."
+    },
+    {
+      "id": "q08",
+      "tipo": "caso_clinico",
+      "titulo": "Fratura em criança",
+      "tags": ["crescimento", "periósteo", "osso longo"],
+      "dificuldade": "medio",
+      "caso": "Menino de 10 anos cai de bicicleta e sofre uma fratura na extremidade distal do fêmur. A radiografia mostra que o traço da fratura atravessa a faixa radiotransparente entre a epífise e a diáfise.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "A faixa radiotransparente atingida corresponde a:",
+          "alternativas": [
+            { "texto": "Lâmina epifisial (placa de crescimento)", "correta": true, "comentario": "Ela é cartilagem e, por isso, aparece radiotransparente na radiografia." },
+            { "texto": "Linha epifisial", "correta": false, "comentario": "A linha epifisial é o remanescente ossificado, visto no adulto." },
+            { "texto": "Cavidade medular", "correta": false },
+            { "texto": "Cartilagem articular", "correta": false }
+          ],
+          "explicacao": "Lesões da placa de crescimento podem levar a **encurtamento ou deformidade angular** do membro, por isso exigem acompanhamento."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O periósteo, rico em vasos e células osteogênicas, tem papel importante na consolidação da fratura.",
+          "resposta": true,
+          "explicacao": "A camada interna (osteogênica/celular) do periósteo forma o calo ósseo. Na criança o periósteo é espesso, o que favorece uma consolidação rápida."
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "Na diáfise do fêmur predomina o tecido ósseo do tipo:",
+          "alternativas": [
+            { "texto": "Compacto (cortical)", "correta": true },
+            { "texto": "Esponjoso (trabecular)", "correta": false, "comentario": "O osso esponjoso predomina nas epífises." },
+            { "texto": "Cartilaginoso", "correta": false },
+            { "texto": "Membranoso", "correta": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["divisão do esqueleto"],
+      "enunciado": "Qual destes ossos pertence ao **esqueleto axial**?",
+      "alternativas": [
+        { "texto": "Clavícula", "correta": false, "comentario": "Pertence ao cíngulo do membro superior, que é apendicular." },
+        { "texto": "Escápula", "correta": false, "comentario": "Pertence ao cíngulo do membro superior, que é apendicular." },
+        { "texto": "Osso do quadril", "correta": false, "comentario": "Pertence ao cíngulo do membro inferior, que é apendicular." },
+        { "texto": "Esterno", "correta": true },
+        { "texto": "Patela", "correta": false }
+      ],
+      "explicacao": "**Axial:** crânio, hioide, coluna vertebral, costelas e esterno.\n**Apendicular:** ossos dos membros **e dos cíngulos** (escapular e pélvico)."
+    },
+    {
+      "id": "q10",
+      "tipo": "discursiva",
+      "dificuldade": "medio",
+      "tags": ["osso longo"],
+      "enunciado": "Cite as partes de um osso longo em crescimento e a função de cada uma.",
+      "gabarito": "- **Diáfise:** corpo do osso, de osso compacto, com a cavidade medular\n- **Epífises:** extremidades, de osso esponjoso, cobertas por cartilagem articular\n- **Metáfise:** transição entre diáfise e epífise; contém a **lâmina epifisial**, responsável pelo crescimento em comprimento\n- **Periósteo:** reveste externamente o osso (exceto as superfícies articulares); dá nutrição, crescimento em espessura e reparo\n- **Endósteo:** reveste a cavidade medular\n- **Forame nutrício:** passagem da artéria nutrícia"
+    }
+  ],
+  "flashcards": [
+    { "id": "c01", "tipo": "basico", "tags": ["classificação dos ossos"], "frente": "Classificação morfológica dos ossos (6 tipos)", "verso": "Longo, curto, plano, irregular, sesamoide e pneumático." },
+    { "id": "c02", "tipo": "basico", "tags": ["classificação dos ossos"], "frente": "O que é um osso **sesamoide**? Exemplo.", "verso": "Osso que se desenvolve **dentro de um tendão**. Exemplo clássico: **patela** (no tendão do quadríceps)." },
+    { "id": "c03", "tipo": "basico", "tags": ["classificação dos ossos"], "frente": "Ossos **pneumáticos**: o que são e quais são?", "verso": "Ossos com cavidades de ar (seios paranasais): **frontal, maxila, esfenoide e etmoide**." },
+    { "id": "c04", "tipo": "cloze", "tags": ["classificação dos ossos"], "texto": "Ossos do carpo e do tarso são {{c1::curtos}}; vértebras são {{c2::irregulares}}; esterno, escápula e parietal são {{c3::planos}}." },
+    { "id": "c05", "tipo": "cloze", "tags": ["osso longo"], "texto": "O osso longo tem {{c1::diáfise}} (corpo), {{c2::epífises}} (extremidades) e {{c3::metáfises}} (transição, onde fica a lâmina epifisial)." },
+    { "id": "c06", "tipo": "cloze", "tags": ["crescimento"], "texto": "O crescimento em comprimento ocorre na {{c1::lâmina epifisial}}; o crescimento em espessura ocorre por {{c2::aposição a partir do periósteo}}." },
+    { "id": "c07", "tipo": "basico", "tags": ["crescimento"], "frente": "Lâmina epifisial × linha epifisial", "verso": "**Lâmina:** cartilagem de crescimento (criança).\n**Linha:** cicatriz ossificada da lâmina, quando o crescimento termina (adulto)." },
+    { "id": "c08", "tipo": "basico", "tags": ["periósteo"], "frente": "Periósteo: o que é e quais são suas funções?", "verso": "Membrana de tecido conjuntivo que reveste o osso por fora (**exceto as superfícies articulares**).\nFunções: nutrição, crescimento em espessura, reparo de fraturas e inserção de tendões e ligamentos.", "extra": "Tem uma camada fibrosa externa e uma camada osteogênica interna." },
+    { "id": "c09", "tipo": "basico", "tags": ["periósteo"], "frente": "O que é o **endósteo**?", "verso": "A membrana que reveste a **cavidade medular** e as trabéculas por dentro." },
+    { "id": "c10", "tipo": "basico", "tags": ["ossificação"], "frente": "Ossificação intramembranosa × endocondral", "verso": "**Intramembranosa:** o mesênquima vira osso direto (ossos da calvária).\n**Endocondral:** um molde de cartilagem hialina é substituído por osso (ossos longos, vértebras, base do crânio)." },
+    { "id": "c11", "tipo": "basico", "tags": ["medula óssea"], "frente": "Medula óssea vermelha × amarela", "verso": "**Vermelha:** hematopoética (no adulto: esqueleto axial e epífises proximais do úmero e do fêmur).\n**Amarela:** tecido adiposo (diáfises no adulto)." },
+    { "id": "c12", "tipo": "basico", "tags": ["divisão do esqueleto"], "frente": "Esqueleto axial × apendicular", "verso": "**Axial:** crânio, hioide, coluna, costelas, esterno.\n**Apendicular:** membros + cíngulos (escapular e pélvico)." },
+    { "id": "c13", "tipo": "cloze", "tags": ["divisão do esqueleto"], "texto": "O esqueleto adulto tem, em média, {{c1::206}} ossos." },
+    { "id": "c14", "tipo": "basico", "tags": ["osso longo"], "frente": "O que passa pelo **forame nutrício**?", "verso": "A **artéria nutrícia**, que entra até a cavidade medular e irriga a medula e a parte interna do osso." },
+    { "id": "c15", "tipo": "basico", "tags": ["acidentes ósseos"], "frente": "Exemplos de **eminências** e **depressões** ósseas", "verso": "**Eminências:** processo, tubérculo, tuberosidade, côndilo, epicôndilo, espinha, crista.\n**Depressões/aberturas:** fossa, fóvea, sulco, incisura, forame, canal, meato." },
+    { "id": "c16", "tipo": "cloze", "tags": ["osso longo"], "texto": "Na diáfise predomina o osso {{c1::compacto}}; nas epífises predomina o osso {{c2::esponjoso}}." }
+  ]
+}

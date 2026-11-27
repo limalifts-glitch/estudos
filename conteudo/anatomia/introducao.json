@@ -1,0 +1,176 @@
+{
+  "id": "anatomia-introducao",
+  "materia": "Anatomia",
+  "tema": "Introdução à anatomia",
+  "modulo": "M1",
+  "fonte": "Pacote de exemplo — generalidades de anatomia (M1)",
+  "criadoEm": "2026-11-27",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["posição anatômica"],
+      "enunciado": "Sobre a **posição anatômica**, assinale a alternativa correta.",
+      "alternativas": [
+        { "texto": "Corpo ereto, face voltada para a frente, membros superiores ao lado do corpo com as palmas voltadas anteriormente e pés voltados para a frente.", "correta": true, "comentario": "É a posição de referência para todas as descrições anatômicas." },
+        { "texto": "Corpo ereto, com as palmas das mãos voltadas posteriormente.", "correta": false, "comentario": "Palmas voltadas para trás correspondem à pronação, não à posição anatômica." },
+        { "texto": "Indivíduo em decúbito dorsal, com os membros estendidos.", "correta": false, "comentario": "Decúbito dorsal é deitado de costas; a posição anatômica é em pé." },
+        { "texto": "Corpo ereto, olhar voltado para baixo e pés afastados.", "correta": false, "comentario": "O olhar fica no horizonte e os pés ficam juntos, apontando para a frente." }
+      ],
+      "explicacao": "Todas as descrições (anterior, medial, proximal...) pressupõem a posição anatômica, **mesmo que o paciente esteja deitado**.",
+      "referencia": "Moore — Anatomia Orientada para a Clínica, Introdução"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["planos"],
+      "enunciado": "Qual plano divide o corpo em partes **anterior e posterior**?",
+      "alternativas": [
+        { "texto": "Plano sagital mediano", "correta": false, "comentario": "Divide em metades direita e esquerda." },
+        { "texto": "Plano frontal (coronal)", "correta": true },
+        { "texto": "Plano transversal (horizontal)", "correta": false, "comentario": "Divide em partes superior e inferior." },
+        { "texto": "Plano paramediano", "correta": false, "comentario": "É um plano sagital fora da linha mediana: divide em partes direita e esquerda desiguais." }
+      ],
+      "explicacao": "| Plano | Divide em |\n|---|---|\n| Sagital (mediano) | direita / esquerda |\n| Frontal (coronal) | anterior / posterior |\n| Transversal (horizontal) | superior / inferior |"
+    },
+    {
+      "id": "q03",
+      "tipo": "certo_errado",
+      "dificuldade": "facil",
+      "tags": ["planos"],
+      "enunciado": "O plano sagital mediano passa pela linha mediana e divide o corpo em metades direita e esquerda.",
+      "resposta": true,
+      "explicacao": "Planos sagitais paralelos a ele (paramedianos) dividem o corpo em partes direita e esquerda **desiguais**."
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["termos de relação"],
+      "enunciado": "Em relação ao cotovelo, o punho é:",
+      "alternativas": [
+        { "texto": "Proximal", "correta": false },
+        { "texto": "Distal", "correta": true },
+        { "texto": "Medial", "correta": false },
+        { "texto": "Profundo", "correta": false }
+      ],
+      "explicacao": "Nos membros, **proximal** = mais perto da raiz do membro (ombro/quadril) e **distal** = mais longe. O punho está mais longe do ombro que o cotovelo."
+    },
+    {
+      "id": "q05",
+      "tipo": "certo_errado",
+      "dificuldade": "medio",
+      "tags": ["termos de relação", "posição anatômica"],
+      "enunciado": "Na posição anatômica, o polegar ocupa posição medial em relação ao dedo mínimo.",
+      "resposta": false,
+      "explicacao": "Com as palmas voltadas para a frente, o polegar fica **lateral** (lado radial) e o dedo mínimo **medial** (lado ulnar)."
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["movimentos", "eixos"],
+      "enunciado": "A flexão e a extensão do cotovelo ocorrem em qual plano e em torno de qual eixo?",
+      "alternativas": [
+        { "texto": "Plano sagital, eixo laterolateral (transversal)", "correta": true, "comentario": "O eixo é sempre perpendicular ao plano do movimento." },
+        { "texto": "Plano frontal, eixo anteroposterior", "correta": false, "comentario": "Esse par corresponde a abdução e adução." },
+        { "texto": "Plano transversal, eixo longitudinal", "correta": false, "comentario": "Esse par corresponde às rotações." },
+        { "texto": "Plano sagital, eixo longitudinal", "correta": false, "comentario": "O eixo longitudinal está contido no plano sagital, não é perpendicular a ele." }
+      ],
+      "explicacao": "- Flexão/extensão → plano **sagital**, eixo **laterolateral**\n- Abdução/adução → plano **frontal**, eixo **anteroposterior**\n- Rotação medial/lateral → plano **transversal**, eixo **longitudinal**"
+    },
+    {
+      "id": "q07",
+      "tipo": "caso_clinico",
+      "titulo": "Ferimento no antebraço",
+      "tags": ["termos de relação", "planos", "decúbitos"],
+      "dificuldade": "medio",
+      "caso": "Paciente de 22 anos chega ao pronto-socorro com um corte na face anterior do antebraço direito, cerca de 3 cm acima do punho, **do lado do polegar**. Ele está deitado de costas na maca. O médico solicita uma tomografia do antebraço.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "Na descrição anatômica, o \"lado do polegar\" do antebraço corresponde à margem:",
+          "alternativas": [
+            { "texto": "Lateral (radial)", "correta": true },
+            { "texto": "Medial (ulnar)", "correta": false, "comentario": "A margem medial é a do dedo mínimo." },
+            { "texto": "Posterior", "correta": false },
+            { "texto": "Proximal", "correta": false }
+          ],
+          "explicacao": "Na posição anatômica o rádio é lateral e a ulna é medial; por isso se usa *radial* e *ulnar* como sinônimos de lateral e medial no antebraço."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O paciente está em decúbito dorsal.",
+          "resposta": true,
+          "explicacao": "Decúbito **dorsal** (supino) = deitado de costas. Decúbito **ventral** (prono) = de barriga para baixo."
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "Os cortes \"axiais\" da tomografia correspondem a qual plano anatômico?",
+          "alternativas": [
+            { "texto": "Transversal (horizontal)", "correta": true },
+            { "texto": "Sagital", "correta": false },
+            { "texto": "Frontal", "correta": false },
+            { "texto": "Oblíquo", "correta": false }
+          ],
+          "explicacao": "Os cortes axiais são perpendiculares ao eixo longitudinal do corpo, ou seja, transversais. Por convenção, são vistos **de baixo para cima** (dos pés do paciente)."
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["biótipos", "variação anatômica"],
+      "enunciado": "Indivíduo de pescoço curto, tórax largo e membros relativamente curtos em relação ao tronco é classificado, quanto ao biótipo, como:",
+      "alternativas": [
+        { "texto": "Longilíneo", "correta": false, "comentario": "O longilíneo tem pescoço longo, tórax estreito e membros longos." },
+        { "texto": "Mediolíneo", "correta": false, "comentario": "É o tipo intermediário." },
+        { "texto": "Brevilíneo", "correta": true },
+        { "texto": "Normolíneo assimétrico", "correta": false, "comentario": "Não é uma categoria de biótipo." }
+      ],
+      "explicacao": "Biótipo é um dos **fatores gerais de variação anatômica**, junto com idade, sexo, etnia e evolução."
+    },
+    {
+      "id": "q09",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["variação anatômica"],
+      "enunciado": "Uma variação morfológica que **causa prejuízo funcional** ao indivíduo é chamada de:",
+      "alternativas": [
+        { "texto": "Variação anatômica", "correta": false, "comentario": "A variação não causa prejuízo funcional." },
+        { "texto": "Anomalia", "correta": true },
+        { "texto": "Monstruosidade", "correta": false, "comentario": "É uma anomalia muito acentuada, que deforma profundamente o corpo e muitas vezes é incompatível com a vida." },
+        { "texto": "Normal estatístico", "correta": false }
+      ],
+      "explicacao": "**Normal** é o mais frequente; **variação** é uma diferença sem prejuízo funcional; **anomalia** é uma diferença com prejuízo funcional; **monstruosidade** é uma anomalia grave."
+    },
+    {
+      "id": "q10",
+      "tipo": "discursiva",
+      "dificuldade": "facil",
+      "tags": ["termos de relação"],
+      "enunciado": "Defina **ipsilateral** e **contralateral** e dê um exemplo clínico de cada.",
+      "gabarito": "- **Ipsilateral (homolateral):** do mesmo lado do corpo. Ex.: o polegar direito e o hálux direito são ipsilaterais.\n- **Contralateral:** do lado oposto. Ex.: uma lesão no hemisfério cerebral esquerdo causa fraqueza no lado **direito** do corpo (contralateral)."
+    }
+  ],
+  "flashcards": [
+    { "id": "c01", "tipo": "basico", "tags": ["posição anatômica"], "frente": "Descreva a **posição anatômica**.", "verso": "- Corpo ereto, face para a frente, olhar no horizonte\n- Membros superiores ao lado do corpo, **palmas para a frente**\n- Membros inferiores juntos, **pés para a frente**" },
+    { "id": "c02", "tipo": "cloze", "tags": ["planos"], "texto": "O plano {{c1::sagital}} divide o corpo em direita e esquerda; o plano {{c2::frontal (coronal)}} em anterior e posterior; o plano {{c3::transversal (horizontal)}} em superior e inferior." },
+    { "id": "c03", "tipo": "basico", "tags": ["movimentos", "eixos"], "frente": "Flexão e extensão: em que **plano** e em torno de que **eixo**?", "verso": "Plano **sagital**, eixo **laterolateral** (transversal)." },
+    { "id": "c04", "tipo": "basico", "tags": ["movimentos", "eixos"], "frente": "Abdução e adução: em que **plano** e em torno de que **eixo**?", "verso": "Plano **frontal**, eixo **anteroposterior**." },
+    { "id": "c05", "tipo": "basico", "tags": ["movimentos", "eixos"], "frente": "Rotação medial e lateral: em que **plano** e em torno de que **eixo**?", "verso": "Plano **transversal**, eixo **longitudinal** (craniocaudal)." },
+    { "id": "c06", "tipo": "cloze", "tags": ["termos de relação"], "texto": "Nos membros, {{c1::proximal}} é o mais próximo da raiz do membro e {{c2::distal}} o mais afastado.", "extra": "Ex.: o joelho é proximal ao tornozelo." },
+    { "id": "c07", "tipo": "basico", "tags": ["termos de relação"], "frente": "Medial × lateral", "verso": "**Medial:** mais perto do plano mediano.\n**Lateral:** mais longe do plano mediano." },
+    { "id": "c08", "tipo": "basico", "tags": ["termos de relação"], "frente": "Superficial × profundo", "verso": "Em relação à superfície do corpo: a pele é **superficial** aos músculos; os ossos são **profundos** aos músculos." },
+    { "id": "c09", "tipo": "basico", "tags": ["decúbitos"], "frente": "Decúbito dorsal, ventral e lateral", "verso": "- **Dorsal (supino):** deitado de costas\n- **Ventral (prono):** deitado de barriga para baixo\n- **Lateral:** deitado de lado (direito ou esquerdo)" },
+    { "id": "c10", "tipo": "basico", "tags": ["movimentos"], "frente": "Supinação × pronação do antebraço", "verso": "**Supinação:** a palma vira para a frente (ou para cima).\n**Pronação:** a palma vira para trás (ou para baixo).", "extra": "O movimento é a rotação do rádio em torno da ulna." },
+    { "id": "c11", "tipo": "cloze", "tags": ["termos de relação"], "texto": "{{c1::Ipsilateral}} = do mesmo lado do corpo; {{c2::contralateral}} = do lado oposto." },
+    { "id": "c12", "tipo": "basico", "tags": ["variação anatômica"], "frente": "Normal, variação, anomalia e monstruosidade", "verso": "- **Normal:** o mais frequente\n- **Variação:** diferença sem prejuízo funcional\n- **Anomalia:** diferença com prejuízo funcional\n- **Monstruosidade:** anomalia grave, que deforma muito o corpo" },
+    { "id": "c13", "tipo": "basico", "tags": ["variação anatômica"], "frente": "Fatores gerais de variação anatômica", "verso": "Idade, sexo, etnia, biótipo e evolução." },
+    { "id": "c14", "tipo": "basico", "tags": ["biótipos"], "frente": "Os três biótipos e suas características", "verso": "- **Longilíneo:** pescoço longo, tórax estreito, membros longos\n- **Mediolíneo:** intermediário\n- **Brevilíneo:** pescoço curto, tórax largo, membros curtos" },
+    { "id": "c15", "tipo": "cloze", "tags": ["termos de relação"], "texto": "No antebraço, lateral = {{c1::radial}} e medial = {{c2::ulnar}}; na perna, lateral = {{c3::fibular}} e medial = {{c4::tibial}}." }
+  ]
+}

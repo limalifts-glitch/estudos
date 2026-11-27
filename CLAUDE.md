@@ -1,0 +1,58 @@
+# Estudos — plataforma de questões e flashcards (Medicina)
+
+PWA estática (HTML/CSS/JS puro, sem build, sem dependências). O aluno é de Medicina (M1 em 2025/2026).
+O usuário manda materiais (PDF, slides, fotos, resumos); eu gero **pacotes JSON** que entram aqui.
+
+## Fluxo ao receber material
+1. Ler o material e gerar `conteudo/<materia-slug>/<tema-slug>.json` no esquema abaixo. Para material novo do mesmo tema, crie um pacote novo (ex.: `osteologia-2.json`, id `anatomia-osteologia-2`) em vez de mexer nos ids de um que já existe.
+2. Adicionar o arquivo em `conteudo/manifest.json` (`pacotes[]`).
+3. Rodar `python -I ferramentas/validar.py`: precisa dar **0 erro(s)**.
+4. Revisar o conteúdo médico 3× (gabarito, explicações, coerência) antes de publicar.
+5. Publicar (ver GUIA.md, "Publicar"). Se o git estiver configurado: `git add -A; git commit; git push`.
+Correções de atividades continuam no chat. Se o usuário pedir, as questões erradas podem virar pacote.
+
+## Regras de conteúdo
+- Português do Brasil, conteúdo próprio (não copiar texto de livros). `referencia` pode citar o livro/capítulo.
+- **Nunca mudar o `id`** de um item ou pacote já publicado: o progresso do aluno está ligado a ele (uid = `pacote:item`). Para corrigir um item, edite o texto e mantenha o id. Para remover, apague o item (o progresso dele fica órfão, sem problema).
+- Múltipla escolha: 4–5 alternativas, exatamente 1 `"correta": true` e `comentario` nas erradas sempre que possível. Use `fixarOrdem: true` quando houver "todas/nenhuma das anteriores" ou "EXCETO" com alternativas ordenadas.
+- Prefira explicações curtas com **negrito** nos pontos-chave e tabelas para comparações.
+- Casos clínicos: 2–4 subquestões encadeadas.
+- Flashcards: atômicos (1 fato por card). Use cloze para listas e definições curtas.
+- Imagens: em `conteudo/img/...`, referenciadas como `"imagem": "img/arquivo.png"` (comprimir, < 300 KB).
+
+## Esquema do pacote
+```json
+{
+  "id": "anatomia-osteologia",          // único; minúsculas, números e hífens
+  "materia": "Anatomia",                 // agrupa na biblioteca
+  "tema": "Osteologia (generalidades)",  // temas iguais de pacotes diferentes se juntam
+  "modulo": "M1",                        // opcional (filtro por módulo)
+  "fonte": "Resumo de osteologia (aula 3)",
+  "criadoEm": "2026-11-27",
+  "questoes": [
+    { "id": "q01", "tipo": "multipla", "enunciado": "...", "dificuldade": "facil|medio|dificil", "tags": ["..."],
+      "alternativas": [ { "texto": "...", "correta": true, "comentario": "..." }, { "texto": "...", "correta": false } ],
+      "explicacao": "...", "referencia": "...", "imagem": "img/x.png", "fixarOrdem": false },
+    { "id": "q02", "tipo": "certo_errado", "enunciado": "Afirmação...", "resposta": true, "explicacao": "..." },
+    { "id": "q03", "tipo": "discursiva", "enunciado": "...", "gabarito": "..." },
+    { "id": "q04", "tipo": "caso_clinico", "titulo": "...", "caso": "Texto do caso...", "imagem": "img/ecg.png",
+      "subquestoes": [ { "tipo": "multipla|certo_errado|discursiva", "enunciado": "...", "...": "mesmos campos, sem id" } ] }
+  ],
+  "flashcards": [
+    { "id": "c01", "tipo": "basico", "frente": "...", "verso": "...", "extra": "opcional", "tags": ["..."], "imagem": "img/y.png" },
+    { "id": "c02", "tipo": "cloze", "texto": "O {{c1::fêmur}} é longo; a {{c2::patela}} é sesamoide.", "extra": "opcional" }
+  ]
+}
+```
+- Cloze: cada número `cN` vira um card separado; dica opcional `{{c1::resposta::dica}}`.
+- Markdown aceito nos textos: `**negrito**`, `*itálico*`, `==destaque==`, listas `- `/`1. `, tabelas `| a | b |`, quebras de linha `\n`.
+
+## Arquitetura
+- `index.html`: shell; rotas por hash (`#/`, `#/biblioteca`, `#/tema?m=&t=`, `#/questoes`, `#/quiz`, `#/cards`, `#/erros`, `#/provas`, `#/painel`, `#/criar`, `#/ferramentas`).
+- `js/db.js`: IndexedDB `estudos` (stores: cards, log, erros, provas, custom, meta) com espelho em memória `S`; backup/mesclagem.
+- `js/content.js`: carrega `conteudo/manifest.json` + pacotes + pacotes locais (`S.custom`), valida e indexa (`C.Q`, `C.K`, `C.arvore`).
+- `js/srs.js`: SM-2 (passos 1 e 10 min; notas 1–4). `js/calendar.js`: provas e `capPara()`, que limita o intervalo à metade dos dias até a prova.
+- `js/quiz.js`: questões e caderno de erros (sai após 3 acertos em dias diferentes; o acerto no dia do erro não conta).
+- `js/cards.js`, `js/stats.js`, `js/biblioteca.js`, `js/ferramentas.js`, `js/app.js`.
+- `service-worker.js`: **ao alterar qualquer arquivo do app, aumentar `VERSAO`** e incluir arquivos novos em `SHELL`. O conteúdo (`/conteudo/`) é buscado na rede primeiro e, sem rede, vem do cache.
+- Testar localmente: `python -m http.server 8765` na pasta (ou `abrir.bat`). Aberto via `file://`, o app não funciona.

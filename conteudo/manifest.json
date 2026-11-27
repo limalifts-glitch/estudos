@@ -1,0 +1,9 @@
+{
+  "versao": 1,
+  "atualizadoEm": "2026-11-27",
+  "pacotes": [
+    { "arquivo": "anatomia/introducao.json", "materia": "Anatomia", "tema": "Introdução à anatomia" },
+    { "arquivo": "anatomia/osteologia.json", "materia": "Anatomia", "tema": "Osteologia (generalidades)" },
+    { "arquivo": "anatomia/artrologia.json", "materia": "Anatomia", "tema": "Artrologia (generalidades)" }
+  ]
+}
