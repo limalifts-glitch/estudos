@@ -8,7 +8,7 @@ O usuário manda materiais (PDF, slides, fotos, resumos); eu gero **pacotes JSON
 2. Adicionar o arquivo em `conteudo/manifest.json` (`pacotes[]`).
 3. Rodar `python -I ferramentas/validar.py`: precisa dar **0 erro(s)**.
 4. Revisar o conteúdo médico 3× (gabarito, explicações, coerência) antes de publicar.
-5. Publicar (ver GUIA.md, "Publicar"). Se o git estiver configurado: `git add -A; git commit; git push`.
+5. Publicar: `git add -A; git commit -m "..."; git push` (repo `limalifts-glitch/estudos`, GitHub Pages em https://limalifts-glitch.github.io/estudos/, publicado do branch main). Git e gh estão instalados e logados; numa sessão nova, recarregue o PATH se `git` não for encontrado.
 Correções de atividades continuam no chat. Se o usuário pedir, as questões erradas podem virar pacote.
 
 ## Regras de conteúdo

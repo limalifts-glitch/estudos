@@ -2,6 +2,8 @@
 
 Sua plataforma de questões e flashcards: grátis, sem anúncios, funciona offline no PC e no celular.
 
+**Seu site:** https://limalifts-glitch.github.io/estudos/
+
 ## Como abrir
 - **No PC (agora):** dê dois cliques em `abrir.bat`. Ele abre o app no navegador em `http://localhost:8765`. Deixe a janela preta aberta enquanto estuda.
 - **No PC e no celular (depois de publicar):** acesse o endereço do site (ex.: `https://SEU-USUARIO.github.io/estudos/`).
