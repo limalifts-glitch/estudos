@@ -24,7 +24,8 @@ Sua plataforma de questões e flashcards: grátis, sem anúncios, funciona offli
 8. **＋ Criar:** crie cards e questões na hora, no próprio app.
 
 ## Como chega conteúdo novo
-**Do tablet (Samsung Notes):** abra a nota → **Compartilhar** → **PDF** → **OneDrive** → salve em **Área de Trabalho › MEDICINA › Entrada**. No Claude Code, diga "tem nota nova na Entrada". Notas manuscritas também funcionam. Depois de processadas, elas vão para `Entrada/processadas`. A pasta Entrada não é publicada no site.
+**Do tablet ou do celular:** no Samsung Notes (ou em qualquer app), abra a nota → **Compartilhar** → **Arquivo PDF** → **Drive** → escolha a sua **conta da UFPE** → pasta **Estudos - Entrada**. No Claude Code, diga "tem nota nova". Notas manuscritas também funcionam. Depois de processadas, elas vão para `Estudos - Entrada/processadas`. Essa pasta não é publicada no site.
+O Google Drive para computador precisa estar aberto no PC: é ele que cria o drive `H:` da conta UFPE.
 
 **Do PC ou chat:** mande o arquivo para o Claude (resumo, slide, PDF, foto) e diga o que quer: questões, flashcards ou os dois. Ele gera o pacote, valida e publica.
 - Se o site estiver publicado, o conteúdo novo aparece no PC e no celular ao abrir o app com internet.
