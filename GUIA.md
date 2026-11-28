@@ -24,7 +24,9 @@ Sua plataforma de questões e flashcards: grátis, sem anúncios, funciona offli
 8. **＋ Criar:** crie cards e questões na hora, no próprio app.
 
 ## Como chega conteúdo novo
-Mande o arquivo para o Claude (resumo, slide, PDF, foto) e diga o que quer: questões, flashcards ou os dois. Ele gera o pacote, valida e publica.
+**Do tablet (Samsung Notes):** abra a nota → **Compartilhar** → **PDF** → **OneDrive** → salve em **Área de Trabalho › MEDICINA › Entrada**. No Claude Code, diga "tem nota nova na Entrada". Notas manuscritas também funcionam. Depois de processadas, elas vão para `Entrada/processadas`. A pasta Entrada não é publicada no site.
+
+**Do PC ou chat:** mande o arquivo para o Claude (resumo, slide, PDF, foto) e diga o que quer: questões, flashcards ou os dois. Ele gera o pacote, valida e publica.
 - Se o site estiver publicado, o conteúdo novo aparece no PC e no celular ao abrir o app com internet.
 - Se ainda não estiver, o pacote aparece no PC pelo `abrir.bat`. Outra opção é importar o `.json` em **Ferramentas → Importar pacote** (aí ele fica só naquele aparelho).
 

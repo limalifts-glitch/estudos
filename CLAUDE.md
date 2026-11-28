@@ -4,6 +4,7 @@ PWA estática (HTML/CSS/JS puro, sem build, sem dependências). O aluno é de Me
 O usuário manda materiais (PDF, slides, fotos, resumos); eu gero **pacotes JSON** que entram aqui.
 
 ## Fluxo ao receber material
+0. O material pode chegar no chat ou na **pasta de entrada** `MEDICINA\Entrada` (fora deste repositório e nunca publicada). O usuário estuda no tablet (Samsung Notes) e exporta as notas em PDF pelo OneDrive. Quando ele disser que há nota nova: ler todos os arquivos de `Entrada` (notas manuscritas: ler o PDF como imagem), gerar os pacotes e, ao terminar, mover cada arquivo para `Entrada\processadas`. Se um arquivo não abrir ("provedor de nuvem não está em execução"), o OneDrive do PC está fechado: abra-o com `%LOCALAPPDATA%\Microsoft\OneDrive\OneDrive.exe /background`.
 1. Ler o material e gerar `conteudo/<materia-slug>/<tema-slug>.json` no esquema abaixo. Para material novo do mesmo tema, crie um pacote novo (ex.: `osteologia-2.json`, id `anatomia-osteologia-2`) em vez de mexer nos ids de um que já existe.
 2. Adicionar o arquivo em `conteudo/manifest.json` (`pacotes[]`).
 3. Rodar `python -I ferramentas/validar.py`: precisa dar **0 erro(s)**.
