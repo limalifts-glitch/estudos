@@ -1,0 +1,118 @@
+{
+  "id": "neuro-sensibilidade",
+  "materia": "Semiologia neurológica",
+  "grupo": "Sensibilidade e medula",
+  "tema": "Sistema sensitivo e exame da sensibilidade",
+  "modulo": "M4",
+  "fonte": "Aula \"Sistema sensitivo — anatomia, fisiologia e semiologia\" e banco de questões de NC",
+  "criadoEm": "2026-11-28",
+  "questoes": [
+    {
+      "id": "b21",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["topografia", "banco de questões"],
+      "enunciado": "Paciente com 3 horas de desequilíbrio, dificuldade para engolir, mudança na voz e \"dormência\" no lado esquerdo do rosto e no lado direito do corpo. No exame há hipoestesia tátil-dolorosa na **hemiface esquerda** e no **dimídio corporal direito**. A conclusão é:",
+      "alternativas": [
+        { "texto": "O quadro não é compatível com lesão do sistema nervoso central", "correta": false },
+        { "texto": "Provável lesão na medula espinal (núcleos grácil e cuneiforme)", "correta": false },
+        { "texto": "Provável lesão no tálamo", "correta": false, "comentario": "Lesão talâmica causaria hipoestesia de face e corpo do **mesmo** lado (contralateral à lesão)." },
+        { "texto": "Provável lesão no tronco encefálico", "correta": true },
+        { "texto": "Provável lesão de nervos periféricos", "correta": false }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "Hipoestesia **alterna** (face de um lado, corpo do outro) indica **tronco encefálico**. Com disfagia, disfonia e ataxia, é o quadro da **síndrome bulbar lateral (Wallenberg)** à esquerda: trato espinal do V (face ipsilateral) + trato espinotalâmico (corpo contralateral) + núcleo ambíguo (IX/X) + vias cerebelares.",
+      "referencia": "Banco de questões de NC"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["vias"],
+      "enunciado": "Onde cruzam a linha média as vias da sensibilidade **superficial** (dor e temperatura) e **profunda** (vibração e propriocepção consciente)?",
+      "alternativas": [
+        { "texto": "Superficial: na medula, logo após a entrada; profunda: no bulbo (lemnisco medial)", "correta": true },
+        { "texto": "As duas cruzam na medula", "correta": false },
+        { "texto": "As duas cruzam no tálamo", "correta": false },
+        { "texto": "Superficial: no bulbo; profunda: na medula", "correta": false }
+      ],
+      "explicacao": "**Espinotalâmico** (dor/temperatura): cruza na comissura anterior, 1–2 segmentos acima da entrada.\n**Coluna dorsal–lemnisco medial** (vibração, propriocepção, tato epicrítico): sobe ipsilateral nos fascículos grácil/cuneiforme e cruza no **bulbo**."
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["terminologia"],
+      "enunciado": "Paciente refere que o simples toque do lençol na perna provoca dor. Esse sintoma chama-se:",
+      "alternativas": [
+        { "texto": "Alodínia", "correta": true },
+        { "texto": "Hiperalgesia", "correta": false, "comentario": "Dor exagerada a um estímulo que **já é** doloroso." },
+        { "texto": "Parestesia", "correta": false, "comentario": "Sensação espontânea anormal (formigamento), sem estímulo." },
+        { "texto": "Hipoestesia", "correta": false }
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["semiotécnica"],
+      "enunciado": "Como pesquisar a sensibilidade **vibratória**?",
+      "alternativas": [
+        { "texto": "Diapasão sobre proeminências ósseas, começando distalmente (hálux, maléolo) e subindo até onde o paciente perceber", "correta": true },
+        { "texto": "Diapasão sobre o ventre muscular, começando proximalmente", "correta": false },
+        { "texto": "Algodão nas polpas digitais", "correta": false, "comentario": "Isso testa o tato." },
+        { "texto": "Movimentar passivamente as falanges", "correta": false, "comentario": "Isso testa a propriocepção (artrestesia)." }
+      ],
+      "explicacao": "Sequência nos MMII: hálux → maléolo → crista tibial → crista ilíaca. Nos MMSS: IFD → IFP → processo estiloide da ulna → epicôndilo → acrômio. Também nos processos espinhosos (nível)."
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["sensibilidade cortical"],
+      "enunciado": "Paciente sente o toque e a dor normalmente na mão esquerda, mas não reconhece uma chave colocada nela de olhos fechados. A lesão provável é:",
+      "alternativas": [
+        { "texto": "Córtex parietal direito (astereognosia)", "correta": true },
+        { "texto": "Nervo mediano esquerdo", "correta": false, "comentario": "Haveria perda de sensibilidade primária." },
+        { "texto": "Medula cervical", "correta": false },
+        { "texto": "Córtex parietal esquerdo", "correta": false }
+      ],
+      "explicacao": "As sensibilidades **corticais** (estereognosia, grafestesia, discriminação de dois pontos, extinção) só podem ser avaliadas se a sensibilidade **primária** estiver preservada."
+    },
+    {
+      "id": "q05",
+      "tipo": "certo_errado",
+      "dificuldade": "facil",
+      "tags": ["semiotécnica"],
+      "enunciado": "No exame da sensibilidade, o paciente deve estar de olhos fechados, e o examinador deve comparar os dois lados e as regiões proximais com as distais.",
+      "resposta": true,
+      "explicacao": "Comparar lados busca **assimetria** (lesão unilateral); comparar proximal × distal busca **gradiente** (polineuropatia \"em bota e luva\")."
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["padrões"],
+      "enunciado": "Hipoestesia em **todo o hemicorpo direito, incluindo a face**, sugere lesão:",
+      "alternativas": [
+        { "texto": "Encefálica esquerda (ex.: tálamo ou córtex)", "correta": true },
+        { "texto": "Medular à direita", "correta": false, "comentario": "Lesão medular não pega a face; produz nível sensitivo." },
+        { "texto": "Do tronco à direita", "correta": false, "comentario": "O tronco tende a causar padrão alterno." },
+        { "texto": "Polineuropatia", "correta": false }
+      ],
+      "explicacao": "**Hemicorpo com face:** encéfalo contralateral.\n**Face de um lado e corpo do outro:** tronco.\n**Nível sensitivo:** medula.\n**Dermátomo:** raiz.\n**Território de um nervo:** nervo periférico.\n**Bota e luva:** polineuropatia."
+    }
+  ],
+  "flashcards": [
+    { "id": "c01", "tipo": "basico", "tags": ["vias"], "frente": "Sensibilidade superficial × profunda", "verso": "**Superficial (exteroceptiva):** dor, temperatura, tato grosseiro → **espinotalâmico**.\n**Profunda:** vibração (palestesia), posição/movimento (artrestesia), tato epicrítico → **coluna dorsal–lemnisco medial**." },
+    { "id": "c02", "tipo": "basico", "tags": ["vias"], "frente": "Trajeto da via espinotalâmica", "verso": "Receptor → fibra fina (Aδ/C) → raiz dorsal → corno posterior → **cruza na medula** → trato espinotalâmico lateral → tálamo (VPL) → giro pós-central." },
+    { "id": "c03", "tipo": "basico", "tags": ["vias"], "frente": "Trajeto da via coluna dorsal–lemnisco medial", "verso": "Fibra grossa (Aα/Aβ) → raiz dorsal → **fascículos grácil (MMII) e cuneiforme (MMSS)**, ipsilaterais → núcleos grácil/cuneiforme no **bulbo** → **cruza** (lemnisco medial) → tálamo (VPL) → córtex." },
+    { "id": "c04", "tipo": "basico", "tags": ["fibras"], "frente": "Fibras grossas × finas", "verso": "**Grossas, mielinizadas (Aα, Aβ):** rápidas; fuso muscular, órgão de Golgi, tato, vibração, propriocepção.\n**Finas (Aδ, C amielínica):** lentas; dor e temperatura." },
+    { "id": "c05", "tipo": "basico", "tags": ["terminologia"], "frente": "Termos das queixas sensitivas", "verso": "**Hipo/anestesia:** sensibilidade ↓/ausente\n**Parestesia:** formigamento espontâneo\n**Disestesia:** sensação desagradável anormal\n**Alodínia:** dor a estímulo não doloroso\n**Hiperalgesia:** dor exagerada a estímulo doloroso\n**Hiperpatia:** resposta dolorosa explosiva e prolongada" },
+    { "id": "c06", "tipo": "basico", "tags": ["semiotécnica"], "frente": "Instrumentos do exame sensitivo", "verso": "Algodão/monofilamento (tato), objeto pontiagudo não cortante (dor), tubos com água quente e fria (temperatura), **diapasão de 128 Hz** (vibração), mobilização das falanges (propriocepção)." },
+    { "id": "c07", "tipo": "basico", "tags": ["sensibilidade cortical"], "frente": "Sensibilidades corticais", "verso": "**Estereognosia** (reconhecer objeto pelo tato), **grafestesia** (números na pele), **discriminação de dois pontos**, **extinção** à dupla estimulação simultânea. Alteradas em lesões **parietais**." },
+    { "id": "c08", "tipo": "basico", "tags": ["padrões"], "frente": "Padrões topográficos de perda sensitiva", "verso": "Nervo → território do nervo · Raiz → dermátomo · Polineuropatia → bota e luva · Medula → **nível sensitivo** · Tronco → **alterno** (face × corpo) · Encéfalo → **hemicorpo com face** (contralateral)." },
+    { "id": "c09", "tipo": "basico", "tags": ["topografia"], "frente": "Síndrome bulbar lateral (Wallenberg)", "verso": "Infarto do bulbo lateral (vertebral/PICA): dor/temperatura na **face ipsilateral** + **corpo contralateral**, disfagia/disfonia (núcleo ambíguo), ataxia ipsilateral, Horner ipsilateral, vertigem e nistagmo." },
+    { "id": "c10", "tipo": "basico", "tags": ["vias"], "frente": "Córtex somatossensitivo primário", "verso": "**Giro pós-central** (áreas 3, 1, 2), com representação somatotópica (homúnculo sensitivo); relé no tálamo (VPL para o corpo, VPM para a face)." }
+  ]
+}

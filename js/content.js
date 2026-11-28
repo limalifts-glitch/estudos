@@ -45,6 +45,7 @@ export function validarPacote(p) {
   if (!p || typeof p !== 'object' || Array.isArray(p)) return { erros: ['O conteúdo não é um pacote (objeto JSON com "id", "materia", "tema"...).'], avisos: [] };
   if (typeof p.id !== 'string' || !/^[a-z0-9][a-z0-9-]*$/.test(p.id)) E.push('Campo "id" do pacote ausente ou inválido (use minúsculas, números e hífens, ex.: "anatomia-osteologia").');
   for (const f of ['materia', 'tema']) if (!str(p[f])) E.push(`Campo "${f}" ausente.`);
+  if (p.grupo != null && !str(p.grupo)) W.push('Campo "grupo" deve ser um texto (ex.: "Nervos cranianos").');
   const qs = p.questoes ?? [], cs = p.flashcards ?? [];
   if (!Array.isArray(qs)) E.push('"questoes" deve ser uma lista.');
   if (!Array.isArray(cs)) E.push('"flashcards" deve ser uma lista.');
@@ -91,11 +92,13 @@ function caminhoImg(src, origem) {
   return 'conteudo/' + src.replace(/^\.?\//, '').replace(/^conteudo\//, '');
 }
 
-function no(materia, tema) {
+function no(materia, tema, grupo) {
   if (!C.arvore.has(materia)) C.arvore.set(materia, new Map());
   const m = C.arvore.get(materia);
-  if (!m.has(tema)) m.set(tema, { materia, tema, modulos: new Set(), packs: [], q: [], k: [] });
-  return m.get(tema);
+  if (!m.has(tema)) m.set(tema, { materia, tema, grupo: grupo || null, modulos: new Set(), packs: [], q: [], k: [] });
+  const n = m.get(tema);
+  if (!n.grupo && grupo) n.grupo = grupo;
+  return n;
 }
 
 function adicionar(p, origem, arquivo) {
@@ -111,9 +114,10 @@ function adicionar(p, origem, arquivo) {
     return false;
   }
   const materia = p.materia.trim(), tema = p.tema.trim();
-  const base = { packId: p.id, materia, tema, modulo: p.modulo || null, origem };
-  const pack = { id: p.id, materia, tema, modulo: p.modulo || null, fonte: p.fonte || '', criadoEm: p.criadoEm || '', origem, arquivo: arquivo || null, q: [], k: [], bruto: p };
-  const n = no(materia, tema);
+  const grupo = str(p.grupo) ? p.grupo.trim() : null;
+  const base = { packId: p.id, materia, grupo, tema, modulo: p.modulo || null, origem };
+  const pack = { id: p.id, materia, grupo, tema, modulo: p.modulo || null, fonte: p.fonte || '', criadoEm: p.criadoEm || '', origem, arquivo: arquivo || null, q: [], k: [], bruto: p };
+  const n = no(materia, tema, grupo);
   if (p.modulo) n.modulos.add(p.modulo);
 
   (p.questoes || []).forEach(q => {
@@ -127,7 +131,7 @@ function adicionar(p, origem, arquivo) {
           dificuldade: s.dificuldade || q.dificuldade || null,
           referencia: s.referencia || q.referencia || '',
           imagem: caminhoImg(s.imagem, origem),
-          caso: { titulo: q.titulo || '', texto: q.caso, imagem: caminhoImg(q.imagem, origem), n: j + 1, total: q.subquestoes.length },
+          caso: { titulo: q.titulo || '', rotulo: q.rotulo || 'Caso clínico', texto: q.caso, imagem: caminhoImg(q.imagem, origem), n: j + 1, total: q.subquestoes.length },
         };
         pack.q.push(item);
       });
@@ -179,9 +183,18 @@ export function reconstruir() {
     if (reg.excluido || !reg.pacote) continue;
     adicionar(reg.pacote, 'local', null);
   }
-  // Ordena matérias e temas alfabeticamente (pt-BR).
-  const ord = (a, b) => a[0].localeCompare(b[0], 'pt-BR');
-  C.arvore = new Map([...C.arvore.entries()].sort(ord).map(([m, temas]) => [m, new Map([...temas.entries()].sort(ord))]));
+  // Matérias em ordem alfabética; grupos e temas na ordem do manifest (a ordem didática).
+  C.arvore = new Map([...C.arvore.entries()].sort((a, b) => a[0].localeCompare(b[0], 'pt-BR')));
+}
+
+// Temas de uma matéria agrupados: [[grupo | null, [nó, ...]], ...] na ordem de aparição.
+export function gruposDe(m) {
+  const out = new Map();
+  for (const n of (C.arvore.get(m) || new Map()).values()) {
+    if (!out.has(n.grupo)) out.set(n.grupo, []);
+    out.get(n.grupo).push(n);
+  }
+  return [...out.entries()];
 }
 
 export async function carregarConteudo() {

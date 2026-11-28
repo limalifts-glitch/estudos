@@ -1,7 +1,7 @@
 // Calendário de provas: cadastro, contagem regressiva, prontidão e priorização das revisões.
 
 import { S, salvar } from './db.js';
-import { materias, temasDe, chaveTema, noEscopo, todosCards, todasQuestoes } from './content.js';
+import { materias, gruposDe, chaveTema, noEscopo, todosCards, todasQuestoes } from './content.js';
 import { esc, diasAte, fmtData, rotuloDias, uid, pct, toast, ir } from './util.js';
 
 export function provasAtivas() { return [...S.provas.values()].filter(p => !p.excluida); }
@@ -127,7 +127,8 @@ function formHtml(p) {
     ${ms.map(m => `
       <div class="campo-grupo" data-temas-de="${esc(m)}" ${sel.has(m) ? '' : 'hidden'}>
         <div class="tit">Temas de ${esc(m)} <span class="mudo peq">(nenhum marcado = matéria inteira)</span></div>
-        <div class="chips">${temasDe(m).map(t => { const k = chaveTema(m, t); return `<button type="button" class="chip" data-a="chip-t" data-v="${esc(k)}" aria-pressed="${selT.has(k)}">${esc(t)}</button>`; }).join('')}</div>
+        ${gruposDe(m).map(([g, nos]) => `${g ? `<div class="grupo-rot"><span>${esc(g)}</span></div>` : ''}
+        <div class="chips">${nos.map(n => { const k = chaveTema(m, n.tema); return `<button type="button" class="chip" data-a="chip-t" data-v="${esc(k)}" aria-pressed="${selT.has(k)}">${esc(n.tema)}</button>`; }).join('')}</div>`).join('')}
       </div>`).join('')}
     <div class="botoes">
       <button class="btn prim" type="submit">Salvar</button>

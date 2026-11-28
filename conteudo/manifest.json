@@ -1,9 +1,30 @@
 {
-  "versao": 1,
-  "atualizadoEm": "2026-11-27",
+  "versao": 2,
+  "atualizadoEm": "2026-11-28",
   "pacotes": [
     { "arquivo": "anatomia/introducao.json", "materia": "Anatomia", "tema": "Introdução à anatomia" },
     { "arquivo": "anatomia/osteologia.json", "materia": "Anatomia", "tema": "Osteologia (generalidades)" },
-    { "arquivo": "anatomia/artrologia.json", "materia": "Anatomia", "tema": "Artrologia (generalidades)" }
+    { "arquivo": "anatomia/artrologia.json", "materia": "Anatomia", "tema": "Artrologia (generalidades)" },
+
+    { "arquivo": "neuro/nc1-olfatorio.json", "materia": "Semiologia neurológica", "grupo": "Nervos cranianos", "tema": "NC I — Olfatório" },
+    { "arquivo": "neuro/nc2-optico.json", "materia": "Semiologia neurológica", "grupo": "Nervos cranianos", "tema": "NC II — Óptico" },
+    { "arquivo": "neuro/nc3-4-6-oculomotores.json", "materia": "Semiologia neurológica", "grupo": "Nervos cranianos", "tema": "NC III, IV e VI — Oculomotores" },
+    { "arquivo": "neuro/nc5-trigemeo.json", "materia": "Semiologia neurológica", "grupo": "Nervos cranianos", "tema": "NC V — Trigêmeo" },
+    { "arquivo": "neuro/nc7-facial.json", "materia": "Semiologia neurológica", "grupo": "Nervos cranianos", "tema": "NC VII — Facial" },
+    { "arquivo": "neuro/nc8-vestibulococlear.json", "materia": "Semiologia neurológica", "grupo": "Nervos cranianos", "tema": "NC VIII — Vestibulococlear" },
+    { "arquivo": "neuro/nc9-10-glossofaringeo-vago.json", "materia": "Semiologia neurológica", "grupo": "Nervos cranianos", "tema": "NC IX e X — Glossofaríngeo e vago" },
+    { "arquivo": "neuro/nc11-acessorio.json", "materia": "Semiologia neurológica", "grupo": "Nervos cranianos", "tema": "NC XI — Acessório" },
+    { "arquivo": "neuro/nc12-hipoglosso.json", "materia": "Semiologia neurológica", "grupo": "Nervos cranianos", "tema": "NC XII — Hipoglosso" },
+    { "arquivo": "neuro/nc-revisao-integrada.json", "materia": "Semiologia neurológica", "grupo": "Nervos cranianos", "tema": "Revisão integrada dos 12 pares" },
+
+    { "arquivo": "neuro/motor-piramidal.json", "materia": "Semiologia neurológica", "grupo": "Sistema motor", "tema": "Síndrome piramidal: NMS × NMI" },
+    { "arquivo": "neuro/motor-extrapiramidal.json", "materia": "Semiologia neurológica", "grupo": "Sistema motor", "tema": "Síndromes extrapiramidais" },
+
+    { "arquivo": "neuro/coordenacao-cerebelo.json", "materia": "Semiologia neurológica", "grupo": "Coordenação e equilíbrio", "tema": "Cerebelo e semiologia da coordenação" },
+
+    { "arquivo": "neuro/sensibilidade.json", "materia": "Semiologia neurológica", "grupo": "Sensibilidade e medula", "tema": "Sistema sensitivo e exame da sensibilidade" },
+    { "arquivo": "neuro/sindromes-medulares.json", "materia": "Semiologia neurológica", "grupo": "Sensibilidade e medula", "tema": "Síndromes medulares" },
+
+    { "arquivo": "neuro/funcoes-corticais.json", "materia": "Semiologia neurológica", "grupo": "Funções corticais superiores", "tema": "Cognição, linguagem, praxias, gnosias e demências" }
   ]
 }

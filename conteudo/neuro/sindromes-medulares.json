@@ -1,0 +1,118 @@
+{
+  "id": "neuro-sindromes-medulares",
+  "materia": "Semiologia neurológica",
+  "grupo": "Sensibilidade e medula",
+  "tema": "Síndromes medulares",
+  "modulo": "M4",
+  "fonte": "Aula \"Síndromes medulares — Neurologia M4\"",
+  "criadoEm": "2026-11-28",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "caso_clinico",
+      "titulo": "Facada nas costas",
+      "dificuldade": "medio",
+      "tags": ["Brown-Séquard"],
+      "caso": "Jovem sofre ferimento por arma branca na região torácica posterior, à **direita**. Evolui com fraqueza na perna direita, perda da sensibilidade vibratória e proprioceptiva na perna direita e perda da sensibilidade **dolorosa e térmica** na perna esquerda, a partir de T10.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "O diagnóstico sindrômico é:",
+          "alternativas": [
+            { "texto": "Hemissecção medular direita (síndrome de Brown-Séquard)", "correta": true },
+            { "texto": "Secção medular completa", "correta": false },
+            { "texto": "Síndrome cordonal posterior", "correta": false },
+            { "texto": "Síndrome da cauda equina", "correta": false }
+          ]
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A perda de dor e temperatura é contralateral porque o trato espinotalâmico cruza a linha média logo após a entrada na medula.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A síndrome piramidal (fraqueza, hiper-reflexia, Babinski) aparece no membro contralateral à lesão.",
+          "resposta": false,
+          "explicacao": "O trato corticoespinal já cruzou no bulbo; na medula a lesão causa déficit motor **ipsilateral**."
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["siringomielia"],
+      "enunciado": "Paciente com perda de dor e temperatura nos ombros e braços (\"em xale\"), com tato e propriocepção preservados, e queimaduras indolores nas mãos. A hipótese é:",
+      "alternativas": [
+        { "texto": "Síndrome siringomiélica (lesão centromedular cervical)", "correta": true },
+        { "texto": "Síndrome cordonal posterior", "correta": false, "comentario": "Perderia vibração e propriocepção, com dor preservada." },
+        { "texto": "Polineuropatia", "correta": false, "comentario": "Padrão em bota e luva, não em xale." },
+        { "texto": "Hemissecção medular", "correta": false }
+      ],
+      "explicacao": "A cavidade central lesa as fibras espinotalâmicas que **cruzam na comissura anterior** → perda **suspensa** e **dissociada** (dor/temperatura perdidas, tato e propriocepção preservados). Pode progredir para o corno anterior (atrofia, fasciculações) e os tratos piramidais."
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["cordonal posterior"],
+      "enunciado": "Paciente vegetariano há anos, com ataxia que piora no escuro, perda da vibração nos pés e Romberg positivo. Também tem Babinski bilateral. A hipótese mais provável é:",
+      "alternativas": [
+        { "texto": "Degeneração combinada subaguda da medula (deficiência de vitamina B12)", "correta": true },
+        { "texto": "Síndrome cerebelar", "correta": false, "comentario": "O Romberg seria negativo." },
+        { "texto": "Siringomielia", "correta": false },
+        { "texto": "Síndrome do cone medular", "correta": false }
+      ],
+      "explicacao": "A B12 lesa os **funículos posteriores** (ataxia sensitiva, perda vibratória/proprioceptiva) e os **laterais** (liberação piramidal). Outra causa clássica de síndrome cordonal posterior é a **tabes dorsalis** (neurossífilis)."
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "dificuldade": "dificil",
+      "tags": ["cone × cauda equina"],
+      "enunciado": "Qual achado favorece **síndrome da cauda equina** em vez de síndrome do cone medular?",
+      "alternativas": [
+        { "texto": "Dor radicular intensa, assimétrica, com paraparesia flácida e arreflexia patelar e aquileu", "correta": true },
+        { "texto": "Anestesia em sela simétrica e disfunção esfincteriana precoce, sem dor", "correta": false, "comentario": "Mais típico do cone medular." },
+        { "texto": "Hiper-reflexia e Babinski", "correta": false, "comentario": "Sinais de NMS: lesão medular acima do cone." },
+        { "texto": "Perda da sensibilidade em xale", "correta": false }
+      ],
+      "explicacao": "**Cone (S2–S5):** anestesia em sela, esfíncteres e função sexual precoces, pouca dor, pouca fraqueza.\n**Cauda equina (raízes L3–S5):** radiculalgias, déficit **assimétrico**, paraparesia flácida, arreflexia, alterações esfincterianas mais tardias."
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["secção medular"],
+      "enunciado": "Logo após trauma raquimedular com secção completa em T6, espera-se:",
+      "alternativas": [
+        { "texto": "Paraplegia flácida, arreflexia e anestesia abaixo de T6 (choque medular)", "correta": true },
+        { "texto": "Paraplegia espástica com hiper-reflexia imediata", "correta": false, "comentario": "Isso aparece na fase crônica, após 2–4 semanas." },
+        { "texto": "Perda sensitiva só de dor e temperatura", "correta": false },
+        { "texto": "Déficit só no membro do lado do trauma", "correta": false }
+      ]
+    },
+    {
+      "id": "q06",
+      "tipo": "certo_errado",
+      "dificuldade": "facil",
+      "tags": ["anatomia"],
+      "enunciado": "No adulto, a medula termina no cone medular ao nível da vértebra L1–L2; abaixo disso há apenas raízes (cauda equina).",
+      "resposta": true,
+      "explicacao": "Por isso a punção lombar é feita abaixo de L2 (em geral L3–L4 ou L4–L5), e os segmentos medulares ficam **acima** das vértebras de mesmo número (ex.: o cone, S2–S5, está na altura de L1–L2)."
+    }
+  ],
+  "flashcards": [
+    { "id": "c01", "tipo": "basico", "tags": ["anatomia"], "frente": "Segmentos medulares", "verso": "8 cervicais, 12 torácicos, 5 lombares, 5 sacrais, 1 coccígeo. A medula termina no **cone medular** em ~L1–L2 (vértebra); abaixo, a **cauda equina**." },
+    { "id": "c02", "tipo": "basico", "tags": ["anatomia"], "frente": "Conteúdo dos funículos da medula", "verso": "**Anterior:** corticoespinal anterior; espinotalâmico anterior (tato protopático, pressão).\n**Lateral:** **corticoespinal lateral** (motricidade); **espinotalâmico lateral** (dor e temperatura); espinocerebelares.\n**Posterior:** **grácil e cuneiforme** (propriocepção consciente, vibração, tato epicrítico, estereognosia)." },
+    { "id": "c03", "tipo": "basico", "tags": ["Brown-Séquard"], "frente": "Síndrome de Brown-Séquard (hemissecção)", "verso": "**Ipsilateral:** síndrome piramidal + perda de propriocepção/vibração.\n**Contralateral:** perda de dor e temperatura (1–2 níveis abaixo)." },
+    { "id": "c04", "tipo": "basico", "tags": ["siringomielia"], "frente": "Síndrome siringomiélica (centromedular)", "verso": "Perda **suspensa** (em xale) e **dissociada** de dor e temperatura, com tato e propriocepção preservados. Progressão: corno anterior (atrofia) → piramidal → cordões posteriores. Causas: siringomielia, hematomielia, tumor intramedular." },
+    { "id": "c05", "tipo": "basico", "tags": ["cordonal posterior"], "frente": "Síndrome cordonal posterior", "verso": "Perda de propriocepção consciente, vibração e tato epicrítico → **ataxia sensitiva**, Romberg positivo. Causas: **deficiência de B12** (degeneração combinada), **tabes dorsalis**." },
+    { "id": "c06", "tipo": "basico", "tags": ["secção medular"], "frente": "Secção medular completa", "verso": "**Choque medular (2–4 semanas):** plegia flácida, arreflexia, anestesia abaixo do nível.\n**Crônica:** plegia espástica, hiper-reflexia, Babinski, anestesia de todas as modalidades, disfunção esfincteriana." },
+    { "id": "c07", "tipo": "basico", "tags": ["cone × cauda equina"], "frente": "Cone medular × cauda equina × epicone", "verso": "**Cone (S2–S5):** anestesia em sela, esfíncteres e disfunção sexual, pouca dor.\n**Cauda equina (L3–S5):** + radiculalgia, paraparesia **flácida** assimétrica, arreflexia patelar/aquileu.\n**Epicone (L5–S1):** déficit da perna (marcha escarvante), arreflexia aquileu, **esfíncteres preservados**." },
+    { "id": "c08", "tipo": "basico", "tags": ["anatomia"], "frente": "Substância cinzenta da medula", "verso": "**Corno anterior:** motoneurônios.\n**Corno posterior:** sensibilidade (substância gelatinosa = dor); núcleo torácico (espinocerebelar posterior).\n**Corno lateral (T1–L2, S2–S4):** neurônios autonômicos." },
+    { "id": "c09", "tipo": "basico", "tags": ["terminologia"], "frente": "Palestesia, artrestesia, estereognosia", "verso": "**Palestesia:** sensibilidade vibratória.\n**Artrestesia:** sensibilidade de posição articular.\n**Estereognosia:** reconhecer objetos pelo tato." },
+    { "id": "c10", "tipo": "basico", "tags": ["nível sensitivo"], "frente": "Dermátomos de referência", "verso": "**C6:** polegar · **C7:** dedo médio · **C8:** dedo mínimo · **T4:** mamilo · **T10:** umbigo · **L1:** região inguinal · **L4:** face medial da perna · **L5:** dorso do pé/hálux · **S1:** borda lateral do pé/planta · **S2–S5:** sela." }
+  ]
+}

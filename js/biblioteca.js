@@ -1,7 +1,7 @@
 // Biblioteca: matérias → temas, busca e página do tema (estudar / ver conteúdo).
 
 import { S, salvar } from './db.js';
-import { C, modulos, chaveTema, reconstruir, NOME_TIPO } from './content.js';
+import { C, modulos, chaveTema, reconstruir, gruposDe, NOME_TIPO } from './content.js';
 import { contarDevidos, iniciarCards, frenteVerso } from './cards.js';
 import { iniciarQuestoes, revisaoItem } from './quiz.js';
 import { esc, md, normalizar, resumo, pct, plural, rota, parametros, toast, fmtData } from './util.js';
@@ -14,6 +14,16 @@ function acertoDe(qs) {
 }
 
 let filtroModulo = '';
+
+function itemTema(n) {
+  const m = n.materia;
+  const { devidos, novos } = contarDevidos({ materias: [m], temas: [chaveTema(m, n.tema)] });
+  const ac = acertoDe(n.q);
+  return `<li><a class="item-link" href="${rota('/tema', { m, t: n.tema })}">
+    <span><span class="tit">${esc(n.tema)}</span>
+    <br><span class="sub">${n.q.length} questões · ${n.k.length} cards${ac != null ? ` · ${ac}% de acerto` : ''}${n.packs.some(p => p.origem === 'local') ? ' · <span class="tag">local</span>' : ''}</span></span>
+    <span class="linha">${devidos ? `<span class="tag warn" title="cards para revisar hoje">${devidos} hoje</span>` : ''}${novos ? `<span class="tag" title="cards nunca vistos">${novos} novos</span>` : ''}<span class="seta">›</span></span></a></li>`;
+}
 
 export function renderBiblioteca(root) {
   const mods = modulos();
@@ -44,14 +54,14 @@ export function renderBiblioteca(root) {
         const nq = lista.reduce((a, n) => a + n.q.length, 0), nk = lista.reduce((a, n) => a + n.k.length, 0);
         corpo += `<div class="cartao">
           <div class="entre"><h2 style="margin:0">${esc(m)}</h2><span class="mudo peq">${nq} questões · ${nk} cards</span></div>
-          <ul class="lista" style="margin-top:6px">${lista.map(n => {
-            const { devidos, novos } = contarDevidos({ materias: [m], temas: [chaveTema(m, n.tema)] });
-            const ac = acertoDe(n.q);
-            return `<li><a class="item-link" href="${rota('/tema', { m, t: n.tema })}">
-              <span><span class="tit">${esc(n.tema)}</span>
-              <br><span class="sub">${n.q.length} questões · ${n.k.length} cards${ac != null ? ` · ${ac}% de acerto` : ''}${n.packs.some(p => p.origem === 'local') ? ' · <span class="tag">local</span>' : ''}</span></span>
-              <span class="linha">${devidos ? `<span class="tag warn" title="cards para revisar hoje">${devidos} hoje</span>` : ''}${novos ? `<span class="tag" title="cards nunca vistos">${novos} novos</span>` : ''}<span class="seta">›</span></span></a></li>`;
-          }).join('')}</ul></div>`;
+          ${gruposDe(m).map(([g, nos]) => {
+            const doGrupo = nos.filter(n => lista.includes(n));
+            if (!doGrupo.length) return '';
+            const itens = `<ul class="lista">${doGrupo.map(itemTema).join('')}</ul>`;
+            if (!g) return `<div style="margin-top:6px">${itens}</div>`;
+            const gq = doGrupo.reduce((a, n) => a + n.q.length, 0), gk = doGrupo.reduce((a, n) => a + n.k.length, 0);
+            return `<details class="grupo" open><summary><span>${esc(g)}</span><span class="mudo peq">${plural(doGrupo.length, 'tema', 'temas')} · ${gq} q · ${gk} c</span></summary>${itens}</details>`;
+          }).join('')}</div>`;
       }
     }
     root.querySelector('#bib-corpo').innerHTML = corpo;
@@ -87,7 +97,7 @@ export function renderTema(root) {
   n.q.forEach(q => { const k = q.caso ? 'caso_clinico' : q.tipo; tipos[k] = (tipos[k] || 0) + 1; });
 
   root.innerHTML = `
-    <div class="cabecalho"><a href="#/biblioteca" class="peq">‹ Biblioteca</a><h1 style="margin-top:4px">${esc(t)}</h1><p>${esc(m)}</p></div>
+    <div class="cabecalho"><a href="#/biblioteca" class="peq">‹ Biblioteca</a><h1 style="margin-top:4px">${esc(t)}</h1><p>${esc(m)}${n.grupo ? ` › ${esc(n.grupo)}` : ''}</p></div>
     <div class="grade">
       <div class="cartao kpi"><div class="num">${n.q.length}</div><div class="rot">questões${ac != null ? ` · ${ac}% acerto` : ''}</div></div>
       <div class="cartao kpi"><div class="num">${devidos}</div><div class="rot">cards para hoje</div></div>

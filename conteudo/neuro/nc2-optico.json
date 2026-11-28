@@ -1,0 +1,225 @@
+{
+  "id": "neuro-nc2-optico",
+  "materia": "Semiologia neurológica",
+  "grupo": "Nervos cranianos",
+  "tema": "NC II — Óptico",
+  "modulo": "M4",
+  "fonte": "Resumo NC II (DeJong + aula) e banco de questões de NC",
+  "criadoEm": "2026-11-28",
+  "questoes": [
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["campo visual", "banco de questões"],
+      "enunciado": "Homem, 65 anos, apresenta **lesão do trato óptico esquerdo**. Qual das campimetrias abaixo pertence a esse paciente?\n\n*(Em cada par, o campo do olho esquerdo está à esquerda e o do olho direito, à direita; a área sombreada é a perda.)*",
+      "imagem": "img/neuro/q-campimetria-trato-optico.jpg",
+      "alternativas": [
+        { "texto": "Figura a", "correta": false, "comentario": "Perda só nos quadrantes superiores direitos: seria quadrantopsia (alça de Meyer, lobo temporal)." },
+        { "texto": "Figura b", "correta": false, "comentario": "Perda nos quadrantes inferiores: padrão de lesão parietal." },
+        { "texto": "Figura c", "correta": false, "comentario": "Perda total de um olho: lesão do nervo óptico (pré-quiasmática)." },
+        { "texto": "Figura d", "correta": true, "comentario": "Hemianopsia homônima direita." }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "O trato óptico esquerdo leva as fibras da retina temporal esquerda e da retina nasal direita, ou seja, o **hemicampo direito** dos dois olhos. A lesão causa **hemianopsia homônima contralateral (direita)**, tipicamente **incongruente**.",
+      "referencia": "Banco de questões de NC"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["campo visual", "banco de questões"],
+      "enunciado": "Mulher, 18 anos, apresenta **tumor no nervo óptico direito**. Qual das campimetrias abaixo pertence a essa paciente?\n\n*(Olho esquerdo à esquerda, olho direito à direita.)*",
+      "imagem": "img/neuro/q-campimetria-nervo-optico.jpg",
+      "alternativas": [
+        { "texto": "Figura a", "correta": false, "comentario": "Hemianopsia homônima: lesão retroquiasmática." },
+        { "texto": "Figura b", "correta": false },
+        { "texto": "Figura c", "correta": false },
+        { "texto": "Figura d", "correta": true, "comentario": "Perda de todo o campo do olho direito." }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "Lesão **pré-quiasmática** (nervo óptico) afeta **só o olho do mesmo lado**: perda monocular, com queda da acuidade, da visão de cores e defeito pupilar aferente.",
+      "referencia": "Banco de questões de NC"
+    },
+    {
+      "id": "b19",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["quiasma", "hipófise", "banco de questões"],
+      "enunciado": "Paciente de 35 anos com cefaleia e dificuldade visual, com amenorreia há 6 meses. A ressonância mostrou adenoma de hipófise de 2,7 cm. Marque a alternativa **INCORRETA**:",
+      "alternativas": [
+        { "texto": "O acometimento dos III, IV e VI pares cranianos pode ser causa de diplopia", "correta": false, "comentario": "Correto: a extensão lateral para o seio cavernoso pode comprimir os nervos oculomotores." },
+        { "texto": "A lesão hipofisária pode comprimir o quiasma óptico, com perda da visão lateral (hemianopsia heterônima bitemporal)", "correta": false, "comentario": "Correto: é o achado clássico." },
+        { "texto": "A amenorreia pode ser explicada pela deficiência de LH e FSH", "correta": false, "comentario": "Correto (ou por hiperprolactinemia)." },
+        { "texto": "O diabetes insipidus, se presente, caracteriza-se por deficiência de ADH, podendo haver poliúria importante", "correta": false, "comentario": "Correto." },
+        { "texto": "A cefaleia e a dificuldade visual não podem ser atribuídas ao adenoma de hipófise", "correta": true }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "Macroadenomas (> 1 cm) causam cefaleia, **hemianopsia bitemporal** por compressão do quiasma por baixo, diplopia se invadirem o seio cavernoso e distúrbios hormonais (hipopituitarismo, hiperprolactinemia).",
+      "referencia": "Banco de questões de NC"
+    },
+    {
+      "id": "b20",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["quiasma", "hipófise", "banco de questões"],
+      "enunciado": "Mulher, 31 anos, com cefaleia crônica. A ressonância identificou tumor hipofisário de 3,1 cm atingindo o quiasma óptico. Marque a alternativa que **NÃO** representa uma possível queixa ou achado clínico dos tumores hipofisários:",
+      "alternativas": [
+        { "texto": "Amenorreia e impotência sexual", "correta": false },
+        { "texto": "Diplopia por comprometimento dos III, IV e VI pares cranianos", "correta": false },
+        { "texto": "Hemianopsia bitemporal por compressão do quiasma óptico", "correta": false },
+        { "texto": "Galactorreia, tanto em homens como em mulheres", "correta": false },
+        { "texto": "Exoftalmia", "correta": true }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "Exoftalmia sugere processo **orbitário** ou doença de Graves, não tumor selar.",
+      "referencia": "Banco de questões de NC"
+    },
+    {
+      "id": "b92",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["campo visual", "banco de questões"],
+      "enunciado": "Sobre a hemianopsia, podemos afirmar:",
+      "alternativas": [
+        { "texto": "As hemianopsias não cruzam o meridiano vertical", "correta": true },
+        { "texto": "A hemianopsia homônima congruente não mostra defeitos de formato semelhante em cada olho", "correta": false, "comentario": "É o contrário: congruente = defeitos de formato semelhante nos dois olhos." },
+        { "texto": "A causa mais comum de hemianopsia bitemporal é a lesão occipital", "correta": false, "comentario": "É a lesão do quiasma, sobretudo o adenoma hipofisário." },
+        { "texto": "A hemianopsia heterônima pode ser direita ou esquerda", "correta": false, "comentario": "A heterônima é bitemporal ou binasal; direita/esquerda descreve a homônima." },
+        { "texto": "Nas massas infraquiasmáticas, o defeito surge primeiro na região central do campo visual", "correta": false, "comentario": "A compressão por baixo atinge primeiro as fibras nasais inferiores: o defeito começa nos quadrantes temporais superiores." }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "Defeitos de quiasma para trás **respeitam o meridiano vertical**, porque a divisão nasal/temporal das fibras acontece no quiasma.",
+      "referencia": "Banco de questões de NC (questão 92; gabarito revisado)"
+    },
+    {
+      "id": "b95",
+      "tipo": "multipla",
+      "dificuldade": "dificil",
+      "tags": ["vias visuais", "banco de questões"],
+      "enunciado": "Analisando as vias visuais, podemos afirmar:",
+      "alternativas": [
+        { "texto": "As lesões do nervo óptico têm como expressão uma diminuição da acuidade visual relacionada ao acometimento das fibras do feixe macular", "correta": true },
+        { "texto": "Na interrupção total do nervo óptico há cegueira com preservação do reflexo fotomotor direto e abolição do consensual", "correta": false, "comentario": "Iluminando o olho cego, os reflexos **direto e consensual** somem (a aferência foi interrompida). O consensual desse olho continua presente ao iluminar o olho sadio." },
+        { "texto": "Uma lesão retroquiasmática unilateral causa hemianopsia heterônima bilateral", "correta": false, "comentario": "Causa hemianopsia homônima contralateral." },
+        { "texto": "Uma lesão bilateral das radiações ópticas ou dos sulcos calcarinos causa quadrantopsia lateral homônima", "correta": false },
+        { "texto": "A hemianopsia binasal decorre da compressão bilateral do seio cavernoso", "correta": false, "comentario": "Decorre de lesão das faces laterais do quiasma (ex.: aneurismas, ateromatose das carótidas)." }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "Como a maior parte das fibras do nervo óptico é macular, os primeiros sinais de neuropatia óptica são **queda da acuidade, dessaturação do vermelho e escotoma central**.",
+      "referencia": "Banco de questões de NC (questão 95; gabarito revisado)"
+    },
+    {
+      "id": "b99",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["pupila", "campo visual", "banco de questões"],
+      "enunciado": "Qual a afirmativa correta?",
+      "alternativas": [
+        { "texto": "A ptose pode causar um defeito altitudinal superior do campo visual por artefato, que desaparece ao elevar a pálpebra", "correta": true },
+        { "texto": "A fissura palpebral do lado da paralisia facial é menor do que a do lado normal", "correta": false, "comentario": "É maior: o orbicular paralisado não fecha o olho (lagoftalmo)." },
+        { "texto": "A pupila normal é irregular e tem contorno uniforme", "correta": false, "comentario": "A pupila normal é redonda e regular." },
+        { "texto": "A constrição pupilar ocorre para a visão de longe", "correta": false, "comentario": "A miose acompanha a visão de perto (reflexo de acomodação)." },
+        { "texto": "No reflexo de acomodação há divergência do movimento ocular", "correta": false, "comentario": "Há convergência, miose e acomodação do cristalino (tríade de perto)." }
+      ],
+      "fixarOrdem": true,
+      "referencia": "Banco de questões de NC (questão 99; gabarito revisado)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["campo visual", "localização"],
+      "enunciado": "Paciente com **quadrantopsia homônima superior esquerda** (\"pie in the sky\"). A lesão está mais provavelmente em:",
+      "alternativas": [
+        { "texto": "Lobo temporal direito (alça de Meyer)", "correta": true },
+        { "texto": "Lobo parietal direito", "correta": false, "comentario": "Lesões parietais causam quadrantopsia inferior (\"pie on the floor\")." },
+        { "texto": "Lobo temporal esquerdo", "correta": false },
+        { "texto": "Quiasma óptico", "correta": false }
+      ],
+      "explicacao": "A **alça de Meyer** (lobo temporal) carrega as fibras da retina inferior, que representam o **campo superior**. Lesão à direita → defeito no campo esquerdo."
+    },
+    {
+      "id": "q02",
+      "tipo": "certo_errado",
+      "dificuldade": "medio",
+      "tags": ["campo visual", "localização"],
+      "enunciado": "Quanto mais posterior a lesão retroquiasmática, mais congruente é a hemianopsia homônima, e as lesões occipitais tendem a poupar a mácula.",
+      "resposta": true,
+      "explicacao": "As hemianopsias **mais incongruentes** ocorrem no trato óptico e no corpo geniculado lateral; as **occipitais** são altamente congruentes e frequentemente com **preservação macular**."
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["fundo de olho"],
+      "enunciado": "Qual é o sinal mais precoce de papiledema à fundoscopia?",
+      "alternativas": [
+        { "texto": "Perda do pulso venoso espontâneo", "correta": true },
+        { "texto": "Hemorragias peripapilares em chama de vela", "correta": false, "comentario": "Aparecem no papiledema bem desenvolvido." },
+        { "texto": "Palidez do disco", "correta": false, "comentario": "Indica atrofia óptica (fase tardia)." },
+        { "texto": "Escotoma central", "correta": false, "comentario": "No papiledema a acuidade costuma ser preservada até fases tardias; o achado de campo é o aumento do ponto cego." }
+      ],
+      "explicacao": "Papiledema = edema de disco **por hipertensão intracraniana** (bilateral). Os sinais clássicos são obscurecimentos visuais transitórios, margens borradas, elevação do disco, vasos ingurgitados e hemorragias. O primeiro sinal é a perda do pulso venoso que já existia."
+    },
+    {
+      "id": "q04",
+      "tipo": "caso_clinico",
+      "titulo": "Reflexos pupilares",
+      "dificuldade": "medio",
+      "tags": ["pupila", "reflexos"],
+      "caso": "Ao iluminar o **olho direito**, nenhuma das pupilas contrai. Ao iluminar o **olho esquerdo**, as duas pupilas contraem normalmente.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "Onde está a lesão?",
+          "alternativas": [
+            { "texto": "Via aferente direita (nervo óptico direito)", "correta": true },
+            { "texto": "Via eferente direita (nervo oculomotor direito)", "correta": false, "comentario": "Com o III direito lesado, a pupila direita não contrairia em nenhum dos testes, mas a esquerda contrairia ao iluminar o olho direito." },
+            { "texto": "Via aferente esquerda", "correta": false },
+            { "texto": "Mesencéfalo bilateral", "correta": false }
+          ],
+          "explicacao": "Se o estímulo de um olho não chega (aferência), **nenhuma** pupila responde a ele. Se a eferência de um lado falha, **só aquela pupila** não contrai, qualquer que seja o olho iluminado."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A via eferente do reflexo fotomotor é parassimpática: núcleo de Edinger-Westphal → nervo oculomotor → gânglio ciliar → músculo esfíncter da pupila.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Como cada núcleo pré-tectal projeta para os dois núcleos de Edinger-Westphal, a luz em um olho contrai normalmente as duas pupilas (reflexo direto e consensual).",
+          "resposta": true
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "discursiva",
+      "dificuldade": "medio",
+      "tags": ["exame clínico"],
+      "enunciado": "Quais são as etapas do exame do NC II?",
+      "gabarito": "1. **Inspeção ocular** (catarata, opacidades, prótese)\n2. **Acuidade visual** de cada olho com a correção habitual (Snellen a 6 m ou cartão de perto); abaixo de 20/800, usar conta dedos, movimento de mão, percepção luminosa\n3. **Visão de cores** (Ishihara; dessaturação do vermelho)\n4. **Campos visuais por confrontação**, quadrante por quadrante e com estímulo simultâneo\n5. **Reflexos pupilares** (direto, consensual, teste da lanterna alternante)\n6. **Fundoscopia**: disco (cor, margens, escavação), mácula, vasos"
+    }
+  ],
+  "flashcards": [
+    { "id": "c01", "tipo": "basico", "tags": ["anatomia"], "frente": "Cones × bastonetes", "verso": "**Cones:** concentrados na mácula; acuidade e cores; luz intensa.\n**Bastonetes:** periferia, ausentes na mácula; visão noturna, periférica e de movimento; não veem cores." },
+    { "id": "c02", "tipo": "cloze", "tags": ["anatomia"], "texto": "O disco óptico não tem fotorreceptores e corresponde ao {{c1::ponto cego fisiológico (de Mariotte)}}, que fica {{c2::aumentado}} no papiledema e na neurite óptica." },
+    { "id": "c03", "tipo": "basico", "tags": ["anatomia"], "frente": "Quais fibras cruzam no quiasma?", "verso": "As da **retina nasal** (que veem o campo temporal). As da retina temporal seguem no trato ipsilateral." },
+    { "id": "c04", "tipo": "basico", "tags": ["localização"], "frente": "Lesão do nervo óptico: qual defeito?", "verso": "**Monocular** ipsilateral: queda de acuidade, escotoma central, dessaturação do vermelho e **defeito pupilar aferente**." },
+    { "id": "c05", "tipo": "basico", "tags": ["localização"], "frente": "Lesão do quiasma (ex.: adenoma de hipófise): qual defeito?", "verso": "**Hemianopsia heterônima bitemporal**. Começa nos quadrantes temporais **superiores** quando a compressão vem de baixo." },
+    { "id": "c06", "tipo": "basico", "tags": ["localização"], "frente": "Lesão retroquiasmática (trato, CGL, radiações, córtex): qual defeito?", "verso": "**Hemianopsia homônima contralateral**, respeitando o meridiano vertical. Acuidade preservada se a lesão for unilateral." },
+    { "id": "c07", "tipo": "cloze", "tags": ["localização"], "texto": "Lesão temporal (alça de Meyer) → quadrantopsia {{c1::superior}} (\"pie in the sky\"); lesão parietal → quadrantopsia {{c2::inferior}} (\"pie on the floor\")." },
+    { "id": "c08", "tipo": "cloze", "tags": ["localização"], "texto": "Trato óptico e CGL causam hemianopsias homônimas mais {{c1::incongruentes}}; lesões occipitais causam defeitos {{c2::congruentes}} e com {{c3::preservação macular}}." },
+    { "id": "c09", "tipo": "basico", "tags": ["campo visual"], "frente": "Síndrome de Traquair (escotoma juncional)", "verso": "Escotoma central em um olho + defeito **temporal superior no olho oposto**. Lesão do nervo óptico junto ao quiasma (joelho de Wilbrand)." },
+    { "id": "c10", "tipo": "basico", "tags": ["campo visual"], "frente": "Defeito altitudinal: causa habitual", "verso": "Doença **vascular da retina** ou do nervo óptico (ex.: neuropatia óptica isquêmica); geralmente monocular." },
+    { "id": "c11", "tipo": "basico", "tags": ["fundo de olho"], "frente": "Papiledema × edema de disco", "verso": "**Papiledema:** edema de disco por **hipertensão intracraniana** (bilateral).\n**Edema de disco:** termo para as outras causas (neurite, isquemia, etc.)." },
+    { "id": "c12", "tipo": "basico", "tags": ["fundo de olho"], "frente": "Atrofia óptica à fundoscopia", "verso": "Disco **pálido** (branco/acinzentado), bem delimitado, escavação proeminente; perda de axônios e capilares." },
+    { "id": "c13", "tipo": "basico", "tags": ["exame clínico"], "frente": "Acuidade 20/40 (6/12): o que significa?", "verso": "O paciente lê a 20 pés (6 m) o que uma pessoa normal lê a 40 pés (12 m)." },
+    { "id": "c14", "tipo": "basico", "tags": ["exame clínico"], "frente": "Campo visual normal (amplitude)", "verso": "Temporal 90–100°, nasal ~60°, superior 50–60°, inferior 60–75°." },
+    { "id": "c15", "tipo": "basico", "tags": ["exame clínico"], "frente": "Como fazer a campimetria por confrontação?", "verso": "Frente a frente a ~60 cm, cada um oclui o olho correspondente; mexer o dedo nos quatro quadrantes, um a um e depois simultaneamente (para detectar extinção)." },
+    { "id": "c16", "tipo": "basico", "tags": ["pupila"], "frente": "Via do reflexo fotomotor", "verso": "Retina → nervo óptico → quiasma → trato → **núcleos pré-tectais** (bilateral) → **Edinger-Westphal** → NC III → gânglio ciliar → esfíncter da pupila." },
+    { "id": "c17", "tipo": "basico", "tags": ["vias visuais"], "frente": "Áreas visuais de Brodmann", "verso": "**17:** córtex visual primário (calcarino).\n**18 e 19:** associação visual; o **19** participa dos movimentos oculares de perseguição/reflexos." },
+    { "id": "c18", "tipo": "basico", "tags": ["campo visual"], "frente": "Escotoma positivo × negativo", "verso": "**Positivo:** mancha escura percebida → doença de **retina/mácula**.\n**Negativo:** \"buraco\" apagado no campo → doença do **nervo óptico**." }
+  ]
+}

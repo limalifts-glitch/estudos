@@ -1,0 +1,98 @@
+{
+  "id": "neuro-nc9-10-glossofaringeo-vago",
+  "materia": "Semiologia neurológica",
+  "grupo": "Nervos cranianos",
+  "tema": "NC IX e X — Glossofaríngeo e vago",
+  "modulo": "M4",
+  "fonte": "Resumos VIII–XII e 1ª prova; aula de pares cranianos VIII–XII; banco de questões de NC",
+  "criadoEm": "2026-11-28",
+  "questoes": [
+    {
+      "id": "b11",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Avaliação do IX e do X",
+      "dificuldade": "medio",
+      "tags": ["palato", "banco de questões"],
+      "caso": "Observe a inspeção estática (em cima) e dinâmica (embaixo) da orofaringe: normal à esquerda e alterada à direita. Julgue as afirmações.",
+      "imagem": "img/neuro/q-palato-ix-x.jpg",
+      "subquestoes": [
+        { "tipo": "certo_errado", "enunciado": "Na inspeção estática, o arco palatino cai do lado em que o IX e o X **não** estão íntegros.", "resposta": true },
+        { "tipo": "certo_errado", "enunciado": "Na inspeção estática, o arco palatino cai do lado em que o IX e o X estão íntegros.", "resposta": false },
+        { "tipo": "certo_errado", "enunciado": "Ao dizer \"Aaa\", o lado são sobe mais e a úvula se desloca para o lado **são** (sinal da cortina de Vernet).", "resposta": true },
+        { "tipo": "certo_errado", "enunciado": "Ao dizer \"Aaa\", o lado lesado sobe mais e a úvula se desloca para o lado lesado.", "resposta": false }
+      ]
+    },
+    {
+      "id": "b89",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["palato", "banco de questões"],
+      "enunciado": "As anomalias motoras e sensitivas do palato e da faringe são devidas ao envolvimento de:",
+      "alternativas": [
+        { "texto": "IX e XI", "correta": false },
+        { "texto": "X e XI", "correta": false },
+        { "texto": "X e XII", "correta": false },
+        { "texto": "IX e X", "correta": true },
+        { "texto": "V, IX e X", "correta": false }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "O **IX** dá a sensibilidade da orofaringe (aferência do reflexo nauseoso) e o **X** a motricidade do palato mole, da faringe e da laringe. Como raramente se lesam isolados (saem juntos pelo forame jugular), são examinados em conjunto.",
+      "referencia": "Banco de questões de NC (questão 89; gabarito revisado)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["disfagia"],
+      "enunciado": "Paciente com disfagia **pior para líquidos** (engasga, com refluxo nasal), melhor para pastosos. Esse padrão sugere:",
+      "alternativas": [
+        { "texto": "Disfagia orofaríngea neurogênica (IX/X)", "correta": true },
+        { "texto": "Disfagia de condução por tumor de esôfago", "correta": false, "comentario": "Na disfagia de condução (obstrutiva), a dificuldade é maior para **sólidos**." },
+        { "texto": "Lesão isolada do XII", "correta": false },
+        { "texto": "Lesão do V", "correta": false }
+      ],
+      "explicacao": "Disfagia neurogênica: **líquidos > sólidos > pastosos** (do mais difícil para o mais fácil). O refluxo nasal indica falha do véu palatino (X)."
+    },
+    {
+      "id": "q02",
+      "tipo": "certo_errado",
+      "dificuldade": "medio",
+      "tags": ["reflexo nauseoso"],
+      "enunciado": "A ausência bilateral do reflexo nauseoso é sempre patológica.",
+      "resposta": false,
+      "explicacao": "Cerca de um terço das pessoas normais não tem reflexo nauseoso bilateralmente. A **assimetria** é que tem valor. Aferência: IX; eferência: X."
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["anatomia"],
+      "enunciado": "Qual função pertence ao **glossofaríngeo** (e não ao vago)?",
+      "alternativas": [
+        { "texto": "Gustação do terço posterior da língua e secreção da parótida", "correta": true },
+        { "texto": "Motricidade dos músculos da laringe", "correta": false, "comentario": "Vago (laríngeo recorrente e superior)." },
+        { "texto": "Inervação parassimpática das vísceras abdominais", "correta": false, "comentario": "Vago." },
+        { "texto": "Motricidade dos constritores da faringe e do palato mole", "correta": false, "comentario": "Predominantemente vago." }
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "discursiva",
+      "dificuldade": "facil",
+      "tags": ["exame clínico"],
+      "enunciado": "Como se examinam o IX e o X?",
+      "gabarito": "- **Anamnese:** disfagia (líquidos), refluxo nasal, disfonia/voz anasalada, disartria\n- **Voz e articulação:** repetir \"pá-tá-cá\"\n- **Deglutição:** observar o paciente bebendo água\n- **Palato:** inspeção estática (simetria do arco) e dinâmica (\"Aaa\": úvula vai para o lado são = sinal da cortina)\n- **Reflexo nauseoso** (tocar o pilar posterior; ficar fora da linha do vômito)\n- **Gustação do terço posterior** (paciente aponta o sabor, lavar a boca entre os lados)"
+    }
+  ],
+  "flashcards": [
+    { "id": "c01", "tipo": "basico", "tags": ["palato"], "frente": "Sinal da cortina (de Vernet)", "verso": "Na lesão unilateral do IX/X, ao dizer \"Aaa\" o palato sobe só do lado são e a **úvula desvia para o lado são**; em repouso, o arco fica **mais baixo do lado lesado**." },
+    { "id": "c02", "tipo": "basico", "tags": ["anatomia"], "frente": "Funções do glossofaríngeo (IX)", "verso": "- Motor: estilofaríngeo\n- Parassimpático: **parótida**\n- Gustação e sensibilidade do **1/3 posterior** da língua\n- Sensibilidade da faringe, tímpano\n- Aferência do **seio e corpo carotídeo**" },
+    { "id": "c03", "tipo": "basico", "tags": ["anatomia"], "frente": "Funções do vago (X)", "verso": "- Motor: constritores da faringe, palato mole, **laringe** (voz)\n- Parassimpático: vísceras torácicas e abdominais\n- Sensibilidade visceral (arco aórtico, vísceras) e geral (faringe, meato acústico)" },
+    { "id": "c04", "tipo": "cloze", "tags": ["anatomia"], "texto": "IX, X e XI saem do crânio pelo forame {{c1::jugular}}; o XII sai pelo {{c2::canal do hipoglosso}}." },
+    { "id": "c05", "tipo": "basico", "tags": ["disfagia"], "frente": "Disfagia neurogênica × de condução", "verso": "**Neurogênica (orofaríngea):** pior para **líquidos** (líquido > sólido > pastoso), engasgo, refluxo nasal.\n**Condução (obstrutiva, ex.: tumor de esôfago):** pior para **sólidos**." },
+    { "id": "c06", "tipo": "basico", "tags": ["reflexo nauseoso"], "frente": "Reflexo nauseoso", "verso": "Tocar o pilar posterior/terço posterior da língua → elevação do palato e constrição da faringe. **Aferência: IX; eferência: X.** Ausência bilateral pode ser normal (~1/3 das pessoas)." },
+    { "id": "c07", "tipo": "basico", "tags": ["língua"], "frente": "Inervação da língua", "verso": "| | 2/3 anteriores | 1/3 posterior |\n|---|---|---|\n| Motricidade | XII | XII |\n| Sensibilidade geral | V (lingual) | IX (e X) |\n| Gustação | VII (corda do tímpano) | IX (e X) |" },
+    { "id": "c08", "tipo": "basico", "tags": ["exame clínico"], "frente": "Para que serve o \"pá-tá-cá\"?", "verso": "Testa a articulação: **pá** = lábios (VII), **tá** = ponta da língua (XII), **cá** = palato/faringe (IX/X)." }
+  ]
+}

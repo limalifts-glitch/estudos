@@ -1,7 +1,7 @@
 // Questões: configuração da sessão, resolução, resultado e caderno de erros.
 
 import { S, salvar, registrar, getMeta } from './db.js';
-import { C, materias, temasDe, chaveTema, noEscopo, todasQuestoes, NOME_TIPO, NOME_DIF } from './content.js';
+import { C, materias, gruposDe, chaveTema, noEscopo, todasQuestoes, NOME_TIPO, NOME_DIF } from './content.js';
 import { esc, md, embaralhar, chaveDia, toast, ir, pct, plural, resumo, parametros } from './util.js';
 
 const LETRAS = 'ABCDEF';
@@ -104,7 +104,12 @@ export function renderConfig(root) {
       <div class="campo-grupo"><div class="tit">Matérias</div>
         <div class="chips">${ms.map(m => `<button class="chip" data-a="m" data-v="${esc(m)}" aria-pressed="${selM.has(m)}">${esc(m)}</button>`).join('')}</div></div>
       ${[...selM].map(m => `<div class="campo-grupo"><div class="tit">Temas de ${esc(m)} <span class="mudo peq">(nenhum = todos)</span></div>
-        <div class="chips">${temasDe(m).map(t => { const k = chaveTema(m, t); return `<button class="chip" data-a="t" data-v="${esc(k)}" aria-pressed="${selT.has(k)}">${esc(t)}</button>`; }).join('')}</div></div>`).join('')}
+        ${gruposDe(m).map(([g, nos]) => {
+          const chaves = nos.map(n => chaveTema(m, n.tema));
+          const todos = chaves.every(k => selT.has(k));
+          return `${g ? `<div class="grupo-rot"><span>${esc(g)}</span><button class="chip chip-peq" data-a="g" data-v="${esc(chaves.join('\u0002'))}" aria-pressed="${todos}">${todos ? 'Desmarcar grupo' : 'Marcar grupo'}</button></div>` : ''}
+          <div class="chips">${chaves.map((k, i) => `<button class="chip" data-a="t" data-v="${esc(k)}" aria-pressed="${selT.has(k)}">${esc(nos[i].tema)}</button>`).join('')}</div>`;
+        }).join('')}</div>`).join('')}
       <details ${f.tipos.size || f.difs.size ? 'open' : ''}><summary>Tipo e dificuldade</summary>
         <div class="campo-grupo"><div class="chips">${Object.entries(NOME_TIPO).map(([k, v]) => `<button class="chip" data-a="tipo" data-v="${k}" aria-pressed="${f.tipos.has(k)}">${v}</button>`).join('')}</div></div>
         <div class="campo-grupo"><div class="chips">${Object.entries(NOME_DIF).map(([k, v]) => `<button class="chip" data-a="dif" data-v="${k}" aria-pressed="${f.difs.has(k)}">${v}</button>`).join('')}</div></div>
@@ -128,6 +133,11 @@ export function renderConfig(root) {
     const alterna = set => { set.has(v) ? set.delete(v) : set.add(v); };
     if (a === 'm') { alterna(selM); if (!selM.has(v)) [...selT].forEach(t => t.startsWith(v + '|') && selT.delete(t)); }
     else if (a === 't') alterna(selT);
+    else if (a === 'g') {
+      const chaves = v.split('\u0002');
+      const todos = chaves.every(k => selT.has(k));
+      chaves.forEach(k => (todos ? selT.delete(k) : selT.add(k)));
+    }
     else if (a === 'tipo') alterna(f.tipos);
     else if (a === 'dif') alterna(f.difs);
     else if (a === 'filtro') f.filtro = v;
@@ -152,13 +162,13 @@ export function renderConfig(root) {
 function metaHtml(q) {
   return `<div class="meta-q">
     <span class="tag prim">${esc(q.tema)}</span>
-    <span class="tag">${NOME_TIPO[q.caso ? 'caso_clinico' : q.tipo]}</span>
+    <span class="tag">${q.caso ? esc(q.caso.rotulo) : NOME_TIPO[q.tipo]}</span>
     ${q.dificuldade ? `<span class="tag">${NOME_DIF[q.dificuldade] || esc(q.dificuldade)}</span>` : ''}
     ${S.erros.get(q.uid) && !S.erros.get(q.uid).resolvido ? '<span class="tag bad">no caderno de erros</span>' : ''}
   </div>`;
 }
 
-function figura(src) { return src ? `<div class="figura"><img src="${esc(src)}" alt="Imagem da questão" loading="lazy"></div>` : ''; }
+function figura(src) { return src ? `<div class="figura"><img src="${esc(src)}" alt="Imagem da questão" loading="lazy"><span class="dica-zoom">toque na imagem para ampliar</span></div>` : ''; }
 
 export function renderQuiz(root) {
   if (!sessao) { ir('/questoes'); return; }
@@ -221,7 +231,7 @@ export function renderQuiz(root) {
     </div>
     <div class="cartao">
       ${metaHtml(q)}
-      ${q.caso ? `<div class="caso"><div class="rot">Caso clínico${q.caso.titulo ? ' — ' + esc(q.caso.titulo) : ''} · parte ${q.caso.n}/${q.caso.total}</div>${md(q.caso.texto)}${figura(q.caso.imagem)}</div>` : ''}
+      ${q.caso ? `<div class="caso"><div class="rot">${esc(q.caso.rotulo)}${q.caso.titulo ? ' — ' + esc(q.caso.titulo) : ''} · ${q.caso.n}/${q.caso.total}</div>${md(q.caso.texto)}${figura(q.caso.imagem)}</div>` : ''}
       <div class="enunciado">${md(q.enunciado)}</div>
       ${figura(q.imagem)}
       ${corpo}
@@ -337,7 +347,7 @@ function renderResultado(root) {
 // Mostra questão já resolvida com gabarito (resultado, biblioteca, caderno).
 export function revisaoItem(q, r) {
   let corpo = '';
-  if (q.caso) corpo += `<div class="caso"><div class="rot">Caso clínico · parte ${q.caso.n}/${q.caso.total}</div>${md(q.caso.texto)}${figura(q.caso.imagem)}</div>`;
+  if (q.caso) corpo += `<div class="caso"><div class="rot">${esc(q.caso.rotulo)} · ${q.caso.n}/${q.caso.total}</div>${md(q.caso.texto)}${figura(q.caso.imagem)}</div>`;
   corpo += `<div class="enunciado">${md(q.enunciado)}</div>${figura(q.imagem)}`;
   if (q.tipo === 'multipla') {
     corpo += `<div class="alts">${q.alternativas.map((a, i) => `<div class="alt ${a.correta ? 'certa' : r && r.escolha === i ? 'errada' : ''}"><span class="letra">${LETRAS[i]}</span><span class="txt">${md(a.texto)}</span>${a.comentario ? `<span class="coment">${md(a.comentario)}</span>` : ''}</div>`).join('')}</div>`;

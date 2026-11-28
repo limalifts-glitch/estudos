@@ -1,0 +1,177 @@
+{
+  "id": "neuro-funcoes-corticais",
+  "materia": "Semiologia neurológica",
+  "grupo": "Funções corticais superiores",
+  "tema": "Cognição, linguagem, praxias, gnosias e demências",
+  "modulo": "M4",
+  "fonte": "Resumo \"Função cortical superior\" (aula + Duus)",
+  "criadoEm": "2026-11-28",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["linguagem", "afasias"],
+      "enunciado": "Paciente com fala **não fluente**, com esforço e pausas, anomia, mas **compreensão preservada**; percebe as próprias falhas e se frustra. A afasia é de:",
+      "alternativas": [
+        { "texto": "Broca (giro frontal inferior dominante, áreas 44 e 45)", "correta": true },
+        { "texto": "Wernicke", "correta": false, "comentario": "Fluente, com compreensão alterada e jargão." },
+        { "texto": "Condução", "correta": false, "comentario": "Fluência e compreensão preservadas, repetição alterada." },
+        { "texto": "Aprosodia", "correta": false, "comentario": "Perda da melodia da fala, por lesão do hemisfério **direito**." }
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["linguagem", "afasias"],
+      "enunciado": "Paciente fala muito e com fluência, mas com neologismos e parafasias, e não cumpre ordens simples. Não parece perceber o problema. A lesão está em:",
+      "alternativas": [
+        { "texto": "Giro temporal superior posterior dominante (Wernicke, área 22)", "correta": true },
+        { "texto": "Giro frontal inferior dominante", "correta": false },
+        { "texto": "Fascículo arqueado", "correta": false },
+        { "texto": "Giro angular não dominante", "correta": false }
+      ],
+      "explicacao": "Na afasia de **Wernicke** a fluência está preservada, mas a **compreensão** está alterada; a fala fica vazia, com parafasias e neologismos (jargão), e o paciente costuma não perceber o déficit (anosognosia)."
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["linguagem", "afasias"],
+      "enunciado": "O paciente compreende bem e fala com fluência, mas **não consegue repetir** frases. A estrutura lesada é:",
+      "alternativas": [
+        { "texto": "Fascículo arqueado (afasia de condução)", "correta": true },
+        { "texto": "Área de Broca", "correta": false },
+        { "texto": "Área de Wernicke", "correta": false },
+        { "texto": "Corpo caloso", "correta": false }
+      ],
+      "explicacao": "O **fascículo arqueado** liga Wernicke (compreensão) a Broca (produção). Com ele lesado, o paciente entende e fala, mas não consegue **repetir** o que ouve, e faz parafasias fonêmicas."
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["linguagem"],
+      "enunciado": "O paciente diz \"goiaba\" querendo dizer \"laranja\". Esse erro é uma:",
+      "alternativas": [
+        { "texto": "Parafasia semântica", "correta": true },
+        { "texto": "Parafasia fonêmica", "correta": false, "comentario": "Troca de sons dentro da palavra (\"casselo\" por \"cabelo\")." },
+        { "texto": "Circunlóquio", "correta": false, "comentario": "Descreve o objeto sem conseguir nomeá-lo." },
+        { "texto": "Neologismo", "correta": false, "comentario": "Palavra inventada, sem sentido." }
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["parietal", "negligência"],
+      "enunciado": "Após AVC, o paciente não percebe que o braço esquerdo está fraco, só come o lado direito do prato e só se barbeia do lado direito. A lesão é:",
+      "alternativas": [
+        { "texto": "Parietal direita (não dominante): heminegligência e anosognosia", "correta": true },
+        { "texto": "Parietal esquerda: apraxia ideomotora", "correta": false },
+        { "texto": "Occipital esquerda: hemianopsia", "correta": false, "comentario": "Quem tem hemianopsia percebe o defeito e vira a cabeça para compensar; o negligente não." },
+        { "texto": "Frontal bilateral", "correta": false }
+      ]
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "dificuldade": "dificil",
+      "tags": ["praxias"],
+      "enunciado": "O paciente entende o comando, tem força e sensibilidade normais, mas não consegue mostrar como se escova os dentes quando solicitado; consegue fazê-lo espontaneamente ao acordar. Trata-se de:",
+      "alternativas": [
+        { "texto": "Apraxia ideomotora (lobo parietal dominante)", "correta": true },
+        { "texto": "Apraxia ideativa", "correta": false, "comentario": "Na ideativa falta o próprio plano do ato: o paciente olha o objeto e não sabe o que fazer com ele." },
+        { "texto": "Apraxia construcional", "correta": false, "comentario": "Dificuldade de desenhar/copiar figuras (parietal não dominante)." },
+        { "texto": "Agnosia visual", "correta": false }
+      ]
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["frontal", "funções executivas"],
+      "enunciado": "Qual teste avalia principalmente **funções executivas**?",
+      "alternativas": [
+        { "texto": "Teste de trilhas (alternar 1-A-2-B-3-C...)", "correta": true },
+        { "texto": "Nomeação de objetos", "correta": false, "comentario": "Linguagem." },
+        { "texto": "Estereognosia", "correta": false, "comentario": "Sensibilidade cortical." },
+        { "texto": "Orientação temporal", "correta": false }
+      ],
+      "explicacao": "Outros testes executivos: **teste do relógio** (também memória, visuoconstrução), fluência verbal, semelhanças (abstração), interpretação de provérbios (lesão frontal → interpretação literal)."
+    },
+    {
+      "id": "q08",
+      "tipo": "caso_clinico",
+      "titulo": "Esquecimento em idosa",
+      "dificuldade": "medio",
+      "tags": ["demências", "memória"],
+      "caso": "Mulher de 78 anos: a filha conta que há 2 anos ela repete perguntas, esquece recados e remédios, e recentemente se perdeu voltando da padaria. Ela nega problemas. MEEM 21 (8 anos de escolaridade).",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "A hipótese mais provável é:",
+          "alternativas": [
+            { "texto": "Doença de Alzheimer", "correta": true },
+            { "texto": "Demência frontotemporal", "correta": false, "comentario": "Começa com comportamento/linguagem, com memória relativamente preservada." },
+            { "texto": "Envelhecimento normal", "correta": false, "comentario": "O esquecimento atrapalha a rotina e há desorientação espacial." },
+            { "texto": "Demência vascular", "correta": false, "comentario": "Progressão em degraus e sinais focais." }
+          ],
+          "explicacao": "Alzheimer: demência mais prevalente; começa pela **memória recente** (episódica) e evolui com desorientação espacial, linguagem, funções executivas e visuoespaciais."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O MEEM é influenciado pela escolaridade e avalia pouco as funções executivas; o MoCA é mais sensível para o comprometimento cognitivo leve.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na anamnese de queixas cognitivas, é essencial ouvir um acompanhante que convive com o paciente.",
+          "resposta": true
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["memória"],
+      "enunciado": "Qual estrutura **não** faz parte do circuito de Papez?",
+      "alternativas": [
+        { "texto": "Núcleo caudado", "correta": true },
+        { "texto": "Hipocampo", "correta": false },
+        { "texto": "Corpos mamilares", "correta": false },
+        { "texto": "Núcleo anterior do tálamo", "correta": false },
+        { "texto": "Giro do cíngulo", "correta": false }
+      ],
+      "explicacao": "O núcleo caudado faz parte dos **núcleos da base** (motricidade automática). O circuito de Papez é límbico: hipocampo → fórnix → corpos mamilares → núcleo anterior do tálamo → cíngulo → giro para-hipocampal."
+    },
+    {
+      "id": "q10",
+      "tipo": "certo_errado",
+      "dificuldade": "facil",
+      "tags": ["atenção"],
+      "enunciado": "A atenção deve ser avaliada antes das outras funções cognitivas, porque, se estiver comprometida (ex.: delirium), os demais testes ficam prejudicados.",
+      "resposta": true,
+      "explicacao": "Testes de atenção: dígitos em ordem direta e inversa, soletrar \"mundo\" de trás para frente, dias da semana ao contrário, levantar a mão a cada letra \"A\"."
+    }
+  ],
+  "flashcards": [
+    { "id": "c01", "tipo": "basico", "tags": ["linguagem", "afasias"], "frente": "Afasias de Broca, Wernicke e condução", "verso": "| Afasia | Fluência | Compreensão | Repetição | Local |\n|---|---|---|---|---|\n| Broca | ↓ | preservada | ↓ | frontal inferior (44, 45) |\n| Wernicke | preservada | ↓ | ↓ | temporal superior posterior (22) |\n| Condução | preservada | preservada | ↓ | fascículo arqueado |" },
+    { "id": "c02", "tipo": "basico", "tags": ["linguagem"], "frente": "Dominância hemisférica para a linguagem", "verso": "Hemisfério esquerdo em ~99% dos destros e em 60–70% dos canhotos. Por isso se registra a mão dominante na anamnese neurológica." },
+    { "id": "c03", "tipo": "basico", "tags": ["linguagem"], "frente": "Afasia × disartria", "verso": "**Afasia:** alteração da linguagem (produção, compreensão, repetição, leitura, escrita).\n**Disartria:** alteração da articulação da fala (motora), com linguagem normal." },
+    { "id": "c04", "tipo": "basico", "tags": ["linguagem"], "frente": "Aprosodia", "verso": "Fala monótona, sem entonação/melodia emocional. Lesão do hemisfério **direito** (homólogo de Broca)." },
+    { "id": "c05", "tipo": "basico", "tags": ["linguagem"], "frente": "Como examinar a linguagem", "verso": "Fala espontânea (fluência, parafasias), compreensão (ordens simples → complexas), **repetição**, **nomeação**, fluência verbal (animais/letra P em 1 min; ≥ 12 é esperado), leitura e escrita." },
+    { "id": "c06", "tipo": "basico", "tags": ["memória"], "frente": "Tipos de memória", "verso": "**Imediata/operacional:** segurar a informação para usar agora (frontal).\n**Recente:** lista de palavras evocada após minutos.\n**Longo prazo:** episódica (autobiográfica, lobo temporal medial) e semântica (conceitos, polo temporal)." },
+    { "id": "c07", "tipo": "basico", "tags": ["memória"], "frente": "Circuito de Papez", "verso": "Hipocampo → fórnix → **corpos mamilares** → **núcleo anterior do tálamo** → **giro do cíngulo** → giro para-hipocampal → hipocampo. Consolidação da memória (com influência emocional da amígdala)." },
+    { "id": "c08", "tipo": "basico", "tags": ["praxias"], "frente": "Apraxia ideomotora × ideativa", "verso": "**Ideomotora:** sabe o que fazer, mas não executa sob comando (consegue no automático); parietal dominante.\n**Ideativa:** perde o plano do ato (não sabe usar o objeto); lesões difusas." },
+    { "id": "c09", "tipo": "basico", "tags": ["parietal"], "frente": "Síndrome parietal não dominante (direita)", "verso": "**Heminegligência** esquerda, **anosognosia**, apraxia construcional e de vestir-se, desorientação visuoespacial." },
+    { "id": "c10", "tipo": "basico", "tags": ["gnosias"], "frente": "Agnosias", "verso": "Não reconhecer apesar de sensação e linguagem normais:\n- **Visual de objetos** (temporo-occipital)\n- **Prosopagnosia** (rostos)\n- **Astereognosia** (tato; parietal contralateral)\n- **Auditiva**/amusia\n- **Simultanagnosia** (vê as partes, não o todo)" },
+    { "id": "c11", "tipo": "basico", "tags": ["frontal"], "frente": "Síndrome frontal (pré-frontal/orbitofrontal)", "verso": "Desinibição, impulsividade, euforia ou apatia, inadequação social, julgamento ruim, perda de iniciativa, interpretação **literal** de provérbios, paratonia." },
+    { "id": "c12", "tipo": "basico", "tags": ["funções executivas"], "frente": "Funções executivas e como testá-las", "verso": "Planejar, executar, monitorar, abstrair, flexibilidade, memória de trabalho. Testes: **trilhas**, **relógio**, fluência verbal, semelhanças (\"régua e relógio\"), provérbios, resolução de problemas." },
+    { "id": "c13", "tipo": "basico", "tags": ["demências"], "frente": "Alzheimer × frontotemporal × vascular", "verso": "**Alzheimer:** mais prevalente; começa pela memória recente.\n**Frontotemporal:** comportamento, linguagem e funções executivas; memória preservada no início.\n**Vascular:** 2ª causa; progressão em degraus, sinais focais." },
+    { "id": "c14", "tipo": "basico", "tags": ["demências"], "frente": "MEEM × MoCA", "verso": "**MEEM:** rastreio rápido, influenciado pela escolaridade (corte ~24), pouco sensível para funções executivas; útil no seguimento (Alzheimer perde ~1–2 pontos/ano).\n**MoCA:** mais sensível para comprometimento cognitivo leve." },
+    { "id": "c15", "tipo": "basico", "tags": ["atenção"], "frente": "Atenção: estruturas e testes", "verso": "SARA (vigília), tálamo, córtex frontoparietal (predomínio direito). Testes: span de dígitos (direto/inverso), soletrar \"mundo\" ao contrário, dias da semana ao contrário, tarefa da letra \"A\"." }
+  ]
+}

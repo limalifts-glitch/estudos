@@ -1,0 +1,55 @@
+{
+  "id": "neuro-nc11-acessorio",
+  "materia": "Semiologia neurológica",
+  "grupo": "Nervos cranianos",
+  "tema": "NC XI — Acessório",
+  "modulo": "M4",
+  "fonte": "Resumos VIII–XII e 1ª prova; aula de pares cranianos VIII–XII",
+  "criadoEm": "2026-11-28",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["exame clínico"],
+      "enunciado": "O paciente gira a cabeça para a **direita** contra a resistência da mão do examinador. Qual músculo está sendo testado?",
+      "alternativas": [
+        { "texto": "Esternocleidomastóideo esquerdo", "correta": true },
+        { "texto": "Esternocleidomastóideo direito", "correta": false },
+        { "texto": "Trapézio direito", "correta": false },
+        { "texto": "Trapézio esquerdo", "correta": false }
+      ],
+      "explicacao": "Cada ECM gira a cabeça para o lado **oposto**. Para testar os dois ECM juntos, o paciente flete a cabeça contra resistência na testa."
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["anatomia"],
+      "enunciado": "Após biópsia de linfonodo no trígono posterior do pescoço, o paciente tem ombro direito mais baixo e dificuldade de elevá-lo. O nervo lesado foi:",
+      "alternativas": [
+        { "texto": "Acessório (XI)", "correta": true },
+        { "texto": "Torácico longo", "correta": false, "comentario": "Lesão do torácico longo (serrátil anterior) causa a escápula alada clássica, com borda medial saliente." },
+        { "texto": "Hipoglosso (XII)", "correta": false },
+        { "texto": "Frênico", "correta": false }
+      ],
+      "explicacao": "O XI tem trajeto **superficial** no trígono posterior e é vulnerável em cirurgias do pescoço. A fraqueza do **trapézio** causa queda do ombro e dificuldade de elevá-lo."
+    },
+    {
+      "id": "q03",
+      "tipo": "certo_errado",
+      "dificuldade": "medio",
+      "tags": ["anatomia"],
+      "enunciado": "As fibras do nervo acessório originam-se da medula cervical, sobem pelo forame magno e saem do crânio pelo forame jugular.",
+      "resposta": true,
+      "explicacao": "A \"raiz craniana\" descrita em livros antigos é hoje considerada parte do vago."
+    }
+  ],
+  "flashcards": [
+    { "id": "c01", "tipo": "basico", "tags": ["anatomia"], "frente": "Músculos do NC XI", "verso": "**Esternocleidomastóideo** e **trapézio**." },
+    { "id": "c02", "tipo": "cloze", "tags": ["exame clínico"], "texto": "Cada esternocleidomastóideo gira a cabeça para o lado {{c1::oposto}}; os dois juntos {{c2::fletem}} a cabeça." },
+    { "id": "c03", "tipo": "basico", "tags": ["exame clínico"], "frente": "Exame do NC XI", "verso": "Inspeção e palpação (trofismo, fasciculações, ombro caído); girar a cabeça contra resistência (ECM contralateral); elevar os ombros contra resistência (trapézio); empurrar a parede." },
+    { "id": "c04", "tipo": "basico", "tags": ["exame clínico"], "frente": "Escápula alada: trapézio × serrátil anterior", "verso": "**Trapézio (XI):** ombro caído, escápula desloca-se lateralmente, mais visível ao abduzir o braço.\n**Serrátil anterior (torácico longo):** borda medial e ângulo inferior salientes ao empurrar a parede." },
+    { "id": "c05", "tipo": "basico", "tags": ["anamnese"], "frente": "Queixas sugestivas de lesão do XI", "verso": "Dor no ombro, ombro mais baixo, fraqueza para elevar o ombro ou girar a cabeça, postura assimétrica da cabeça." }
+  ]
+}

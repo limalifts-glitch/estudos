@@ -253,7 +253,9 @@ textarea { min-height: 90px; resize: vertical; }
 .enunciado { font-size: 1.05rem; }
 .enunciado p:first-child { margin-top: 0; }
 .figura { margin: 10px 0; text-align: center; }
-.figura img { border-radius: 10px; border: 1px solid var(--border); max-height: 420px; }
+.figura img { border-radius: 10px; border: 1px solid var(--border); max-height: 420px; cursor: zoom-in; background: #fff; }
+.figura img.ampliada { max-height: none; width: 100%; cursor: zoom-out; }
+.figura .dica-zoom { display: block; font-size: .75rem; color: var(--muted); margin-top: 2px; }
 .alts { display: grid; gap: 10px; margin: 14px 0; }
 .alt {
   display: grid; grid-template-columns: 34px 1fr; gap: 10px; align-items: start; text-align: left;
@@ -361,6 +363,16 @@ ul, ol { padding-left: 1.3rem; margin: .4rem 0; }
 #toast.vis { opacity: 1; transform: translateX(-50%) translateY(0); }
 
 details > summary { cursor: pointer; font-weight: 600; padding: 4px 0; }
+details.grupo { border-top: 1px solid var(--border); margin-top: 8px; }
+details.grupo > summary { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 2px; color: var(--primary); text-transform: uppercase; letter-spacing: .03em; font-size: .82rem; }
+details.grupo > summary::-webkit-details-marker { display: none; }
+details.grupo > summary::before { content: "▾"; margin-right: 4px; }
+details.grupo:not([open]) > summary::before { content: "▸"; }
+details.grupo > summary > span:first-child { flex: 1; }
+details.grupo > summary .mudo { text-transform: none; letter-spacing: 0; color: var(--muted); }
+details.grupo .lista { padding-left: 8px; }
+.grupo-rot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 10px 0 6px; font-size: .8rem; font-weight: 700; color: var(--primary); text-transform: uppercase; letter-spacing: .03em; }
+.chip.chip-peq { min-height: 28px; padding: 2px 10px; font-size: .75rem; text-transform: none; letter-spacing: 0; font-weight: 600; }
 details[open] > summary { margin-bottom: 6px; }
 .busca-res .alvo { font-size: .8rem; color: var(--muted); }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

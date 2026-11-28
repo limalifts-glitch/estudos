@@ -1,0 +1,125 @@
+{
+  "id": "neuro-coordenacao-cerebelo",
+  "materia": "Semiologia neurológica",
+  "grupo": "Coordenação e equilíbrio",
+  "tema": "Cerebelo e semiologia da coordenação",
+  "modulo": "M4",
+  "fonte": "Aula \"Coordenação — semiologia\" e banco de questões de NC",
+  "criadoEm": "2026-11-28",
+  "questoes": [
+    {
+      "id": "b14",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Ataxia e provas de desvio",
+      "dificuldade": "medio",
+      "tags": ["provas de desvio", "banco de questões"],
+      "caso": "Julgue as afirmações sobre a semiologia da coordenação.",
+      "subquestoes": [
+        { "tipo": "certo_errado", "enunciado": "Ataxia é a desorganização dos movimentos, que se manifesta por incoordenação, tremor e disdiadococinesia.", "resposta": true },
+        { "tipo": "certo_errado", "enunciado": "Na prova dos braços estendidos, ocorre abdução do membro do lado do hemisfério cerebelar afetado.", "resposta": true },
+        { "tipo": "certo_errado", "enunciado": "Na prova da indicação de Bárány, lesões vestibulares causam desvio bilateral para o lado da lesão.", "resposta": true },
+        { "tipo": "certo_errado", "enunciado": "Na prova da indicação de Bárány, lesões cerebelares causam desvio bilateral para o lado da lesão.", "resposta": false, "explicacao": "Na lesão cerebelar o desvio é **unilateral**: só o membro do lado da lesão desvia." }
+      ]
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["Romberg"],
+      "enunciado": "Paciente com marcha de base alargada e instável. O Romberg é **negativo** (a instabilidade é igual com olhos abertos e fechados). A causa mais provável é:",
+      "alternativas": [
+        { "texto": "Ataxia cerebelar", "correta": true },
+        { "texto": "Ataxia sensitiva (lesão do funículo posterior)", "correta": false, "comentario": "Na ataxia sensitiva o Romberg é **positivo**: piora muito ao fechar os olhos." },
+        { "texto": "Vestibulopatia periférica aguda", "correta": false, "comentario": "No Romberg vestibular há queda lateralizada após latência." },
+        { "texto": "Neuropatia periférica sensitiva", "correta": false }
+      ],
+      "explicacao": "O Romberg testa se o paciente depende da **visão** para compensar a perda de **propriocepção**. O cerebelopata é instável mesmo de olhos abertos, então o Romberg é negativo."
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["síndromes cerebelares"],
+      "enunciado": "Criança com meduloblastoma de verme apresenta marcha ebriosa, quedas em todas as direções e titubeação da cabeça, mas o índex-nariz é quase normal. Trata-se de síndrome cerebelar:",
+      "alternativas": [
+        { "texto": "Da linha média (vermiana/paleocerebelo)", "correta": true },
+        { "texto": "Hemisférica (neocerebelo)", "correta": false, "comentario": "Predominaria a ataxia **apendicular** ipsilateral (dismetria, disdiadococinesia, tremor de intenção)." },
+        { "texto": "Sensitiva", "correta": false },
+        { "texto": "Piramidal", "correta": false }
+      ],
+      "explicacao": "**Linha média:** ataxia **axial** (tronco, marcha, postura).\n**Hemisférica:** ataxia **apendicular ipsilateral**, mais nos MMSS e nos movimentos finos."
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["anatomia"],
+      "enunciado": "Por que uma lesão do hemisfério cerebelar **direito** causa ataxia nos membros **direitos**?",
+      "alternativas": [
+        { "texto": "Por causa do duplo cruzamento da via córtico-ponto-cerebelar-denteado-rubro-tálamo-cortical", "correta": true },
+        { "texto": "Porque o cerebelo projeta diretamente para a medula sem cruzar", "correta": false },
+        { "texto": "Porque o trato corticoespinal não cruza", "correta": false },
+        { "texto": "Porque a lesão é sempre bilateral", "correta": false }
+      ],
+      "explicacao": "O cerebelo direito projeta para o tálamo e o córtex motor **esquerdos** (1º cruzamento), cujo trato corticoespinal volta a cruzar para a **direita** (2º cruzamento)."
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["provas"],
+      "enunciado": "A incapacidade de fazer movimentos alternados rápidos (ex.: pronação e supinação) chama-se:",
+      "alternativas": [
+        { "texto": "Disdiadococinesia", "correta": true },
+        { "texto": "Dismetria", "correta": false, "comentario": "Erro de medida do movimento (hipo ou hipermetria)." },
+        { "texto": "Dissinergia", "correta": false, "comentario": "Decomposição do movimento." },
+        { "texto": "Discronometria", "correta": false, "comentario": "Atraso no início e no fim da contração." }
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "certo_errado",
+      "dificuldade": "medio",
+      "tags": ["síndromes cerebelares"],
+      "enunciado": "Na síndrome cerebelar, os reflexos profundos podem ser pendulares e há hipotonia.",
+      "resposta": true,
+      "explicacao": "Ao percutir o patelar com a perna pendente, ela oscila várias vezes (reflexo pendular) por causa da hipotonia."
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["marcha"],
+      "enunciado": "Associe a marcha à sua causa: **marcha talonante** (bate os calcanhares e olha para os pés), que piora no escuro.",
+      "alternativas": [
+        { "texto": "Ataxia sensitiva (perda proprioceptiva)", "correta": true },
+        { "texto": "Ataxia cerebelar", "correta": false, "comentario": "Marcha ebriosa, base alargada, sem piora clara no escuro." },
+        { "texto": "Vestibulopatia", "correta": false, "comentario": "Desvio para o lado lesado, marcha em estrela." },
+        { "texto": "Ataxia frontal (Bruns)", "correta": false, "comentario": "Apraxia da marcha: pés \"colados\" ao chão." }
+      ]
+    },
+    {
+      "id": "q07",
+      "tipo": "discursiva",
+      "dificuldade": "medio",
+      "tags": ["provas"],
+      "enunciado": "Liste as provas de coordenação apendicular e o que cada uma detecta.",
+      "gabarito": "- **Índex-nariz / índex-índex / calcanhar-joelho:** dismetria (hipo/hipermetria), tremor de intenção, decomposição do movimento\n- **Diadococinesia** (pronação-supinação rápida, bater a mão): disdiadococinesia\n- **Prova do rechaço (Stewart-Holmes):** o membro não freia ao ser solto contra resistência\n- **Braços estendidos / Bárány:** desvios e passagem do ponto\n- **Dissinergia tronco-membro (Babinski):** ao inclinar o tronco para trás, o cerebelopata não flexiona os joelhos e cai\n- Observar também **fala escandida**, **nistagmo**, **macrografia** e hipotonia"
+    }
+  ],
+  "flashcards": [
+    { "id": "c01", "tipo": "basico", "tags": ["anatomia"], "frente": "Divisão filogenética do cerebelo e funções", "verso": "**Arquicerebelo** (floculonodular): equilíbrio e movimentos oculares.\n**Paleocerebelo** (verme e paraverme): postura, tônus, músculos axiais, marcha.\n**Neocerebelo** (hemisférios): movimentos voluntários finos das extremidades." },
+    { "id": "c02", "tipo": "basico", "tags": ["anatomia"], "frente": "Pedúnculos cerebelares", "verso": "**Superior:** mesencéfalo (principal saída).\n**Médio:** ponte (fibras pontocerebelares).\n**Inferior:** bulbo/medula (espinocerebelares, vestibulares)." },
+    { "id": "c03", "tipo": "cloze", "tags": ["anatomia"], "texto": "Núcleos profundos do cerebelo (de lateral para medial): {{c1::denteado}}, emboliforme, globoso e {{c2::fastigial}}." },
+    { "id": "c04", "tipo": "basico", "tags": ["anatomia"], "frente": "Por que a lesão cerebelar é ipsilateral?", "verso": "Duplo cruzamento: cerebelo → tálamo/córtex contralateral → trato corticoespinal cruza de volta." },
+    { "id": "c05", "tipo": "basico", "tags": ["síndromes cerebelares"], "frente": "Síndrome do arquicerebelo (floculonodular)", "verso": "Desequilíbrio (distasia/disbasia), **nistagmo** importante, falha da supressão do RVO, perseguição sacádica; **sem ataxia de membros**. Ex.: meduloblastoma, ependimoma do IV ventrículo." },
+    { "id": "c06", "tipo": "basico", "tags": ["síndromes cerebelares"], "frente": "Síndrome da linha média (verme/paleocerebelo)", "verso": "Ataxia **axial**: marcha ebriosa de base alargada, quedas em todas as direções, titubeação da cabeça, dissinergia tronco-membro; pouca ataxia apendicular." },
+    { "id": "c07", "tipo": "basico", "tags": ["síndromes cerebelares"], "frente": "Síndrome hemisférica (neocerebelo)", "verso": "Ataxia **apendicular ipsilateral** (MMSS > MMII, distal > proximal): dismetria, disdiadococinesia, tremor de intenção, decomposição, hipotonia; marcha desviando para o lado da lesão." },
+    { "id": "c08", "tipo": "basico", "tags": ["Romberg"], "frente": "Romberg: cerebelar × sensitivo × vestibular", "verso": "**Cerebelar:** negativo (instável já de olhos abertos).\n**Sensitivo:** positivo, queda logo ao fechar os olhos, sem direção.\n**Vestibular:** positivo, queda após latência para o lado lesado, muda com a posição da cabeça." },
+    { "id": "c09", "tipo": "basico", "tags": ["provas"], "frente": "Prova de Bárány: vestibular × cerebelar", "verso": "**Vestibular:** os **dois** braços desviam para o lado lesado.\n**Cerebelar:** só o braço **do lado da lesão** desvia." },
+    { "id": "c10", "tipo": "basico", "tags": ["provas"], "frente": "Dismetria, dissinergia, disdiadococinesia, discronometria", "verso": "**Dismetria:** erro de alcance (hipo/hipermetria).\n**Dissinergia:** decomposição do movimento.\n**Disdiadococinesia:** falha em movimentos alternados rápidos.\n**Discronometria:** atraso no início/fim do movimento." },
+    { "id": "c11", "tipo": "basico", "tags": ["sinais cerebelares"], "frente": "Outros sinais cerebelares", "verso": "Fala **escandida** (disartria atáxica), nistagmo, **macrografia**, tremor de intenção, hipotonia, reflexos pendulares, prova do rechaço alterada." },
+    { "id": "c12", "tipo": "basico", "tags": ["marcha"], "frente": "Tipos de marcha atáxica", "verso": "**Cerebelar:** ebriosa, base alargada.\n**Sensitiva:** talonante/escarvante, piora no escuro.\n**Vestibular:** desvia para o lado lesado, marcha em estrela.\n**Frontal (Bruns):** apraxia da marcha, pés \"grudados\"." }
+  ]
+}

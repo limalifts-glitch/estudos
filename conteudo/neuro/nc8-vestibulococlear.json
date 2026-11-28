@@ -1,0 +1,173 @@
+{
+  "id": "neuro-nc8-vestibulococlear",
+  "materia": "Semiologia neurológica",
+  "grupo": "Nervos cranianos",
+  "tema": "NC VIII — Vestibulococlear",
+  "modulo": "M4",
+  "fonte": "Resumos VIII–XII e 1ª prova; aula de pares cranianos VIII–XII; banco de questões de NC",
+  "criadoEm": "2026-11-28",
+  "questoes": [
+    {
+      "id": "b10",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Weber e Rinne",
+      "dificuldade": "medio",
+      "tags": ["audição", "banco de questões"],
+      "caso": "Julgue as afirmações sobre os testes com diapasão.",
+      "subquestoes": [
+        { "tipo": "certo_errado", "enunciado": "No teste de Weber, há lateralização para o lado doente nas perdas de condução.", "resposta": true },
+        { "tipo": "certo_errado", "enunciado": "No teste de Weber, há lateralização para o lado sadio nas perdas de condução.", "resposta": false },
+        { "tipo": "certo_errado", "enunciado": "No teste de Weber, há lateralização para o lado sadio nas perdas neurossensoriais.", "resposta": true },
+        { "tipo": "certo_errado", "enunciado": "No teste de Weber, há lateralização para o lado doente nas perdas neurossensoriais.", "resposta": false },
+        { "tipo": "certo_errado", "enunciado": "Na perda de condução, o Rinne é negativo (condução óssea maior que a aérea).", "resposta": true },
+        { "tipo": "certo_errado", "enunciado": "Na perda de condução, o Rinne é positivo (condução óssea maior que a aérea).", "resposta": false },
+        { "tipo": "certo_errado", "enunciado": "Na perda neurossensorial, o Rinne é positivo.", "resposta": true, "explicacao": "A condução aérea continua maior que a óssea; as duas estão encurtadas." }
+      ]
+    },
+    {
+      "id": "b15",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Posicionamento no teste de Romberg",
+      "dificuldade": "facil",
+      "tags": ["equilíbrio", "banco de questões"],
+      "caso": "Julgue as afirmações sobre a técnica do teste de Romberg.",
+      "subquestoes": [
+        { "tipo": "certo_errado", "enunciado": "\"Posição de soldado\": paciente ereto, pés juntos, inicialmente de olhos abertos, braços encostados no tronco, olhando fixamente para um ponto a ~60 cm.", "resposta": true },
+        { "tipo": "certo_errado", "enunciado": "Depois de ~30 segundos, pede-se que o paciente feche os olhos.", "resposta": true },
+        { "tipo": "certo_errado", "enunciado": "Observa-se a oscilação, a harmonia do paciente e a relação da oscilação com o movimento da cabeça.", "resposta": true }
+      ]
+    },
+    {
+      "id": "b102",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["audição", "banco de questões"],
+      "enunciado": "Paciente diz ter surdez bilateral. Não eleva a voz durante a conversa, não mantém os olhos fixos na face e nos lábios do examinador e não vira o \"melhor ouvido\" para o interlocutor. Conclui-se que:",
+      "alternativas": [
+        { "texto": "O paciente tem surdez bilateral", "correta": false },
+        { "texto": "O paciente simula surdez bilateral", "correta": true },
+        { "texto": "O paciente não sabe ler lábios", "correta": false },
+        { "texto": "A perda auditiva é do tipo central bilateral", "correta": false },
+        { "texto": "A perda auditiva é do tipo periférica bilateral", "correta": false }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "Quem ouve mal **fala alto**, olha para os lábios e vira o melhor ouvido para quem fala. A ausência desses comportamentos sugere simulação.",
+      "referencia": "Banco de questões de NC (questão 102; gabarito revisado)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["audição"],
+      "enunciado": "Weber lateraliza para a **esquerda** e o Rinne é **negativo à esquerda**. O diagnóstico é:",
+      "alternativas": [
+        { "texto": "Perda auditiva de condução à esquerda (ex.: rolha de cerume)", "correta": true },
+        { "texto": "Perda neurossensorial à esquerda", "correta": false, "comentario": "O Weber iria para a direita (lado sadio) e o Rinne seria positivo." },
+        { "texto": "Perda neurossensorial à direita", "correta": false, "comentario": "Weber à esquerda seria compatível, mas o Rinne esquerdo seria positivo." },
+        { "texto": "Audição normal", "correta": false }
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["vestibular"],
+      "enunciado": "Na vestibulopatia periférica aguda **esquerda**, espera-se:",
+      "alternativas": [
+        { "texto": "Nistagmo horizontal com fase rápida para a direita e queda no Romberg para a esquerda", "correta": true },
+        { "texto": "Nistagmo com fase rápida para a esquerda e queda para a direita", "correta": false },
+        { "texto": "Nistagmo vertical puro", "correta": false, "comentario": "Nistagmo vertical sugere lesão central." },
+        { "texto": "Queda imediata ao fechar os olhos, em qualquer direção", "correta": false, "comentario": "É o Romberg sensitivo (propriocepção)." }
+      ],
+      "explicacao": "Na lesão vestibular periférica, a **fase lenta** vai para o lado lesado e a **rápida para o lado são**. O paciente cai e desvia (Romberg, Fukuda, Bárány, marcha em estrela) **para o lado lesado**, oposto à fase rápida."
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "dificuldade": "dificil",
+      "tags": ["vestibular", "HINTS"],
+      "enunciado": "Paciente com vertigem aguda contínua e nistagmo. Qual achado do protocolo **HINTS** sugere causa **central** (AVC)?",
+      "alternativas": [
+        { "texto": "Head impulse normal (sem sacada corretiva)", "correta": true },
+        { "texto": "Head impulse com sacada corretiva", "correta": false, "comentario": "Sugere neurite vestibular (periférica)." },
+        { "texto": "Nistagmo unidirecional horizontal", "correta": false, "comentario": "Padrão periférico." },
+        { "texto": "Teste de skew sem desvio vertical", "correta": false, "comentario": "Sem desvio = padrão periférico." }
+      ],
+      "explicacao": "| Teste | Periférico | Central |\n|---|---|---|\n| **H**ead **I**mpulse | alterado (sacada corretiva) | **normal** |\n| **N**istagmo | unidirecional | **muda de direção** / vertical |\n| **T**est of **S**kew | sem desvio | **desvio vertical** |\n\nQualquer achado central = tratar como AVC até prova em contrário."
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["vestibular", "VPPB"],
+      "enunciado": "Paciente com vertigem rotatória intensa, de segundos, ao deitar e virar na cama. A manobra diagnóstica indicada é:",
+      "alternativas": [
+        { "texto": "Dix-Hallpike", "correta": true },
+        { "texto": "Epley", "correta": false, "comentario": "Epley é a manobra de **tratamento** (reposicionamento)." },
+        { "texto": "Prova calórica", "correta": false },
+        { "texto": "Weber", "correta": false }
+      ],
+      "explicacao": "**VPPB:** otólitos soltos, geralmente no **canal semicircular posterior**. No Dix-Hallpike, o paciente sentado vira a cabeça para um lado e é deitado rapidamente com a cabeça pendente: aparecem vertigem e nistagmo."
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["vestibular", "reflexo vestíbulo-ocular"],
+      "enunciado": "No head impulse test, ao girar rapidamente a cabeça para a esquerda, os olhos acompanham a cabeça e depois fazem uma sacada corretiva para a direita. Isso indica:",
+      "alternativas": [
+        { "texto": "Hipofunção do labirinto esquerdo", "correta": true },
+        { "texto": "Hipofunção do labirinto direito", "correta": false },
+        { "texto": "Reflexo vestíbulo-ocular normal", "correta": false },
+        { "texto": "Lesão cerebelar", "correta": false }
+      ],
+      "explicacao": "O RVO falha **na direção do lado afetado**: os olhos perdem o alvo ao girar a cabeça para o lado doente e precisam de sacada de correção."
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["vestibular", "prova calórica"],
+      "enunciado": "Na prova calórica com **água fria** na orelha direita de um paciente normal, o nistagmo terá:",
+      "alternativas": [
+        { "texto": "Fase lenta para a direita e fase rápida para a esquerda", "correta": true },
+        { "texto": "Fase rápida para a direita", "correta": false, "comentario": "Isso acontece com água **quente** (COWS: Cold Opposite, Warm Same — sentido da fase rápida)." },
+        { "texto": "Ausência de nistagmo", "correta": false, "comentario": "Ausência de resposta sugere lesão do tronco (ex.: avaliação de coma)." },
+        { "texto": "Nistagmo vertical", "correta": false }
+      ]
+    },
+    {
+      "id": "q07",
+      "tipo": "certo_errado",
+      "dificuldade": "medio",
+      "tags": ["equilíbrio"],
+      "enunciado": "No Romberg sensitivo (déficit proprioceptivo), a queda é imediata ao fechar os olhos e sem direção preferencial; no Romberg vestibular, há latência e a queda é para o lado do labirinto lesado, mudando com a posição da cabeça.",
+      "resposta": true,
+      "explicacao": "Ex.: labirinto direito lesado. Com a cabeça girada para a esquerda, a orelha direita fica para a frente e o paciente cai **para a frente**; girando para a direita, cai **para trás**. No cerebelopata o Romberg é negativo: ele já é instável de olhos abertos."
+    },
+    {
+      "id": "q08",
+      "tipo": "discursiva",
+      "dificuldade": "medio",
+      "tags": ["audição"],
+      "enunciado": "Como funciona o CALFRAST (avaliação da acuidade auditiva por fricção dos dedos)?",
+      "gabarito": "O examinador, de frente para o paciente, esfrega os dedos de uma mão de cada vez:\n- ouve a **~70 cm** (braços abertos): normal\n- só a **35 cm**: redução moderada\n- só a **10 cm**: redução acentuada\n- só a **2 cm** (junto ao pavilhão): redução severa\n- não ouve: **anacusia**\n\nSe precisar de menos de 70 cm, pedir **audiometria**."
+    }
+  ],
+  "flashcards": [
+    { "id": "c01", "tipo": "basico", "tags": ["audição"], "frente": "Via auditiva", "verso": "Órgão de Corti (cóclea) → nervo coclear → núcleos cocleares (bulbo/ponte) → cruza → **colículo inferior** → **corpo geniculado medial** → radiações auditivas → **giro de Heschl** (temporal transverso, área 41)." },
+    { "id": "c02", "tipo": "basico", "tags": ["audição"], "frente": "Teste de Weber", "verso": "Diapasão no vértice/linha média.\n**Condução:** lateraliza para o lado **doente**.\n**Neurossensorial:** lateraliza para o lado **sadio**." },
+    { "id": "c03", "tipo": "basico", "tags": ["audição"], "frente": "Teste de Rinne", "verso": "Diapasão na mastoide até parar de ouvir, depois junto à orelha.\n**Positivo (normal ou neurossensorial):** aérea > óssea.\n**Negativo (condução):** óssea > aérea." },
+    { "id": "c04", "tipo": "basico", "tags": ["audição"], "frente": "Teste de Schwabach", "verso": "Mede quanto tempo o paciente ouve o diapasão (condução óssea), comparando com o examinador: encurtado na perda neurossensorial, prolongado na de condução." },
+    { "id": "c05", "tipo": "basico", "tags": ["audição"], "frente": "Reflexos cocleares", "verso": "**Cócleo-palpebral:** som súbito → piscar (útil em bebês).\n**Cócleo-cefalógiro:** virar a cabeça para o som.\n**Cócleo-muscular:** sobressalto." },
+    { "id": "c06", "tipo": "cloze", "tags": ["vestibular"], "texto": "Na lesão vestibular periférica, a fase lenta do nistagmo vai para o lado {{c1::lesado}} e a fase rápida para o lado {{c2::são}}; quedas e desvios vão para o lado {{c3::lesado}}." },
+    { "id": "c07", "tipo": "basico", "tags": ["vestibular"], "frente": "Provas de desvio vestibular", "verso": "**Romberg** (queda para o lado lesado), **Fukuda** (marcha no lugar, gira para o lado lesado), **Babinski-Weil** (marcha em estrela), **Bárány** (braços desviam bilateralmente para o lado lesado)." },
+    { "id": "c08", "tipo": "basico", "tags": ["HINTS"], "frente": "Protocolo HINTS: sinais de vertigem central", "verso": "**Head impulse normal**, **nistagmo que muda de direção** (ou vertical) e **skew** (desvio vertical no teste de oclusão). Qualquer um → suspeitar de AVC." },
+    { "id": "c09", "tipo": "basico", "tags": ["VPPB"], "frente": "VPPB: diagnóstico e tratamento", "verso": "Vertigem de segundos com mudança de posição. **Diagnóstico:** Dix-Hallpike (canal posterior). **Tratamento:** manobra de Epley." },
+    { "id": "c10", "tipo": "basico", "tags": ["prova calórica"], "frente": "Prova calórica (COWS)", "verso": "Fase **rápida**: **C**old → **O**pposite; **W**arm → **S**ame.\nÁgua fria na orelha D: fase lenta para D, rápida para E. Sem resposta = lesão do tronco (coma)." },
+    { "id": "c11", "tipo": "basico", "tags": ["vestibular"], "frente": "Tontura × vertigem", "verso": "**Tontura:** sensação vaga de desequilíbrio.\n**Vertigem:** ilusão de movimento (rotatória), típica de doença vestibular." },
+    { "id": "c12", "tipo": "basico", "tags": ["audição"], "frente": "Comportamentos de quem ouve mal", "verso": "Fala alto, pede para repetir (\"hã?\"), vira o melhor ouvido para quem fala, põe a mão em concha atrás da orelha, olha para os lábios." }
+  ]
+}

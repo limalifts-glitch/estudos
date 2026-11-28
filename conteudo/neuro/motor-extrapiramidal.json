@@ -1,0 +1,184 @@
+{
+  "id": "neuro-motor-extrapiramidal",
+  "materia": "Semiologia neurológica",
+  "grupo": "Sistema motor",
+  "tema": "Síndromes extrapiramidais",
+  "modulo": "M4",
+  "fonte": "Aula \"Síndromes extrapiramidais M4\" e resumo da 1ª prova",
+  "criadoEm": "2026-11-28",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "caso_clinico",
+      "titulo": "Homem de 69 anos com dificuldade para escrever",
+      "dificuldade": "medio",
+      "tags": ["parkinsonismo", "Parkinson"],
+      "caso": "Homem de 69 anos, destro, com dificuldade progressiva para escrever com a mão direita (letra cada vez menor). A família o acha \"travado\" ao andar. Há anos tem **constipação** e **sono agitado, com pesadelos vívidos**. Ao exame: movimentos lentos à direita, rigidez discreta com **roda denteada** à direita, **tremor de repouso** em prono-supinação na mão direita. Força grau 5, reflexos simétricos, plantar flexor.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "O diagnóstico sindrômico é:",
+          "alternativas": [
+            { "texto": "Síndrome parkinsoniana (bradicinesia + rigidez + tremor de repouso)", "correta": true },
+            { "texto": "Síndrome piramidal", "correta": false, "comentario": "Não há fraqueza, hiper-reflexia nem Babinski." },
+            { "texto": "Síndrome cerebelar", "correta": false, "comentario": "O tremor cerebelar é de **intenção**, não de repouso." },
+            { "texto": "Tremor essencial", "correta": false, "comentario": "O tremor essencial é de postura e ação, simétrico, sem bradicinesia." }
+          ],
+          "explicacao": "**Síndrome parkinsoniana = bradicinesia (obrigatória) + pelo menos 1 de: rigidez, tremor de repouso, instabilidade postural.**"
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Constipação, transtorno comportamental do sono REM e hiposmia podem preceder em anos os sintomas motores da doença de Parkinson.",
+          "resposta": true
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "Qual dado mais apoia a doença de Parkinson idiopática (e não um parkinsonismo atípico)?",
+          "alternativas": [
+            { "texto": "Início assimétrico e boa resposta à levodopa", "correta": true },
+            { "texto": "Quedas frequentes no primeiro ano", "correta": false, "comentario": "Sinal de alerta (sugere paralisia supranuclear progressiva)." },
+            { "texto": "Disautonomia grave precoce", "correta": false, "comentario": "Sinal de alerta (atrofia de múltiplos sistemas)." },
+            { "texto": "Oftalmoparesia vertical para baixo", "correta": false, "comentario": "Sugere paralisia supranuclear progressiva." }
+          ]
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "A micrografia observada é manifestação de:",
+          "alternativas": [
+            { "texto": "Bradicinesia (hipocinesia)", "correta": true },
+            { "texto": "Ataxia", "correta": false },
+            { "texto": "Distonia", "correta": false },
+            { "texto": "Fraqueza piramidal", "correta": false }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["parkinsonismo", "exame clínico"],
+      "enunciado": "Qual manobra avalia melhor a **bradicinesia**?",
+      "alternativas": [
+        { "texto": "Finger tapping: bater indicador e polegar repetidamente, observando a redução progressiva de velocidade e amplitude", "correta": true },
+        { "texto": "Pull test", "correta": false, "comentario": "Avalia instabilidade postural." },
+        { "texto": "Index-nariz", "correta": false, "comentario": "Avalia coordenação (dismetria)." },
+        { "texto": "Romberg", "correta": false }
+      ],
+      "explicacao": "Bradicinesia não é só lentidão: é **decremento progressivo** de velocidade e amplitude em movimentos repetidos (finger tapping, abrir e fechar a mão, bater o pé)."
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["instabilidade postural"],
+      "enunciado": "No **pull test**, o examinador puxa o paciente pelos ombros para trás. É considerado anormal quando o paciente:",
+      "alternativas": [
+        { "texto": "Dá 2 ou mais passos para trás ou cai", "correta": true },
+        { "texto": "Dá 1 passo para trás", "correta": false, "comentario": "Normal." },
+        { "texto": "Não se move", "correta": false },
+        { "texto": "Inclina o tronco para frente", "correta": false }
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "dificuldade": "dificil",
+      "tags": ["parkinsonismo atípico"],
+      "enunciado": "Paciente com parkinsonismo simétrico, **quedas precoces**, **oftalmoparesia vertical para baixo** e \"sinal do beija-flor\" na RM. A hipótese é:",
+      "alternativas": [
+        { "texto": "Paralisia supranuclear progressiva", "correta": true },
+        { "texto": "Atrofia de múltiplos sistemas", "correta": false, "comentario": "Disautonomia, ataxia cerebelar e \"sinal da cruz\" na ponte." },
+        { "texto": "Demência com corpos de Lewy", "correta": false, "comentario": "Demência precoce, alucinações visuais, flutuações, sensibilidade a neurolépticos." },
+        { "texto": "Síndrome corticobasal", "correta": false, "comentario": "Quadro muito assimétrico, apraxia, mão alienígena, mioclonia." }
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "caso_clinico",
+      "titulo": "Movimentos involuntários e alteração de comportamento",
+      "dificuldade": "medio",
+      "tags": ["coreia", "Huntington"],
+      "caso": "Homem de 55 anos com anos de apatia, depressão e um surto psicótico. Apresenta movimentos involuntários **rápidos, irregulares, erráticos e migratórios** em membros, pescoço e face, sem conseguir manter a língua protraída. Hipotonia de membros. Vários parentes adoeceram por volta dos 40–50 anos.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "O movimento descrito é:",
+          "alternativas": [
+            { "texto": "Coreia", "correta": true },
+            { "texto": "Tremor", "correta": false, "comentario": "Tremor é oscilatório, rítmico e previsível." },
+            { "texto": "Distonia", "correta": false, "comentario": "Distonia gera posturas anormais sustentadas/torcionais." },
+            { "texto": "Mioclonia", "correta": false, "comentario": "Abalos em choque, de curtíssima duração." }
+          ]
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "A doença mais provável e sua herança:",
+          "alternativas": [
+            { "texto": "Doença de Huntington, autossômica dominante", "correta": true },
+            { "texto": "Coreia de Sydenham, pós-estreptocócica", "correta": false, "comentario": "Ocorre em crianças/adolescentes (febre reumática)." },
+            { "texto": "Doença de Parkinson, esporádica", "correta": false },
+            { "texto": "Doença de Wilson, autossômica dominante", "correta": false, "comentario": "Wilson é autossômica recessiva." }
+          ],
+          "explicacao": "**Huntington:** tríade **coreia + demência + alterações psiquiátricas**; atrofia dos neurônios estriatais da via indireta (núcleo caudado); início entre 30 e 50 anos. Tratamento sintomático com antidopaminérgicos."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O \"sinal da ordenha\" (o paciente aperta e solta a mão do examinador ritmicamente) e a impersistência da língua (\"língua de camaleão\") são achados da coreia.",
+          "resposta": true
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["núcleos da base"],
+      "enunciado": "Pelo modelo das vias dos núcleos da base, a síndrome parkinsoniana resulta de:",
+      "alternativas": [
+        { "texto": "Perda de dopamina nigroestriatal, com predomínio da via indireta (inibidora) sobre a direta", "correta": true },
+        { "texto": "Predomínio da via direta sobre a indireta", "correta": false, "comentario": "Isso gera movimentos hipercinéticos (coreia, balismo)." },
+        { "texto": "Excesso de dopamina no estriado", "correta": false },
+        { "texto": "Lesão do trato corticoespinal", "correta": false }
+      ]
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["coreia"],
+      "enunciado": "Idoso diabético descompensado (hiperglicemia não cetótica) desenvolve movimentos amplos e violentos de arremesso no braço e na perna esquerdos. A provável lesão está em:",
+      "alternativas": [
+        { "texto": "Putâmen/núcleos da base à direita (estriatopatia diabética) — hemicoreia/hemibalismo", "correta": true },
+        { "texto": "Cerebelo esquerdo", "correta": false },
+        { "texto": "Cápsula interna esquerda", "correta": false },
+        { "texto": "Medula cervical", "correta": false }
+      ],
+      "explicacao": "Hemibalismo/hemicoreia é **contralateral** à lesão nos núcleos da base (clássico: núcleo subtalâmico; também AVC e hiperglicemia)."
+    },
+    {
+      "id": "q08",
+      "tipo": "certo_errado",
+      "dificuldade": "facil",
+      "tags": ["tremor"],
+      "enunciado": "O tremor parkinsoniano é de repouso, melhora com o movimento voluntário e tem aspecto de \"contar moedas\"; o tremor essencial é de postura e ação, simétrico.",
+      "resposta": true,
+      "explicacao": "O tremor parkinsoniano é de baixa frequência (4–6 Hz), costuma começar assimétrico e reaparece após alguns segundos na postura (tremor \"reemergente\"). O essencial melhora com álcool e costuma ter história familiar."
+    }
+  ],
+  "flashcards": [
+    { "id": "c01", "tipo": "basico", "tags": ["parkinsonismo"], "frente": "Definição de síndrome parkinsoniana", "verso": "**Bradicinesia** + pelo menos 1 de: **rigidez**, **tremor de repouso**, **instabilidade postural**." },
+    { "id": "c02", "tipo": "basico", "tags": ["Parkinson"], "frente": "Fisiopatologia da doença de Parkinson", "verso": "Agregação de **α-sinucleína** (corpos de Lewy) e morte dos neurônios dopaminérgicos da **substância negra** (perda de neuromelanina) → menos dopamina na via nigroestriatal." },
+    { "id": "c03", "tipo": "basico", "tags": ["Parkinson"], "frente": "Sintomas prodrômicos do Parkinson", "verso": "Hiposmia, constipação, **transtorno comportamental do sono REM** (pesadelos vívidos, \"luta\" durante o sono), depressão." },
+    { "id": "c04", "tipo": "basico", "tags": ["Parkinson"], "frente": "Sinais de alerta (bandeiras vermelhas) para parkinsonismo atípico", "verso": "**Início:** quedas e instabilidade precoces, demência, alucinações, disartria/disfagia, disautonomia, quadro simétrico.\n**Qualquer fase:** sem resposta à levodopa, sinais cerebelares/piramidais, oftalmoparesia vertical para baixo, apraxia da abertura ocular, mioclonia/distonia, progressão rápida." },
+    { "id": "c05", "tipo": "basico", "tags": ["parkinsonismo atípico"], "frente": "Os 4 parkinsonismos atípicos (plus)", "verso": "| Doença | Pistas |\n|---|---|\n| Paralisia supranuclear progressiva | quedas precoces, olhar vertical para baixo, sinal do beija-flor, do aplauso, do prócero |\n| Demência com corpos de Lewy | demência precoce, alucinações visuais, flutuação, sensibilidade a neurolépticos |\n| Atrofia de múltiplos sistemas | disautonomia, síndrome cerebelar/piramidal, sinal da cruz |\n| Síndrome corticobasal | muito assimétrica, sinais parietais, mioclonia, distonia, mão alienígena |" },
+    { "id": "c06", "tipo": "basico", "tags": ["núcleos da base"], "frente": "Componentes dos núcleos da base", "verso": "**Estriado** (caudado + putâmen), **globo pálido** (interno e externo; lentiforme = putâmen + pálido), **núcleo subtalâmico**, **substância negra**. O tálamo participa do circuito." },
+    { "id": "c07", "tipo": "cloze", "tags": ["núcleos da base"], "texto": "Predomínio da via {{c1::indireta}} → transtornos hipocinéticos (parkinsonismo); predomínio da via {{c2::direta}} → transtornos hipercinéticos (coreia, balismo)." },
+    { "id": "c08", "tipo": "basico", "tags": ["coreia"], "frente": "Coreia: definição e sinais", "verso": "Movimento involuntário rápido, irregular, arrítmico, imprevisível e migratório. Sinais: **ordenha** (aperto intermitente da mão) e **impersistência motora da língua**. Costuma haver hipotonia." },
+    { "id": "c09", "tipo": "basico", "tags": ["Huntington"], "frente": "Doença de Huntington", "verso": "Autossômica dominante; atrofia do **caudado** (via indireta); início aos 30–50 anos; **coreia + demência + distúrbios psiquiátricos**. Variante de Westphal (juvenil): fenótipo parkinsoniano." },
+    { "id": "c10", "tipo": "basico", "tags": ["coreia"], "frente": "Diagnósticos diferenciais de coreia", "verso": "Huntington, **Sydenham** (febre reumática, crianças), neuroacantocitose, hemicoreia por **hiperglicemia não cetótica** ou AVC, drogas (levodopa, neurolépticos)." },
+    { "id": "c11", "tipo": "basico", "tags": ["movimentos anormais"], "frente": "Tipos de movimentos hipercinéticos", "verso": "**Tremor** (oscilatório, rítmico) · **coreia** · **atetose** (lenta, serpentiforme) · **balismo** (arremesso proximal) · **distonia** (posturas torcionais sustentadas) · **mioclonia** (choque) · **tiques** (suprimíveis, com alívio) · acatisia · estereotipias." },
+    { "id": "c12", "tipo": "basico", "tags": ["tremor"], "frente": "Tremor parkinsoniano × essencial × cerebelar", "verso": "**Parkinsoniano:** repouso, \"contar moedas\", assimétrico.\n**Essencial:** postura e ação, simétrico, fino, história familiar.\n**Cerebelar:** intenção (piora ao aproximar do alvo)." },
+    { "id": "c13", "tipo": "basico", "tags": ["Parkinson"], "frente": "Definição etiológica da doença de Parkinson", "verso": "Síndrome parkinsoniana + **boa resposta à levodopa** + exclusão de causas secundárias (drogas, vascular) + ausência de sinais de alerta." }
+  ]
+}

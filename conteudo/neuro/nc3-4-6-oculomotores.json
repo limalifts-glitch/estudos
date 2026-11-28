@@ -1,0 +1,260 @@
+{
+  "id": "neuro-nc3-4-6-oculomotores",
+  "materia": "Semiologia neurológica",
+  "grupo": "Nervos cranianos",
+  "tema": "NC III, IV e VI — Oculomotores",
+  "modulo": "M4",
+  "fonte": "Resumo dos nervos oculomotores (DeJong + aula) e banco de questões de NC",
+  "criadoEm": "2026-11-28",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["NC III", "ptose", "banco de questões"],
+      "enunciado": "Qual dos pacientes abaixo apresenta **síndrome deficitária da porção somática** do nervo oculomotor?",
+      "imagem": "img/neuro/q-oculomotor-fotos.jpg",
+      "alternativas": [
+        { "texto": "Paciente A", "correta": true, "comentario": "Ptose palpebral completa: o levantador da pálpebra é inervado pela porção somática do NC III." },
+        { "texto": "Paciente B", "correta": false, "comentario": "Alteração pupilar (anisocoria) envolve a porção visceral (parassimpática), não a somática." },
+        { "texto": "Paciente C", "correta": false },
+        { "texto": "Paciente D", "correta": false, "comentario": "Fechamento forçado dos olhos: orbicular do olho (NC VII)." }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "**Porção somática do NC III:** levantador da pálpebra, retos superior, inferior e medial, oblíquo inferior → ptose e olho \"para baixo e para fora\".\n**Porção visceral (Edinger-Westphal):** esfíncter da pupila e músculo ciliar → midríase e perda da acomodação.",
+      "referencia": "Banco de questões de NC"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["motilidade", "banco de questões"],
+      "enunciado": "Estamos testando o **nervo oculomotor direito** e o **abducente esquerdo** em:\n\n*(As setas indicam a direção do olhar pedida ao paciente, vista pelo examinador.)*",
+      "imagem": "img/neuro/q-desenhos-olhar.jpg",
+      "alternativas": [
+        { "texto": "Figura a", "correta": false, "comentario": "Olhar para cima com franzir da testa." },
+        { "texto": "Figura b", "correta": true },
+        { "texto": "Figura c", "correta": false, "comentario": "Olhar para a direita do paciente: testa o VI direito e o III esquerdo (reto medial)." },
+        { "texto": "Figura d", "correta": false, "comentario": "Olhar para baixo com as pálpebras elevadas pelo examinador." },
+        { "texto": "Nenhuma das alternativas", "correta": false }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "Olhar para a **esquerda do paciente** (direita do examinador): o olho direito **aduz** (reto medial → NC III direito) e o olho esquerdo **abduz** (reto lateral → NC VI esquerdo).",
+      "referencia": "Banco de questões de NC"
+    },
+    {
+      "id": "b09",
+      "tipo": "multipla",
+      "dificuldade": "dificil",
+      "tags": ["NC IV", "nove posições", "banco de questões"],
+      "enunciado": "Observe as nove posições do olhar. Trata-se de lesão do:",
+      "imagem": "img/neuro/q-nove-posicoes-iv.jpg",
+      "alternativas": [
+        { "texto": "III", "correta": false },
+        { "texto": "IV", "correta": true },
+        { "texto": "V", "correta": false },
+        { "texto": "VI", "correta": false }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "Na paralisia do **NC IV** (oblíquo superior), o olho afetado fica mais alto (**hipertropia**), sobretudo quando aduzido e olhando para baixo, e há **diplopia vertical** (dificuldade para descer escadas e ler). O paciente costuma inclinar a cabeça para o lado oposto para compensar.",
+      "referencia": "Banco de questões de NC"
+    },
+    {
+      "id": "b12",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["NC VI", "nove posições", "banco de questões"],
+      "enunciado": "Observe as posições do olhar. Trata-se de lesão do:",
+      "imagem": "img/neuro/q-nove-posicoes-vi.jpg",
+      "alternativas": [
+        { "texto": "III", "correta": false },
+        { "texto": "IV", "correta": false },
+        { "texto": "V", "correta": false },
+        { "texto": "VI", "correta": true }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "Na paralisia do **NC VI** um olho não abduz além da linha média: estrabismo **convergente** (esotropia) e **diplopia horizontal**, pior para longe e ao olhar para o lado afetado.",
+      "referencia": "Banco de questões de NC"
+    },
+    {
+      "id": "b86",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["pálpebras", "banco de questões"],
+      "enunciado": "O **retardo palpebral** (a pálpebra superior não acompanha o olho quando ele olha para baixo) é um achado:",
+      "alternativas": [
+        { "texto": "Na paralisia do III par craniano", "correta": false },
+        { "texto": "Na doença de Graves", "correta": true },
+        { "texto": "Nos distúrbios do IV par craniano", "correta": false },
+        { "texto": "Na paralisia do VII par craniano", "correta": false },
+        { "texto": "No hipotireoidismo", "correta": false }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "Retração e retardo palpebral (sinal de von Graefe) são típicos da **oftalmopatia tireoidiana** (Graves), junto com a exoftalmia.",
+      "referencia": "Banco de questões de NC (questão 86; gabarito revisado)"
+    },
+    {
+      "id": "b90",
+      "tipo": "multipla",
+      "dificuldade": "dificil",
+      "tags": ["controle supranuclear", "banco de questões"],
+      "enunciado": "Os **movimentos reflexos** do olhar conjugado (perseguição, optocinético) dependem:",
+      "alternativas": [
+        { "texto": "Das áreas 18 e 19 (occipital)", "correta": true },
+        { "texto": "Da área 4, do lobo frontal", "correta": false, "comentario": "Área motora primária dos membros e da face." },
+        { "texto": "Da área 17, occipital", "correta": false, "comentario": "Córtex visual primário: percepção, não controle do olhar." },
+        { "texto": "Da área 41, temporal", "correta": false, "comentario": "Córtex auditivo primário." },
+        { "texto": "Da área 8, frontal", "correta": false, "comentario": "Campo ocular frontal: movimentos **voluntários** (sacadas)." }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "**Área 8 (frontal):** olhar conjugado voluntário (sacadas).\n**Áreas 18/19 (occipital, parieto-occipital):** olhar reflexo, de perseguição e optocinético.",
+      "referencia": "Banco de questões de NC (questão 90; gabarito revisado)"
+    },
+    {
+      "id": "b96",
+      "tipo": "multipla",
+      "dificuldade": "dificil",
+      "tags": ["motilidade", "anatomia", "banco de questões"],
+      "enunciado": "Na mobilidade ocular, podemos observar:",
+      "alternativas": [
+        { "texto": "O reto lateral e o reto medial são, respectivamente, elevador e abaixador", "correta": false, "comentario": "São abdutor e adutor." },
+        { "texto": "Com o olho aduzido, o eixo óptico se aproxima do eixo dos oblíquos e a verticalidade fica a cargo deles: o oblíquo superior abaixa o globo e o oblíquo inferior o eleva", "correta": true },
+        { "texto": "O núcleo do oculomotor fica no mesencéfalo, ao nível das pirâmides, próximo à linha média", "correta": false, "comentario": "Fica no mesencéfalo ao nível do colículo superior; as pirâmides são bulbares." },
+        { "texto": "A paralisia do abducente causa estrabismo divergente do olho paralisado", "correta": false, "comentario": "Causa estrabismo convergente: o reto medial fica sem oposição." },
+        { "texto": "A lesão do núcleo do VI causa paralisia contralateral, com desvio conjugado dos olhos para o lado são", "correta": false, "comentario": "O núcleo do VI é o centro do olhar horizontal ipsilateral: a lesão causa paralisia do olhar conjugado **para o lado da lesão**." }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "Por isso, na prática, testa-se o **oblíquo superior com o olho aduzido olhando para baixo** e o **oblíquo inferior com o olho aduzido olhando para cima**.",
+      "referencia": "Banco de questões de NC (questão 96; gabarito revisado)"
+    },
+    {
+      "id": "b101",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["terminologia", "banco de questões"],
+      "enunciado": "Relacione os termos aos significados:\n\n| Termo | Significado |\n|---|---|\n| 1. Blefaroespasmo | ( ) Aumento da fenda palpebral |\n| 2. Discoria | ( ) Projeção do globo ocular para frente |\n| 3. Diplopia | ( ) Visão dupla |\n| 4. Lagoftalmo | ( ) Alteração da forma da pupila |\n| 5. Exoftalmo | ( ) Contração involuntária da pálpebra |",
+      "alternativas": [
+        { "texto": "5, 3, 4, 2, 1", "correta": false },
+        { "texto": "3, 4, 5, 2, 1", "correta": false },
+        { "texto": "1, 4, 5, 3, 2", "correta": false },
+        { "texto": "2, 1, 5, 3, 4", "correta": false },
+        { "texto": "4, 5, 3, 2, 1", "correta": true }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "**Lagoftalmo** = o olho não fecha completamente, com aumento da fenda palpebral (ex.: paralisia facial periférica).",
+      "referencia": "Banco de questões de NC (questão 101; gabarito revisado)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["NC III", "pupila"],
+      "enunciado": "Paciente com cefaleia súbita intensa, **ptose completa à direita, olho desviado para baixo e para fora e midríase fixa** à direita. A causa mais provável e o raciocínio são:",
+      "alternativas": [
+        { "texto": "Compressão do NC III (ex.: aneurisma da comunicante posterior), pois as fibras pupilares ficam na periferia do nervo", "correta": true },
+        { "texto": "Neuropatia diabética isquêmica, que tipicamente compromete a pupila primeiro", "correta": false, "comentario": "A isquemia atinge o centro do nervo e tende a **poupar a pupila**." },
+        { "texto": "Síndrome de Horner", "correta": false, "comentario": "Horner causa ptose **parcial** com **miose**." },
+        { "texto": "Paralisia do NC VI", "correta": false }
+      ],
+      "explicacao": "**Compressão** → atinge primeiro as fibras parassimpáticas superficiais → **pupila comprometida**.\n**Isquemia** (diabetes, HAS) → atinge o centro do nervo → **pupila poupada**."
+    },
+    {
+      "id": "q02",
+      "tipo": "certo_errado",
+      "dificuldade": "medio",
+      "tags": ["NC IV", "anatomia"],
+      "enunciado": "O NC IV é o único nervo craniano que emerge da face dorsal do tronco encefálico e inerva o músculo oblíquo superior contralateral ao seu núcleo.",
+      "resposta": true,
+      "explicacao": "O nervo troclear cruza dentro do mesencéfalo, sai abaixo do colículo inferior, tem o **maior trajeto intracraniano** e não atravessa o anel de Zinn."
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["diplopia"],
+      "enunciado": "Paciente com diplopia **horizontal**, pior **ao longe** (dirigindo) e ao olhar para a esquerda. O nervo mais provavelmente acometido é:",
+      "alternativas": [
+        { "texto": "NC VI esquerdo", "correta": true },
+        { "texto": "NC VI direito", "correta": false },
+        { "texto": "NC III direito", "correta": false, "comentario": "Fraqueza do reto medial piora a diplopia de **perto** (convergência)." },
+        { "texto": "NC IV esquerdo", "correta": false, "comentario": "O NC IV causa diplopia vertical." }
+      ],
+      "explicacao": "Regras da diplopia: (a) a separação das imagens é **máxima na direção de ação do músculo fraco**; (b) a imagem falsa é a **mais periférica**; (c) a imagem falsa vem do **olho parético**."
+    },
+    {
+      "id": "q04",
+      "tipo": "certo_errado",
+      "dificuldade": "facil",
+      "tags": ["diplopia"],
+      "enunciado": "A diplopia que persiste ao ocluir um dos olhos (monocular) geralmente tem causa ocular (astigmatismo, catarata, córnea), e não lesão dos nervos oculomotores.",
+      "resposta": true,
+      "explicacao": "A diplopia por paresia de músculo ou nervo é **binocular**: resulta do desalinhamento e some ao ocluir qualquer um dos olhos."
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["pálpebras", "ptose"],
+      "enunciado": "Sobre a ptose palpebral, assinale a correta:",
+      "alternativas": [
+        { "texto": "Ptose unilateral completa só ocorre na paralisia completa do NC III", "correta": true },
+        { "texto": "A paralisia facial periférica é causa frequente de ptose", "correta": false, "comentario": "O NC VII **fecha** o olho; a fraqueza facial nunca causa ptose (causa lagoftalmo)." },
+        { "texto": "A síndrome de Horner causa ptose completa com midríase", "correta": false, "comentario": "Horner: ptose leve, **miose** e anidrose." },
+        { "texto": "A excursão normal do levantador é de 2 a 4 mm", "correta": false, "comentario": "O normal é 10–12 mm; ≤ 4 mm indica função ruim." }
+      ]
+    },
+    {
+      "id": "q06",
+      "tipo": "caso_clinico",
+      "titulo": "Lesão do fascículo longitudinal medial",
+      "dificuldade": "dificil",
+      "tags": ["controle supranuclear"],
+      "caso": "Mulher de 28 anos com esclerose múltipla. Ao olhar para a **direita**, o olho esquerdo não aduz e o olho direito abduz com nistagmo. A convergência está preservada.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "Qual estrutura está lesada?",
+          "alternativas": [
+            { "texto": "Fascículo longitudinal medial esquerdo (oftalmoplegia internuclear)", "correta": true },
+            { "texto": "Nervo oculomotor esquerdo", "correta": false, "comentario": "Com o III lesado, a convergência também estaria comprometida, e haveria ptose/midríase." },
+            { "texto": "Núcleo do VI direito", "correta": false, "comentario": "Causaria paralisia do olhar conjugado para a direita (os dois olhos)." },
+            { "texto": "Área 8 direita", "correta": false }
+          ],
+          "explicacao": "O FLM liga o núcleo do VI de um lado ao subnúcleo do reto medial (III) do outro. Na **oftalmoplegia internuclear**, o olho do lado da lesão não aduz no olhar conjugado, mas aduz na **convergência**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O núcleo do NC VI é a via final comum do olhar horizontal: ele contém motoneurônios do reto lateral e interneurônios que, pelo FLM, ativam o reto medial contralateral.",
+          "resposta": true
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "tipo": "discursiva",
+      "dificuldade": "medio",
+      "tags": ["exame clínico"],
+      "enunciado": "Descreva o exame dos nervos oculomotores.",
+      "gabarito": "1. **Inspeção:** alinhamento (estrabismo), posição do globo, pálpebras (ptose, retração), pupilas (tamanho, forma, simetria)\n2. **Pupilas:** reflexo fotomotor direto e consensual; reflexo de acomodação (convergência + miose + acomodação)\n3. **Motilidade extrínseca:** seguir o alvo nas **nove posições** (seis direções cardeais), cada olho e os dois juntos\n4. **Sacadas** (alternar entre dois alvos) e **perseguição lenta**\n5. **Convergência**\n6. **Diplopia:** binocular × monocular, horizontal × vertical, longe × perto; teste de oclusão para achar o olho parético"
+    }
+  ],
+  "flashcards": [
+    { "id": "c01", "tipo": "basico", "tags": ["anatomia"], "frente": "Inervação dos músculos extraoculares (LR6 SO4 R3)", "verso": "**NC VI:** reto lateral.\n**NC IV:** oblíquo superior.\n**NC III:** todos os outros (retos superior, inferior e medial, oblíquo inferior, levantador da pálpebra) + esfíncter da pupila e músculo ciliar." },
+    { "id": "c02", "tipo": "basico", "tags": ["NC III"], "frente": "Paralisia completa do NC III", "verso": "**Ptose** completa, olho **para baixo e para fora**, **midríase** paralítica e perda da acomodação; diplopia." },
+    { "id": "c03", "tipo": "basico", "tags": ["NC III", "pupila"], "frente": "NC III: compressão × isquemia", "verso": "**Compressão** (aneurisma da comunicante posterior, herniação): pega a pupila primeiro (fibras parassimpáticas na periferia).\n**Isquemia** (diabetes): **poupa a pupila** (lesa o centro do nervo)." },
+    { "id": "c04", "tipo": "basico", "tags": ["NC IV"], "frente": "Paralisia do NC IV", "verso": "Hipertropia do olho afetado, **diplopia vertical** pior olhando para baixo e para dentro (descer escadas, ler); inclinação compensatória da cabeça para o lado oposto." },
+    { "id": "c05", "tipo": "basico", "tags": ["NC VI"], "frente": "Paralisia do NC VI", "verso": "Olho não abduz, **estrabismo convergente**, **diplopia horizontal** pior **para longe** e ao olhar para o lado lesado. Causa comum: **hipertensão intracraniana** (falso sinal localizatório), diabetes." },
+    { "id": "c06", "tipo": "cloze", "tags": ["anatomia"], "texto": "O oblíquo superior {{c1::abaixa}} o olho aduzido e o oblíquo inferior {{c2::eleva}} o olho aduzido; a ação primária do oblíquo superior é a {{c3::intorção}}." },
+    { "id": "c07", "tipo": "basico", "tags": ["anatomia"], "frente": "Particularidades anatômicas do NC IV", "verso": "Menor NC; único que sai pela **face dorsal** do tronco; **cruza** (inerva o oblíquo superior contralateral ao núcleo); maior trajeto intracraniano; não passa pelo anel de Zinn." },
+    { "id": "c08", "tipo": "basico", "tags": ["anatomia"], "frente": "Particularidade do NC VI no seio cavernoso", "verso": "É o único nervo **livre na luz** do seio cavernoso (ao lado da carótida interna); III, IV, V1 e V2 ficam na parede lateral." },
+    { "id": "c09", "tipo": "basico", "tags": ["diplopia"], "frente": "As três regras da diplopia", "verso": "1. A separação das imagens é **máxima na direção do músculo fraco**\n2. A imagem falsa é a **mais periférica**\n3. A imagem falsa vem do **olho parético** (some ao ocluí-lo)" },
+    { "id": "c10", "tipo": "basico", "tags": ["diplopia"], "frente": "Diplopia monocular × binocular", "verso": "**Binocular:** some ao fechar um olho → desalinhamento (NC III, IV, VI, músculo, junção).\n**Monocular:** persiste com um olho → causa ocular (astigmatismo, catarata, córnea)." },
+    { "id": "c11", "tipo": "basico", "tags": ["pupila"], "frente": "Síndrome de Horner", "verso": "Ptose **parcial** + **miose** + anidrose (lesão da via simpática). Anisocoria maior no escuro." },
+    { "id": "c12", "tipo": "basico", "tags": ["pupila"], "frente": "Reflexo de acomodação (aproximação)", "verso": "Ao olhar para perto: **convergência + miose + espessamento do cristalino**. Estímulo: borramento da imagem." },
+    { "id": "c13", "tipo": "basico", "tags": ["controle supranuclear"], "frente": "Oftalmoplegia internuclear", "verso": "Lesão do **FLM**: o olho do lado da lesão não aduz no olhar conjugado (nistagmo no olho que abduz), mas **aduz na convergência**. Típica da esclerose múltipla em jovens." },
+    { "id": "c14", "tipo": "cloze", "tags": ["controle supranuclear"], "texto": "Sacadas voluntárias dependem do campo ocular frontal (área {{c1::8}}); perseguição e movimentos reflexos dependem das áreas {{c2::18 e 19}}." },
+    { "id": "c15", "tipo": "basico", "tags": ["controle supranuclear"], "frente": "Os seis sistemas de movimento ocular", "verso": "Sacádico, perseguição lenta, vergência, fixação, optocinético e reflexo vestíbulo-ocular." },
+    { "id": "c16", "tipo": "basico", "tags": ["pupila"], "frente": "Miose × midríase (limites)", "verso": "**Miose:** < 2 mm. **Midríase:** > 6 mm. Anisocoria ≥ 2 mm é considerada importante." },
+    { "id": "c17", "tipo": "basico", "tags": ["NC III", "anatomia"], "frente": "Divisões do NC III", "verso": "**Superior:** reto superior + levantador da pálpebra.\n**Inferior:** reto medial, reto inferior, oblíquo inferior e fibras para o gânglio ciliar (pupila)." }
+  ]
+}

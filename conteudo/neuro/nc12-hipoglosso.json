@@ -1,0 +1,87 @@
+{
+  "id": "neuro-nc12-hipoglosso",
+  "materia": "Semiologia neurológica",
+  "grupo": "Nervos cranianos",
+  "tema": "NC XII — Hipoglosso",
+  "modulo": "M4",
+  "fonte": "Resumos VIII–XII e 1ª prova; aula de pares cranianos VIII–XII; banco de questões de NC",
+  "criadoEm": "2026-11-28",
+  "questoes": [
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["língua", "banco de questões"],
+      "enunciado": "Sobre o paciente a seguir, é **ADEQUADO** afirmar:",
+      "imagem": "img/neuro/q-lingua-hipoglosso.jpg",
+      "alternativas": [
+        { "texto": "Há sinais de que a lesão é recente", "correta": false, "comentario": "A atrofia com sulcos indica lesão **crônica**." },
+        { "texto": "Trata-se de lesão supranuclear esquerda (síndrome do neurônio motor superior)", "correta": false, "comentario": "Atrofia é sinal de neurônio motor **inferior**." },
+        { "texto": "Dois nervos cranianos estão afetados", "correta": false },
+        { "texto": "Trata-se de síndrome deficitária do hipoglosso esquerdo", "correta": true }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "Hemilíngua esquerda atrófica e sulcada = lesão **periférica (NMI) crônica** do XII esquerdo; a língua desvia para o lado lesado.",
+      "referencia": "Banco de questões de NC"
+    },
+    {
+      "id": "b16",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Avaliação do XII",
+      "dificuldade": "medio",
+      "tags": ["língua", "banco de questões"],
+      "caso": "Observe a inspeção estática e dinâmica da língua. Julgue as afirmações sobre a lesão periférica unilateral do XII.",
+      "imagem": "img/neuro/q-lingua-xii-figura.jpg",
+      "subquestoes": [
+        { "tipo": "certo_errado", "enunciado": "Na fase aguda (inspeção estática), a ponta da língua desvia para o lado **são**.", "resposta": true, "explicacao": "A hemilíngua flácida (hipotônica) ocupa mais espaço e empurra a ponta para o lado são." },
+        { "tipo": "certo_errado", "enunciado": "Na fase crônica (inspeção estática), a ponta da língua desvia para o lado **lesado**.", "resposta": true, "explicacao": "A hemilíngua atrófica ocupa menos espaço; a sã a empurra para o lado lesado." },
+        { "tipo": "certo_errado", "enunciado": "Na inspeção dinâmica (protrusão), a língua vai para o lado **são**.", "resposta": false },
+        { "tipo": "certo_errado", "enunciado": "Na inspeção dinâmica (protrusão), a língua vai para o lado **lesado**.", "resposta": true, "explicacao": "O genioglosso são empurra a língua sem oposição para o lado do genioglosso paralisado." }
+      ]
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "dificuldade": "dificil",
+      "tags": ["localização"],
+      "enunciado": "Paciente com AVC na cápsula interna **direita**. Ao protrair a língua, ela desvia para:",
+      "alternativas": [
+        { "texto": "A esquerda (contralateral à lesão, sem atrofia)", "correta": true },
+        { "texto": "A direita, com atrofia", "correta": false, "comentario": "Atrofia e fasciculações indicam lesão periférica." },
+        { "texto": "Não desvia, pois a inervação é bilateral e simétrica", "correta": false },
+        { "texto": "A direita, sem atrofia", "correta": false }
+      ],
+      "explicacao": "**Lesão supranuclear (NMS):** desvio para o lado **oposto à lesão cerebral** (o mesmo lado da hemiparesia), sem atrofia.\n**Lesão periférica (NMI):** desvio para o lado **da lesão**, com atrofia/fasciculações."
+    },
+    {
+      "id": "q02",
+      "tipo": "certo_errado",
+      "dificuldade": "facil",
+      "tags": ["anatomia"],
+      "enunciado": "O hipoglosso inerva todos os músculos da língua, exceto o palatoglosso, que é inervado pelo vago.",
+      "resposta": true,
+      "explicacao": "O XII inerva os músculos intrínsecos e os extrínsecos (genioglosso, hioglosso, estiloglosso). O **genioglosso** é o protrusor: cada um empurra a ponta da língua para o lado oposto."
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["língua"],
+      "enunciado": "Atrofia e fasciculações bilaterais da língua em paciente com fraqueza progressiva sugerem:",
+      "alternativas": [
+        { "texto": "Doença do neurônio motor inferior bulbar (ex.: esclerose lateral amiotrófica)", "correta": true },
+        { "texto": "Paralisia pseudobulbar por AVCs bilaterais", "correta": false, "comentario": "Na pseudobulbar (NMS) não há atrofia nem fasciculações; a língua é espástica." },
+        { "texto": "Lesão unilateral do XII", "correta": false },
+        { "texto": "Variação normal", "correta": false }
+      ]
+    }
+  ],
+  "flashcards": [
+    { "id": "c01", "tipo": "basico", "tags": ["língua"], "frente": "Lesão periférica do XII: lado do desvio da língua", "verso": "**Protrusão:** para o lado **lesado**.\n**Repouso, fase aguda:** ponta para o lado **são** (hemilíngua flácida).\n**Repouso, fase crônica:** ponta para o lado **lesado** (hemilíngua atrófica)." },
+    { "id": "c02", "tipo": "basico", "tags": ["localização"], "frente": "Língua: lesão central × periférica", "verso": "**Central (NMS):** protrusão desvia para o lado **oposto à lesão cerebral**; sem atrofia.\n**Periférica (NMI):** desvia para o lado **da lesão**; atrofia e fasciculações." },
+    { "id": "c03", "tipo": "cloze", "tags": ["anatomia"], "texto": "O XII é nervo {{c1::puramente motor}}, emerge do sulco {{c2::pré-olivar}} e sai do crânio pelo {{c3::canal do hipoglosso}}." },
+    { "id": "c04", "tipo": "basico", "tags": ["exame clínico"], "frente": "Exame do NC XII", "verso": "Inspeção em repouso (posição, trofismo, sulcos, **fasciculações**), protrusão e lateralização, força (empurrar a bochecha com a língua contra o dedo do examinador), articulação (\"lata\", \"tatu\", \"carro\")." },
+    { "id": "c05", "tipo": "basico", "tags": ["anamnese"], "frente": "Queixas sugestivas de lesão do XII", "verso": "Disartria (consoantes linguais), sensação de \"língua grande\" ou corpo estranho na boca, dificuldade de manipular o alimento." }
+  ]
+}

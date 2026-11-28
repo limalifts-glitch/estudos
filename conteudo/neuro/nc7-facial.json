@@ -1,0 +1,122 @@
+{
+  "id": "neuro-nc7-facial",
+  "materia": "Semiologia neurológica",
+  "grupo": "Nervos cranianos",
+  "tema": "NC VII — Facial",
+  "modulo": "M4",
+  "fonte": "Resumo Semiologia neurológica 1ª prova (NC VII) e banco de questões de NC",
+  "criadoEm": "2026-11-28",
+  "questoes": [
+    {
+      "id": "b13",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["paralisia facial", "banco de questões"],
+      "enunciado": "Qual das figuras representa uma **paralisia facial central**?",
+      "imagem": "img/neuro/q-paralisia-facial.jpg",
+      "alternativas": [
+        { "texto": "Figura A", "correta": false, "comentario": "Hemiface inteira paralisada, inclusive o olho que não fecha e a testa: paralisia **periférica**." },
+        { "texto": "Figura B", "correta": true, "comentario": "Só a parte inferior da face está desviada; testa e fechamento do olho preservados." }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "O núcleo do VII que comanda o **terço superior** da face recebe fibras dos **dois hemisférios**. Na lesão **central** (NMS, ex.: AVC), a testa é poupada e só a metade inferior fica fraca, do lado **contralateral** à lesão. Na **periférica** (núcleo ou nervo), toda a hemiface ipsilateral é acometida.",
+      "referencia": "Banco de questões de NC"
+    },
+    {
+      "id": "b18",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Avaliação da paralisia facial",
+      "dificuldade": "facil",
+      "tags": ["paralisia facial", "banco de questões"],
+      "caso": "Na avaliação de um paciente com paralisia facial, julgue se cada área abaixo é importante para o exame.",
+      "subquestoes": [
+        { "tipo": "certo_errado", "enunciado": "Franzir da testa", "resposta": true, "explicacao": "Diferencia central (testa poupada) de periférica (testa paralisada)." },
+        { "tipo": "certo_errado", "enunciado": "Tamanho da abertura palpebral", "resposta": true, "explicacao": "Na periférica a fenda fica maior (lagoftalmo) e o olho não fecha." },
+        { "tipo": "certo_errado", "enunciado": "Ângulo da boca durante o sorriso e no repouso", "resposta": true, "explicacao": "Desvio da comissura para o lado são e apagamento do sulco nasolabial do lado fraco." }
+      ]
+    },
+    {
+      "id": "q01",
+      "tipo": "caso_clinico",
+      "titulo": "Paralisia de Bell",
+      "dificuldade": "medio",
+      "tags": ["paralisia facial", "localização"],
+      "caso": "Homem de 40 anos acorda com a hemiface **direita** \"caída\": não consegue franzir a testa nem fechar o olho direito, e a boca desvia para a esquerda ao sorrir. Refere gosto alterado e incômodo com sons altos à direita.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "Trata-se de paralisia facial:",
+          "alternativas": [
+            { "texto": "Periférica direita", "correta": true },
+            { "texto": "Central direita", "correta": false },
+            { "texto": "Central esquerda", "correta": false, "comentario": "Pouparia a testa." },
+            { "texto": "Periférica esquerda", "correta": false }
+          ]
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "A hiperacusia indica acometimento do nervo para o músculo:",
+          "alternativas": [
+            { "texto": "Estapédio", "correta": true },
+            { "texto": "Tensor do tímpano", "correta": false, "comentario": "É inervado pelo V." },
+            { "texto": "Bucinador", "correta": false },
+            { "texto": "Platisma", "correta": false }
+          ],
+          "explicacao": "O estapédio amortece sons intensos. Hiperacusia e alteração da gustação (corda do tímpano) indicam lesão do VII **dentro do canal facial**, proximal a esses ramos."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "No reflexo corneano, ao tocar a córnea direita, o olho esquerdo pisca normalmente (consensual preservado), mas o direito não.",
+          "resposta": true,
+          "explicacao": "A aferência (V1) está íntegra; a eferência direita (VII) está lesada."
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["anatomia"],
+      "enunciado": "Sobre o nervo facial, assinale a correta:",
+      "alternativas": [
+        { "texto": "Conduz a gustação dos dois terços anteriores da língua e a secreção das glândulas lacrimal, submandibular e sublingual, pelo nervo intermédio", "correta": true },
+        { "texto": "Inerva os músculos da mastigação", "correta": false, "comentario": "São do V." },
+        { "texto": "Sai do crânio pelo forame jugular", "correta": false, "comentario": "Sai pelo forame **estilomastóideo**, após o meato acústico interno e o canal facial." },
+        { "texto": "Inerva a glândula parótida", "correta": false, "comentario": "A parótida é do IX (via gânglio ótico)." }
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["reflexos"],
+      "enunciado": "Ao percutir a glabela repetidamente, o paciente continua piscando depois da 5ª percussão. Isso sugere:",
+      "alternativas": [
+        { "texto": "Parkinsonismo (sinal de Myerson)", "correta": true },
+        { "texto": "Lesão periférica do VII", "correta": false },
+        { "texto": "Resposta normal", "correta": false, "comentario": "Normalmente a resposta se esgota em até ~3 percussões." },
+        { "texto": "Lesão do V1", "correta": false }
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "certo_errado",
+      "dificuldade": "facil",
+      "tags": ["paralisia facial"],
+      "enunciado": "A paralisia do nervo facial causa ptose palpebral.",
+      "resposta": false,
+      "explicacao": "O VII **fecha** o olho (orbicular). A paralisia causa **lagoftalmo** (olho não fecha, fenda maior). A ptose é do levantador da pálpebra (III) ou da via simpática (Horner)."
+    }
+  ],
+  "flashcards": [
+    { "id": "c01", "tipo": "basico", "tags": ["paralisia facial"], "frente": "Paralisia facial central × periférica", "verso": "**Central (NMS):** só a **metade inferior** da face, **contralateral** à lesão; testa poupada.\n**Periférica (núcleo/nervo):** **hemiface inteira ipsilateral**, inclusive testa e fechamento do olho." },
+    { "id": "c02", "tipo": "basico", "tags": ["paralisia facial"], "frente": "Por que a testa é poupada na paralisia facial central?", "verso": "A parte do núcleo do VII que inerva o terço superior da face recebe fibras corticonucleares dos **dois hemisférios**." },
+    { "id": "c03", "tipo": "basico", "tags": ["anatomia"], "frente": "Funções do nervo facial", "verso": "- **Motor:** mímica facial, platisma, estapédio, estilo-hióideo, ventre posterior do digástrico\n- **Parassimpático:** glândulas lacrimal, submandibular, sublingual, mucosas nasal e oral\n- **Gustação:** 2/3 anteriores da língua (corda do tímpano)\n- **Sensibilidade:** parte do meato acústico externo e do tímpano" },
+    { "id": "c04", "tipo": "cloze", "tags": ["anatomia"], "texto": "O nervo facial sai do tronco na junção {{c1::bulbopontina}}, entra no {{c2::meato acústico interno}} com o VIII e deixa o crânio pelo forame {{c3::estilomastóideo}}." },
+    { "id": "c05", "tipo": "basico", "tags": ["exame clínico"], "frente": "Exame motor do VII", "verso": "**Inspeção:** assimetrias, rugas, piscar, fenda palpebral, sulco nasolabial.\n**Manobras:** elevar sobrancelhas/franzir testa, fechar os olhos com força, mostrar os dentes, assobiar/encher as bochechas — sempre contra resistência." },
+    { "id": "c06", "tipo": "basico", "tags": ["reflexos"], "frente": "Reflexo orbicular dos olhos (glabelar) e sinal de Myerson", "verso": "Percutir a glabela → piscar bilateral, que se esgota em ~3 percussões. Persistir após > 5 percussões = **sinal de Myerson** (parkinsonismo)." },
+    { "id": "c07", "tipo": "basico", "tags": ["paralisia facial"], "frente": "Hiperacusia na paralisia facial", "verso": "Indica lesão do nervo para o **estapédio** (lesão dentro do canal facial, proximal)." },
+    { "id": "c08", "tipo": "basico", "tags": ["paralisia facial"], "frente": "Sinal de Bell", "verso": "Ao tentar fechar os olhos, o olho do lado paralisado (periférica) não fecha e o globo **rola para cima**, mostrando a esclera." }
+  ]
+}

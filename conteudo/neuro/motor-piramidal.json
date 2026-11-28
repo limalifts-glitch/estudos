@@ -1,0 +1,170 @@
+{
+  "id": "neuro-motor-piramidal",
+  "materia": "Semiologia neurológica",
+  "grupo": "Sistema motor",
+  "tema": "Síndrome piramidal: NMS × NMI",
+  "modulo": "M4",
+  "fonte": "Resumos \"Sistema motor e síndrome piramidal\" e \"Semiologia neurológica 1ª prova\"",
+  "criadoEm": "2026-11-28",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["NMS × NMI"],
+      "enunciado": "Fraqueza com **hipotonia, arreflexia, atrofia acentuada e fasciculações** indica lesão de:",
+      "alternativas": [
+        { "texto": "Neurônio motor inferior (periférico)", "correta": true },
+        { "texto": "Neurônio motor superior na fase de liberação", "correta": false, "comentario": "Teria hipertonia elástica, hiper-reflexia e Babinski." },
+        { "texto": "Núcleos da base", "correta": false },
+        { "texto": "Cerebelo", "correta": false }
+      ],
+      "explicacao": "| | NMS (piramidal) | NMI (periférico) |\n|---|---|---|\n| Tônus | ↑ elástico (após o choque) | ↓ |\n| Reflexos profundos | ↑ (clônus) | ↓ / ausentes |\n| Reflexos superficiais | ↓ / Babinski | ↓ |\n| Trofismo | preservado (desuso leve) | atrofia acentuada |\n| Fasciculações | não | sim |"
+    },
+    {
+      "id": "q02",
+      "tipo": "caso_clinico",
+      "titulo": "AVC agudo",
+      "dificuldade": "medio",
+      "tags": ["fase de choque", "NMS × NMI"],
+      "caso": "Homem de 68 anos chega 2 horas após início súbito de hemiplegia esquerda. Ao exame: membros esquerdos **flácidos** e **reflexos abolidos** à esquerda.",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A flacidez e a arreflexia afastam lesão do neurônio motor superior.",
+          "resposta": false,
+          "explicacao": "Na **fase de choque** da lesão piramidal aguda há hipotonia e hipo/arreflexia. Semanas depois vem a **fase de liberação**: espasticidade, hiper-reflexia, clônus."
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "Se a lesão estiver na cápsula interna, espera-se uma hemiparesia:",
+          "alternativas": [
+            { "texto": "Proporcionada (braço, perna e face igualmente)", "correta": true },
+            { "texto": "Desproporcionada, de predomínio crural", "correta": false, "comentario": "Típica da artéria cerebral anterior (face medial)." },
+            { "texto": "Desproporcionada, de predomínio braquiofacial", "correta": false, "comentario": "Típica de lesão cortical da artéria cerebral média." },
+            { "texto": "Apenas da face", "correta": false }
+          ],
+          "explicacao": "Na cápsula interna as fibras estão **compactadas**: uma lesão pequena pega tudo → hemiparesia **proporcionada**. No córtex as fibras estão espalhadas → **desproporcionada**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na face, espera-se fraqueza predominante na metade inferior, poupando a testa.",
+          "resposta": true
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["vascular"],
+      "enunciado": "AVC com fraqueza predominante na **perna** direita sugere oclusão de:",
+      "alternativas": [
+        { "texto": "Artéria cerebral anterior esquerda", "correta": true },
+        { "texto": "Artéria cerebral média esquerda", "correta": false, "comentario": "Predomínio de face e braço (face lateral do hemisfério)." },
+        { "texto": "Artéria cerebral anterior direita", "correta": false },
+        { "texto": "Artéria basilar", "correta": false }
+      ],
+      "explicacao": "No homúnculo motor, a **perna** fica na **face medial** do giro pré-central (artéria cerebral anterior); **face e braço** ficam na **face lateral** (artéria cerebral média)."
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["tônus"],
+      "enunciado": "Ao estender rapidamente o cotovelo do paciente, há grande resistência inicial que \"cede\" subitamente; quanto mais rápido o movimento, maior a resistência. Trata-se de:",
+      "alternativas": [
+        { "texto": "Hipertonia elástica (espasticidade, sinal do canivete): síndrome piramidal", "correta": true },
+        { "texto": "Hipertonia plástica (rigidez, roda denteada): síndrome extrapiramidal", "correta": false, "comentario": "A rigidez é constante em todo o arco e não depende da velocidade." },
+        { "texto": "Paratonia", "correta": false },
+        { "texto": "Miotonia", "correta": false }
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["força"],
+      "enunciado": "O paciente eleva o braço contra a gravidade, mas não vence nenhuma resistência do examinador. Pela escala do MRC, a força é grau:",
+      "alternativas": [
+        { "texto": "3", "correta": true },
+        { "texto": "2", "correta": false, "comentario": "Grau 2: move o segmento, mas não vence a gravidade." },
+        { "texto": "4", "correta": false, "comentario": "Grau 4: vence resistência moderada." },
+        { "texto": "1", "correta": false, "comentario": "Grau 1: só contração, sem movimento." }
+      ],
+      "fixarOrdem": true
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["força"],
+      "enunciado": "Qual manobra de força global é indicada para o paciente com **rebaixamento do nível de consciência**?",
+      "alternativas": [
+        { "texto": "Prova da queda do membro inferior em abdução", "correta": true },
+        { "texto": "Manobra de Barré", "correta": false, "comentario": "Exige colaboração." },
+        { "texto": "Desvio pronador", "correta": false, "comentario": "Exige colaboração." },
+        { "texto": "Mingazzini", "correta": false, "comentario": "Exige colaboração." }
+      ],
+      "explicacao": "Com o paciente em decúbito dorsal, pernas fletidas e plantas apoiadas, o examinador solta as pernas: o lado parético cai em **abdução** da coxa e extensão da perna."
+    },
+    {
+      "id": "q07",
+      "tipo": "certo_errado",
+      "dificuldade": "medio",
+      "tags": ["reflexos"],
+      "enunciado": "Na síndrome piramidal, os reflexos profundos ficam aumentados e os superficiais (cutâneo-abdominais, cremastérico) diminuídos ou abolidos.",
+      "resposta": true,
+      "explicacao": "O reflexo cutâneo-plantar se inverte: em vez de flexão dos dedos, **extensão do hálux** (com ou sem leque dos dedos) = **sinal de Babinski**."
+    },
+    {
+      "id": "q08",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["reflexos"],
+      "enunciado": "Um reflexo profundo é chamado de **exaltado** quando:",
+      "alternativas": [
+        { "texto": "A área reflexógena está aumentada (o reflexo aparece ao percutir locais onde normalmente não aparece)", "correta": true },
+        { "texto": "A resposta é apenas mais ampla, mas na área habitual", "correta": false, "comentario": "Isso é o reflexo **vivo**." },
+        { "texto": "Só aparece com manobra de Jendrassik", "correta": false },
+        { "texto": "É abolido", "correta": false }
+      ]
+    },
+    {
+      "id": "q09",
+      "tipo": "certo_errado",
+      "dificuldade": "medio",
+      "tags": ["força", "postura"],
+      "enunciado": "Na postura piramidal (de Wernicke-Mann), o membro superior fica fletido e pronado e o membro inferior estendido, pois o tônus predomina nos flexores/pronadores do braço e nos extensores da perna.",
+      "resposta": true,
+      "explicacao": "A **fraqueza** predomina nos extensores, supinadores e abdutores do braço e nos flexores da perna. Por isso a marcha é ceifante (a perna estendida \"roça\" em semicírculo)."
+    },
+    {
+      "id": "q10",
+      "tipo": "discursiva",
+      "dificuldade": "medio",
+      "tags": ["força"],
+      "enunciado": "Descreva as manobras de força global dos membros superiores e inferiores.",
+      "gabarito": "**MMSS:**\n- **Braços estendidos:** sentado, olhos fechados, braços estendidos por ~1 min; na fraqueza a mão ou o braço cai\n- **Desvio pronador:** igual, com as palmas para cima; o lado fraco prona, flete o cotovelo e cai\n\n**MMII:**\n- **Mingazzini:** decúbito dorsal, quadril e joelho a 90° por 1 min; o lado fraco cai\n- **Barré:** decúbito ventral, joelho a 90° por 1 min; testa os flexores da perna\n- **Queda em abdução:** para paciente que não colabora"
+    }
+  ],
+  "flashcards": [
+    { "id": "c01", "tipo": "basico", "tags": ["NMS × NMI"], "frente": "Síndrome do neurônio motor superior (fase de liberação)", "verso": "Fraqueza, **hipertonia elástica** (canivete), **hiper-reflexia**, clônus, **Babinski**, reflexos superficiais abolidos, trofismo preservado." },
+    { "id": "c02", "tipo": "basico", "tags": ["NMS × NMI"], "frente": "Síndrome do neurônio motor inferior", "verso": "Fraqueza, **hipotonia**, **hipo/arreflexia**, **atrofia** acentuada e **fasciculações**." },
+    { "id": "c03", "tipo": "basico", "tags": ["fase de choque"], "frente": "Fase de choque × fase de liberação", "verso": "**Choque (aguda):** lesão piramidal com hipotonia e arreflexia.\n**Liberação (dias–semanas):** outras vias assumem → espasticidade, hiper-reflexia, clônus." },
+    { "id": "c04", "tipo": "basico", "tags": ["tônus"], "frente": "Hipertonia elástica × plástica", "verso": "**Elástica (piramidal):** depende da velocidade, \"canivete\", o membro volta à posição; predomina em flexores do braço e extensores da perna.\n**Plástica (extrapiramidal):** constante em todo o arco, \"cano de chumbo\"/roda denteada; o membro fica onde é deixado." },
+    { "id": "c05", "tipo": "basico", "tags": ["tônus"], "frente": "Paratonia", "verso": "Resistência involuntária e variável à movimentação passiva, por lesão **frontal**/difusa (demência). **Inibitória:** opõe-se ao movimento. **Facilitatória:** acompanha o movimento." },
+    { "id": "c06", "tipo": "basico", "tags": ["tônus"], "frente": "Miotonia", "verso": "Dificuldade de relaxar o músculo após contração (origem **muscular**). Percussão do músculo → contração sustentada (fenômeno miotônico). Ex.: distrofia miotônica, miotonia de Thomsen." },
+    { "id": "c07", "tipo": "basico", "tags": ["tônus"], "frente": "Causas de hipotonia", "verso": "Lesão de NMI/arco reflexo (nervo, raiz, corno anterior, músculo), **cerebelo**, vestibulopatias, **coreia**, fase de choque da lesão piramidal." },
+    { "id": "c08", "tipo": "basico", "tags": ["força"], "frente": "Escala de força do MRC", "verso": "**0:** sem contração\n**1:** contração sem movimento\n**2:** move sem vencer a gravidade\n**3:** vence a gravidade, sem resistência\n**4:** vence resistência moderada\n**5:** normal" },
+    { "id": "c09", "tipo": "basico", "tags": ["força"], "frente": "Hemiparesia completa, proporcionada e desproporcionada", "verso": "**Completa:** inclui a face.\n**Proporcionada:** braço = perna (lesão **subcortical**, cápsula interna).\n**Desproporcionada:** braço ≠ perna (lesão **cortical**)." },
+    { "id": "c10", "tipo": "cloze", "tags": ["vascular"], "texto": "Oclusão da artéria cerebral {{c1::média}} → predomínio braquiofacial; oclusão da artéria cerebral {{c2::anterior}} → predomínio crural." },
+    { "id": "c11", "tipo": "basico", "tags": ["força"], "frente": "Paraparesia × tetraparesia", "verso": "**Paraparesia:** dois membros homólogos (sem especificação = pernas, \"crural\"; nos braços = \"braquial\").\n**Tetraparesia:** quatro membros." },
+    { "id": "c12", "tipo": "basico", "tags": ["reflexos"], "frente": "Graduação dos reflexos profundos", "verso": "Abolido · diminuído · normal · **vivo** (aumentado, na área habitual) · **exaltado** (área reflexógena aumentada) · clônus." },
+    { "id": "c13", "tipo": "basico", "tags": ["reflexos"], "frente": "Clônus", "verso": "Contrações rítmicas repetidas ao estirar e manter o músculo estirado (ex.: dorsiflexão brusca do pé). Sinal de liberação piramidal; inesgotável = patológico." },
+    { "id": "c14", "tipo": "basico", "tags": ["reflexos"], "frente": "Reflexos superficiais", "verso": "**Cutâneo-abdominais:** contração em direção ao estímulo (umbigo).\n**Cremastérico:** estímulo na face medial da coxa → elevação do testículo ipsilateral.\n**Cutâneo-plantar:** flexão dos dedos (normal) × extensão do hálux (**Babinski**)." },
+    { "id": "c15", "tipo": "basico", "tags": ["NMS × NMI"], "frente": "Por que há fasciculações na lesão do NMI?", "verso": "São descargas espontâneas de unidades motoras inteiras, por hiperexcitabilidade do neurônio/axônio doente e hipersensibilidade da fibra desnervada. Típicas de doença do corno anterior (ex.: ELA)." },
+    { "id": "c16", "tipo": "basico", "tags": ["anatomia"], "frente": "Trajeto da via piramidal", "verso": "Giro pré-central → coroa radiada → **cápsula interna** (fibras compactas) → pedúnculo cerebral → ponte → **pirâmide bulbar** (a maioria cruza) → trato corticoespinal lateral → corno anterior (2º neurônio) → músculo." },
+    { "id": "c17", "tipo": "basico", "tags": ["trofismo"], "frente": "Trofismo nas lesões de NMS × NMI", "verso": "**NMS:** sem atrofia (no máximo por desuso).\n**NMI:** atrofia acentuada (perda de fatores tróficos). Nas polineuropatias, a atrofia é distal (\"luva e bota\"), com pele fina e brilhante." }
+  ]
+}

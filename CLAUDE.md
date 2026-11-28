@@ -6,7 +6,7 @@ O usuário manda materiais (PDF, slides, fotos, resumos); eu gero **pacotes JSON
 ## Fluxo ao receber material
 0. O material pode chegar no chat ou na **pasta de entrada** `H:\Meu Drive\Estudos - Entrada`, que é o Google Drive da conta de estudos UFPE montado pelo Google Drive para computador (fora deste repositório e nunca publicada). O usuário estuda no tablet (Samsung Notes) e exporta as notas em PDF para essa pasta do Drive. Quando ele disser que há nota nova: ler os arquivos da pasta (o Read renderiza PDFs como imagem, o que serve para notas manuscritas), gerar os pacotes e, ao terminar, mover cada arquivo para `Estudos - Entrada\processadas`. Se `H:` não existir, o Google Drive do PC está fechado: abra-o com `C:\Program Files\Google\Drive File Stream\<versão>\GoogleDriveFS.exe` e confira a letra com `Get-PSDrive` (G: é a conta pessoal; não use). Não abra outros arquivos do Drive, que contém documentos pessoais.
 1. Ler o material e gerar `conteudo/<materia-slug>/<tema-slug>.json` no esquema abaixo. Para material novo do mesmo tema, crie um pacote novo (ex.: `osteologia-2.json`, id `anatomia-osteologia-2`) em vez de mexer nos ids de um que já existe.
-2. Adicionar o arquivo em `conteudo/manifest.json` (`pacotes[]`).
+2. Adicionar o arquivo em `conteudo/manifest.json` (`pacotes[]`). **A ordem do manifest é a ordem em que grupos e temas aparecem** no app (use a ordem didática: NC I, II, III...).
 3. Rodar `python -I ferramentas/validar.py`: precisa dar **0 erro(s)**.
 4. Revisar o conteúdo médico 3× (gabarito, explicações, coerência) antes de publicar.
 5. Publicar: `git add -A; git commit -m "..."; git push` (repo `limalifts-glitch/estudos`, GitHub Pages em https://limalifts-glitch.github.io/estudos/, publicado do branch main). Git e gh estão instalados e logados; numa sessão nova, recarregue o PATH se `git` não for encontrado.
@@ -19,14 +19,18 @@ Correções de atividades continuam no chat. Se o usuário pedir, as questões e
 - Prefira explicações curtas com **negrito** nos pontos-chave e tabelas para comparações.
 - Casos clínicos: 2–4 subquestões encadeadas.
 - Flashcards: atômicos (1 fato por card). Use cloze para listas e definições curtas.
-- Imagens: em `conteudo/img/...`, referenciadas como `"imagem": "img/arquivo.png"` (comprimir, < 300 KB).
+- Imagens: em `conteudo/img/<area>/...`, referenciadas como `"imagem": "img/neuro/arquivo.jpg"` (JPEG, < 300 KB). Recorte as figuras das questões do material com PyMuPDF (`page.get_pixmap(clip=...)`); questões cujas alternativas são imagens levam a figura no enunciado (com as letras a, b, c...), alternativas "a", "b"... e `fixarOrdem: true`.
+- Questões do material original (provas/bancos): ids `bNN` com o número da questão, tag `banco de questões` e `referencia`. Conferir o gabarito: se o gabarito do material estiver errado ou ausente, corrigir e escrever "gabarito revisado" na referência.
+- Questões "assinale as corretas" (várias certas) viram `caso_clinico` com `"rotulo": "Julgue as afirmações"` e subquestões `certo_errado`, uma por afirmação. (`rotulo` substitui o rótulo "Caso clínico" exibido.)
+- PDFs com texto embaralhado (fonte deslocada: "6HPLRORJLD" = "Semiologia") podem ser decodificados somando 29 ao código de cada caractere.
 
 ## Esquema do pacote
 ```json
 {
   "id": "anatomia-osteologia",          // único; minúsculas, números e hífens
-  "materia": "Anatomia",                 // agrupa na biblioteca
-  "tema": "Osteologia (generalidades)",  // temas iguais de pacotes diferentes se juntam
+  "materia": "Anatomia",                 // nível 1 da biblioteca
+  "grupo": "Nervos cranianos",           // opcional: nível 2 (conjunto de temas), ex.: Semiologia neurológica › Nervos cranianos › NC I
+  "tema": "Osteologia (generalidades)",  // nível 3; temas iguais de pacotes diferentes se juntam
   "modulo": "M1",                        // opcional (filtro por módulo)
   "fonte": "Resumo de osteologia (aula 3)",
   "criadoEm": "2026-11-27",

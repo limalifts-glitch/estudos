@@ -1,0 +1,173 @@
+{
+  "id": "neuro-nc5-trigemeo",
+  "materia": "Semiologia neurológica",
+  "grupo": "Nervos cranianos",
+  "tema": "NC V — Trigêmeo",
+  "modulo": "M4",
+  "fonte": "Resumos do NC V (DeJong + aula; Semiologia neurológica 1ª prova) e banco de questões de NC",
+  "criadoEm": "2026-11-28",
+  "questoes": [
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["sensibilidade", "banco de questões"],
+      "enunciado": "Mulher, 35 anos, apresenta lesão por mordedura da **hemilíngua esquerda** durante crise convulsiva. A **dor** relacionada a essa lesão é carreada por:",
+      "imagem": "img/neuro/q-mordedura-lingua.jpg",
+      "alternativas": [
+        { "texto": "NC X", "correta": false },
+        { "texto": "NC IX", "correta": false, "comentario": "O IX conduz a sensibilidade geral e a gustação do terço **posterior** da língua." },
+        { "texto": "NC V", "correta": true },
+        { "texto": "NC XII", "correta": false, "comentario": "O XII é motor puro da língua." }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "A sensibilidade **geral** (dor, tato, temperatura) dos **dois terços anteriores** da língua é do **nervo lingual (V3)**. A **gustação** dessa região é do VII (corda do tímpano).",
+      "referencia": "Banco de questões de NC"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["reflexo corneano", "banco de questões"],
+      "enunciado": "Sobre o reflexo córneo-palpebral, é **INADEQUADO** afirmar:",
+      "alternativas": [
+        { "texto": "A resposta esperada é a contração unilateral do músculo orbicular dos olhos", "correta": true, "comentario": "A resposta normal é **bilateral**: piscar direto e consensual." },
+        { "texto": "Faz parte do exame clínico do nervo facial, que compõe a via eferente", "correta": false },
+        { "texto": "Testa o funcionamento da ponte, como parte do exame clínico do paciente com suspeita de morte encefálica", "correta": false },
+        { "texto": "Faz parte do exame clínico do nervo trigêmeo, que compõe a via aferente", "correta": false }
+      ],
+      "fixarOrdem": true,
+      "referencia": "Banco de questões de NC"
+    },
+    {
+      "id": "b17",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["reflexo corneano", "banco de questões"],
+      "enunciado": "Qual é a via do reflexo córneo-palpebral (contração bilateral do orbicular dos olhos)?",
+      "alternativas": [
+        { "texto": "V1 (aferência) → ponte (centro de integração) → VII (eferência)", "correta": true },
+        { "texto": "V1 (aferência) → ponte (centro de integração) → V3 (eferência)", "correta": false, "comentario": "V3 é motor da mastigação; quem fecha o olho (orbicular) é o VII." }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "A córnea é sensível pelo **V1** (nervos ciliares longos); a integração ocorre na **ponte** e a resposta (piscar bilateral) é pelo **VII**.",
+      "referencia": "Banco de questões de NC"
+    },
+    {
+      "id": "b97",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["anatomia", "exame motor", "banco de questões"],
+      "enunciado": "Sobre o trigêmeo, podemos dizer:",
+      "alternativas": [
+        { "texto": "O ramo V2 sai do crânio pelo forame oval e desemboca na face externa do maxilar superior", "correta": false, "comentario": "V2 sai pelo **forame redondo**." },
+        { "texto": "O ramo V3 sai do crânio pelo forame redondo maior e inerva parte da região temporal, bochecha, queixo, lábio inferior e gengiva dos dentes do maxilar inferior", "correta": false, "comentario": "V3 sai pelo **forame oval**." },
+        { "texto": "Uma lesão do trigêmeo, em qualquer ponto do trajeto, se manifesta habitualmente por semiologia puramente deficitária do tipo paresia", "correta": false, "comentario": "O trigêmeo é predominantemente sensitivo; a manifestação habitual é sensitiva (hipoestesia, dor)." },
+        { "texto": "Na paralisia dos músculos da mastigação não há contração perceptível do temporal e do masseter quando se pede para cerrar a mandíbula com força", "correta": true },
+        { "texto": "A inervação da córnea é feita pelo nervo oftálmico (V1), que constitui a via eferente do reflexo corneano", "correta": false, "comentario": "V1 é a via **aferente**; a eferente é o VII." }
+      ],
+      "fixarOrdem": true,
+      "referencia": "Banco de questões de NC (questão 97; gabarito revisado)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["exame motor"],
+      "enunciado": "Ao abrir a boca, a mandíbula do paciente desvia para a **direita**, e ele não consegue lateralizá-la para a esquerda. Qual músculo está fraco?",
+      "alternativas": [
+        { "texto": "Pterigóideo lateral direito", "correta": true },
+        { "texto": "Pterigóideo lateral esquerdo", "correta": false },
+        { "texto": "Masseter esquerdo", "correta": false },
+        { "texto": "Temporal direito", "correta": false }
+      ],
+      "explicacao": "Cada pterigóideo lateral empurra a mandíbula **para o lado oposto**. Com o direito fraco, o esquerdo age sem oposição e a mandíbula **desvia para o lado da fraqueza** (direita)."
+    },
+    {
+      "id": "q02",
+      "tipo": "caso_clinico",
+      "titulo": "Reflexo corneano alterado",
+      "dificuldade": "dificil",
+      "tags": ["reflexo corneano", "localização"],
+      "caso": "Ao tocar a córnea **direita**, nenhum dos olhos pisca. Ao tocar a córnea **esquerda**, os dois olhos piscam normalmente.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "Onde está a lesão?",
+          "alternativas": [
+            { "texto": "NC V1 direito (aferência)", "correta": true },
+            { "texto": "NC VII direito (eferência)", "correta": false, "comentario": "Com o VII direito lesado, ao tocar a córnea direita o olho **esquerdo** piscaria (consensual preservado)." },
+            { "texto": "NC V1 esquerdo", "correta": false },
+            { "texto": "NC VII esquerdo", "correta": false }
+          ],
+          "explicacao": "**Lesão aferente (V):** o estímulo daquele olho não provoca piscar em nenhum dos lados.\n**Lesão eferente (VII):** aquele olho não pisca, qualquer que seja a córnea tocada."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O estímulo deve tocar a córnea, e não a esclera, e vir por baixo ou pelo lado, para o paciente não piscar por ameaça visual.",
+          "resposta": true
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["reflexo mandibular"],
+      "enunciado": "Paciente com hiper-reflexia nos quatro membros. O **reflexo mandibular exaltado** sugere:",
+      "alternativas": [
+        { "texto": "Lesão acima da ponte (supranuclear bilateral), e não lesão da medula cervical", "correta": true },
+        { "texto": "Mielopatia cervical", "correta": false, "comentario": "Na lesão da medula cervical, o reflexo mandibular é normal (o arco é pontino)." },
+        { "texto": "Lesão isolada de V3", "correta": false, "comentario": "Lesão de V3 deprime o reflexo." },
+        { "texto": "É um achado normal em todos os adultos", "correta": false, "comentario": "Normalmente é mínimo ou ausente." }
+      ],
+      "explicacao": "O arco do reflexo mandibular é todo no NC V (aferência e eferência; núcleo mesencefálico e motor). Ele ajuda a separar **hiper-reflexia generalizada** de **mielopatia cervical**."
+    },
+    {
+      "id": "q04",
+      "tipo": "certo_errado",
+      "dificuldade": "medio",
+      "tags": ["sensibilidade", "anatomia"],
+      "enunciado": "O ângulo da mandíbula é inervado pelo ramo mandibular do trigêmeo (V3).",
+      "resposta": false,
+      "explicacao": "O ângulo da mandíbula é território de **C2–C3** (nervo auricular magno). Perda de sensibilidade que inclui o ângulo sugere que não é lesão do trigêmeo (ou sugere quadro não orgânico)."
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "dificuldade": "dificil",
+      "tags": ["sensibilidade", "localização"],
+      "enunciado": "Perda de dor e temperatura na hemiface em padrão de **\"casca de cebola\"**, com tato preservado, aponta para lesão de:",
+      "alternativas": [
+        { "texto": "Trato e núcleo espinal do trigêmeo (bulbo/medula cervical alta, ex.: síndrome bulbar lateral)", "correta": true },
+        { "texto": "Gânglio de Gasser", "correta": false, "comentario": "Lesões periféricas seguem o território dos ramos V1/V2/V3." },
+        { "texto": "Nervo mentual", "correta": false },
+        { "texto": "Núcleo sensorial principal na ponte", "correta": false, "comentario": "Esse núcleo processa o tato, que está preservado." }
+      ],
+      "explicacao": "No núcleo espinal, a face é representada em anéis concêntricos: a região **perioral é rostral** e a **posterior da face é caudal** (perto de C2–C3). Por isso há a distribuição em casca de cebola e a **dissociação** (dor/temperatura alteradas, tato normal)."
+    },
+    {
+      "id": "q06",
+      "tipo": "discursiva",
+      "dificuldade": "medio",
+      "tags": ["exame clínico"],
+      "enunciado": "Como se examina o NC V?",
+      "gabarito": "**Motor:** inspeção (trofismo de masseter e temporal, alinhamento da mandíbula), palpação de masseter e temporal com os dentes cerrados, abertura da boca (desvio para o lado fraco), lateralização e protrusão contra resistência, morder espátula.\n\n**Sensitivo:** tato (algodão), dor (objeto pontiagudo não cortante) e temperatura em V1, V2 e V3, comparando lados e ramos; comparar a região perioral com a posterior (casca de cebola) e dor × tato (dissociação).\n\n**Reflexos:** corneano (V1 → VII), mandibular (V → V) e esternutatório."
+    }
+  ],
+  "flashcards": [
+    { "id": "c01", "tipo": "basico", "tags": ["anatomia"], "frente": "Divisões do trigêmeo e forames", "verso": "**V1 (oftálmico):** fissura orbital superior.\n**V2 (maxilar):** forame **redondo**.\n**V3 (mandibular):** forame **oval** (único com fibras motoras)." },
+    { "id": "c02", "tipo": "basico", "tags": ["anatomia"], "frente": "Territórios sensitivos de V1, V2 e V3", "verso": "**V1:** fronte até o vértice, pálpebra superior, córnea, dorso do nariz.\n**V2:** pálpebra inferior, asa do nariz, bochecha, lábio superior, dentes superiores.\n**V3:** lábio inferior, queixo, 2/3 anteriores da língua (sensibilidade geral), região temporal; **não inclui o ângulo da mandíbula** (C2–C3)." },
+    { "id": "c03", "tipo": "basico", "tags": ["anatomia"], "frente": "Músculos inervados pela parte motora do NC V", "verso": "Mastigação (masseter, temporal, pterigóideos medial e lateral), milo-hióideo, ventre anterior do digástrico, tensor do véu palatino e tensor do tímpano." },
+    { "id": "c04", "tipo": "cloze", "tags": ["exame motor"], "texto": "Na fraqueza do pterigóideo, a mandíbula desvia {{c1::para o lado da fraqueza}} ao abrir a boca, e o paciente não consegue lateralizá-la {{c2::para o lado oposto}}." },
+    { "id": "c05", "tipo": "basico", "tags": ["reflexo corneano"], "frente": "Reflexo corneano: aferência, centro e eferência", "verso": "**Aferência:** V1.\n**Centro:** ponte.\n**Eferência:** VII (orbicular do olho).\nResposta normal: piscar **direto e consensual**." },
+    { "id": "c06", "tipo": "basico", "tags": ["reflexo corneano"], "frente": "Reflexo corneano: lesão do V × lesão do VII", "verso": "**Lesão do V (aferente):** tocando o lado lesado, nenhum olho pisca.\n**Lesão do VII (eferente):** o lado lesado não pisca, mas o consensual do outro olho está presente." },
+    { "id": "c07", "tipo": "basico", "tags": ["reflexo mandibular"], "frente": "Reflexo mandibular: como fazer e o que significa", "verso": "Boca entreaberta, dedo no queixo, percutir o dedo → elevação da mandíbula. Normalmente mínimo. **Exaltado** = lesão supranuclear bilateral (acima da ponte); normal na mielopatia cervical." },
+    { "id": "c08", "tipo": "basico", "tags": ["anatomia"], "frente": "Núcleos sensitivos do trigêmeo", "verso": "**Principal (ponte):** tato fino.\n**Espinal (ponte inferior/bulbo até C3–C4):** dor e temperatura.\n**Mesencefálico:** propriocepção (inclui a aferência do reflexo mandibular)." },
+    { "id": "c09", "tipo": "basico", "tags": ["localização"], "frente": "Padrão em \"casca de cebola\"", "verso": "Perda de dor/temperatura em anéis concêntricos na face (perioral = rostral; posterior = caudal) → lesão do **núcleo/trato espinal do V** (bulbo, medula cervical alta)." },
+    { "id": "c10", "tipo": "basico", "tags": ["exame clínico"], "frente": "Exame sensitivo da face: cuidados", "verso": "Comparar lados e ramos; perguntar se é igual (sem sugerir diferença); comparar perioral × posterior; comparar dor × tato (dissociação); propriocepção não é testável na face." },
+    { "id": "c11", "tipo": "basico", "tags": ["exame motor"], "frente": "Mandíbula pendente (fraqueza bilateral grave da mastigação)", "verso": "Sugere doença do neurônio motor, da junção neuromuscular (ex.: miastenia) ou miopatia." },
+    { "id": "c12", "tipo": "basico", "tags": ["reflexos"], "frente": "Reflexo esternutatório", "verso": "Estímulo da mucosa nasal → franzir do nariz, fechar dos olhos, \"espirro\". Aferência **V1**; útil para conferir o reflexo corneano." },
+    { "id": "c13", "tipo": "basico", "tags": ["dor"], "frente": "Neuralgia do trigêmeo", "verso": "Dor em choque, paroxística, em território de V2/V3, desencadeada por gatilhos (mastigar, escovar dentes). Associada a compressão vascular da raiz sensitiva." }
+  ]
+}

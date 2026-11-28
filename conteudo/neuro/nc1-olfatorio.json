@@ -1,0 +1,139 @@
+{
+  "id": "neuro-nc1-olfatorio",
+  "materia": "Semiologia neurológica",
+  "grupo": "Nervos cranianos",
+  "tema": "NC I — Olfatório",
+  "modulo": "M4",
+  "fonte": "Resumo NC I (DeJong + aula) e banco de questões de NC",
+  "criadoEm": "2026-11-28",
+  "questoes": [
+    {
+      "id": "q88",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["anatomia", "banco de questões"],
+      "enunciado": "Marque V (verdadeiro) ou F (falso) e escolha a sequência correta:\n\n1. O olfato é a única sensação não processada diretamente no tálamo\n2. Os bulbos e tratos olfatórios são por vezes erroneamente designados como nervos olfatórios\n3. Os nervos olfatórios são os filamentos não mielinizados que atravessam a placa crivosa\n4. A maior parte do ar inspirado pelo nariz não atinge o epitélio olfatório devido à sua localização mais alta no nariz\n5. Na anosmia verdadeira não há perda da capacidade de perceber ou reconhecer odores",
+      "alternativas": [
+        { "texto": "V V V V V", "correta": false },
+        { "texto": "V F F F V", "correta": false },
+        { "texto": "F F F F V", "correta": false },
+        { "texto": "F V F V F", "correta": false },
+        { "texto": "V V V V F", "correta": true }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "Só a 5 é falsa: na anosmia verdadeira o paciente perde a capacidade de perceber os odores e, por tabela, boa parte do sabor (que depende do olfato).\n\nOs **nervos olfatórios** verdadeiros são os ~20 filamentos amielínicos que atravessam a **lâmina cribriforme** do etmoide. Bulbo e trato olfatório são parte do SNC.",
+      "referencia": "Banco de questões de NC (questão 88); DeJong"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "dificuldade": "facil",
+      "tags": ["exame clínico"],
+      "enunciado": "Ao testar o olfato, por que se deve **evitar a amônia** como estímulo?",
+      "alternativas": [
+        { "texto": "Porque estimula as terminações do nervo trigêmeo na mucosa nasal, e a resposta pode ser confundida com olfato", "correta": true },
+        { "texto": "Porque é absorvida pelo epitélio e lesa permanentemente os receptores olfatórios", "correta": false },
+        { "texto": "Porque não é uma substância volátil", "correta": false },
+        { "texto": "Porque estimula o nervo glossofaríngeo e provoca reflexo nauseoso", "correta": false }
+      ],
+      "explicacao": "Use substâncias **não irritantes** (café, canela, cravo). Substâncias irritantes ativam as terminações livres do **trigêmeo** e o paciente \"sente\" algo mesmo com anosmia."
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["exame clínico"],
+      "enunciado": "Sobre a técnica do exame do olfato, assinale a correta.",
+      "alternativas": [
+        { "texto": "Cada narina é testada separadamente, com a outra ocluída e os olhos fechados; começa-se pelo lado suspeito", "correta": true },
+        { "texto": "Testam-se as duas narinas ao mesmo tempo, para aumentar a sensibilidade", "correta": false },
+        { "texto": "Se o paciente percebe o odor mas não o identifica, há anosmia", "correta": false, "comentario": "Perceber já exclui anosmia: mostra que a via está contínua. Identificar acrescenta a função cortical." },
+        { "texto": "Não é necessário verificar a permeabilidade nasal antes do teste", "correta": false, "comentario": "A obstrução nasal é a causa mais comum de alteração do olfato e precisa ser excluída antes." }
+      ],
+      "explicacao": "**Perceber** o odor indica que a via olfatória está contínua. **Identificar** o odor indica que a função cortical também está preservada."
+    },
+    {
+      "id": "q03",
+      "tipo": "certo_errado",
+      "dificuldade": "medio",
+      "tags": ["anatomia", "localização"],
+      "enunciado": "Uma lesão unilateral do córtex olfatório costuma causar anosmia completa do lado da lesão.",
+      "resposta": false,
+      "explicacao": "A via olfatória tem **representação bilateral** (cada bulbo projeta para os dois hemisférios), redundância e várias áreas de processamento. Lesões corticais causam déficits sutis de discriminação/identificação, **não anosmia**. A anosmia unilateral aponta para lesão periférica (epitélio, filetes, bulbo ou trato)."
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["síndromes"],
+      "enunciado": "Paciente com anosmia, atrofia óptica à direita e papiledema à esquerda. A hipótese mais provável é:",
+      "alternativas": [
+        { "texto": "Síndrome de Foster Kennedy por meningioma do sulco olfatório à direita", "correta": true },
+        { "texto": "Neurite óptica bilateral", "correta": false },
+        { "texto": "Pseudossíndrome de Foster Kennedy por neuropatia óptica isquêmica", "correta": false, "comentario": "Na pseudossíndrome não há anosmia." },
+        { "texto": "Crise uncinada do lobo temporal", "correta": false }
+      ],
+      "explicacao": "**Foster Kennedy:** anosmia + **atrofia óptica ipsilateral** (compressão direta do nervo pelo tumor orbitofrontal) + **papiledema contralateral** (hipertensão intracraniana)."
+    },
+    {
+      "id": "q05",
+      "tipo": "certo_errado",
+      "dificuldade": "facil",
+      "tags": ["neurodegenerativas"],
+      "enunciado": "Na doença de Parkinson, a hiposmia pode preceder os sintomas motores, e sua ausência deve fazer reconsiderar o diagnóstico.",
+      "resposta": true,
+      "explicacao": "A disfunção olfatória está presente em cerca de 85–90% dos pacientes com Parkinson ou Alzheimer, inclusive nas fases iniciais. É um dos sintomas **prodrômicos** do Parkinson, junto com a constipação e o transtorno comportamental do sono REM."
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["déficits", "causas"],
+      "enunciado": "Qual destas causas produz um déficit olfatório **de condução** (e não neurossensorial)?",
+      "alternativas": [
+        { "texto": "Polipose nasal", "correta": true },
+        { "texto": "Traumatismo cranioencefálico com cisalhamento dos filetes na lâmina cribriforme", "correta": false },
+        { "texto": "Doença de Alzheimer", "correta": false },
+        { "texto": "Meningioma do sulco olfatório", "correta": false }
+      ],
+      "explicacao": "**Condução:** algo impede o odor de chegar ao epitélio (pólipos, desvio de septo, rinite, sinusite, tumor nasal); costuma ser reversível.\n**Neurossensorial:** lesão do receptor ou da via (pós-viral, TCE, neurodegeneração, tumor, tóxicos); costuma ser irreversível."
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["distúrbios"],
+      "enunciado": "Crise com aura de cheiro desagradável, seguida de estalar de lábios e perda de contato, sugere:",
+      "alternativas": [
+        { "texto": "Crise uncinada (epilepsia do lobo temporal mesial)", "correta": true },
+        { "texto": "Anosmia pós-viral", "correta": false },
+        { "texto": "Hiperosmia funcional", "correta": false },
+        { "texto": "Lesão do bulbo olfatório", "correta": false }
+      ],
+      "explicacao": "As **crises uncinadas** envolvem o úncus e estruturas mesiais do lobo temporal: aura olfatória/gustativa desagradável e automatismos orais. Entre as crises, o olfato é normal."
+    },
+    {
+      "id": "q08",
+      "tipo": "discursiva",
+      "dificuldade": "medio",
+      "tags": ["anatomia"],
+      "enunciado": "Descreva o trajeto da via olfatória, do epitélio até o córtex.",
+      "gabarito": "1. **Receptores:** neurônios bipolares do epitélio olfatório (teto da cavidade nasal), que se regeneram a partir das células basais\n2. **Nervos olfatórios:** ~20 filetes amielínicos que atravessam a **lâmina cribriforme**\n3. **Bulbo olfatório:** sinapse com as células mitrais e em tufo nos glomérulos\n4. **Trato olfatório:** no sulco olfatório, sob o lobo frontal; divide-se em estrias medial e lateral (trígono olfatório)\n5. **Estria lateral:** úncus, giro para-hipocampal anterior, córtex piriforme e entorrinal, amígdala (córtex olfatório primário)\n6. **Estria medial:** área septal/subcalosa; parte das fibras cruza pela comissura anterior\n\nO olfato **não passa pelo tálamo** antes do córtex."
+    }
+  ],
+  "flashcards": [
+    { "id": "c01", "tipo": "cloze", "tags": ["anatomia"], "texto": "O olfato é a única sensação que não passa diretamente pelo {{c1::tálamo}} antes de chegar ao córtex." },
+    { "id": "c02", "tipo": "cloze", "tags": ["anatomia"], "texto": "Os filetes do nervo olfatório atravessam a {{c1::lâmina cribriforme do etmoide}} e fazem sinapse no {{c2::bulbo olfatório}} (células mitrais e em tufo)." },
+    { "id": "c03", "tipo": "basico", "tags": ["exame clínico"], "frente": "Como testar o NC I?", "verso": "- Verificar antes se as narinas estão desobstruídas\n- Olhos fechados, uma narina ocluída por vez\n- Usar odor **não irritante** (café, canela, cravo)\n- Perguntar se sente algum cheiro e qual é\n- Comparar os lados, começando pelo suspeito" },
+    { "id": "c04", "tipo": "basico", "tags": ["exame clínico"], "frente": "Perceber × identificar o odor: o que cada um indica?", "verso": "**Perceber:** a via olfatória está contínua (exclui anosmia).\n**Identificar:** a função cortical também está preservada." },
+    { "id": "c05", "tipo": "basico", "tags": ["exame clínico"], "frente": "Por que não usar amônia no teste do olfato?", "verso": "Ela irrita a mucosa e estimula o **trigêmeo**, dando uma resposta falsa de olfato." },
+    { "id": "c06", "tipo": "basico", "tags": ["déficits"], "frente": "Déficit olfatório de condução × neurossensorial", "verso": "**Condução:** barreira ao odor (pólipos, rinite, desvio de septo); geralmente reversível.\n**Neurossensorial:** lesão do receptor ou da via (pós-viral, TCE, Parkinson/Alzheimer, tumor, tóxicos); geralmente irreversível." },
+    { "id": "c07", "tipo": "basico", "tags": ["síndromes"], "frente": "Síndrome de Foster Kennedy", "verso": "Anosmia + **atrofia óptica ipsilateral** + **papiledema contralateral**.\nCausa típica: meningioma do sulco olfatório (tumor orbitofrontal).", "extra": "Na pseudossíndrome (ex.: neuropatia óptica isquêmica) não há anosmia." },
+    { "id": "c08", "tipo": "basico", "tags": ["localização"], "frente": "Lesão do córtex olfatório causa anosmia?", "verso": "**Não.** A representação é bilateral e redundante; lesões corticais causam déficits sutis de identificação/discriminação (ex.: parosmia)." },
+    { "id": "c09", "tipo": "basico", "tags": ["causas"], "frente": "Principais causas de distúrbio do olfato", "verso": "Obstrução/doença nasossinusal, **infecção de vias aéreas superiores** (pós-viral, inclusive COVID-19), **TCE**, envelhecimento, doenças neurodegenerativas, tóxicos e medicamentos." },
+    { "id": "c10", "tipo": "cloze", "tags": ["neurodegenerativas"], "texto": "A hiposmia é sintoma {{c1::prodrômico}} da doença de Parkinson, junto com constipação e {{c2::transtorno comportamental do sono REM}}." },
+    { "id": "c11", "tipo": "basico", "tags": ["distúrbios"], "frente": "Anosmia, hiposmia, hiperosmia, parosmia e cacosmia", "verso": "- **Anosmia:** perda do olfato\n- **Hiposmia:** redução\n- **Hiperosmia:** aumento (funcional, enxaqueca)\n- **Parosmia:** percepção distorcida de um odor\n- **Cacosmia:** percepção de odor desagradável" },
+    { "id": "c12", "tipo": "basico", "tags": ["distúrbios"], "frente": "Crise uncinada", "verso": "Crise do lobo temporal mesial (úncus) com **aura olfatória/gustativa desagradável** e automatismos orais (estalar de lábios)." },
+    { "id": "c13", "tipo": "basico", "tags": ["distúrbios"], "frente": "Por que o paciente com anosmia se queixa de \"perda do paladar\"?", "verso": "Porque o **sabor** é uma síntese de gustação + olfato; sem olfato, os alimentos perdem o sabor." }
+  ]
+}

@@ -106,6 +106,12 @@ document.addEventListener('keydown', e => {
   else if (rotaAtual === '/cards' && e.key === ' ' && !e.target.matches('input, textarea')) e.preventDefault();
 });
 
+// Toque/clique numa figura amplia (e reduz de novo).
+document.addEventListener('click', e => {
+  const img = e.target.closest?.('.figura img');
+  if (img) { e.stopPropagation(); img.classList.toggle('ampliada'); }
+}, true);
+
 // Dicas (tooltips) dos gráficos: hover no PC, toque no celular.
 const dica = document.createElement('div');
 dica.className = 'dica-graf';

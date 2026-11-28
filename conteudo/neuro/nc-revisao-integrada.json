@@ -1,0 +1,84 @@
+{
+  "id": "neuro-nc-revisao-integrada",
+  "materia": "Semiologia neurológica",
+  "grupo": "Nervos cranianos",
+  "tema": "Revisão integrada dos 12 pares",
+  "modulo": "M4",
+  "fonte": "Síntese dos resumos de NC e banco de questões de NC",
+  "criadoEm": "2026-11-28",
+  "questoes": [
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["correlação clínica", "banco de questões"],
+      "enunciado": "Sobre os nervos cranianos, suas características e os riscos à segurança do paciente decorrentes de suas alterações, correlacione as três colunas:\n\n| Coluna 1 | Coluna 2 | Coluna 3 |\n|---|---|---|\n| 1 - NC V | a - Sensibilidade da língua | I - Risco de queda |\n| 2 - NC VIII | b - Produção de lágrimas | II - Risco à integridade da pele e mucosas |\n| 3 - NC VII | c - Atravessa o meato acústico interno | III - Risco de engasgo e aspiração de alimentos |\n| 4 - NC IX | d - Sensibilidade da face | IV - Capacidade de comunicação prejudicada |",
+      "alternativas": [
+        { "texto": "1.c.IV, 2.a.I, 3.b.II, 4.d.III", "correta": false },
+        { "texto": "1.a.I, 2.b.III, 3.c.IV, 4.d.II", "correta": false },
+        { "texto": "1.d.II, 2.c.I, 3.b.IV, 4.a.III", "correta": true },
+        { "texto": "1.b.I, 2.d.II, 3.c.III, 4.a.IV", "correta": false }
+      ],
+      "fixarOrdem": true,
+      "explicacao": "- **V:** sensibilidade da face → sem dor/tato, risco de lesões de pele, córnea e mucosas\n- **VIII:** atravessa o meato acústico interno → vestibular: **risco de queda**\n- **VII:** lágrimas (nervo intermédio) → mímica e articulação: comunicação prejudicada\n- **IX:** sensibilidade da língua/faringe → **engasgo e aspiração**",
+      "referencia": "Banco de questões de NC"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "dificuldade": "medio",
+      "tags": ["localização", "tronco encefálico"],
+      "enunciado": "Os núcleos dos nervos cranianos se distribuem no tronco encefálico. Qual associação está correta?",
+      "alternativas": [
+        { "texto": "Mesencéfalo: III e IV; ponte: V, VI, VII e VIII; bulbo: IX, X, XI e XII", "correta": true },
+        { "texto": "Mesencéfalo: III, IV e VI; ponte: V e VII; bulbo: VIII a XII", "correta": false },
+        { "texto": "Mesencéfalo: II e III; ponte: IV a VIII; bulbo: IX a XII", "correta": false },
+        { "texto": "Ponte: III a VI; bulbo: VII a XII", "correta": false }
+      ],
+      "explicacao": "Regra prática: **2 no mesencéfalo (III, IV), 4 na ponte (V–VIII), 4 no bulbo (IX–XII)**. I e II não são nervos do tronco. O V tem núcleos que se estendem do mesencéfalo até a medula cervical, e o VIII fica na junção bulbopontina."
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "dificuldade": "dificil",
+      "tags": ["seio cavernoso"],
+      "enunciado": "Lesão no **seio cavernoso** pode comprometer quais nervos?",
+      "alternativas": [
+        { "texto": "III, IV, V1, V2 e VI", "correta": true },
+        { "texto": "III, IV, V3 e VI", "correta": false, "comentario": "V3 não passa pelo seio cavernoso (sai direto pelo forame oval)." },
+        { "texto": "II, III e VII", "correta": false },
+        { "texto": "VII e VIII", "correta": false, "comentario": "Estes passam pelo meato acústico interno." }
+      ],
+      "explicacao": "Na parede lateral: III, IV, V1 e V2. Livre na luz, ao lado da carótida: **VI** (por isso é o primeiro a ser acometido em aneurismas da carótida intracavernosa)."
+    },
+    {
+      "id": "q03",
+      "tipo": "caso_clinico",
+      "titulo": "Síndrome alterna",
+      "dificuldade": "dificil",
+      "tags": ["localização", "tronco encefálico"],
+      "caso": "Paciente com **paralisia facial periférica e paralisia do VI à esquerda**, com **hemiparesia direita**.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "Onde está a lesão?",
+          "alternativas": [
+            { "texto": "Ponte esquerda (base/tegmento)", "correta": true },
+            { "texto": "Cápsula interna direita", "correta": false, "comentario": "Não causaria lesão periférica de nervo craniano." },
+            { "texto": "Mesencéfalo direito", "correta": false },
+            { "texto": "Bulbo esquerdo", "correta": false }
+          ],
+          "explicacao": "**Síndromes alternas:** nervo craniano acometido do **mesmo lado** da lesão + via longa (piramidal ou sensitiva) do lado **oposto**. O nervo craniano envolvido diz o nível (VI e VII = ponte; III = mesencéfalo; XII = bulbo)."
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    { "id": "c01", "tipo": "basico", "tags": ["anatomia"], "frente": "Os 12 pares cranianos", "verso": "I olfatório · II óptico · III oculomotor · IV troclear · V trigêmeo · VI abducente · VII facial · VIII vestibulococlear · IX glossofaríngeo · X vago · XI acessório · XII hipoglosso" },
+    { "id": "c02", "tipo": "basico", "tags": ["anatomia"], "frente": "Nervos sensitivos, motores e mistos", "verso": "**Sensitivos:** I, II, VIII.\n**Motores:** III, IV, VI, XI, XII.\n**Mistos:** V, VII, IX, X." },
+    { "id": "c03", "tipo": "basico", "tags": ["anatomia"], "frente": "Forames de saída dos nervos cranianos", "verso": "| Nervo | Forame |\n|---|---|\n| I | lâmina cribriforme |\n| II | canal óptico |\n| III, IV, V1, VI | fissura orbital superior |\n| V2 | forame redondo |\n| V3 | forame oval |\n| VII, VIII | meato acústico interno (VII sai pelo estilomastóideo) |\n| IX, X, XI | forame jugular |\n| XII | canal do hipoglosso |" },
+    { "id": "c04", "tipo": "cloze", "tags": ["localização"], "texto": "Núcleos no tronco: mesencéfalo = {{c1::III e IV}}; ponte = {{c2::V, VI, VII e VIII}}; bulbo = {{c3::IX, X, XI e XII}}." },
+    { "id": "c05", "tipo": "basico", "tags": ["localização"], "frente": "Síndrome alterna (cruzada) do tronco", "verso": "Nervo craniano **ipsilateral** à lesão + hemiparesia/hemi-hipoestesia **contralateral**. O nervo acometido indica o nível." },
+    { "id": "c06", "tipo": "basico", "tags": ["correlação clínica"], "frente": "Riscos ao paciente por nervo", "verso": "**V:** lesões de pele, mucosa e córnea.\n**VII:** olho seco/úlcera de córnea, comunicação.\n**VIII:** quedas.\n**IX/X:** engasgo e aspiração.\n**XII:** disartria, dificuldade de manipular o bolo alimentar." }
+  ]
+}
