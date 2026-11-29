@@ -1,0 +1,353 @@
+{
+  "id": "neuro-pratica-nervos-cranianos",
+  "materia": "Semiologia neurológica",
+  "grupo": "Exame neurológico na prática",
+  "tema": "Nervos cranianos à beira do leito",
+  "modulo": "M4",
+  "fonte": "Roteiro detalhado do exame neurológico (Medicina UFPE) e pacotes de semiologia neurológica",
+  "criadoEm": "2026-11-29",
+  "roteiro": "| Par | Como examinar | Normal | Alterado → significado |\n|---|---|---|---|\n| **I** | Olhos fechados, ocluir uma narina, substância conhecida (café, cravo); **evitar irritantes** (amônia, álcool estimulam o V) | Identifica | Anosmia unilateral: tumor da goteira olfatória (Foster Kennedy) |\n| **II** | **Acuidade** (Snellen/conta dedos), **campos por confrontação** (cada olho), **fundo de olho**, reflexos pupilares | Campos íntegros | Hemianopsia, escotoma, papiledema |\n| **III, IV, VI** | Pálpebras e pupilas; seguir o dedo em **\"H\"**; convergência; perguntar diplopia | Movimentos conjugados | III: ptose + olho \"para baixo e fora\" + midríase · IV: diplopia vertical, inclina a cabeça · VI: não abduz (estrabismo convergente) |\n| **Pupilas** | **Fotomotor** (direto) e **consensual**; acomodação | Isocóricas e reagentes | Aferente (II): o olho lesado não contrai nem dá consensual, mas contrai com luz no outro · Eferente (III): midríase sem resposta direta nem consensual daquele olho |\n| **V** | Tato/dor nos 3 ramos (V1, V2, V3); **palpar masseter e temporal** cerrando os dentes; abrir a boca contra resistência; **corneano**; mandibular | Simétrico | Mandíbula desvia para o lado **lesado**; corneano abolido (aferência V1, eferência VII) |\n| **VII** | Enrugar a testa, fechar os olhos com força, mostrar os dentes, assoviar, inflar bochechas; gustação 2/3 anteriores | Simétrico | **Periférica:** toda a hemiface (testa incluída), sinal de **Bell** · **Central:** só metade **inferior**, testa poupada |\n| **VIII** | Voz sussurrada/atrito dos dedos; **Weber** e **Rinne** (diapasão 512 Hz); nistagmo; Romberg, Unterberger | Rinne + bilateral, Weber central | Condução: Weber → lado **doente**, Rinne **negativo** · Neurossensorial: Weber → lado **são**, Rinne + |\n| **IX, X** | Voz, deglutição; abrir a boca e dizer \"Á\": véu e **úvula**; reflexo **nauseoso** | Véu sobe simétrico | Úvula desvia para o lado **são**; sinal da cortina; voz anasalada |\n| **XI** | **ECM:** girar a cabeça contra a mão (testa o ECM **oposto**) · **Trapézio:** elevar os ombros contra resistência | Simétrico | Ombro caído e fraqueza de elevação; dificuldade de virar para o lado oposto |\n| **XII** | Língua em repouso (atrofia, **fasciculações**) e protrusa; empurrar a bochecha | Linha média | **Periférica:** desvia para o **lado lesado**, atrofia · Central: desvia para o lado da **hemiparesia** (oposto à lesão cerebral) |",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Ao pedir que o paciente gire a cabeça para a ESQUERDA contra a sua mão, você está testando principalmente:",
+      "alternativas": [
+        {
+          "texto": "O esternocleidomastoideo esquerdo",
+          "correta": false
+        },
+        {
+          "texto": "O esternocleidomastoideo direito",
+          "correta": true
+        },
+        {
+          "texto": "O trapézio esquerdo",
+          "correta": false
+        },
+        {
+          "texto": "O trapézio direito",
+          "correta": false
+        },
+        {
+          "texto": "O nervo hipoglosso",
+          "correta": false
+        }
+      ],
+      "explicacao": "O ECM gira a cabeça para o lado **oposto**: virar para a esquerda = **ECM direito**. Por isso a lesão do XI direito dá fraqueza ao virar para a esquerda.",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "NC XI"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Ao pedir \"abra a boca e diga Á\", a úvula desvia para a DIREITA e o lado esquerdo do palato não se eleva. A lesão é:",
+      "alternativas": [
+        {
+          "texto": "IX e X à direita",
+          "correta": false
+        },
+        {
+          "texto": "IX e X à esquerda",
+          "correta": true
+        },
+        {
+          "texto": "XII à direita",
+          "correta": false
+        },
+        {
+          "texto": "VII à esquerda",
+          "correta": false
+        },
+        {
+          "texto": "V à direita",
+          "correta": false
+        }
+      ],
+      "explicacao": "O lado **são** contrai e puxa a úvula para si: úvula desvia para o lado **são** (direito) → lesão **esquerda** (sinal da cortina).",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "NC IX-X"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Paciente não consegue enrugar a testa, fechar o olho, nem levantar o canto da boca à direita; ao tentar fechar os olhos, o globo direito roda para cima. O diagnóstico topográfico é:",
+      "alternativas": [
+        {
+          "texto": "Lesão central (supranuclear) esquerda",
+          "correta": false
+        },
+        {
+          "texto": "Lesão periférica do VII à direita",
+          "correta": true
+        },
+        {
+          "texto": "Lesão do V à direita",
+          "correta": false
+        },
+        {
+          "texto": "Lesão do III à direita",
+          "correta": false
+        },
+        {
+          "texto": "Miastenia gravis",
+          "correta": false
+        }
+      ],
+      "explicacao": "Hemiface inteira (inclusive **testa**) + **sinal de Bell** = paralisia facial **periférica** do mesmo lado. Na central a testa é poupada (inervação bilateral do andar superior).",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "NC VII"
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Luz no olho DIREITO: nenhum olho contrai. Luz no olho ESQUERDO: ambos contraem. O defeito está em:",
+      "alternativas": [
+        {
+          "texto": "Via aferente do olho direito (nervo óptico direito)",
+          "correta": true
+        },
+        {
+          "texto": "Via eferente do olho direito (III direito)",
+          "correta": false
+        },
+        {
+          "texto": "Via aferente do olho esquerdo",
+          "correta": false
+        },
+        {
+          "texto": "Via eferente do olho esquerdo",
+          "correta": false
+        },
+        {
+          "texto": "Mesencéfalo bilateralmente",
+          "correta": false
+        }
+      ],
+      "explicacao": "O olho direito **contrai** quando a luz vai no esquerdo → sua eferência (III) funciona. Se a luz nele não faz nenhum contrair → **aferente direito** (pupila de Marcus Gunn).",
+      "dificuldade": "dificil",
+      "tags": [
+        "exame prático",
+        "pupilas"
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Teste de Weber lateraliza para a ESQUERDA e o Rinne é NEGATIVO à esquerda. Isso indica:",
+      "alternativas": [
+        {
+          "texto": "Perda neurossensorial à esquerda",
+          "correta": false
+        },
+        {
+          "texto": "Perda condutiva à esquerda",
+          "correta": true
+        },
+        {
+          "texto": "Perda neurossensorial à direita",
+          "correta": false
+        },
+        {
+          "texto": "Perda condutiva à direita",
+          "correta": false
+        },
+        {
+          "texto": "Audição normal",
+          "correta": false
+        }
+      ],
+      "explicacao": "Condutiva: Weber vai para o lado **doente** e Rinne fica **negativo** (via óssea > aérea) nesse lado.",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "NC VIII"
+      ]
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "Ao pedir que o paciente abra a boca contra resistência, a mandíbula desvia para a direita. A lesão é:",
+      "alternativas": [
+        {
+          "texto": "Do trigêmeo (V3 motor) à direita",
+          "correta": true
+        },
+        {
+          "texto": "Do trigêmeo à esquerda",
+          "correta": false
+        },
+        {
+          "texto": "Do facial à direita",
+          "correta": false
+        },
+        {
+          "texto": "Do hipoglosso à direita",
+          "correta": false
+        },
+        {
+          "texto": "Do XI à direita",
+          "correta": false
+        }
+      ],
+      "explicacao": "O **pterigoideo lateral** do lado são empurra a mandíbula para o lado **lesado**: desvio para a direita = V motor **direito**.",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "NC V"
+      ]
+    },
+    {
+      "id": "q07",
+      "tipo": "discursiva",
+      "enunciado": "Descreva como pesquisar o reflexo corneano e quais nervos ele envolve.",
+      "gabarito": "Paciente olhando para cima e para o lado oposto; tocar a **córnea** (não a esclera) com a ponta de um algodão vindo pela lateral, fora do campo visual. Normal: piscar **bilateral** (direto e consensual).\n**Aferência:** V1 (oftálmico). **Eferência:** VII (orbicular do olho).\nLesão do V: nenhum olho pisca ao tocar o lado lesado. Lesão do VII: o lado lesado não pisca, mas o outro pisca.",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "NC V"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Teste do olfato: o que NÃO usar e por quê",
+      "verso": "**Irritantes** (amônia, álcool): estimulam o **V** e falseiam o teste.",
+      "tags": [
+        "exame prático",
+        "NC I",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Como examinar campos visuais à beira do leito",
+      "verso": "**Confrontação**, um olho de cada vez, comparando com o campo do examinador nos 4 quadrantes.",
+      "tags": [
+        "exame prático",
+        "NC II",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Defeito pupilar aferente (Marcus Gunn)",
+      "verso": "Luz no olho doente: ambos contraem pouco/nada; luz no são: ambos contraem.",
+      "tags": [
+        "exame prático",
+        "pupilas",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Motricidade ocular em \"H\"",
+      "verso": "Seguir o dedo nas 6 posições cardinais (+ convergência), perguntando diplopia. **III:** \"baixo e fora\" + ptose + midríase · **IV:** diplopia vertical, piora ao olhar para baixo · **VI:** não abduz.",
+      "tags": [
+        "exame prático",
+        "oculomotores"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Abertura da boca desvia para a direita",
+      "verso": "Lesão do **V motor direito** (desvia para o lado lesado).",
+      "tags": [
+        "exame prático",
+        "NC V",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — Na paralisia facial central a testa é acometida.",
+      "verso": "**FALSO.** Na **central** a testa é **poupada**; na periférica, toda a hemiface.",
+      "tags": [
+        "exame prático",
+        "NC VII",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Sinal de Bell",
+      "verso": "Ao tentar fechar o olho, o globo roda **para cima** (olho não fecha): paralisia facial **periférica**.",
+      "tags": [
+        "exame prático",
+        "NC VII",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Weber e Rinne",
+      "verso": "**Condutiva:** Weber → lado **doente**; Rinne **negativo**.\n**Neurossensorial:** Weber → lado **são**; Rinne positivo.",
+      "tags": [
+        "exame prático",
+        "NC VIII"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — A úvula desvia para o lado da lesão do vago.",
+      "verso": "**FALSO.** Desvia para o lado **são**.",
+      "tags": [
+        "exame prático",
+        "NC IX-X",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Girar a cabeça para a esquerda contra resistência testa qual ECM?",
+      "verso": "O **direito**.",
+      "tags": [
+        "exame prático",
+        "NC XI",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "V ou F — Na lesão periférica do XII, a língua protrusa desvia para o lado são.",
+      "verso": "**FALSO.** Desvia para o **lado lesado** (genioglosso do lado são empurra).",
+      "tags": [
+        "exame prático",
+        "NC XII",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Reflexo corneano: aferência e eferência",
+      "verso": "**V1** (aferente) e **VII** (eferente).",
+      "tags": [
+        "exame prático",
+        "NC V",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

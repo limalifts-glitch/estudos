@@ -120,6 +120,11 @@
     { "id": "c09", "tipo": "basico", "tags": ["provas"], "frente": "Prova de Bárány: vestibular × cerebelar", "verso": "**Vestibular:** os **dois** braços desviam para o lado lesado.\n**Cerebelar:** só o braço **do lado da lesão** desvia." },
     { "id": "c10", "tipo": "basico", "tags": ["provas"], "frente": "Dismetria, dissinergia, disdiadococinesia, discronometria", "verso": "**Dismetria:** erro de alcance (hipo/hipermetria).\n**Dissinergia:** decomposição do movimento.\n**Disdiadococinesia:** falha em movimentos alternados rápidos.\n**Discronometria:** atraso no início/fim do movimento." },
     { "id": "c11", "tipo": "basico", "tags": ["sinais cerebelares"], "frente": "Outros sinais cerebelares", "verso": "Fala **escandida** (disartria atáxica), nistagmo, **macrografia**, tremor de intenção, hipotonia, reflexos pendulares, prova do rechaço alterada." },
-    { "id": "c12", "tipo": "basico", "tags": ["marcha"], "frente": "Tipos de marcha atáxica", "verso": "**Cerebelar:** ebriosa, base alargada.\n**Sensitiva:** talonante/escarvante, piora no escuro.\n**Vestibular:** desvia para o lado lesado, marcha em estrela.\n**Frontal (Bruns):** apraxia da marcha, pés \"grudados\"." }
+    { "id": "c12", "tipo": "basico", "tags": ["marcha"], "frente": "Tipos de marcha atáxica", "verso": "**Cerebelar:** ebriosa, base alargada.\n**Sensitiva:** talonante/escarvante, piora no escuro.\n**Vestibular:** desvia para o lado lesado, marcha em estrela.\n**Frontal (Bruns):** apraxia da marcha, pés \"grudados\"." },
+    {"id": "cp01", "tipo": "basico", "frente": "Lado dos sinais na lesão de hemisfério cerebelar", "verso": "**Ipsilateral.**", "tags": ["cerebelo", "pergunta de prova"]},
+    {"id": "cp02", "tipo": "basico", "frente": "V ou F — O paciente cerebelar tem Romberg positivo.", "verso": "**FALSO.** Instável **já de olhos abertos**: o Romberg é próprio da ataxia **sensitiva**.", "tags": ["Romberg", "V ou F"]},
+    {"id": "cp03", "tipo": "basico", "frente": "Tríade de Charcot (esclerose múltipla)", "verso": "**Nistagmo, tremor de intenção, fala escandida.**", "tags": ["cerebelo", "pergunta de prova"]},
+    {"id": "cp04", "tipo": "basico", "frente": "Prova do rebote positiva", "verso": "O braço **não freia** ao soltar a resistência → cerebelo.", "tags": ["cerebelo", "pergunta de prova"]},
+    {"id": "cp05", "tipo": "basico", "frente": "V ou F — Na ataxia cerebelar, a dismetria melhora muito ao abrir os olhos.", "verso": "**FALSO.** Quem melhora com a visão é a ataxia **sensitiva**.", "tags": ["coordenação", "V ou F"]}
   ]
 }

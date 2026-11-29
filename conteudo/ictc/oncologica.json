@@ -1,0 +1,256 @@
+{
+  "id": "ictc-oncologica",
+  "materia": "ICTC",
+  "grupo": "Cirurgia: fora da lista da prova",
+  "tema": "Princípios da cirurgia oncológica",
+  "modulo": "M4",
+  "fonte": "Resumo de cirurgia oncológica (ICTC) e questões das 2ª provas",
+  "criadoEm": "2026-11-29",
+  "roteiro": "- **Operabilidade** = condições **clínicas do paciente** para operar. **Ressecabilidade** = possibilidade de retirar o **tumor** (extensão).\n- Biópsia **incisional** retira parte da lesão; **excisional** retira toda a lesão. Outras: por agulha fina/grossa (core), endoscópica.\n- Ressecção **R0** margens livres · **R1** margem microscópica positiva · **R2** tumor macroscópico residual. Linfadenectomia **D0–D3**.\n- Princípios: **ligadura vascular ANTES da manipulação** do tumor, ressecção **em bloco**, linfadenectomia, troca de luvas e irrigação após retirar a peça, marcar margens.\n- Estadiamento serve para: planejar o tratamento, estimar prognóstico, avaliar resultados, trocar informações entre centros e orientar estudos clínicos.\n- Cirurgia oncológica tem finalidade **diagnóstica, estadiadora, curativa, paliativa e preventiva**.\n- Alvo molecular: **trastuzumabe** (anti-HER2), **imatinibe** (inibidor de tirosina-quinase BCR-ABL/KIT).",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Assinale a opção INCORRETA quanto à cirurgia oncológica:",
+      "alternativas": [
+        {
+          "texto": "O conceito de operabilidade se baseia nas condições clínicas do paciente",
+          "correta": false
+        },
+        {
+          "texto": "O conceito de ressecabilidade diz respeito à extensão do tumor",
+          "correta": false
+        },
+        {
+          "texto": "Biópsias incisionais são aquelas em que apenas parte da lesão é retirada",
+          "correta": false
+        },
+        {
+          "texto": "Biópsias excisionais são aquelas em que toda a lesão é retirada",
+          "correta": false
+        },
+        {
+          "texto": "Cirurgias oncológicas têm finalidade diagnóstica e estadiadora, mas não terapêutica",
+          "correta": true
+        }
+      ],
+      "explicacao": "A cirurgia é o principal tratamento **curativo** de muitos tumores sólidos (60% dos pacientes são operados).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões"
+      ],
+      "referencia": "Banco ICTC (compilado da 2ª prova); turmas 145, 147 e 148"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "São princípios da cirurgia oncológica, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Ligadura dos troncos vasculares após a manipulação tumoral",
+          "correta": true
+        },
+        {
+          "texto": "Linfadenectomia no tratamento cirúrgico dos carcinomas",
+          "correta": false
+        },
+        {
+          "texto": "Ressecção em bloco das estruturas envolvidas pelo tumor",
+          "correta": false
+        },
+        {
+          "texto": "Troca de luvas e irrigação do campo após retirada da peça",
+          "correta": false
+        },
+        {
+          "texto": "Treinamento específico conforme a área de atuação",
+          "correta": false
+        }
+      ],
+      "explicacao": "A ligadura vascular é feita **ANTES** da manipulação do tumor (evita disseminação de células). Troca clássica: antes × após.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões"
+      ],
+      "referencia": "Banco ICTC (compilado da 2ª prova); turmas 147 e 148"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "São objetivos do estadiamento oncológico, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Ajudar no planejamento terapêutico multidisciplinar",
+          "correta": false
+        },
+        {
+          "texto": "Estimar o prognóstico",
+          "correta": false
+        },
+        {
+          "texto": "Ajudar na avaliação dos resultados terapêuticos",
+          "correta": false
+        },
+        {
+          "texto": "Facilitar o intercâmbio de informações entre centros",
+          "correta": false
+        },
+        {
+          "texto": "Evitar que pesquisas científicas sejam realizadas em pacientes oncológicos",
+          "correta": true
+        }
+      ],
+      "explicacao": "O estadiamento **orienta** a condução de estudos clínicos — não os evita.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões"
+      ],
+      "referencia": "Banco ICTC (compilado da 2ª prova); turmas 147, 148 e 154"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Assinale a opção INCORRETA quanto à cirurgia oncológica:",
+      "alternativas": [
+        {
+          "texto": "O conceito de operabilidade se baseia nas condições clínicas do paciente",
+          "correta": false
+        },
+        {
+          "texto": "O conceito de ressecabilidade diz respeito à extensão do tumor",
+          "correta": false
+        },
+        {
+          "texto": "A ligadura dos troncos vasculares antes da manipulação tumoral é princípio da cirurgia oncológica",
+          "correta": false
+        },
+        {
+          "texto": "Biópsias incisionais retiram parte da lesão; excisionais retiram toda a lesão",
+          "correta": false
+        },
+        {
+          "texto": "Treinamento específico em cirurgia oncológica é desnecessário em algumas áreas de atuação",
+          "correta": true
+        }
+      ],
+      "explicacao": "Treinamento específico é **princípio** da cirurgia oncológica.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões"
+      ],
+      "referencia": "Banco ICTC — turma 154 e prova de 01/07/26"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Ressecção com margem livre ao exame macroscópico, mas com células tumorais na margem à microscopia, é classificada como:",
+      "alternativas": [
+        {
+          "texto": "R0",
+          "correta": false
+        },
+        {
+          "texto": "R1",
+          "correta": true
+        },
+        {
+          "texto": "R2",
+          "correta": false
+        },
+        {
+          "texto": "D1",
+          "correta": false
+        },
+        {
+          "texto": "D2",
+          "correta": false
+        }
+      ],
+      "explicacao": "**R0** sem tumor residual · **R1** residual **microscópico** · **R2** residual **macroscópico**. \"D\" refere-se à extensão da linfadenectomia.",
+      "dificuldade": "facil",
+      "tags": [
+        "ressecção"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Operabilidade × ressecabilidade",
+      "verso": "**Operabilidade:** condição clínica do paciente. **Ressecabilidade:** extensão do tumor (se dá para retirar).",
+      "tags": [
+        "conceitos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Biópsia incisional × excisional",
+      "verso": "**Incisional:** parte da lesão. **Excisional:** a lesão inteira.",
+      "tags": [
+        "biópsia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — A ligadura dos troncos vasculares é feita após a manipulação do tumor.",
+      "verso": "**FALSO.** É feita **antes** (evita disseminação).",
+      "tags": [
+        "princípios",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — A cirurgia oncológica não tem finalidade terapêutica.",
+      "verso": "**FALSO.** Tem finalidade diagnóstica, estadiadora, **curativa**, paliativa e preventiva.",
+      "tags": [
+        "princípios",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "R0, R1, R2",
+      "verso": "**R0:** margens livres · **R1:** margem positiva microscópica · **R2:** tumor macroscópico residual.",
+      "tags": [
+        "ressecção"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Objetivos do estadiamento",
+      "verso": "Planejar tratamento, estimar prognóstico, avaliar resultados, trocar informações entre centros, orientar estudos clínicos.\n\n**Não confunda:** Evitar pesquisas **não** é objetivo.",
+      "tags": [
+        "estadiamento",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Trastuzumabe × imatinibe",
+      "verso": "**Trastuzumabe:** anticorpo anti-**HER2**. **Imatinibe:** inibidor de **tirosina-quinase** (BCR-ABL, KIT).",
+      "tags": [
+        "terapia alvo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Princípios da cirurgia oncológica",
+      "verso": "Ligadura vascular **antes** de manipular · ressecção **em bloco** · linfadenectomia · troca de luvas e irrigação após a peça · marcar margens · treinamento específico.",
+      "tags": [
+        "princípios"
+      ]
+    }
+  ]
+}

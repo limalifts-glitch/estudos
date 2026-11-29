@@ -1,0 +1,656 @@
+{
+  "id": "ictc-transplantes",
+  "materia": "ICTC",
+  "grupo": "Cirurgia: assuntos da prova",
+  "tema": "Transplante de órgãos",
+  "modulo": "M4",
+  "fonte": "Resumo de transplantes (ICTC) e questões das 2ª provas (turmas 141–155)",
+  "criadoEm": "2026-11-29",
+  "roteiro": "**Morte encefálica (Resolução CFM 2.173/2017)**\n| Etapa | Exigência |\n|---|---|\n| Pré-requisitos | Coma não perceptivo com **causa conhecida**, lesão irreversível; **sem** hipotermia (T > 35 °C), sem depressores do SNC, sem distúrbio metabólico grave; PA adequada |\n| Observação mínima | **6 h** de tratamento antes do 1º exame (24 h se encefalopatia hipóxico-isquêmica) |\n| Exames clínicos | **2**, por **2 médicos diferentes** capacitados |\n| Intervalo entre exames | 7 dias–2 meses: 24 h · 2–24 meses: 12 h · **> 2 anos: 1 h** |\n| Teste de apneia | **1** |\n| Exame complementar | **1** (fluxo sanguíneo, atividade elétrica ou metabólica) |\n\n- Médicos capacitados: intensivista (adulto/pediátrico), neurologista (adulto/pediátrico), neurocirurgião, emergencista, ou outro com 1 ano de experiência em coma e 10 determinações, ou com curso de capacitação.\n- Ordem de retirada na captação múltipla: **coração → pulmão → fígado → pâncreas → rim**.\n- Após parada cardíaca: **córneas** (até 6 h) e tecidos.\n- Manutenção do doador: PAM ≥ 65, diurese 0,5–4 mL/kg/h, aquecer, noradrenalina/dopamina, transfundir se Hb < 7–10 g/dL.\n- **MELD** (> 12 anos): creatinina, bilirrubina, **INR** e sódio. **PELD** (< 12 anos). Causa pediátrica nº 1 de transplante hepático: **atresia de vias biliares**.\n- Critério expandido (rim): doador **≥ 60 anos**, ou 50–59 com 2 de: HAS, creatinina > 1,5, morte por AVC.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Pela Resolução 1.480/97 não havia tempo mínimo de observação para iniciar o diagnóstico de morte encefálica. Na Resolução 2.173/17, o CFM preconiza:",
+      "alternativas": [
+        {
+          "texto": "Observação mínima de 4 h",
+          "correta": false
+        },
+        {
+          "texto": "Observação mínima de 6 h",
+          "correta": true
+        },
+        {
+          "texto": "Observação mínima de 8 h",
+          "correta": false
+        },
+        {
+          "texto": "Observação mínima de 12 h",
+          "correta": false
+        },
+        {
+          "texto": "Continua sem tempo de observação",
+          "correta": false
+        }
+      ],
+      "explicacao": "Mínimo de **6 h** de tratamento e observação em ambiente hospitalar (24 h se a causa for encefalopatia hipóxico-isquêmica, como pós-PCR).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "morte encefálica"
+      ],
+      "referencia": "Banco ICTC — turma 141"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Pela Resolução 2.173/17, o intervalo mínimo entre as duas avaliações clínicas em paciente acima de 2 anos é de:",
+      "alternativas": [
+        {
+          "texto": "1 hora",
+          "correta": true
+        },
+        {
+          "texto": "2 horas",
+          "correta": false
+        },
+        {
+          "texto": "4 horas",
+          "correta": false
+        },
+        {
+          "texto": "6 horas",
+          "correta": false
+        },
+        {
+          "texto": "10 horas",
+          "correta": false
+        }
+      ],
+      "explicacao": "Intervalos: 7 dias a 2 meses **24 h**; 2 a 24 meses **12 h**; **acima de 2 anos, 1 h**.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "morte encefálica"
+      ],
+      "referencia": "Banco ICTC — turma 141",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Pela Resolução 2.173/17 do CFM, o diagnóstico de morte encefálica precisa de:",
+      "alternativas": [
+        {
+          "texto": "Exames clínicos por dois médicos diferentes e exames complementares em tempos variáveis",
+          "correta": false
+        },
+        {
+          "texto": "Exames clínicos por dois médicos diferentes, um teste de apneia e dois exames complementares",
+          "correta": false,
+          "comentario": "É **um** exame complementar."
+        },
+        {
+          "texto": "Apenas exames complementares que confirmem inatividade metabólica e elétrica",
+          "correta": false
+        },
+        {
+          "texto": "Exames clínicos por dois médicos, exclusivamente neurologistas, um teste de apneia e um exame complementar",
+          "correta": false,
+          "comentario": "Não precisa ser neurologista."
+        },
+        {
+          "texto": "Exames clínicos por dois médicos diferentes, um teste de apneia e apenas um exame complementar",
+          "correta": true
+        }
+      ],
+      "explicacao": "**2 exames clínicos (2 médicos) + 1 teste de apneia + 1 exame complementar.** As trocas da banca: \"dois complementares\" e \"exclusivamente neurologistas\".",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "morte encefálica"
+      ],
+      "referencia": "Banco ICTC — turma 141"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Os médicos capacitados para diagnosticar morte encefálica podem ser todos abaixo, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Generalista com pelo menos 1 ano de experiência em coma que tenha acompanhado ou realizado pelo menos 10 determinações de ME",
+          "correta": false
+        },
+        {
+          "texto": "Generalista com curso de capacitação para diagnóstico de ME",
+          "correta": false
+        },
+        {
+          "texto": "Intensivista ou intensivista pediátrico",
+          "correta": false
+        },
+        {
+          "texto": "Neurologista, neurologista pediátrico, neurocirurgião ou emergencista",
+          "correta": false
+        },
+        {
+          "texto": "Todos os médicos acima podem dar o diagnóstico",
+          "correta": true
+        }
+      ],
+      "explicacao": "Questão de \"exceto\" em que **todos podem**: a resposta é \"todos os acima podem\". Nenhum dos dois médicos pode ser da equipe de transplante.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "morte encefálica"
+      ],
+      "referencia": "Banco ICTC — turma 141",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Paciente com TCE grave evoluiu com morte encefálica e a família autorizou a doação. Haverá múltiplos transplantes. Em que ordem os órgãos devem ser retirados (captados)?",
+      "alternativas": [
+        {
+          "texto": "Coração, fígado, pulmão, pâncreas e rim",
+          "correta": false
+        },
+        {
+          "texto": "Fígado, rim, pulmão, coração e pâncreas",
+          "correta": false
+        },
+        {
+          "texto": "Coração, pulmão, fígado, pâncreas e rim",
+          "correta": true
+        },
+        {
+          "texto": "Rim, fígado, pâncreas, pulmão e coração",
+          "correta": false
+        },
+        {
+          "texto": "Coração, rim, pulmão, fígado e pâncreas",
+          "correta": false
+        }
+      ],
+      "explicacao": "Retira-se primeiro o que tolera **menos isquemia**: **coração (4–6 h) → pulmão (6–8 h) → fígado (12 h) → pâncreas → rim (até 24–36 h)**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "captação"
+      ],
+      "referencia": "Banco ICTC — turmas 141, 145 e 147 (repetida)"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Doador em morte encefálica sofreu parada cardíaca enquanto aguardava a captação. Qual órgão/tecido ainda pode ser captado até 6 h após a PC?",
+      "alternativas": [
+        {
+          "texto": "Pulmões",
+          "correta": false
+        },
+        {
+          "texto": "Rins",
+          "correta": false
+        },
+        {
+          "texto": "Fígado",
+          "correta": false
+        },
+        {
+          "texto": "Córneas",
+          "correta": true
+        },
+        {
+          "texto": "Coração",
+          "correta": false
+        }
+      ],
+      "explicacao": "Órgãos sólidos precisam de circulação mantida. **Córneas** podem ser retiradas até **6 h** após a parada (tecidos como pele e ossos também têm janela maior).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "captação"
+      ],
+      "referencia": "Banco ICTC — turmas 145, 147 e 155"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "São contraindicações absolutas para transplante renal (doador):",
+      "alternativas": [
+        {
+          "texto": "Sepse não controlada, neoplasia maligna restrita ao SNC, sorologia positiva para HIV, HBV e HCV",
+          "correta": false,
+          "comentario": "Tumor restrito ao SNC **não** contraindica."
+        },
+        {
+          "texto": "Sepse não controlada, neoplasia maligna intra ou extra-abdominal, sorologia positiva para HIV, HTLV I e HTLV II",
+          "correta": true
+        },
+        {
+          "texto": "Sepse não controlada, hipernatremia e carcinoma basocelular",
+          "correta": false,
+          "comentario": "Basocelular não contraindica."
+        },
+        {
+          "texto": "Doador hemodinamicamente instável, trauma abdominal e carcinoma in situ de útero",
+          "correta": false
+        },
+        {
+          "texto": "Parada cardíaca perioperatória, sepse não controlada e sorologia positiva para HIV, HBV e HCV",
+          "correta": false
+        }
+      ],
+      "explicacao": "Neoplasias que **não** contraindicam: tumor primário do SNC, **carcinoma basocelular**, **carcinoma in situ de colo uterino**. HBV/HCV positivos podem doar para receptores selecionados.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "doador"
+      ],
+      "referencia": "Banco ICTC — turma 141"
+    },
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "enunciado": "Na manutenção do potencial doador, são ações que devem ser realizadas (e que afetam o receptor), EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Manter o paciente aquecido",
+          "correta": false
+        },
+        {
+          "texto": "Administrar hemoderivados se Hb < 20 g/dL",
+          "correta": true,
+          "comentario": "Valor absurdo: transfunde-se com Hb < 7–10 g/dL."
+        },
+        {
+          "texto": "Monitorar débito urinário entre 0,5 e 4,0 mL/kg/h",
+          "correta": false
+        },
+        {
+          "texto": "Administrar drogas vasoativas como noradrenalina e dopamina",
+          "correta": false
+        },
+        {
+          "texto": "Monitorar fração de ejeção cardíaca > 45%",
+          "correta": false
+        }
+      ],
+      "explicacao": "Metas: PAM ≥ 65, diurese 0,5–4 mL/kg/h, normotermia, FE > 45%, transfusão se **Hb < 10** (o resumo da aula) — \"Hb < 20\" é a troca.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "doador"
+      ],
+      "referencia": "Banco ICTC — turma 141"
+    },
+    {
+      "id": "b09",
+      "tipo": "multipla",
+      "enunciado": "Sobre o PELD, podemos afirmar:",
+      "alternativas": [
+        {
+          "texto": "Varia de 6 a 40 e quantifica a urgência do transplante de rim acima de 10 anos",
+          "correta": false
+        },
+        {
+          "texto": "Varia de 6 a 40 e quantifica a urgência do transplante de fígado acima de 12 anos",
+          "correta": false,
+          "comentario": "Acima de 12 anos é o **MELD**."
+        },
+        {
+          "texto": "Varia de 6 a 40 e quantifica a urgência do transplante de fígado abaixo de 12 anos",
+          "correta": true
+        },
+        {
+          "texto": "Quantifica a urgência do transplante de fígado de 0 a 2 anos",
+          "correta": false
+        },
+        {
+          "texto": "Quantifica a urgência do transplante de qualquer órgão acima de 12 anos",
+          "correta": false
+        }
+      ],
+      "explicacao": "**PELD** (Pediatric End-stage Liver Disease) = crianças **< 12 anos**; **MELD** = ≥ 12 anos.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "fígado"
+      ],
+      "referencia": "Banco ICTC — turma 141"
+    },
+    {
+      "id": "b10",
+      "tipo": "multipla",
+      "enunciado": "Entende-se como doador de critério expandido para transplante renal:",
+      "alternativas": [
+        {
+          "texto": "Paciente cujo rim preenche o critério padrão",
+          "correta": false
+        },
+        {
+          "texto": "Paciente com 60 anos ou mais com rim funcional",
+          "correta": true
+        },
+        {
+          "texto": "Paciente de 50 a 59 anos com HAS, desde que sem AVC e creatinina < 1,5 mg/dL",
+          "correta": false,
+          "comentario": "Para ser expandido, entre 50–59 anos, precisaria de **2** fatores (HAS, creatinina > 1,5, óbito por AVC)."
+        },
+        {
+          "texto": "Paciente com imunossupressores ativados ex situ",
+          "correta": false
+        },
+        {
+          "texto": "Qualquer paciente com hepatopatia crônica ou AVC",
+          "correta": false
+        }
+      ],
+      "explicacao": "Critério expandido: **≥ 60 anos**, ou **50–59 anos com ≥ 2** de: HAS, creatinina > 1,5 mg/dL, óbito por AVC.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "rim"
+      ],
+      "referencia": "Banco ICTC — turma 141"
+    },
+    {
+      "id": "b11",
+      "tipo": "caso_clinico",
+      "titulo": "CHC e transplante hepático",
+      "caso": "O carcinoma hepatocelular (CHC) é contraindicação relativa ao transplante hepático; o transplante é indicado dentro dos **critérios de Milão**. Julgue cada alternativa da questão original:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Três tumores de 5 a 7 cm estão dentro dos critérios.",
+          "resposta": false,
+          "explicacao": "Fora de Milão."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Até três tumores, cada um com até 3 cm, estão dentro dos critérios.",
+          "resposta": true,
+          "explicacao": "É um dos dois braços de Milão."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Um tumor único de até 5 cm está dentro dos critérios.",
+          "resposta": true,
+          "explicacao": "É o outro braço de Milão."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Até quatro tumores menores que 1 cm estão dentro dos critérios.",
+          "resposta": false,
+          "explicacao": "Milão permite no máximo 3 nódulos."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "dificil",
+      "tags": [
+        "banco de questões",
+        "fígado"
+      ],
+      "referencia": "Banco ICTC — turma 141; gabarito revisado (os compilados divergem entre C e E: a alternativa \"C\" da prova — \"até três < 3 cm ou dois < 5 cm\" — é a marcada pela banca, mas o critério exato é \"1 nódulo ≤ 5 cm OU até 3 nódulos ≤ 3 cm\")"
+    },
+    {
+      "id": "b12",
+      "tipo": "multipla",
+      "enunciado": "Quais exames definem a pontuação do MELD e a posição na lista do transplante hepático (adultos)?",
+      "alternativas": [
+        {
+          "texto": "Ureia, creatinina, bilirrubinas e transaminases",
+          "correta": false
+        },
+        {
+          "texto": "Ureia, potássio, PCR e fosfatase alcalina",
+          "correta": false
+        },
+        {
+          "texto": "Creatinina, bilirrubinas, INR e sódio sérico",
+          "correta": true
+        },
+        {
+          "texto": "Glicose, ácido úrico, proteínas totais e bilirrubinas",
+          "correta": false
+        },
+        {
+          "texto": "Albumina, TTPa, creatinina e transaminases",
+          "correta": false
+        }
+      ],
+      "explicacao": "**MELD-Na = creatinina + bilirrubina + INR + sódio** (diálise ≥ 2×/semana conta como creatinina 4). Transaminases e albumina **não** entram.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "fígado"
+      ],
+      "referencia": "Banco ICTC — turmas 145 e 147"
+    },
+    {
+      "id": "b13",
+      "tipo": "multipla",
+      "enunciado": "Considera-se potencial doador todo paciente em ME comprovada por dois exames neurológicos e um exame complementar. Qual alternativa REFORÇA a segurança no processo de doação?",
+      "alternativas": [
+        {
+          "texto": "O paciente ter identificação e registro hospitalar",
+          "correta": true
+        },
+        {
+          "texto": "A causa do coma não ser conhecida e estabelecida",
+          "correta": false,
+          "comentario": "Precisa ser **conhecida**."
+        },
+        {
+          "texto": "O paciente estar hipotérmico (< 35 °C)",
+          "correta": false,
+          "comentario": "Hipotermia invalida o protocolo."
+        },
+        {
+          "texto": "O paciente estar usando depressores do SNC",
+          "correta": false,
+          "comentario": "Invalida o protocolo."
+        },
+        {
+          "texto": "O paciente estar em hipotensão arterial",
+          "correta": false,
+          "comentario": "Precisa estar com PA adequada."
+        }
+      ],
+      "explicacao": "As outras alternativas são justamente **condições que impedem** abrir o protocolo de ME.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "morte encefálica"
+      ],
+      "referencia": "Banco ICTC — turmas 145, 147, 154, 155 e prova de 01/07/26 (repetida em quase todas)"
+    },
+    {
+      "id": "b14",
+      "tipo": "multipla",
+      "enunciado": "As principais causas de insuficiência hepática na pediatria são icterícias cirúrgicas ou hepatites neonatais. Qual a doença isolada mais comum que leva uma criança ao transplante hepático?",
+      "alternativas": [
+        {
+          "texto": "Ductopenias",
+          "correta": false
+        },
+        {
+          "texto": "Atresia das vias biliares (AVB)",
+          "correta": true
+        },
+        {
+          "texto": "Cisto de colédoco",
+          "correta": false
+        },
+        {
+          "texto": "Doença de Wilson",
+          "correta": false
+        },
+        {
+          "texto": "Síndrome de Alagille",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Atresia de vias biliares** é a principal indicação de transplante hepático pediátrico (geralmente após falha da cirurgia de Kasai).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "fígado"
+      ],
+      "referencia": "Banco ICTC — turmas 145, 147, 148, 154, 155 e prova de 01/07/26"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Morte encefálica: o que o protocolo exige (CFM 2.173/17)",
+      "verso": "**6 h** de observação · **2 exames clínicos** (2 médicos) · **1 teste de apneia** · **1 exame complementar**.",
+      "tags": [
+        "morte encefálica"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Intervalo entre os 2 exames clínicos de ME em > 2 anos",
+      "verso": "**1 hora.**\n\n**Não confunda:** 2–24 meses: 12 h · 7 dias–2 meses: 24 h.",
+      "tags": [
+        "morte encefálica",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — O diagnóstico de ME exige dois exames complementares.",
+      "verso": "**FALSO.** Exige **um** exame complementar (e um teste de apneia).",
+      "tags": [
+        "morte encefálica",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — Os médicos que diagnosticam ME devem ser exclusivamente neurologistas.",
+      "verso": "**FALSO.** Intensivistas, neurocirurgiões, emergencistas e capacitados também podem.",
+      "tags": [
+        "morte encefálica",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — Hipotermia (< 35 °C) e uso de depressores do SNC impedem o protocolo de ME.",
+      "verso": "**VERDADEIRO.** São causas reversíveis de coma.",
+      "tags": [
+        "morte encefálica",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Ordem de retirada dos órgãos na captação múltipla",
+      "verso": "**Coração → pulmão → fígado → pâncreas → rim.**\n\n**Não confunda:** Retira primeiro o que tolera menos isquemia.",
+      "tags": [
+        "captação",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Doador teve PCR: o que ainda pode ser captado até 6 h?",
+      "verso": "**Córneas** (e tecidos).",
+      "tags": [
+        "captação",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "MELD: quais exames?",
+      "verso": "**Creatinina, bilirrubina, INR e sódio.**\n\n**Não confunda:** Transaminases e albumina não entram.",
+      "tags": [
+        "fígado",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — O PELD é usado em maiores de 12 anos.",
+      "verso": "**FALSO.** PELD = **< 12 anos**; MELD = ≥ 12 anos.",
+      "tags": [
+        "fígado",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Principal indicação de transplante hepático pediátrico",
+      "verso": "**Atresia de vias biliares.**",
+      "tags": [
+        "fígado",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Doador renal de critério expandido",
+      "verso": "**≥ 60 anos**, ou 50–59 anos com ≥ 2 de: HAS, creatinina > 1,5, óbito por AVC.",
+      "tags": [
+        "rim",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "V ou F — Neoplasia maligna restrita ao SNC contraindica a doação de órgãos.",
+      "verso": "**FALSO.** Tumor primário do SNC, basocelular e carcinoma in situ de colo **não** contraindicam.",
+      "tags": [
+        "doador",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "V ou F — Na manutenção do doador, transfunde-se se Hb < 20 g/dL.",
+      "verso": "**FALSO.** Transfunde-se com Hb < **10** (ou 7) g/dL.",
+      "tags": [
+        "doador",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c14",
+      "tipo": "basico",
+      "frente": "Critérios de Milão (CHC)",
+      "verso": "**1 nódulo ≤ 5 cm** ou **até 3 nódulos ≤ 3 cm**, sem invasão vascular nem metástase.",
+      "tags": [
+        "fígado"
+      ]
+    },
+    {
+      "id": "c15",
+      "tipo": "basico",
+      "frente": "Transplante renal: anastomoses",
+      "verso": "Rim na **fossa ilíaca**: artéria renal → **ilíaca externa**; veia renal → **ilíaca externa**; ureter → bexiga.",
+      "tags": [
+        "rim",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

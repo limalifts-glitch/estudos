@@ -1,0 +1,396 @@
+{
+  "id": "ictc-nutricao-remit",
+  "materia": "ICTC",
+  "grupo": "Cirurgia: assuntos da prova",
+  "tema": "Nutrição em cirurgia e resposta metabólica ao trauma",
+  "modulo": "M4",
+  "fonte": "Questões das 2ª provas de ICTC (REMIT e nutrição; turmas 145–155)",
+  "criadoEm": "2026-11-29",
+  "roteiro": "**Resposta metabólica ao trauma (REMIT)**\n| Fase | O que acontece |\n|---|---|\n| Catabólica (fluxo) | ↑ cortisol, catecolaminas, glucagon, ADH, aldosterona; glicogenólise → **gliconeogênese**, proteólise e lipólise; balanço nitrogenado negativo; retenção de água e sódio, oligúria |\n| Anabólica | Recuperação de proteína muscular e depois de gordura; **citocinas predominam na fase catabólica** (não na anabólica) |\n\n- No catabolismo: ↓ massa magra, ↓ gordura, ↓ glicogênio, ↓ peso e **↑ água corporal total**.\n- A glicose nova vai para **SNC, tecido cicatricial (ferida) e rim** (medula renal), tecidos glicose-dependentes.\n- **TNF-α** é **estimulador** (não inibidor) da liberação de outras interleucinas (IL-1, IL-6).\n- Otimizar a resposta: anestesia multimodal, videolaparoscopia, nutrição e deambulação precoces (ERAS/ACERTO).\n\n**Nutrição**\n- Gasto energético basal (Harris-Benedict) usa **peso, altura, idade e sexo** — **IMC não entra**.\n- Síndrome de realimentação: **hipofosfatemia** (marcador principal) + hipocalemia + hipomagnesemia; obesos **também** têm risco; reintroduzir devagar.\n- Nutrição parenteral por cateter central: complicações mecânicas mais comuns na punção — **pneumotórax**, punção arterial, hematoma.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "No paciente cirúrgico em estado de catabolismo, qual das seguintes alterações na composição corporal NÃO OCORRE?",
+      "alternativas": [
+        {
+          "texto": "Aumento da massa corporal magra",
+          "correta": true
+        },
+        {
+          "texto": "Aumento da água corporal total",
+          "correta": false,
+          "comentario": "Ocorre: retenção hídrica por ADH/aldosterona e edema."
+        },
+        {
+          "texto": "Diminuição do tecido adiposo",
+          "correta": false
+        },
+        {
+          "texto": "Diminuição do peso corporal",
+          "correta": false
+        },
+        {
+          "texto": "Diminuição da reserva de glicogênio",
+          "correta": false
+        }
+      ],
+      "explicacao": "No catabolismo a massa magra é **consumida** (proteólise para gliconeogênese). O que aumenta é a **água corporal total** (retenção de sódio e água).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "REMIT"
+      ],
+      "referencia": "Banco ICTC — turmas 147 e 154"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "As alterações hormonais da resposta metabólica ao trauma induzem gliconeogênese acelerada. Essa nova glicose é consumida por quais tecidos?",
+      "alternativas": [
+        {
+          "texto": "Sistema nervoso central, musculatura esquelética, osso",
+          "correta": false
+        },
+        {
+          "texto": "Musculatura esquelética, rim, tecido de cicatrização",
+          "correta": false
+        },
+        {
+          "texto": "Osso, rim, musculatura esquelética",
+          "correta": false
+        },
+        {
+          "texto": "Sistema nervoso central, osso, rim",
+          "correta": false
+        },
+        {
+          "texto": "Sistema nervoso central, tecido cicatricial, rim",
+          "correta": true
+        }
+      ],
+      "explicacao": "Tecidos **glicose-dependentes**: **SNC**, **ferida/tecido cicatricial** (células inflamatórias e fibroblastos em ambiente hipóxico) e **medula renal**. O músculo é **doador** de aminoácidos, não consumidor da glicose nova.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "REMIT"
+      ],
+      "referencia": "Banco ICTC (compilado da 2ª prova)"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Sobre a resposta orgânica ao trauma cirúrgico, assinale a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "O edema traumático se forma pelo aumento da permeabilidade vascular, com perda de plasma (água, eletrólitos e proteínas) para a área do trauma",
+          "correta": false
+        },
+        {
+          "texto": "Anestesia multimodal, cirurgia videolaparoscópica, nutrição e deambulação precoces otimizam a resposta ao trauma",
+          "correta": false
+        },
+        {
+          "texto": "As citocinas são proteínas de baixo peso molecular que regulam a imunidade e a inflamação e predominam na fase anabólica em relação à catabólica",
+          "correta": true
+        },
+        {
+          "texto": "A fase catabólica é marcada pelo consumo de energia, com mobilização de substratos por glicólise, proteólise e lipólise",
+          "correta": false
+        },
+        {
+          "texto": "O ACTH estimula o córtex adrenal a secretar glicocorticoides, como o cortisol, imediatamente após o trauma",
+          "correta": false
+        }
+      ],
+      "explicacao": "A pegadinha está na troca **anabólica × catabólica**: as citocinas predominam na fase **catabólica** (inflamatória).",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "REMIT"
+      ],
+      "referencia": "Banco ICTC — turmas 147, 148 e 154"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Sobre a resposta metabólica ao trauma, assinale a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "A resposta é um processo fisiológico padrão, cuja intensidade depende do estímulo traumático e das condições do paciente",
+          "correta": false
+        },
+        {
+          "texto": "Entre as citocinas, o TNF-α destaca-se por seu papel inibidor da liberação de interleucinas",
+          "correta": true
+        },
+        {
+          "texto": "O ADH eleva-se imediatamente após o trauma e retorna ao basal entre o 2º e o 4º dia, promovendo reabsorção de água e estímulo à gliconeogênese hepática",
+          "correta": false
+        },
+        {
+          "texto": "A fase catabólica caracteriza-se por grande consumo de massa proteica, com perda de peso, fadiga e diminuição do volume urinário",
+          "correta": false
+        },
+        {
+          "texto": "Os componentes secundários da resposta são alterações hemodinâmicas e endócrinas decorrentes de componentes primários promotores de lesão celular",
+          "correta": false
+        }
+      ],
+      "explicacao": "O **TNF-α** é a primeira citocina liberada e **estimula** (não inibe) a liberação de IL-1 e IL-6. Palavra trocada: **inibidor × estimulador**.",
+      "dificuldade": "dificil",
+      "tags": [
+        "banco de questões",
+        "REMIT"
+      ],
+      "referencia": "Banco ICTC — turmas 147 e 148"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "A Síndrome de Realimentação, complicação grave da terapia nutricional após jejum prolongado, caracteriza-se principalmente por:",
+      "alternativas": [
+        {
+          "texto": "Hiperfosfatemia",
+          "correta": false
+        },
+        {
+          "texto": "Hipofosfatemia",
+          "correta": true
+        },
+        {
+          "texto": "Hipocalcemia",
+          "correta": false
+        },
+        {
+          "texto": "Hipercalemia",
+          "correta": false
+        },
+        {
+          "texto": "Hiponatremia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Com a glicose, a insulina sobe e leva **fosfato**, potássio e magnésio para dentro da célula. **Hipofosfatemia** é o marcador mais característico (insuficiência respiratória, cardíaca, rabdomiólise).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "nutrição"
+      ],
+      "referencia": "Banco ICTC — turma 155"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Sobre a Síndrome de Realimentação, podemos afirmar, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Distúrbio metabólico-eletrolítico em resposta à reintrodução de dieta após privação nutricional",
+          "correta": false
+        },
+        {
+          "texto": "Pode culminar em insuficiência respiratória, cardíaca, distúrbios neurológicos e óbito",
+          "correta": false
+        },
+        {
+          "texto": "Os principais marcadores bioquímicos são hipofosfatemia, hipomagnesemia e hipocalemia",
+          "correta": false
+        },
+        {
+          "texto": "Pacientes obesos não correm risco porque têm maiores reservas de energia e proteínas",
+          "correta": true
+        },
+        {
+          "texto": "A restrição calórica com progressão gradual é a conduta com melhores desfechos",
+          "correta": false
+        }
+      ],
+      "explicacao": "Obesos com jejum prolongado (ex.: pós-bariátrica, internação longa) **também** desenvolvem a síndrome. O risco depende do tempo de privação, não do peso.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "nutrição"
+      ],
+      "referencia": "Banco ICTC — turmas 154 e 155"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "Na avaliação nutricional do paciente cirúrgico, qual item NÃO contribui para o cálculo do gasto energético basal?",
+      "alternativas": [
+        {
+          "texto": "Idade",
+          "correta": false
+        },
+        {
+          "texto": "Sexo",
+          "correta": false
+        },
+        {
+          "texto": "Altura",
+          "correta": false
+        },
+        {
+          "texto": "Índice de massa corpórea",
+          "correta": true
+        },
+        {
+          "texto": "Peso",
+          "correta": false
+        }
+      ],
+      "explicacao": "A equação de **Harris-Benedict** usa **peso, altura, idade e sexo**. O IMC não entra (é derivado de peso e altura).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "nutrição"
+      ],
+      "referencia": "Banco ICTC — turmas 151, 154, 155 e prova de 01/07/26"
+    },
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "enunciado": "A punção venosa central é usada com frequência para infundir nutrição parenteral. Qual alternativa figura entre as complicações mais comuns do procedimento?",
+      "alternativas": [
+        {
+          "texto": "Embolia pulmonar",
+          "correta": false
+        },
+        {
+          "texto": "Pneumotórax",
+          "correta": true
+        },
+        {
+          "texto": "Acidose metabólica",
+          "correta": false
+        },
+        {
+          "texto": "Hipercatabolismo",
+          "correta": false
+        },
+        {
+          "texto": "Uremia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Complicações **mecânicas** da punção (sobretudo subclávia): **pneumotórax**, punção arterial, hematoma, mau posicionamento. Tardias: infecção do cateter e trombose.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "nutrição parenteral"
+      ],
+      "referencia": "Banco ICTC — turma 145"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Catabolismo pós-trauma: o que NÃO ocorre na composição corporal?",
+      "verso": "**Aumento da massa magra** (ela diminui).\n\n**Não confunda:** A água corporal total **aumenta**.",
+      "tags": [
+        "REMIT",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Para onde vai a glicose da gliconeogênese pós-trauma?",
+      "verso": "**SNC, tecido cicatricial e rim.**\n\n**Não confunda:** O músculo é fonte de aminoácidos, não consumidor.",
+      "tags": [
+        "REMIT",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — As citocinas predominam na fase anabólica da resposta ao trauma.",
+      "verso": "**FALSO.** Predominam na fase **catabólica**.",
+      "tags": [
+        "REMIT",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — O TNF-α tem papel inibidor da liberação de interleucinas.",
+      "verso": "**FALSO.** É **estimulador** (desencadeia IL-1 e IL-6).",
+      "tags": [
+        "REMIT",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — O ADH sobe logo após o trauma e volta ao basal entre o 2º e o 4º dia.",
+      "verso": "**VERDADEIRO.** Retém água → oligúria pós-operatória fisiológica.",
+      "tags": [
+        "REMIT",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Hormônios da REMIT (sobem)",
+      "verso": "**Cortisol, catecolaminas, glucagon, ADH, aldosterona, GH.**\nInsulina: resistência periférica. Resultado: hiperglicemia, proteólise, lipólise, retenção de Na⁺ e água.",
+      "tags": [
+        "REMIT"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Estratégias para atenuar a resposta ao trauma (ERAS)",
+      "verso": "Anestesia multimodal, **videolaparoscopia**, nutrição precoce, deambulação precoce, jejum abreviado.",
+      "tags": [
+        "REMIT",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Marcador principal da síndrome de realimentação",
+      "verso": "**Hipofosfatemia** (+ hipocalemia e hipomagnesemia).\n\n**Não confunda:** Não é hiperfosfatemia.",
+      "tags": [
+        "nutrição",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — Obesos não correm risco de síndrome de realimentação.",
+      "verso": "**FALSO.** Correm: depende do jejum prolongado, não do peso.",
+      "tags": [
+        "nutrição",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "O que NÃO entra no cálculo do gasto energético basal?",
+      "verso": "**IMC.** Harris-Benedict usa peso, altura, idade e sexo.",
+      "tags": [
+        "nutrição",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Complicação mecânica mais comum da punção venosa central (subclávia)",
+      "verso": "**Pneumotórax.**\n\n**Não confunda:** Infecção e trombose são tardias.",
+      "tags": [
+        "nutrição parenteral",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

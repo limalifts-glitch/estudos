@@ -1,0 +1,371 @@
+{
+  "id": "ictc-pre-operatorio",
+  "materia": "ICTC",
+  "grupo": "Cirurgia: assuntos da prova",
+  "tema": "Cuidados pré-operatórios",
+  "modulo": "M4",
+  "fonte": "Questões das 2ª provas de ICTC (turmas 129–155) e conteúdo de técnica cirúrgica",
+  "criadoEm": "2026-11-29",
+  "roteiro": "| Item | O que a banca cobra |\n|---|---|\n| Internação para cirurgia eletiva | **Antecedência mínima necessária** (internação longa = mais infecção hospitalar e mais custo) |\n| Por que jejum? | Evitar **aspiração** do conteúdo gástrico para os brônquios (pneumonite aspirativa) na indução |\n| Líquidos claros (água, chá, suco **sem** polpa) | **2 h** |\n| Leite materno | **4 h** |\n| Fórmula infantil, leite não humano, refeição leve (torrada + líquido claro) | **6 h** |\n| Refeição com gordura, carne ou frituras (ex.: sanduíche de presunto) | **8 h** |\n| Risco cirúrgico | Classificação **ASA I–VI** (estado físico) |\n| DM1 com insulina de ação prolongada (gabarito da banca) | Suspender a prolongada e controlar com **insulina rápida conforme glicemia** |\n| Tromboprofilaxia | Estratificar risco (Caprini); deambulação precoce, meias/compressão e **heparina** se risco moderado/alto |\n| Tricotomia | Só se necessária, **imediatamente antes**, com **tricotomizador** (nunca lâmina na véspera) |",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "O internamento hospitalar para os pacientes em PRÉ-OPERATÓRIO de cirurgias eletivas deverá ser:",
+      "alternativas": [
+        {
+          "texto": "Com antecedência mínima necessária em relação à data da cirurgia",
+          "correta": true
+        },
+        {
+          "texto": "Com antecedência de uma semana para melhor adaptação ao hospital",
+          "correta": false,
+          "comentario": "Mais tempo internado = mais colonização por flora hospitalar e mais custo."
+        },
+        {
+          "texto": "O tempo de chegada ao hospital não interfere nos resultados",
+          "correta": false,
+          "comentario": "Interfere: a permanência pré-operatória prolongada aumenta a infecção do sítio cirúrgico."
+        },
+        {
+          "texto": "A permanência hospitalar prolongada gera menor custo",
+          "correta": false,
+          "comentario": "Gera **maior** custo."
+        },
+        {
+          "texto": "O internamento com grande antecedência ajuda a uma melhor adaptação psicológica",
+          "correta": false
+        }
+      ],
+      "explicacao": "A internação pré-operatória deve ser a **mais curta possível**: cada dia a mais aumenta a colonização por germes hospitalares (e o risco de **infecção do sítio cirúrgico**) e o custo.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "internação"
+      ],
+      "referencia": "Banco ICTC — turmas 129, 145 e 147 (repetida nas três)"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Paciente que será operado em regime de cirurgia eletiva é orientado a manter jejum PRÉ-OPERATÓRIO para evitar:",
+      "alternativas": [
+        {
+          "texto": "Atelectasia",
+          "correta": false,
+          "comentario": "Atelectasia se previne com analgesia, fisioterapia respiratória e deambulação."
+        },
+        {
+          "texto": "Íleo paralítico",
+          "correta": false
+        },
+        {
+          "texto": "Aspiração para os brônquios",
+          "correta": true
+        },
+        {
+          "texto": "Embolia pulmonar",
+          "correta": false,
+          "comentario": "Prevenida com tromboprofilaxia."
+        },
+        {
+          "texto": "Anorexia",
+          "correta": false
+        }
+      ],
+      "explicacao": "O jejum reduz o volume gástrico no momento da indução anestésica, quando os reflexos de proteção da via aérea são abolidos: o objetivo é evitar **aspiração pulmonar** (síndrome de Mendelson).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "jejum"
+      ],
+      "referencia": "Banco ICTC — turmas 145 e 147"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Uma menina de 8 anos é admitida para remoção de amígdalas sob anestesia geral. A mãe informa que a última refeição foi 150 mL de suco de laranja e um sanduíche de presunto às 6h da manhã. Com relação ao jejum pré-operatório, qual o tempo mínimo para o anestesista iniciar a indução?",
+      "alternativas": [
+        {
+          "texto": "2 h",
+          "correta": false,
+          "comentario": "Só para líquidos claros (e suco **com** polpa não é líquido claro)."
+        },
+        {
+          "texto": "4 h",
+          "correta": false,
+          "comentario": "Leite materno."
+        },
+        {
+          "texto": "6 h",
+          "correta": false,
+          "comentario": "Refeição leve (torrada, leite não humano, fórmula)."
+        },
+        {
+          "texto": "8 h",
+          "correta": true
+        },
+        {
+          "texto": "12 h",
+          "correta": false,
+          "comentario": "Jejum longo demais: causa desidratação, hipoglicemia e desconforto."
+        }
+      ],
+      "explicacao": "Vale sempre o **alimento que exige mais tempo**. Sanduíche de presunto = refeição com **carne/gordura** → **8 h**. O suco sozinho (sem polpa) exigiria 2 h.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "jejum"
+      ],
+      "referencia": "Banco ICTC — turma 151 (lembrada) e prova de 01/07/26; gabarito revisado (prova sem gabarito oficial)",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Em pacientes diabéticos do tipo 1 que utilizam insulina de ação prolongada, o controle glicêmico PERIOPERATÓRIO geralmente inclui:",
+      "alternativas": [
+        {
+          "texto": "Manter a insulina de ação prolongada em dose maior",
+          "correta": false,
+          "comentario": "Aumenta o risco de hipoglicemia em jejum."
+        },
+        {
+          "texto": "Suspender a insulina de ação prolongada e controlar a glicemia com insulina de ação rápida de acordo com os níveis glicêmicos",
+          "correta": true
+        },
+        {
+          "texto": "Reduzir a dose da insulina no pré e pós-operatório",
+          "correta": false
+        },
+        {
+          "texto": "Utilizar hipoglicemiante oral",
+          "correta": false,
+          "comentario": "DM1 não tem reserva de insulina: hipoglicemiante oral não funciona."
+        },
+        {
+          "texto": "Não utilizar solução glicosada",
+          "correta": false,
+          "comentario": "Em jejum com insulina, o soro glicosado evita hipoglicemia."
+        }
+      ],
+      "explicacao": "Gabarito da banca: **suspender a insulina prolongada** e fazer **insulina rápida conforme glicemia** (escala).\n\n**Atenção (fora da prova):** diretrizes atuais preferem **não suspender totalmente** a basal no DM1 (risco de cetoacidose), reduzindo-a ~20–25% na véspera. Na prova da UFPE, marque a alternativa da escala com insulina rápida.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "diabetes"
+      ],
+      "referencia": "Banco ICTC — turmas 145 e 147 (gabarito oficial dos formulários)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Qual sistema é usado para classificar o estado físico (risco anestésico-cirúrgico) do paciente no pré-operatório?",
+      "alternativas": [
+        {
+          "texto": "ASA (American Society of Anesthesiologists)",
+          "correta": true
+        },
+        {
+          "texto": "Glasgow",
+          "correta": false,
+          "comentario": "Nível de consciência."
+        },
+        {
+          "texto": "MELD",
+          "correta": false,
+          "comentario": "Gravidade da doença hepática (fila de transplante)."
+        },
+        {
+          "texto": "Caprini",
+          "correta": false,
+          "comentario": "Risco de tromboembolismo venoso."
+        },
+        {
+          "texto": "Child-Pugh",
+          "correta": false,
+          "comentario": "Reserva hepática do cirrótico."
+        }
+      ],
+      "explicacao": "**ASA I** saudável · **II** doença sistêmica leve · **III** doença sistêmica grave · **IV** doença grave com ameaça constante à vida · **V** moribundo · **VI** morte encefálica (doador). Sufixo **E** = emergência.",
+      "dificuldade": "facil",
+      "tags": [
+        "risco cirúrgico"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Sobre o preparo pré-operatório para reduzir infecção do sítio cirúrgico, assinale a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "Tricotomia na véspera, com lâmina, preferencialmente em casa",
+          "correta": false,
+          "comentario": "Lâmina causa microlesões colonizadas; véspera dá tempo para proliferar."
+        },
+        {
+          "texto": "Se necessária, a tricotomia deve ser feita imediatamente antes da cirurgia, com tricotomizador elétrico",
+          "correta": true
+        },
+        {
+          "texto": "A profilaxia antibiótica deve começar 6 h antes da incisão",
+          "correta": false,
+          "comentario": "Deve ser feita **até 60 min antes** da incisão."
+        },
+        {
+          "texto": "O banho pré-operatório é dispensável",
+          "correta": false,
+          "comentario": "Banho (com clorexidina em cirurgias selecionadas) reduz a carga bacteriana da pele."
+        },
+        {
+          "texto": "Internação de 1 semana reduz a infecção",
+          "correta": false,
+          "comentario": "Aumenta."
+        }
+      ],
+      "explicacao": "Medidas que reduzem infecção do sítio cirúrgico: internação curta, tratar infecções à distância, **tricotomia só se necessária, logo antes, com tricotomizador**, antibiótico profilático **≤ 60 min antes da incisão**, normotermia, controle glicêmico e oxigenação.",
+      "dificuldade": "medio",
+      "tags": [
+        "infecção",
+        "preparo"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "caso_clinico",
+      "titulo": "Preparo pré-operatório",
+      "caso": "Julgue as afirmações sobre o pré-operatório de cirurgia eletiva:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Infecções à distância (ex.: urinária, dentária) devem ser tratadas antes de cirurgia eletiva.",
+          "resposta": true,
+          "explicacao": "Infecção à distância é fator de risco do hospedeiro para infecção do sítio cirúrgico."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Líquidos claros podem ser ingeridos até 2 h antes da anestesia.",
+          "resposta": true,
+          "explicacao": "Água, chá e suco **sem polpa**: 2 h."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O jejum deve ser de no mínimo 12 h para qualquer alimento.",
+          "resposta": false,
+          "explicacao": "Jejum prolongado é desnecessário e prejudicial; os tempos são 2/4/6/8 h conforme o alimento."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A estratificação de risco de tromboembolismo deve ser feita no pré-operatório para planejar a profilaxia.",
+          "resposta": true,
+          "explicacao": "Ex.: escore de Caprini."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "preparo"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Internação pré-operatória para cirurgia eletiva: quanto tempo antes?",
+      "verso": "**Antecedência mínima necessária.**\n\n**Não confunda:** Internar \"uma semana antes para adaptação\" é a alternativa errada clássica (↑ infecção e custo).",
+      "tags": [
+        "internação",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Objetivo do jejum pré-operatório",
+      "verso": "Evitar **aspiração** de conteúdo gástrico para os brônquios na indução.\n\n**Não confunda:** Atelectasia, íleo e embolia **não** são prevenidos pelo jejum.",
+      "tags": [
+        "jejum",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Tempos de jejum (ASA)",
+      "verso": "| Alimento | Jejum |\n|---|---|\n| Líquidos claros | 2 h |\n| Leite materno | 4 h |\n| Fórmula / leite não humano / refeição leve | 6 h |\n| Gordura, carne, fritura | 8 h |",
+      "tags": [
+        "jejum"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Criança comeu sanduíche de presunto + suco de laranja às 6h. Quando pode ser anestesiada?",
+      "verso": "**8 h** depois (às 14h): vale o alimento que exige mais tempo (carne/gordura).\n\n**Não confunda:** O suco sem polpa sozinho exigiria só 2 h.",
+      "tags": [
+        "jejum",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — Suco de laranja com polpa conta como líquido claro (2 h).",
+      "verso": "**FALSO.** Polpa e leite **não** são líquidos claros.",
+      "tags": [
+        "jejum",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "DM1 com insulina prolongada: conduta perioperatória (gabarito UFPE)",
+      "verso": "Suspender a **prolongada** e controlar com insulina **rápida** conforme glicemia.\n\n**Não confunda:** Hipoglicemiante oral não serve no DM1; não suprimir o soro glicosado em quem recebe insulina.",
+      "tags": [
+        "diabetes",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Classificação ASA",
+      "verso": "**I** saudável · **II** doença sistêmica leve · **III** grave · **IV** grave com risco constante de vida · **V** moribundo · **VI** morte encefálica (doador). **E** = emergência.",
+      "tags": [
+        "risco cirúrgico"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — A tricotomia deve ser feita na véspera, com lâmina.",
+      "verso": "**FALSO.** Se necessária: **imediatamente antes**, com **tricotomizador elétrico**.",
+      "tags": [
+        "preparo",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — Antibiótico profilático deve ser iniciado até 60 min antes da incisão.",
+      "verso": "**VERDADEIRO.** Para atingir nível tecidual no momento do corte (vancomicina/fluoroquinolona: até 120 min).",
+      "tags": [
+        "preparo",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "V ou F — Infecção à distância não altera o risco de infecção do sítio cirúrgico.",
+      "verso": "**FALSO.** É fator de risco do hospedeiro: tratar antes da cirurgia eletiva.",
+      "tags": [
+        "preparo",
+        "V ou F"
+      ]
+    }
+  ]
+}

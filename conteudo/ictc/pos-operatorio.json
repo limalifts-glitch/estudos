@@ -1,0 +1,295 @@
+{
+  "id": "ictc-pos-operatorio",
+  "materia": "ICTC",
+  "grupo": "Cirurgia: assuntos da prova",
+  "tema": "Cuidados pós-operatórios",
+  "modulo": "M4",
+  "fonte": "Questões das 2ª provas de ICTC (turmas 145–147) e conteúdo de técnica cirúrgica",
+  "criadoEm": "2026-11-29",
+  "roteiro": "| Febre pós-operatória (\"5 W\") | Quando | Causa |\n|---|---|---|\n| **Wind** (vento) | 1º–2º dia | **Atelectasia** (e pneumonia mais tarde) |\n| **Water** (água) | 3º–5º dia | Infecção urinária (sonda) |\n| **Wound** (ferida) | 5º–7º dia | Infecção do sítio cirúrgico |\n| **Walking** (caminhar) | > 5º dia | TVP / TEP |\n| **Wonder drugs** | qualquer | Febre por drogas, transfusão |\n\n**Prevenção de TEV:** deambulação precoce, compressão mecânica e **profilaxia farmacológica** (heparina) se risco moderado/alto. Decúbito prolongado, MMII fletidos e restrição hídrica **aumentam** o risco.\n**Atelectasia:** a dor piora (respiração superficial) → analgesia, fisioterapia respiratória, deambulação.\n**IAM perioperatório:** maior risco nas **primeiras 48–72 h**, frequentemente silencioso.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Em pacientes com risco elevado de tromboembolismo PÓS-OPERATÓRIO, as medidas de prevenção devem incluir:",
+      "alternativas": [
+        {
+          "texto": "Manter decúbito dorsal prolongado",
+          "correta": false,
+          "comentario": "Imobilidade = estase (tríade de Virchow)."
+        },
+        {
+          "texto": "Manter os membros inferiores fletidos",
+          "correta": false,
+          "comentario": "Flexão dificulta o retorno venoso."
+        },
+        {
+          "texto": "Profilaxia farmacológica com anticoagulantes",
+          "correta": true
+        },
+        {
+          "texto": "Diminuir hidratação",
+          "correta": false,
+          "comentario": "Hemoconcentração aumenta a trombose."
+        },
+        {
+          "texto": "Fisioterapia respiratória",
+          "correta": false,
+          "comentario": "Previne atelectasia, não TEV."
+        }
+      ],
+      "explicacao": "Risco elevado de TEV: **heparina** (HNF ou HBPM) + medidas mecânicas e **deambulação precoce**. Na versão da turma 145 a alternativa certa vinha escrita como \"**Heparinização**\" — mesma resposta.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "TEV"
+      ],
+      "referencia": "Banco ICTC — turmas 145 (\"heparinização\") e 147 (\"profilaxia farmacológica\")"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Sobre as complicações PÓS-OPERATÓRIAS, é VERDADEIRO:",
+      "alternativas": [
+        {
+          "texto": "O controle da dor não influencia na ocorrência de atelectasia",
+          "correta": false,
+          "comentario": "A dor causa respiração superficial (splinting) → atelectasia."
+        },
+        {
+          "texto": "O risco de infarto do miocárdio é maior nas primeiras 48 horas pós-cirurgia",
+          "correta": true
+        },
+        {
+          "texto": "Raramente a pneumonia contribui com a mortalidade pós-operatória",
+          "correta": false,
+          "comentario": "A pneumonia é uma das principais causas de morte pós-operatória."
+        },
+        {
+          "texto": "Deve-se administrar grandes quantidades de líquidos IV para prevenir retenção urinária",
+          "correta": false,
+          "comentario": "Hiper-hidratação **piora** a retenção (distensão vesical) e causa congestão."
+        },
+        {
+          "texto": "A desidratação não influencia a incidência de insuficiência renal aguda",
+          "correta": false,
+          "comentario": "Hipovolemia é a principal causa de IRA pré-renal pós-operatória."
+        }
+      ],
+      "explicacao": "O **IAM perioperatório** concentra-se nas primeiras **48–72 h** (pico de catecolaminas, dor, anemia, hipóxia) e muitas vezes é **silencioso** (analgesia).",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "complicações"
+      ],
+      "referencia": "Banco ICTC — turma 147"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Paciente no 1º dia pós-operatório de laparotomia apresenta febre de 38 °C, taquipneia e murmúrio diminuído nas bases. A causa mais provável é:",
+      "alternativas": [
+        {
+          "texto": "Atelectasia",
+          "correta": true
+        },
+        {
+          "texto": "Infecção do sítio cirúrgico",
+          "correta": false,
+          "comentario": "Costuma surgir entre o 5º e o 7º dia."
+        },
+        {
+          "texto": "Infecção urinária",
+          "correta": false,
+          "comentario": "3º–5º dia, associada à sonda."
+        },
+        {
+          "texto": "Trombose venosa profunda",
+          "correta": false,
+          "comentario": "Geralmente após o 5º dia."
+        },
+        {
+          "texto": "Deiscência de anastomose",
+          "correta": false,
+          "comentario": "Entre o 5º e o 7º dia, com sinais peritoneais."
+        }
+      ],
+      "explicacao": "Regra dos **5 W**: febre nas primeiras **24–48 h** = **Wind** (atelectasia). Conduta: fisioterapia respiratória, analgesia, deambulação; antibiótico **não** é indicado a princípio.",
+      "dificuldade": "facil",
+      "tags": [
+        "febre"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Qual medida NÃO previne atelectasia pós-operatória?",
+      "alternativas": [
+        {
+          "texto": "Analgesia adequada",
+          "correta": false
+        },
+        {
+          "texto": "Fisioterapia respiratória (espirometria de incentivo)",
+          "correta": false
+        },
+        {
+          "texto": "Deambulação precoce",
+          "correta": false
+        },
+        {
+          "texto": "Restringir a analgesia para não deprimir a respiração",
+          "correta": true,
+          "comentario": "Dor é que causa respiração superficial; a analgesia **previne** atelectasia."
+        },
+        {
+          "texto": "Cessação do tabagismo antes da cirurgia eletiva",
+          "correta": false
+        }
+      ],
+      "explicacao": "A dor limita a expansão torácica (respiração superficial) → colapso alveolar. Analgesia, fisioterapia e deambulação são a prevenção.",
+      "dificuldade": "facil",
+      "tags": [
+        "atelectasia"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "caso_clinico",
+      "titulo": "Complicações pós-operatórias",
+      "caso": "Julgue as afirmações:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Retenção urinária é mais frequente após cirurgias perineais e herniorrafias e com anestesia raquidiana.",
+          "resposta": true,
+          "explicacao": "Dor, anestesia espinhal e opioides inibem a micção."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O íleo paralítico pós-operatório costuma resolver primeiro no cólon e depois no intestino delgado.",
+          "resposta": false,
+          "explicacao": "Ordem de retorno: **delgado** (horas) → estômago (24–48 h) → **cólon** (48–72 h, o último)."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Deiscência de ferida aparece tipicamente entre o 5º e o 8º dia, às vezes com saída de líquido serossanguinolento.",
+          "resposta": true,
+          "explicacao": "Saída de líquido \"cor de água de carne\" é o sinal de alerta."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Embolia pulmonar pode se manifestar com dispneia súbita, taquicardia e hipoxemia após o 5º dia.",
+          "resposta": true,
+          "explicacao": "Walking: TVP/TEP costuma ser mais tardia."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "complicações"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Febre pós-operatória: os 5 W",
+      "verso": "**Wind** (1–2º d): atelectasia · **Water** (3–5º d): ITU · **Wound** (5–7º d): ferida · **Walking** (> 5º d): TVP/TEP · **Wonder drugs**: medicamentos.",
+      "tags": [
+        "febre"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Febre nas primeiras 48 h de pós-operatório: causa mais provável?",
+      "verso": "**Atelectasia** → fisioterapia respiratória; sem antibiótico a princípio.\n\n**Não confunda:** Infecção da ferida é mais tardia (5º–7º dia).",
+      "tags": [
+        "febre",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "TEV pós-operatório de alto risco: medida que a banca quer",
+      "verso": "**Profilaxia farmacológica** (heparina / \"heparinização\").\n\n**Não confunda:** Decúbito prolongado, MMII fletidos e restrição hídrica **aumentam** o risco.",
+      "tags": [
+        "TEV",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — Manter os membros inferiores fletidos ajuda a prevenir TVP.",
+      "verso": "**FALSO.** Flexão prejudica o retorno venoso. Prevenção: deambulação, compressão, heparina.",
+      "tags": [
+        "TEV",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — O controle da dor não influencia a ocorrência de atelectasia.",
+      "verso": "**FALSO.** Dor → respiração superficial → atelectasia. Analgesia **previne**.",
+      "tags": [
+        "atelectasia",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — O risco de IAM é maior nas primeiras 48 h após a cirurgia.",
+      "verso": "**VERDADEIRO.** E muitas vezes é silencioso.",
+      "tags": [
+        "complicações",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — Grandes volumes de líquidos IV previnem retenção urinária.",
+      "verso": "**FALSO.** Hiper-hidratação **piora** (distensão vesical) e causa congestão.",
+      "tags": [
+        "complicações",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — Desidratação não influencia a incidência de IRA pós-operatória.",
+      "verso": "**FALSO.** Hipovolemia é a principal causa de IRA **pré-renal**.",
+      "tags": [
+        "complicações",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Íleo pós-operatório: ordem de retorno da motilidade",
+      "verso": "**Delgado** (horas) → **estômago** (24–48 h) → **cólon** (48–72 h).\n\n**Não confunda:** O cólon é o último.",
+      "tags": [
+        "íleo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Sinal clássico de deiscência de ferida",
+      "verso": "Saída de líquido **serossanguinolento** (\"água de carne\") pela ferida, entre o 5º e o 8º dia.",
+      "tags": [
+        "ferida",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "id": "neuro-pratica-reflexos",
+  "materia": "Semiologia neurológica",
+  "grupo": "Exame neurológico na prática",
+  "tema": "Reflexos",
+  "modulo": "M4",
+  "fonte": "Roteiro detalhado do exame neurológico (Medicina UFPE) e pacotes de semiologia neurológica",
+  "criadoEm": "2026-11-29",
+  "roteiro": "**Técnica:** paciente relaxado, membros simétricos; martelo segurado pela ponta, golpe rápido e solto no tendão; **comparar lados**. Se ausente, **Jendrassik** (enganchar as mãos e puxar) ou distrair com cálculo.\n\n| Reflexo profundo | Como fazer | Resposta | Raiz |\n|---|---|---|---|\n| **Bicipital** | Polegar do examinador sobre o tendão do bíceps, cotovelo semifletido; percutir o polegar | Flexão do cotovelo | **C5–C6** |\n| **Estilorradial** (braquiorradial) | Percutir o processo estiloide do rádio com antebraço semipronado | Flexão do antebraço (+ dedos se hiperativo) | **C5–C6** |\n| **Tricipital** | Braço abduzido, antebraço pendente a 90°; percutir acima do olécrano | Extensão do cotovelo | **C6–C8 (C7)** |\n| **Patelar** | Sentado, pernas pendentes (ou decúbito com joelho apoiado); percutir o tendão patelar — **de lado**, para não levar chute | Extensão da perna | **L2–L4** |\n| **Aquileu** | Pé em leve dorsiflexão (ajoelhado na cadeira ou sentado); percutir o tendão do calcâneo | Flexão plantar | **S1–S2** |\n| Mandibular | Boca entreaberta, dedo no mento, percutir | Elevação da mandíbula | V–ponte–V (exaltado = lesão supranuclear) |\n\n| Grau | Significado |\n|---|---|\n| 0 | Abolido |\n| 1 | Hipoativo |\n| 2 | Normal |\n| 3 | **Vivo/exaltado** (área reflexógena aumentada, difusão) |\n| 4 | **Clônus** |\n\n**Superficiais:** cutâneo-abdominais (**T6–T12**: estímulo de lateral para medial → desvio da cicatriz umbilical para o lado estimulado), cremastérico (**L1–L2**), **cutâneo-plantar** (L5–S1).\n**Patológicos (liberação piramidal):** **Babinski** (estimular a borda **lateral** da planta, do calcanhar para os dedos, curvando no antepé → **extensão do hálux** ± leque); sucedâneos: **Chaddock** (borda lateral do pé), **Oppenheim** (deslizar na crista da tíbia), **Gordon** (comprimir a panturrilha), **Schaefer** (comprimir o tendão do calcâneo), Austregésilo (coxa). **Hoffmann/Trömner** nos dedos. **Clônus** inesgotável. Normal até ~1 ano de idade.\n- **NMS:** hiper-reflexia, Babinski, clônus. **NMI:** hipo/arreflexia. **Cerebelo:** reflexos **pendulares**.\n- Sinal de **Chvostek** (percutir o facial na frente da orelha → contração da comissura) = **hipocalcemia** (o roteiro escreve \"hipercalcêmicos\" — erro).",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Ao percutir o tendão patelar, a resposta aparece também ao percutir a tíbia, com contração do adutor contralateral e 3 oscilações rápidas que cessam sozinhas. O reflexo é classificado como:",
+      "alternativas": [
+        {
+          "texto": "Normal (2+)",
+          "correta": false
+        },
+        {
+          "texto": "Exaltado/vivo (3+), com difusão",
+          "correta": true
+        },
+        {
+          "texto": "Clônus inesgotável (4+)",
+          "correta": false
+        },
+        {
+          "texto": "Hipoativo (1+)",
+          "correta": false
+        },
+        {
+          "texto": "Pendular",
+          "correta": false
+        }
+      ],
+      "explicacao": "Aumento da área reflexógena e difusão = **exaltado (3+)**. Clônus **inesgotável** (persistente enquanto se mantém o estímulo) seria 4+; poucas oscilações que param = clônus esgotável, pode ser fisiológico se simétrico.",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "reflexos"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "O reflexo aquileu está abolido à esquerda, com os demais normais. A raiz mais provavelmente comprometida é:",
+      "alternativas": [
+        {
+          "texto": "L4",
+          "correta": false
+        },
+        {
+          "texto": "L5",
+          "correta": false
+        },
+        {
+          "texto": "S1",
+          "correta": true
+        },
+        {
+          "texto": "C7",
+          "correta": false
+        },
+        {
+          "texto": "L2",
+          "correta": false
+        }
+      ],
+      "explicacao": "Aquileu = **S1** (S1–S2). Patelar = L2–L4 (sobretudo L4). Radiculopatia S1 (hérnia L5–S1) abole o aquileu.",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "reflexos"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Como se pesquisa corretamente o sinal de Babinski?",
+      "alternativas": [
+        {
+          "texto": "Picar a planta do pé no centro com agulha",
+          "correta": false
+        },
+        {
+          "texto": "Estimular com objeto rombo a borda lateral da planta, do calcanhar até a base dos dedos, curvando medialmente",
+          "correta": true
+        },
+        {
+          "texto": "Comprimir a panturrilha",
+          "correta": false
+        },
+        {
+          "texto": "Deslizar o polegar sobre a crista da tíbia",
+          "correta": false
+        },
+        {
+          "texto": "Flexionar bruscamente o hálux",
+          "correta": false
+        }
+      ],
+      "explicacao": "Estímulo **lateral** da planta (território S1). Resposta normal: **flexão** dos dedos; Babinski: **extensão** lenta do hálux (± abertura em leque). Panturrilha = Gordon; crista da tíbia = Oppenheim.",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "Babinski"
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Paciente não colabora e os reflexos patelares parecem ausentes. Qual a melhor conduta antes de concluir arreflexia?",
+      "alternativas": [
+        {
+          "texto": "Aumentar muito a força do golpe",
+          "correta": false
+        },
+        {
+          "texto": "Usar a manobra de Jendrassik (enganchar as mãos e puxar no momento do golpe)",
+          "correta": true
+        },
+        {
+          "texto": "Pesquisar com o paciente de pé",
+          "correta": false
+        },
+        {
+          "texto": "Considerar abolido e pedir eletroneuromiografia",
+          "correta": false
+        },
+        {
+          "texto": "Pesquisar o Babinski",
+          "correta": false
+        }
+      ],
+      "explicacao": "O reforço de **Jendrassik** (ou distração com cálculo) desinibe o reflexo. Só é arreflexia se continuar ausente com reforço.",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "reflexos"
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Ao estimular a pele do abdome de lateral para medial, a cicatriz umbilical não se desvia em nenhum quadrante à direita, com reflexos normais à esquerda. Em paciente com hemiparesia direita, isso indica:",
+      "alternativas": [
+        {
+          "texto": "Lesão de NMI",
+          "correta": false
+        },
+        {
+          "texto": "Lesão piramidal (os superficiais ficam abolidos na síndrome piramidal)",
+          "correta": true
+        },
+        {
+          "texto": "Obesidade",
+          "correta": false
+        },
+        {
+          "texto": "Lesão do cordão posterior",
+          "correta": false
+        },
+        {
+          "texto": "Achado normal",
+          "correta": false
+        }
+      ],
+      "explicacao": "Na síndrome **piramidal**, os profundos ficam **exaltados** e os **superficiais** (abdominais, cremastérico) **abolidos** do lado acometido. (Obesidade e cirurgias abdominais também abolem — por isso a assimetria é o dado útil.)",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "reflexos"
+      ]
+    },
+    {
+      "id": "q06",
+      "tipo": "discursiva",
+      "enunciado": "Descreva a pesquisa do reflexo tricipital e cite a raiz.",
+      "gabarito": "Segurar o braço do paciente em **abdução**, com o antebraço pendente a **90°** e relaxado (ou mão na cintura). Percutir o **tendão do tríceps** logo acima do olécrano. Resposta: **extensão do antebraço**. Raiz: **C6–C8 (principalmente C7)**.",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "reflexos"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Raízes dos reflexos profundos",
+      "verso": "**Bicipital** C5–C6 · **Estilorradial** C5–C6 · **Tricipital** C7 (C6–C8) · **Patelar** L2–L4 (L4) · **Aquileu** S1.",
+      "tags": [
+        "exame prático",
+        "reflexos"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Graduação dos reflexos",
+      "verso": "**0** abolido · **1** hipoativo · **2** normal · **3** vivo/exaltado · **4** clônus.",
+      "tags": [
+        "exame prático",
+        "reflexos"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Manobra para facilitar reflexo ausente",
+      "verso": "**Jendrassik** (enganchar as mãos e puxar) ou distração com cálculo.",
+      "tags": [
+        "exame prático",
+        "reflexos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Babinski: como pesquisar",
+      "verso": "Objeto rombo na **borda lateral** da planta, do calcanhar aos dedos. Positivo: **extensão do hálux** ± leque.",
+      "tags": [
+        "exame prático",
+        "Babinski",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Sucedâneos de Babinski",
+      "verso": "**Chaddock:** borda lateral do pé · **Oppenheim:** crista da tíbia · **Gordon:** panturrilha · **Schaefer:** tendão do calcâneo.",
+      "tags": [
+        "exame prático",
+        "Babinski"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — O sinal de Babinski é patológico em lactentes de 6 meses.",
+      "verso": "**FALSO.** É **fisiológico** até ~1 ano (mielinização da via piramidal).",
+      "tags": [
+        "exame prático",
+        "Babinski",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — Na síndrome piramidal os reflexos superficiais estão exaltados.",
+      "verso": "**FALSO.** Profundos **exaltados**; superficiais **abolidos**.",
+      "tags": [
+        "exame prático",
+        "reflexos",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Cutâneo-abdominais: raízes e resposta",
+      "verso": "**T6–T12**; desvio da cicatriz umbilical para o lado estimulado.",
+      "tags": [
+        "exame prático",
+        "reflexos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Reflexos pendulares",
+      "verso": "Perna oscila várias vezes após o patelar → **hipotonia cerebelar**.",
+      "tags": [
+        "exame prático",
+        "reflexos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "V ou F — O sinal de Chvostek indica hipercalcemia.",
+      "verso": "**FALSO.** Indica **hipocalcemia** (erro do roteiro).",
+      "tags": [
+        "exame prático",
+        "reflexos",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Hoffmann",
+      "verso": "Pinçar e soltar bruscamente a falange distal do dedo médio → **flexão do polegar** e dedos = liberação piramidal (membro superior).",
+      "tags": [
+        "exame prático",
+        "reflexos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Clônus esgotável × inesgotável",
+      "verso": "**Inesgotável:** persiste enquanto se mantém o estímulo → piramidal. **Esgotável** e simétrico: pode ser normal.",
+      "tags": [
+        "exame prático",
+        "reflexos",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

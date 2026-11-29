@@ -1,0 +1,266 @@
+{
+  "id": "neuro-pratica-movimentos-involuntarios",
+  "materia": "Semiologia neurológica",
+  "grupo": "Exame neurológico na prática",
+  "tema": "Movimentos involuntários",
+  "modulo": "M4",
+  "fonte": "Roteiro detalhado do exame neurológico (Medicina UFPE) e pacotes de semiologia neurológica",
+  "criadoEm": "2026-11-29",
+  "roteiro": "**Observar:** forma, ritmo, frequência, amplitude, localização e **quando aparece** (repouso, postura, ação); se some no sono; se é suprimível.\n\n| Movimento | Como é | Significado |\n|---|---|---|\n| **Tremor de repouso** | 4–6 Hz, \"contar dinheiro/rolar pílulas\", **some com o movimento** e no sono, assimétrico | **Parkinson** |\n| **Tremor de intenção** (cinético) | Aumenta ao **aproximar do alvo** (índex-nariz) | **Cerebelo** |\n| Tremor postural | Com os braços estendidos | **Essencial** (melhora com álcool, familiar), hipertireoidismo, ansiedade |\n| **Flapping (asterixis)** | Braços estendidos e punhos em dorsiflexão: **quedas** rápidas e irregulares das mãos | **Encefalopatia hepática**, uremia, hipercapnia |\n| **Coreia** | Rápidos, irregulares, sem propósito, **migram** pelo corpo; distais, face | Huntington, **Sydenham** (pós-estreptocócica) — estriado |\n| **Atetose** | Lentos, contorcidos, contínuos, distais | Paralisia cerebral |\n| **Balismo** | Amplos, violentos, proximais, de \"arremesso\" | **Núcleo subtalâmico contralateral** (AVC) |\n| Distonia | Contração sustentada, postura anômala (torcicolo, cãibra do escrivão) | Núcleos da base |\n| Mioclonia | Abalo **brusco e breve** | Epilepsia, encefalopatias metabólicas |\n| Tique | Estereotipado, **suprimível** voluntariamente | Tourette (tique vocal) |\n| **Fasciculação** | Contração de feixes **sem mover o segmento** | **NMI** (ELA, radiculopatia) |",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Paciente com tremor da mão direita, 5 Hz, em repouso sobre a coxa, que desaparece quando ele pega um copo. O diagnóstico mais provável é:",
+      "alternativas": [
+        {
+          "texto": "Tremor essencial",
+          "correta": false
+        },
+        {
+          "texto": "Doença de Parkinson",
+          "correta": true
+        },
+        {
+          "texto": "Lesão cerebelar",
+          "correta": false
+        },
+        {
+          "texto": "Hipertireoidismo",
+          "correta": false
+        },
+        {
+          "texto": "Asterixis",
+          "correta": false
+        }
+      ],
+      "explicacao": "Tremor de **repouso** que **some com a ação**, assimétrico, \"rolar pílulas\" = **Parkinson**.",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "tremor"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Paciente cirrótico confuso. Com os braços estendidos e os punhos em dorsiflexão, as mãos \"caem\" de forma rápida e irregular, como bater asas. O achado é:",
+      "alternativas": [
+        {
+          "texto": "Tremor de intenção",
+          "correta": false
+        },
+        {
+          "texto": "Coreia",
+          "correta": false
+        },
+        {
+          "texto": "Asterixis (flapping)",
+          "correta": true
+        },
+        {
+          "texto": "Mioclonia",
+          "correta": false
+        },
+        {
+          "texto": "Tremor essencial",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Asterixis** = perda momentânea do tônus postural (mioclonia negativa): **encefalopatia hepática**, urêmica ou hipercápnica.",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "involuntários"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Após AVC, paciente apresenta movimentos amplos, violentos e de arremesso do braço e da perna ESQUERDOS. A lesão está em:",
+      "alternativas": [
+        {
+          "texto": "Núcleo subtalâmico esquerdo",
+          "correta": false
+        },
+        {
+          "texto": "Núcleo subtalâmico direito",
+          "correta": true
+        },
+        {
+          "texto": "Cerebelo esquerdo",
+          "correta": false
+        },
+        {
+          "texto": "Putâmen esquerdo",
+          "correta": false
+        },
+        {
+          "texto": "Tálamo esquerdo",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Hemibalismo** = lesão do **núcleo subtalâmico (de Luys) contralateral**.",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "involuntários"
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Criança de 9 anos, semanas após faringite, com movimentos rápidos, irregulares e sem propósito que migram pelo corpo e somem no sono. O diagnóstico é:",
+      "alternativas": [
+        {
+          "texto": "Tiques (Tourette)",
+          "correta": false
+        },
+        {
+          "texto": "Coreia de Sydenham",
+          "correta": true
+        },
+        {
+          "texto": "Distonia",
+          "correta": false
+        },
+        {
+          "texto": "Mioclonia benigna",
+          "correta": false
+        },
+        {
+          "texto": "Atetose",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Sydenham**: critério maior de febre reumática (autoimune pós-estreptococo, núcleos caudado/putâmen).",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "involuntários"
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Ao inspecionar o deltoide relaxado, você vê pequenas contrações de feixes musculares que não movem a articulação. Esse achado indica:",
+      "alternativas": [
+        {
+          "texto": "Lesão de NMS",
+          "correta": false
+        },
+        {
+          "texto": "Lesão de NMI (ex.: ELA, radiculopatia)",
+          "correta": true
+        },
+        {
+          "texto": "Lesão cerebelar",
+          "correta": false
+        },
+        {
+          "texto": "Miopatia",
+          "correta": false
+        },
+        {
+          "texto": "Achado sempre normal",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Fasciculações** = descargas espontâneas de unidades motoras desnervadas → **NMI** (na ELA, junto com sinais de NMS). Fasciculações isoladas benignas existem, mas sem fraqueza nem atrofia.",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "involuntários"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Tremores",
+      "verso": "**Repouso:** Parkinson · **Intenção:** cerebelo · **Postural:** essencial, hipertireoidismo · **Flapping:** encefalopatia hepática.",
+      "tags": [
+        "exame prático",
+        "tremor"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "V ou F — O tremor parkinsoniano piora ao pegar um objeto.",
+      "verso": "**FALSO.** É de **repouso**: melhora com o movimento.",
+      "tags": [
+        "exame prático",
+        "tremor",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — O tremor de intenção aumenta ao se aproximar do alvo.",
+      "verso": "**VERDADEIRO.** Típico do cerebelo.",
+      "tags": [
+        "exame prático",
+        "tremor",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Como pesquisar asterixis",
+      "verso": "Braços estendidos com **punhos em dorsiflexão** e dedos abertos → quedas rápidas das mãos.",
+      "tags": [
+        "exame prático",
+        "involuntários",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Hemibalismo: lesão",
+      "verso": "**Núcleo subtalâmico contralateral.**",
+      "tags": [
+        "exame prático",
+        "involuntários",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Coreia × atetose",
+      "verso": "**Coreia:** rápida, irregular, migratória. **Atetose:** lenta, contorcida, contínua.",
+      "tags": [
+        "exame prático",
+        "involuntários",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Movimento involuntário que pode ser suprimido pela vontade",
+      "verso": "**Tique.**",
+      "tags": [
+        "exame prático",
+        "involuntários",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Fasciculações indicam lesão de…",
+      "verso": "**NMI** (corno anterior, raiz, nervo).",
+      "tags": [
+        "exame prático",
+        "involuntários",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

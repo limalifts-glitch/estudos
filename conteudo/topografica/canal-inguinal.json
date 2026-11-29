@@ -1,0 +1,237 @@
+{
+  "id": "topo-canal-inguinal",
+  "materia": "ICTC",
+  "grupo": "Anatomia: parede abdominal, pelve e períneo",
+  "tema": "Canal inguinal e hérnias",
+  "modulo": "M4",
+  "fonte": "Aula de ligamento inguinal, pelve e períneo (Anatomia topográfica) e questões de anatomia das provas de ICTC",
+  "criadoEm": "2026-11-29",
+  "roteiro": "**Canal inguinal** (~4 cm, oblíquo, do anel profundo ao superficial)\n| Parede | Estrutura |\n|---|---|\n| Anterior | Aponeurose do **oblíquo externo** (+ oblíquo interno lateralmente) |\n| Posterior | **Fáscia transversal** (+ foice inguinal / tendão conjunto medialmente) |\n| Teto | Arcos do oblíquo interno e do transverso |\n| Assoalho | **Ligamento inguinal** (+ lacunar medialmente) |\n| Conteúdo | Funículo espermático (♂) ou ligamento redondo do útero (♀) + n. ilioinguinal |\n\n- **Anel superficial:** abertura na aponeurose do oblíquo externo (pilares medial e lateral + fibras intercrurais), acima do tubérculo púbico.\n- **Anel profundo:** na fáscia transversal, **lateral** aos vasos epigástricos inferiores.\n- **Hérnia indireta:** entra pelo anel profundo, **lateral** aos epigástricos inferiores (congênita, processo vaginal).\n- **Hérnia direta:** pelo **trígono de Hesselbach** (borda lateral do reto, ligamento inguinal, vasos epigástricos inferiores), **medial** aos epigástricos.\n- **Hérnia femoral:** **abaixo** do ligamento inguinal, pelo anel femoral (medial à veia femoral); mais comum em mulheres.\n- Ligamento inguinal: da **espinha ilíaca anterossuperior** ao **tubérculo púbico**.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Sobre o canal inguinal, marque a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "O tendão conjunto (foice inguinal) reforça a parede posterior do canal, imediatamente atrás do anel inguinal superficial",
+          "correta": false
+        },
+        {
+          "texto": "O ligamento lacunar forma parte do assoalho (parede inferior) do canal",
+          "correta": false
+        },
+        {
+          "texto": "Com o crescimento após o nascimento, o anel profundo se move lateralmente e o superficial medialmente, tornando o canal oblíquo",
+          "correta": false
+        },
+        {
+          "texto": "Os pilares medial e lateral são formados pela aponeurose do oblíquo externo",
+          "correta": false
+        },
+        {
+          "texto": "As hérnias inguinais diretas originam-se na fossa inguinal lateral, através do anel inguinal profundo",
+          "correta": true
+        }
+      ],
+      "explicacao": "Hérnia **direta** = trígono de **Hesselbach** (fossa inguinal **medial**), medial aos vasos epigástricos. Pelo **anel profundo** (fossa lateral) passa a **indireta**.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "canal inguinal",
+        "palavra trocada"
+      ],
+      "referencia": "Banco ICTC — turma 145"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Homem de 54 anos com 6 meses de dor na virilha direita e abaulamento à manobra de Valsalva. Diagnosticada hérnia inguinal DIRETA. Que relação anatômica será encontrada na cirurgia?",
+      "alternativas": [
+        {
+          "texto": "A hérnia estará entrando pelo anel inguinal profundo",
+          "correta": false,
+          "comentario": "Isso é a indireta."
+        },
+        {
+          "texto": "A hérnia estará lateral aos vasos epigástricos inferiores",
+          "correta": false,
+          "comentario": "Indireta."
+        },
+        {
+          "texto": "A hérnia estará medial aos vasos epigástricos inferiores",
+          "correta": true
+        },
+        {
+          "texto": "A hérnia estará inferior ao ligamento inguinal",
+          "correta": false,
+          "comentario": "Hérnia femoral."
+        },
+        {
+          "texto": "Nenhuma das alternativas",
+          "correta": false
+        }
+      ],
+      "explicacao": "Os **vasos epigástricos inferiores** separam: **medial = direta** (Hesselbach) · **lateral = indireta** (anel profundo).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "hérnias"
+      ],
+      "referencia": "Banco ICTC — turmas 147 e 148",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Paciente de 50 anos, multípara (9 filhos), refere saliência indolor e maleável na região do umbigo, que deprime à compressão e aumenta com esforço e tosse. Traz TC feita há 6 meses por cólica de cálculo urinário (eliminado), em que o radiologista descreveu uma \"anormalidade\" na parede abdominal anterior. Observe a figura e assinale a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "A seta aponta uma grande hérnia umbilical, com herniação de alças intestinais na parede abdominal anterior, sem sinais de obstrução",
+          "correta": true
+        },
+        {
+          "texto": "A seta aponta o cálculo urinário radiopaco no ureter esquerdo",
+          "correta": false
+        },
+        {
+          "texto": "A seta aponta o cálculo radiopaco na uretra",
+          "correta": false
+        },
+        {
+          "texto": "A seta aponta uma neoplasia da parede abdominal anterior",
+          "correta": false
+        },
+        {
+          "texto": "A seta aponta a região umbilical normal",
+          "correta": false
+        }
+      ],
+      "explicacao": "Na TC axial, alças intestinais (com contraste) atravessam um defeito na **linha média/umbigo**: **hérnia umbilical** (fatores: multiparidade, obesidade, aumento da pressão abdominal).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "parede abdominal",
+        "imagem"
+      ],
+      "referencia": "Banco ICTC — turma 148",
+      "imagem": "img/topografica/q-tc-hernia-umbilical.jpg"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Os limites do trígono de Hesselbach são:",
+      "alternativas": [
+        {
+          "texto": "Borda lateral do reto do abdome, ligamento inguinal e vasos epigástricos inferiores",
+          "correta": true
+        },
+        {
+          "texto": "Sartório, adutor longo e ligamento inguinal",
+          "correta": false,
+          "comentario": "Trígono femoral."
+        },
+        {
+          "texto": "Anel profundo, anel superficial e ligamento lacunar",
+          "correta": false
+        },
+        {
+          "texto": "Vasos ilíacos externos, ligamento pectíneo e linha alba",
+          "correta": false
+        },
+        {
+          "texto": "Espinha ilíaca anterossuperior, tubérculo púbico e cordão espermático",
+          "correta": false
+        }
+      ],
+      "explicacao": "É a área fraca da parede posterior por onde saem as **hérnias diretas**.",
+      "dificuldade": "facil",
+      "tags": [
+        "hérnias"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Paredes do canal inguinal",
+      "verso": "**Anterior:** aponeurose do oblíquo externo · **Posterior:** fáscia transversal (+ tendão conjunto) · **Teto:** oblíquo interno e transverso · **Assoalho:** ligamento inguinal (+ lacunar).",
+      "tags": [
+        "canal inguinal"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Hérnia direta × indireta em relação aos vasos epigástricos inferiores",
+      "verso": "**Direta: medial** (Hesselbach). **Indireta: lateral** (anel profundo).",
+      "tags": [
+        "hérnias",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — A hérnia inguinal direta passa pelo anel inguinal profundo.",
+      "verso": "**FALSO.** Quem passa pelo anel profundo é a **indireta**.",
+      "tags": [
+        "hérnias",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Trígono de Hesselbach",
+      "verso": "**Medial:** borda lateral do reto · **Inferior:** ligamento inguinal · **Lateral:** vasos epigástricos inferiores.",
+      "tags": [
+        "hérnias"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Hérnia abaixo do ligamento inguinal",
+      "verso": "**Femoral** (pelo anel femoral, medial à veia femoral).",
+      "tags": [
+        "hérnias",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Inserções do ligamento inguinal",
+      "verso": "**Espinha ilíaca anterossuperior → tubérculo púbico.**",
+      "tags": [
+        "canal inguinal",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Conteúdo do canal inguinal",
+      "verso": "**Funículo espermático** (♂) ou **ligamento redondo** (♀) + n. ilioinguinal.",
+      "tags": [
+        "canal inguinal",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — Os pilares do anel inguinal superficial vêm da aponeurose do oblíquo externo.",
+      "verso": "**VERDADEIRO.** Pilares medial e lateral + fibras intercrurais.",
+      "tags": [
+        "canal inguinal",
+        "V ou F"
+      ]
+    }
+  ]
+}

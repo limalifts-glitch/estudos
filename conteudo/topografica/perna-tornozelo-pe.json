@@ -1,0 +1,393 @@
+{
+  "id": "topo-perna-tornozelo-pe",
+  "materia": "ICTC",
+  "grupo": "Anatomia: membro inferior",
+  "tema": "Perna, tornozelo e pé",
+  "modulo": "M4",
+  "fonte": "Aula de membros inferiores, resumo do pé (prova prática) e questões de anatomia das provas de ICTC",
+  "criadoEm": "2026-11-29",
+  "roteiro": "| Estrutura | Pontos da prova |\n|---|---|\n| **A. tibial anterior** | Desce no compartimento anterior entre tibial anterior e extensor longo do hálux; dá as **maleolares anteriores**; após o retináculo dos extensores vira **a. dorsal do pé** |\n| **A. dorsal do pé** (pedioso) | Palpável **entre os tendões do extensor longo do hálux e do extensor longo dos dedos** (lateral ao do hálux); dá a arqueada |\n| **A. tibial posterior** | Pulso **atrás do maléolo medial**; dá a **a. fibular**; termina nas plantares medial e lateral |\n| **V. safena magna** | Da veia dorsal do hálux + arco venoso dorsal; **anterior ao maléolo medial** (com o **n. safeno**) → hiato safeno → **femoral** |\n| **V. safena parva** | **Posterior ao maléolo lateral** (com o **n. sural**) → **poplítea** |\n| **N. safeno** (ramo do femoral) | Pele da face **medial** da perna e do pé |\n| **N. tibial** | No túnel do tarso divide-se em **plantar medial e lateral** |\n\n- Talocrural: sinovial **gínglimo** (não plana). Pele da planta: espessa, **sem pelos**, rica em glândulas sudoríferas.\n- **Aponeurose plantar** = espessamento central da fáscia **plantar** (não da dorsal). Compartimentos plantares: medial, central, lateral e interósseo (+ dorsal).\n- **Quadrado plantar:** insere-se no tendão do flexor longo dos dedos (corrige a tração oblíqua).\n- Entorse em inversão com fratura da base do 5º metatarso = avulsão do **fibular curto**.\n- **Pé diabético:** palpar **tibial posterior** e **dorsal do pé**.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "A artéria fibular é ramo da:",
+      "alternativas": [
+        {
+          "texto": "Artéria femoral",
+          "correta": false
+        },
+        {
+          "texto": "Artéria femoral profunda",
+          "correta": false
+        },
+        {
+          "texto": "Artéria poplítea",
+          "correta": false
+        },
+        {
+          "texto": "Artéria tibial anterior",
+          "correta": false
+        },
+        {
+          "texto": "Artéria tibial posterior",
+          "correta": true
+        }
+      ],
+      "explicacao": "A **fibular** nasce da **tibial posterior**, logo abaixo do músculo poplíteo, e desce no compartimento posterior junto à fíbula.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "artérias da perna"
+      ],
+      "referencia": "Banco ICTC — turma 129",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Identifique: Estrutura A — \"penetra no compartimento extensor da perna pela borda superior da membrana interóssea, desce entre o tibial anterior e o extensor longo do hálux e, no limite distal do retináculo extensor, continua como artéria dorsal do pé\". Estrutura B — \"ascende anteriormente ao maléolo medial, passa posteriormente ao côndilo medial do fêmur, atravessa o hiato safeno e desemboca na veia femoral\". Assinale a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "A é a tibial posterior e B, a safena magna",
+          "correta": false
+        },
+        {
+          "texto": "A dá origem à fibular e B anastomosa-se com a safena magna",
+          "correta": false
+        },
+        {
+          "texto": "A é ramo direto da femoral e B ascende entre as cabeças do gastrocnêmio",
+          "correta": false
+        },
+        {
+          "texto": "A dá origem às artérias maleolares anteriores lateral e medial e B origina-se da união da veia dorsal do hálux com o arco venoso dorsal do pé",
+          "correta": true
+        },
+        {
+          "texto": "A é a poplítea e B, a safena parva",
+          "correta": false
+        }
+      ],
+      "explicacao": "A = **tibial anterior** (dá as maleolares anteriores e vira dorsal do pé). B = **safena magna** (nasce da veia dorsal do hálux + arco venoso dorsal).",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "vasos da perna"
+      ],
+      "referencia": "Banco ICTC — turma 129",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Sobre o tornozelo e o pé, é correto afirmar:",
+      "alternativas": [
+        {
+          "texto": "A articulação talocrural, sinovial do tipo plana, é formada por ossos da perna e do pé",
+          "correta": false,
+          "comentario": "É **gínglimo**."
+        },
+        {
+          "texto": "A espessura e a textura da pele, da tela subcutânea e da fáscia variam muito, conforme a sustentação do peso e a necessidade de compartimentalização",
+          "correta": true
+        },
+        {
+          "texto": "A parte central e espessa da fáscia DORSAL forma a aponeurose plantar",
+          "correta": false,
+          "comentario": "É a fáscia **plantar**."
+        },
+        {
+          "texto": "O compartimento central da planta contém os flexores longos do hálux e dos dedos e os flexores curtos do hálux e do dedo mínimo",
+          "correta": false,
+          "comentario": "Flexor curto do hálux é medial; do dedo mínimo, lateral."
+        },
+        {
+          "texto": "As artérias dorsal do pé e arqueada são ramos da tibial posterior",
+          "correta": false,
+          "comentario": "São da **tibial anterior**."
+        }
+      ],
+      "explicacao": "As erradas trocam uma palavra: plana × gínglimo, dorsal × plantar, posterior × anterior.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "pé",
+        "palavra trocada"
+      ],
+      "referencia": "Banco ICTC — turma 145"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Sobre o tornozelo e o pé: I. Os músculos do compartimento interósseo, vistos em secção em qualquer nível, são os interósseos dorsais e plantares. II. As artérias dorsal do pé e arqueada são ramos da tibial posterior. III. O nervo safeno, ramo do femoral, inerva a pele da face lateral do pé. Assinale:",
+      "alternativas": [
+        {
+          "texto": "Apenas III está correta",
+          "correta": false
+        },
+        {
+          "texto": "Apenas I e II estão corretas",
+          "correta": false
+        },
+        {
+          "texto": "Apenas II e III estão corretas",
+          "correta": false
+        },
+        {
+          "texto": "Nenhuma afirmação está correta",
+          "correta": true
+        },
+        {
+          "texto": "Todas estão corretas",
+          "correta": false
+        }
+      ],
+      "explicacao": "I: \"em qualquer nível\" é falso (no retropé não há interósseos). II: são da **tibial anterior**. III: o safeno inerva a face **medial**.",
+      "dificuldade": "dificil",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "pé",
+        "palavra trocada"
+      ],
+      "referencia": "Banco ICTC — turma 147 (formulário corrigido: D)",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Sobre a anatomia do quadril, coxa, tornozelo e pé, assinale a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "A fáscia lata é mais espessa e fortalecida na coxa, sendo denominada fáscia iliotibial",
+          "correta": false,
+          "comentario": "O espessamento lateral chama-se **trato** iliotibial."
+        },
+        {
+          "texto": "O nervo safeno, ramo cutâneo terminal do femoral, inerva a pele da face lateral do pé",
+          "correta": false,
+          "comentario": "Face **medial**."
+        },
+        {
+          "texto": "As artérias ilíacas internas irrigam exclusivamente as vísceras pélvicas e as externas, apenas os membros inferiores",
+          "correta": false,
+          "comentario": "Ilíaca interna irriga também glútea e períneo."
+        },
+        {
+          "texto": "A pele da planta do pé não tem pelos, tem muitas glândulas sudoríferas e é mais grossa que a maior parte da pele do dorso do pé",
+          "correta": true
+        },
+        {
+          "texto": "O hiato safeno é fechado pela fáscia cribriforme, perfurada pelos linfáticos e pela safena parva",
+          "correta": false,
+          "comentario": "Safena **magna**."
+        }
+      ],
+      "explicacao": "A planta é adaptada à carga: pele espessa, glabra, rica em glândulas sudoríferas.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "pé",
+        "palavra trocada"
+      ],
+      "referencia": "Banco ICTC — formulário de 2021 (gabarito marcado)"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Paciente diabético: qual o local de palpação do pulso da artéria dorsal do pé?",
+      "alternativas": [
+        {
+          "texto": "Atrás do maléolo medial",
+          "correta": false,
+          "comentario": "Tibial posterior."
+        },
+        {
+          "texto": "No dorso do pé, entre o tendão do extensor longo do hálux e o primeiro tendão do extensor longo dos dedos",
+          "correta": true
+        },
+        {
+          "texto": "Atrás do maléolo lateral",
+          "correta": false
+        },
+        {
+          "texto": "Na fossa poplítea",
+          "correta": false
+        },
+        {
+          "texto": "Medial ao tendão do tibial anterior, no tornozelo",
+          "correta": false
+        }
+      ],
+      "explicacao": "O pedioso fica **lateral ao tendão do extensor longo do hálux**, sobre o dorso do pé.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "pé diabético"
+      ],
+      "referencia": "Banco ICTC — turma 151 (questão lembrada)"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "Entorse do pé com fratura da base do 5º metatarso relaciona-se com a tração (avulsão) do tendão do:",
+      "alternativas": [
+        {
+          "texto": "Fibular longo",
+          "correta": false
+        },
+        {
+          "texto": "Fibular curto",
+          "correta": true
+        },
+        {
+          "texto": "Tibial anterior",
+          "correta": false
+        },
+        {
+          "texto": "Tibial posterior",
+          "correta": false
+        },
+        {
+          "texto": "Extensor longo dos dedos",
+          "correta": false
+        }
+      ],
+      "explicacao": "O **fibular curto** insere-se na tuberosidade da base do 5º metatarso; na inversão forçada, arranca um fragmento (fratura-avulsão).",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "pé"
+      ],
+      "referencia": "Banco ICTC — turma 150 (questão lembrada)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "A artéria fibular é ramo de quem?",
+      "verso": "**Tibial posterior.**",
+      "tags": [
+        "artérias da perna",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "V ou F — As artérias dorsal do pé e arqueada são ramos da tibial posterior.",
+      "verso": "**FALSO.** São da **tibial anterior**.",
+      "tags": [
+        "artérias da perna",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Onde palpar o pulso pedioso?",
+      "verso": "Dorso do pé, **lateral ao tendão do extensor longo do hálux**.\n\n**Não confunda:** Tibial posterior: atrás do maléolo medial.",
+      "tags": [
+        "pé diabético",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Pulsos do pé diabético",
+      "verso": "**Tibial posterior** (atrás do maléolo medial) e **dorsal do pé**.",
+      "tags": [
+        "pé diabético",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Safena magna × parva",
+      "verso": "**Magna:** anterior ao maléolo **medial**, com o n. safeno → **femoral** (hiato safeno).\n**Parva:** posterior ao maléolo **lateral**, com o n. sural → **poplítea**.",
+      "tags": [
+        "veias"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — O nervo safeno inerva a pele da face lateral do pé.",
+      "verso": "**FALSO.** Face **medial**. Lateral = n. sural.",
+      "tags": [
+        "nervos",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — A articulação talocrural é sinovial do tipo plana.",
+      "verso": "**FALSO.** É **gínglimo**.",
+      "tags": [
+        "tornozelo",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — A aponeurose plantar é espessamento da fáscia dorsal do pé.",
+      "verso": "**FALSO.** Da fáscia **plantar**.",
+      "tags": [
+        "pé",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Divisão do nervo tibial no pé",
+      "verso": "**Plantar medial e plantar lateral** (no túnel do tarso).",
+      "tags": [
+        "nervos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Fratura-avulsão da base do 5º metatarso",
+      "verso": "**Fibular curto.**",
+      "tags": [
+        "pé",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Onde se insere o quadrado plantar?",
+      "verso": "No **tendão do flexor longo dos dedos**.",
+      "tags": [
+        "pé",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "V ou F — A pele da planta do pé não tem pelos e é rica em glândulas sudoríferas.",
+      "verso": "**VERDADEIRO.** E é mais grossa que a do dorso.",
+      "tags": [
+        "pé",
+        "V ou F"
+      ]
+    }
+  ]
+}

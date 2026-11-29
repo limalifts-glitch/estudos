@@ -1,0 +1,236 @@
+{
+  "id": "topo-roteiro-estacoes",
+  "materia": "ICTC",
+  "grupo": "Anatomia: prova prática",
+  "tema": "Roteiro de estação: limites, conteúdo e aplicação",
+  "modulo": "M4",
+  "fonte": "Resumos da prova prática de anatomia topográfica (turmas 152 e 157) e guia de MMSS e MMII",
+  "criadoEm": "2026-11-29",
+  "roteiro": "**Estratégia para todas as estações:** 1) localizar a região → 2) dizer os **limites** → 3) dizer o **conteúdo** (nervos, vasos, músculos) → 4) fechar com uma **aplicação clínica**.\n*Dica de peça:* brilhoso é **tendão**; opaco é **nervo ou artéria**.\n\n| Estação | Limites | Conteúdo | Aplicação | Pegadinha do monitor |\n|---|---|---|---|---|\n| Fossa axilar | Ant.: peitorais · Post.: subescapular, redondo maior, latíssimo · Med.: serrátil · Lat.: sulco intertubercular | A. e v. axilares, plexo braquial (fascículos → nervos) | Lesão de plexo, bloqueio | — |\n| Espaços do ombro | Redondos menor/maior, cabeça longa do tríceps, úmero | Quadrangular: **axilar + circunflexa post.** · Triangular: **circunflexa da escápula** · Intervalo: **radial + braquial profunda** | Fratura do colo (axilar); síndrome do impacto | Colocar o **deltoide** no manguito |\n| Fossa cubital | Epicôndilos · pronador redondo (med.) · braquiorradial (lat.) | **TAN**: tendão do bíceps, a. braquial, n. mediano | Punção, gasometria, Allen | Pôr a **v. cefálica** como conteúdo |\n| Tabaqueira | Abdutor longo + extensor curto / extensor longo do polegar; assoalho escafoide e trapézio | **A. radial** | Fratura do escafoide; De Quervain | Dizer que o **n. radial** passa dentro |\n| Região glútea | Referência: **piriforme** | **N. isquiático** (abaixo do piriforme) | Piriforme; IM no quadrante superolateral; Trendelenburg | Injeção na região **medial** |\n| Trígono femoral | Lig. inguinal · sartório (lat.) · adutor longo (med.) | **NAV** (lateral → medial) | Cateterismo, punções, gasometria | **Inverter** a ordem NAV |\n| Fossa poplítea | Bíceps femoral · semimembranáceo/semitendíneo · cabeças do gastrocnêmio | N. tibial, v. poplítea, a. poplítea | Pulso poplíteo; pé diabético (tibial posterior e pedioso) | Dizer que a artéria é superficial |\n\n**Erros encontrados em resumos de colegas (não decore):** \"conteúdo do hiato dos adutores = NAV\" (isso é o trígono femoral; pelo hiato passam os vasos femorais → poplíteos); \"conteúdo da fossa poplítea = nervo isquiático\" (é o **tibial**, e o fibular comum lateral); \"cutâneo **medial** do antebraço continua o musculocutâneo\" (é o cutâneo **lateral**).",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Na prova prática, o monitor avisou de uma pegadinha sobre o manguito rotador. Qual músculo NÃO faz parte dele?",
+      "alternativas": [
+        {
+          "texto": "Supraespinal",
+          "correta": false
+        },
+        {
+          "texto": "Infraespinal",
+          "correta": false
+        },
+        {
+          "texto": "Redondo menor",
+          "correta": false
+        },
+        {
+          "texto": "Subescapular",
+          "correta": false
+        },
+        {
+          "texto": "Deltoide",
+          "correta": true
+        }
+      ],
+      "explicacao": "Manguito = **SITS**: supraespinal, infraespinal, redondo menor (teres minor), subescapular.",
+      "dificuldade": "facil",
+      "tags": [
+        "estação",
+        "pegadinha"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Qual estrutura NÃO faz parte do conteúdo profundo da fossa cubital?",
+      "alternativas": [
+        {
+          "texto": "Tendão do bíceps",
+          "correta": false
+        },
+        {
+          "texto": "Artéria braquial",
+          "correta": false
+        },
+        {
+          "texto": "Nervo mediano",
+          "correta": false
+        },
+        {
+          "texto": "Veia cefálica",
+          "correta": true
+        },
+        {
+          "texto": "Nervo radial (lateralmente)",
+          "correta": false
+        }
+      ],
+      "explicacao": "A veia **cefálica** é superficial (na tela subcutânea), não é conteúdo da fossa.",
+      "dificuldade": "facil",
+      "tags": [
+        "estação",
+        "pegadinha"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Função dos músculos do manguito rotador: qual associação está ERRADA?",
+      "alternativas": [
+        {
+          "texto": "Supraespinal — inicia a abdução",
+          "correta": false
+        },
+        {
+          "texto": "Infraespinal — rotação lateral",
+          "correta": false
+        },
+        {
+          "texto": "Redondo menor — rotação lateral",
+          "correta": false
+        },
+        {
+          "texto": "Subescapular — rotação lateral",
+          "correta": true
+        },
+        {
+          "texto": "Todos estabilizam a cabeça do úmero na glenoide",
+          "correta": false
+        }
+      ],
+      "explicacao": "O **subescapular** faz **rotação medial**; os demais, rotação lateral (supraespinal: abdução).",
+      "dificuldade": "medio",
+      "tags": [
+        "estação",
+        "manguito"
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "discursiva",
+      "enunciado": "Estação: espaços do ombro. Cite os três espaços, seus limites e o que passa em cada um.",
+      "gabarito": "**Quadrangular:** redondo menor (sup.), redondo maior (inf.), cabeça longa do tríceps (med.), colo cirúrgico do úmero (lat.) → **n. axilar + a. circunflexa posterior do úmero**.\n**Triangular:** redondo menor (sup.), redondo maior (inf.), cabeça longa do tríceps (lat.) → **a. circunflexa da escápula**.\n**Intervalo triangular (hiato do tríceps):** redondo maior (sup.), cabeça longa (med.), úmero/cabeça lateral (lat.) → **n. radial + a. braquial profunda**.",
+      "dificuldade": "medio",
+      "tags": [
+        "estação",
+        "espaços do ombro"
+      ],
+      "referencia": "Roteiro da prova prática"
+    },
+    {
+      "id": "q05",
+      "tipo": "discursiva",
+      "enunciado": "Estação: fossa axilar. Defina, cite paredes, conteúdo e duas aplicações clínicas.",
+      "gabarito": "**Definição:** espaço piramidal entre o tórax e o braço, principal passagem de vasos e nervos para o membro superior.\n**Paredes:** ápice (clavícula, 1ª costela, escápula), base (pele e fáscia axilar), anterior (peitorais maior e menor), posterior (subescapular, redondo maior, latíssimo), medial (serrátil anterior), lateral (sulco intertubercular).\n**Conteúdo:** a. e v. axilares, plexo braquial (fascículos lateral, medial e posterior), linfonodos.\n**Aplicações:** lesão do plexo braquial; bloqueio anestésico do plexo; esvaziamento axilar (cuidado com torácico longo e toracodorsal).",
+      "dificuldade": "medio",
+      "tags": [
+        "estação",
+        "axila"
+      ],
+      "referencia": "Roteiro da prova prática"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Estratégia da estação da prova prática",
+      "verso": "1) **Localizar** a região · 2) **Limites** · 3) **Conteúdo** (nervos, vasos, músculos) · 4) **Aplicação clínica**.",
+      "tags": [
+        "estação"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Como diferenciar tendão de nervo na peça?",
+      "verso": "**Brilhoso = tendão**; **opaco = nervo ou artéria**.",
+      "tags": [
+        "estação",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — O deltoide faz parte do manguito rotador.",
+      "verso": "**FALSO.** Pegadinha do monitor: o manguito é SITS.",
+      "tags": [
+        "pegadinha",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — A veia cefálica é conteúdo da fossa cubital.",
+      "verso": "**FALSO.** É superficial. Conteúdo = TAN.",
+      "tags": [
+        "pegadinha",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — O nervo radial passa dentro da tabaqueira anatômica.",
+      "verso": "**FALSO.** É a **artéria radial**.",
+      "tags": [
+        "pegadinha",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — A injeção IM glútea deve ser feita na região medial.",
+      "verso": "**FALSO.** No **quadrante superolateral**.",
+      "tags": [
+        "pegadinha",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — No trígono femoral, de lateral para medial: veia, artéria, nervo.",
+      "verso": "**FALSO.** É **NAV**: nervo, artéria, veia.",
+      "tags": [
+        "pegadinha",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — O conteúdo da fossa poplítea inclui o nervo isquiático.",
+      "verso": "**FALSO.** Na fossa já estão o **tibial** e o **fibular comum** (o isquiático divide-se no ápice).",
+      "tags": [
+        "erro de resumo",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — O nervo cutâneo medial do antebraço é a continuação do musculocutâneo.",
+      "verso": "**FALSO.** É o **cutâneo lateral** do antebraço; o medial vem do fascículo medial.",
+      "tags": [
+        "erro de resumo",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "V ou F — Pelo hiato dos adutores passam nervo, artéria e veia femorais (NAV).",
+      "verso": "**FALSO.** Passam **artéria e veia femorais** (viram poplíteas); o NAV é a ordem no trígono femoral.",
+      "tags": [
+        "erro de resumo",
+        "V ou F"
+      ]
+    }
+  ]
+}

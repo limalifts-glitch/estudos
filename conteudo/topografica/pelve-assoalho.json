@@ -1,0 +1,223 @@
+{
+  "id": "topo-pelve-assoalho",
+  "materia": "ICTC",
+  "grupo": "Anatomia: parede abdominal, pelve e períneo",
+  "tema": "Pelve e assoalho pélvico",
+  "modulo": "M4",
+  "fonte": "Aula de ligamento inguinal, pelve e períneo e questões de anatomia das provas de ICTC",
+  "criadoEm": "2026-11-29",
+  "roteiro": "- **Pelve maior (falsa)** acima e **pelve menor (verdadeira)** abaixo da abertura superior (linha terminal).\n- **Paredes:** anteroinferior (corpo/ramos do púbis, sínfise) · laterais (ísquio, membrana obturadora, **obturador interno**, arco tendíneo do levantador) · posterior (**piriforme**, plexo sacral, ligamentos sacroespinal e sacrotuberal) · assoalho.\n- **Diafragma pélvico (assoalho):** **levantador do ânus** (puborretal, pubococcígeo, iliococcígeo) + **isquiococcígeo (coccígeo)**. Função: **sustentar as vísceras** e resistir ao aumento da pressão intra-abdominal.\n- Fraqueza do **levantador do ânus** (parto, multiparidade) → **prolapso genital** (bexiga, útero, vagina) e retal.\n- **Ilíaca interna:** divisão posterior (iliolombar, sacrais laterais, **glútea superior**) e anterior (umbilical, obturatória, vesicais, uterina/vaginal, retal média, **pudenda interna**, **glútea inferior**).\n- **Plexo sacral:** isquiático (L4–S3), glúteos, cutâneo femoral posterior, **pudendo (S2–S4)**. Bloqueio do pudendo: junto à **espinha isquiática**.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Na mulher, a fraqueza de qual musculatura é mais provável de causar prolapso genital?",
+      "alternativas": [
+        {
+          "texto": "Músculo levantador do ânus",
+          "correta": true
+        },
+        {
+          "texto": "Músculo obturador interno",
+          "correta": false
+        },
+        {
+          "texto": "Músculo piriforme",
+          "correta": false
+        },
+        {
+          "texto": "Músculo reto do abdome",
+          "correta": false
+        },
+        {
+          "texto": "Músculo bulboesponjoso",
+          "correta": false
+        }
+      ],
+      "explicacao": "O **levantador do ânus** (principal componente do diafragma pélvico) sustenta as vísceras; sua lesão no parto leva a prolapso.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "assoalho pélvico"
+      ],
+      "referencia": "Banco ICTC — turma 151 (questão lembrada)"
+    },
+    {
+      "id": "b02",
+      "tipo": "caso_clinico",
+      "titulo": "Diafragma da pelve e períneo (turma 145)",
+      "caso": "Questão \"assinale a CORRETA\", cuja resposta foi \"todas estão corretas\". Julgue cada afirmação:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O diafragma pélvico é composto pelo levantador do ânus (puborretal, pubococcígeo e iliococcígeo) e pelo isquiococcígeo.",
+          "resposta": true,
+          "explicacao": "Correta."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O diafragma pélvico sustenta as vísceras pélvicas e resiste ao aumento da pressão intra-abdominal.",
+          "resposta": true,
+          "explicacao": "Correta."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Os músculos do espaço superficial do períneo no trígono urogenital são o transverso superficial, o isquiocavernoso e o bulboesponjoso.",
+          "resposta": true,
+          "explicacao": "Correta."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A linha transversal entre as extremidades anteriores dos túberes isquiáticos divide o períneo em trígono anal (posterior) e urogenital (anterior); este é fechado pela membrana do períneo, que separa os espaços profundo e superficial.",
+          "resposta": true,
+          "explicacao": "Correta (a banca chamou essa linha de \"ponto central\")."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "assoalho pélvico"
+      ],
+      "referencia": "Banco ICTC — turmas 145 e 148 (gabarito: todas corretas)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Qual estrutura forma a maior parte da parede posterior da pelve menor, servindo de referência para o plexo sacral?",
+      "alternativas": [
+        {
+          "texto": "Obturador interno",
+          "correta": false,
+          "comentario": "Parede lateral."
+        },
+        {
+          "texto": "Piriforme",
+          "correta": true
+        },
+        {
+          "texto": "Iliopsoas",
+          "correta": false
+        },
+        {
+          "texto": "Levantador do ânus",
+          "correta": false,
+          "comentario": "Assoalho."
+        },
+        {
+          "texto": "Quadrado lombar",
+          "correta": false
+        }
+      ],
+      "explicacao": "O **piriforme** e o **plexo sacral** formam a parede posterior, junto com os ligamentos sacroespinal e sacrotuberal.",
+      "dificuldade": "medio",
+      "tags": [
+        "pelve"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "O bloqueio anestésico do nervo pudendo (parto, cirurgia perineal) usa como referência:",
+      "alternativas": [
+        {
+          "texto": "Túber isquiático",
+          "correta": false
+        },
+        {
+          "texto": "Espinha isquiática",
+          "correta": true
+        },
+        {
+          "texto": "Tubérculo púbico",
+          "correta": false
+        },
+        {
+          "texto": "Espinha ilíaca anterossuperior",
+          "correta": false
+        },
+        {
+          "texto": "Cóccix",
+          "correta": false
+        }
+      ],
+      "explicacao": "O **pudendo (S2–S4)** cruza por trás da **espinha isquiática**/ligamento sacroespinal ao passar do forame isquiático maior para o menor.",
+      "dificuldade": "medio",
+      "tags": [
+        "pudendo"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Diafragma pélvico",
+      "verso": "**Levantador do ânus** (puborretal, pubococcígeo, iliococcígeo) + **isquiococcígeo (coccígeo)**.",
+      "tags": [
+        "assoalho pélvico"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Fraqueza muscular que causa prolapso genital",
+      "verso": "**Levantador do ânus.**",
+      "tags": [
+        "assoalho pélvico",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Função do diafragma pélvico",
+      "verso": "Sustentar as vísceras pélvicas e resistir ao **aumento da pressão intra-abdominal**.",
+      "tags": [
+        "assoalho pélvico",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Paredes da pelve",
+      "verso": "**Anteroinferior:** púbis e sínfise · **Lateral:** ísquio, membrana obturadora, obturador interno · **Posterior:** piriforme, plexo sacral, ligg. sacroespinal e sacrotuberal · **Assoalho:** diafragma pélvico.",
+      "tags": [
+        "pelve"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Raízes do nervo pudendo e referência do bloqueio",
+      "verso": "**S2–S4**; **espinha isquiática**.",
+      "tags": [
+        "pudendo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Raízes do nervo isquiático",
+      "verso": "**L4–S3.**",
+      "tags": [
+        "plexo sacral",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — A glútea superior é ramo da divisão anterior da ilíaca interna.",
+      "verso": "**FALSO.** É da divisão **posterior** (com iliolombar e sacrais laterais).",
+      "tags": [
+        "vasos",
+        "V ou F"
+      ]
+    }
+  ]
+}

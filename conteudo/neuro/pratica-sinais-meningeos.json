@@ -1,0 +1,201 @@
+{
+  "id": "neuro-pratica-sinais-meningeos",
+  "materia": "Semiologia neurológica",
+  "grupo": "Exame neurológico na prática",
+  "tema": "Sinais meníngeos e radiculares",
+  "modulo": "M4",
+  "fonte": "Roteiro detalhado do exame neurológico (Medicina UFPE) e pacotes de semiologia neurológica",
+  "criadoEm": "2026-11-29",
+  "roteiro": "| Sinal | Como fazer | Positivo | Significado |\n|---|---|---|---|\n| **Rigidez de nuca** | Decúbito dorsal, fletir passivamente o pescoço (queixo ao tórax) | Resistência e dor à **flexão** (rotação livre) | Irritação **meníngea** (meningite, HSA) |\n| **Kernig** | Decúbito dorsal, coxa fletida a **90°**, tentar **estender a perna** | Resistência/dor que impede a extensão | **Meníngeo** |\n| **Brudzinski** | Fletir passivamente o pescoço | **Flexão involuntária dos quadris e joelhos** | **Meníngeo** |\n| **Lasègue** | Decúbito dorsal, **elevar a perna estendida** (flexão do quadril com joelho estendido) | Dor irradiada pelo trajeto do **ciático** entre ~30° e 70° | **Radicular** (L5/S1, hérnia de disco) |\n| Lasègue cruzado | Elevar a perna **sadia** | Dor na perna **doente** | Muito específico de hérnia |\n| Bragard | Após o Lasègue, baixar um pouco a perna e fazer **dorsiflexão do pé** | Reaparece a dor | Confirma origem radicular |\n\n- Rigidez de nuca com rotação também limitada sugere causa **cervical** (artrose), não meníngea.\n- Antes de ~30° ou após ~70°, dor no Lasègue é inespecífica (lombar/isquiotibiais).",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Paciente com febre e cefaleia. Em decúbito dorsal, com a coxa fletida a 90°, você não consegue estender a perna por dor e resistência. O sinal é:",
+      "alternativas": [
+        {
+          "texto": "Lasègue",
+          "correta": false
+        },
+        {
+          "texto": "Kernig",
+          "correta": true
+        },
+        {
+          "texto": "Brudzinski",
+          "correta": false
+        },
+        {
+          "texto": "Bragard",
+          "correta": false
+        },
+        {
+          "texto": "Rigidez de nuca",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Kernig**: coxa a 90° + tentativa de estender a perna. Brudzinski: fletir o pescoço → flexão dos membros inferiores.",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "meníngeos"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Ao fletir passivamente o pescoço do paciente, ele flete involuntariamente os quadris e os joelhos. O sinal é:",
+      "alternativas": [
+        {
+          "texto": "Kernig",
+          "correta": false
+        },
+        {
+          "texto": "Brudzinski",
+          "correta": true
+        },
+        {
+          "texto": "Lasègue",
+          "correta": false
+        },
+        {
+          "texto": "Lhermitte",
+          "correta": false
+        },
+        {
+          "texto": "Babinski",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Brudzinski** (nucal) = irritação meníngea. (Lhermitte = choque ao fletir o pescoço, típico de lesão de cordão posterior cervical/EM.)",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "meníngeos"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Paciente com lombalgia irradiada para a face posterior da perna esquerda. Ao elevar a perna esquerda estendida, a dor irradiada surge a 40°. O sinal e a interpretação são:",
+      "alternativas": [
+        {
+          "texto": "Kernig positivo; meningite",
+          "correta": false
+        },
+        {
+          "texto": "Lasègue positivo; compressão radicular (ciática, L5/S1)",
+          "correta": true
+        },
+        {
+          "texto": "Brudzinski positivo; HSA",
+          "correta": false
+        },
+        {
+          "texto": "Lasègue negativo; dor muscular",
+          "correta": false
+        },
+        {
+          "texto": "Bragard negativo; dor lombar mecânica",
+          "correta": false
+        }
+      ],
+      "explicacao": "Dor **irradiada** no trajeto do ciático entre **30° e 70°** = **Lasègue positivo** (estiramento da raiz L5/S1).",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "radiculares"
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "discursiva",
+      "enunciado": "Como diferenciar rigidez de nuca meníngea de rigidez por doença cervical no exame?",
+      "gabarito": "Na **meníngea** a resistência é à **flexão** do pescoço (queixo ao tórax), com **rotação e lateralização livres**, frequentemente com **Kernig/Brudzinski** associados. Na **cervical** (artrose, contratura), todos os movimentos (inclusive **rotação**) ficam limitados e não há Kernig/Brudzinski.",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "meníngeos"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Kernig: como pesquisar",
+      "verso": "Decúbito dorsal, coxa a **90°**, tentar **estender a perna**; dor/resistência = positivo.\n\n**Não confunda:** Lasègue eleva a perna **já estendida**.",
+      "tags": [
+        "exame prático",
+        "meníngeos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Brudzinski",
+      "verso": "Fletir o pescoço → **flexão involuntária** de quadris e joelhos.",
+      "tags": [
+        "exame prático",
+        "meníngeos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Lasègue: técnica e faixa significativa",
+      "verso": "Elevar a perna **estendida**; dor irradiada entre **30° e 70°** = radicular (L5/S1).",
+      "tags": [
+        "exame prático",
+        "radiculares",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — O sinal de Lasègue é um sinal de irritação meníngea.",
+      "verso": "**FALSO.** É sinal **radicular** (ciático). Meníngeos: rigidez de nuca, Kernig, Brudzinski.",
+      "tags": [
+        "exame prático",
+        "radiculares",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Lasègue cruzado",
+      "verso": "Elevar a perna **sadia** causa dor na **doente** → muito específico de **hérnia de disco**.",
+      "tags": [
+        "exame prático",
+        "radiculares",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Rigidez de nuca meníngea × cervical",
+      "verso": "**Meníngea:** limita a **flexão**, rotação livre. **Cervical:** limita todos os movimentos.",
+      "tags": [
+        "exame prático",
+        "meníngeos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Manobra de Bragard",
+      "verso": "Após Lasègue positivo, baixar a perna até a dor sumir e fazer **dorsiflexão do pé**: a dor volta → radicular.",
+      "tags": [
+        "exame prático",
+        "radiculares",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

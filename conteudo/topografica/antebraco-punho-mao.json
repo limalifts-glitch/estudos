@@ -1,0 +1,341 @@
+{
+  "id": "topo-antebraco-punho-mao",
+  "materia": "ICTC",
+  "grupo": "Anatomia: membro superior",
+  "tema": "Antebraço, punho e mão",
+  "modulo": "M4",
+  "fonte": "Resumo de cotovelo a mão (turma 151), roteiros da prova prática e questões de anatomia das provas de ICTC",
+  "criadoEm": "2026-11-29",
+  "roteiro": "**Túnel do carpo**\n| Item | Estrutura |\n|---|---|\n| Teto | **Retináculo dos flexores** (lig. carpal transverso): lateral no escafoide e trapézio, medial no pisiforme e hâmulo do hamato |\n| Conteúdo | **N. mediano** + tendões do **flexor superficial** (4), **flexor profundo** (4) e **flexor longo do polegar** |\n| Fora (superficial) | **A. e n. ulnares** (canal de Guyon), tendão do palmar longo |\n| Clínica | Síndrome do túnel do carpo: parestesia nos 3½ dedos laterais, fraqueza/atrofia **tenar**; **Phalen** e **Tinel** |\n\n**Tabaqueira anatômica**\n| Item | Estrutura |\n|---|---|\n| Anterior/lateral | Abdutor longo e extensor curto do polegar |\n| Posterior/medial | Extensor longo do polegar |\n| Assoalho | **Escafoide** e trapézio |\n| Conteúdo | **A. radial** (o ramo superficial do n. radial cruza por cima) |\n| Clínica | Dor = **fratura do escafoide**; De Quervain (Finkelstein +) |\n\n- **Arcos palmares:** superficial (principalmente **ulnar**) e profundo (principalmente **radial**). **Allen:** comprime radial e ulnar, abre a mão, solta uma e vê o reenchimento (circulação colateral antes de gasometria/fístula).\n- **Inervação sensitiva da mão:** mediano — palma dos 3½ dedos laterais; ulnar — 1½ dedo medial (palma e dorso, pelo **ramo dorsal**); radial — dorso lateral.\n- **Ulnar** inerva interósseos, adutor do polegar, hipotênar e lumbricais 3–4 (ramo profundo). **Mediano** inerva o tênar (exceto adutor) e lumbricais 1–2.\n- Bainha do **5º dedo** é contínua com a bursa ulnar (palma/punho) e a do polegar com a radial → infecção sobe para o antebraço.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Uma jovem caiu apoiando a mão e cortou a região anterior do punho esquerdo com vidro, com sangramento abundante. Relata perda de sensibilidade na face palmar do 5º dedo e metade medial do 4º, mas sensibilidade normal no dorso das falanges proximal e média desses dedos, e dificuldade de segurar um papel entre o indicador e o médio. Os tendões flexores longos estão intactos. Qual afirmação é CORRETA?",
+      "alternativas": [
+        {
+          "texto": "A artéria radial foi cortada na frente do retináculo dos flexores, causando o sangramento",
+          "correta": false,
+          "comentario": "A artéria superficial ao retináculo, no lado medial, é a **ulnar**."
+        },
+        {
+          "texto": "A perda sensitiva foi causada pelo corte do nervo ulnar quando ele cruzou PROFUNDAMENTE ao retináculo flexor",
+          "correta": false,
+          "comentario": "O ulnar passa **superficialmente** (canal de Guyon)."
+        },
+        {
+          "texto": "A sensibilidade dorsal normal deve-se ao nervo radial, responsável por essa inervação, que foi poupado",
+          "correta": false,
+          "comentario": "É o **ramo dorsal do ulnar**, que sai acima do punho."
+        },
+        {
+          "texto": "A incapacidade de segurar o papel deve-se à paralisia do segundo interósseo palmar, suprido pelo ramo profundo do nervo ulnar",
+          "correta": true
+        },
+        {
+          "texto": "Não há resposta correta",
+          "correta": false
+        }
+      ],
+      "explicacao": "Corte superficial no punho medial: lesa **a. ulnar** (sangramento) e **n. ulnar** no canal de Guyon (superficial ao retináculo). O **ramo dorsal** do ulnar sai ~5 cm acima do punho → dorso preservado. Interósseos = **ramo profundo do ulnar**.",
+      "dificuldade": "dificil",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "mão",
+        "palavra trocada"
+      ],
+      "referencia": "Banco ICTC — turma 147 (formulário corrigido: D)",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b02",
+      "tipo": "caso_clinico",
+      "titulo": "O mesmo caso, versão \"incorreta\"",
+      "caso": "Na turma 148 caiu o **mesmo caso** do punho cortado, pedindo a INCORRETA e com palavras trocadas. O gabarito oficial marcou C, mas **duas alternativas estão erradas** (C e D). Julgue cada uma:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A artéria ulnar, que se encontra superficial ao retináculo dos flexores, foi lesionada e essa foi a razão do sangramento abundante.",
+          "resposta": true,
+          "explicacao": "Correta."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A perda de sensibilidade palmar do 5º dedo e metade medial do 4º foi causada pelo corte do nervo ulnar quando ele cruzou SUPERFICIALMENTE o retináculo flexor.",
+          "resposta": true,
+          "explicacao": "Correta (aqui a palavra veio certa)."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A sensação normal no dorso das falanges proximais do 5º e metade medial do 4º deve-se ao nervo radial, responsável por essa inervação, que foi poupado.",
+          "resposta": false,
+          "explicacao": "É o **ramo dorsal do nervo ulnar** (o radial inerva o dorso lateral). Esta foi a resposta oficial."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A incapacidade de segurar o papel deveu-se à paralisia do segundo interósseo palmar, suprido pelo nervo MEDIANO.",
+          "resposta": false,
+          "explicacao": "Interósseos são do **ulnar** (ramo profundo). Também está errada — questão com duas respostas."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "dificil",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "mão",
+        "palavra trocada"
+      ],
+      "referencia": "Banco ICTC — turma 148; gabarito revisado (questão com duas incorretas)"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "A síndrome do túnel do carpo é comum em trabalhadores com movimentos repetitivos e decorre da compressão do nervo mediano. Sobre a anatomia envolvida, assinale a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "O mediano passa pelo túnel formado pelos ossos do carpo e o ligamento carpal transverso e é responsável exclusivamente pela inervação motora dos extensores dos dedos",
+          "correta": false
+        },
+        {
+          "texto": "A síndrome ocorre quando o mediano é comprimido no túnel do carpo, frequentemente por aumento de volume ou efeito compressivo dos tendões flexores ou alterações no ligamento carpal transverso",
+          "correta": true
+        },
+        {
+          "texto": "O ligamento carpal transverso é responsável pela fixação dos extensores dos dedos, crucial para a função do mediano",
+          "correta": false
+        },
+        {
+          "texto": "O mediano inerva os flexores dos dedos, permitindo a extensão das articulações interfalângicas distais",
+          "correta": false
+        },
+        {
+          "texto": "A síndrome pode resultar em dormência e fraqueza nos músculos flexores dos dedos, devido à compressão do mediano no túnel do carpo",
+          "correta": false
+        }
+      ],
+      "explicacao": "No túnel passam **mediano + 9 tendões flexores**. A compressão dá parestesia nos 3½ dedos laterais e fraqueza **tênar** (os flexores longos são inervados **acima** do punho, por isso não enfraquecem).",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "túnel do carpo"
+      ],
+      "referencia": "Banco ICTC — turmas 154 e 155 (gabarito oficial: B)"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Paciente de 45 anos, tabagista, com doença arterial periférica, refere dormência e frieza nas mãos e pés. O profissional faz o teste de Allen e palpa o pulso da artéria dorsal do pé. Assinale a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "O teste de Allen é feito comprimindo simultaneamente as artérias radial e ulnar e pedindo que o paciente abra e feche a mão; ao soltar a ulnar, o enchimento capilar indica fluxo adequado",
+          "correta": true
+        },
+        {
+          "texto": "A artéria dorsal do pé localiza-se na face dorsal, medialmente ao tendão do tibial anterior",
+          "correta": false,
+          "comentario": "Fica **lateral ao tendão do extensor longo do hálux**."
+        },
+        {
+          "texto": "A ausência de perfusão no Allen sugere que a radial não é responsável pela vascularização da mão e que a colateral é suficiente",
+          "correta": false,
+          "comentario": "Sugere colateral **insuficiente**."
+        },
+        {
+          "texto": "O pulso da dorsal do pé não tem relevância clínica",
+          "correta": false,
+          "comentario": "É essencial no pé diabético/DAP."
+        },
+        {
+          "texto": "O teste de Allen avalia a perfusão venosa da mão",
+          "correta": false,
+          "comentario": "Avalia a **arterial**."
+        }
+      ],
+      "explicacao": "Allen avalia a **circulação colateral arterial** (arcos palmares) antes de puncionar a radial (gasometria, cateter) ou fazer fístula.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "Allen",
+        "palavra trocada"
+      ],
+      "referencia": "Banco ICTC — turmas 154 e 155 (gabarito oficial: A)"
+    },
+    {
+      "id": "q01",
+      "tipo": "discursiva",
+      "enunciado": "Estação da prova prática: tabaqueira anatômica — localização, limites, conteúdo e aplicação clínica.",
+      "gabarito": "**Localização:** depressão na face lateral do punho com o polegar estendido.\n**Limites:** anterior — abdutor longo e extensor curto do polegar; posterior — extensor longo do polegar; assoalho — escafoide e trapézio.\n**Conteúdo:** **artéria radial** (o ramo superficial do n. radial cruza superficialmente).\n**Aplicação:** dor à palpação = **fratura de escafoide**; tenossinovite de De Quervain (Finkelstein).",
+      "dificuldade": "medio",
+      "tags": [
+        "estação",
+        "tabaqueira"
+      ],
+      "referencia": "Roteiro da prova prática"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Paciente com dor na tabaqueira anatômica após queda sobre a mão estendida. O osso provavelmente fraturado é o:",
+      "alternativas": [
+        {
+          "texto": "Semilunar",
+          "correta": false
+        },
+        {
+          "texto": "Escafoide",
+          "correta": true
+        },
+        {
+          "texto": "Pisiforme",
+          "correta": false
+        },
+        {
+          "texto": "Hamato",
+          "correta": false
+        },
+        {
+          "texto": "Capitato",
+          "correta": false
+        }
+      ],
+      "explicacao": "O **escafoide** forma o assoalho da tabaqueira; a fratura tem risco de **necrose avascular** do polo proximal (irrigação retrógrada).",
+      "dificuldade": "facil",
+      "tags": [
+        "tabaqueira"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Conteúdo do túnel do carpo",
+      "verso": "**N. mediano** + 4 tendões do flexor superficial + 4 do flexor profundo + flexor longo do polegar.",
+      "tags": [
+        "túnel do carpo"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "V ou F — Artéria e nervo ulnares passam dentro do túnel do carpo.",
+      "verso": "**FALSO.** Passam **superficialmente** ao retináculo (canal de Guyon).",
+      "tags": [
+        "túnel do carpo",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Fixações do retináculo dos flexores",
+      "verso": "**Lateral:** escafoide e trapézio. **Medial:** pisiforme e hâmulo do hamato.",
+      "tags": [
+        "túnel do carpo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Testes da síndrome do túnel do carpo",
+      "verso": "**Phalen** (flexão forçada/\"prece invertida\") e **Tinel** (percussão do mediano).\n\n**Não confunda:** Finkelstein é De Quervain.",
+      "tags": [
+        "túnel do carpo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Tabaqueira anatômica",
+      "verso": "**Limites:** abdutor longo + extensor curto do polegar (anterior) e extensor longo do polegar (posterior). **Assoalho:** escafoide e trapézio. **Conteúdo:** **a. radial**.",
+      "tags": [
+        "tabaqueira"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — O nervo radial passa dentro da tabaqueira anatômica.",
+      "verso": "**FALSO.** Dentro passa a **artéria radial**; o ramo superficial do nervo cruza por cima.",
+      "tags": [
+        "tabaqueira",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Como se faz o teste de Allen?",
+      "verso": "Comprime **radial e ulnar**, paciente abre e fecha a mão (palidez), solta **uma** artéria e observa o reenchimento; repete com a outra.\n\n**Não confunda:** Avalia circulação **arterial** colateral, não venosa.",
+      "tags": [
+        "Allen",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Inervação do dorso do 5º dedo e metade medial do 4º",
+      "verso": "**Ramo dorsal do nervo ulnar.**\n\n**Não confunda:** Não é o radial.",
+      "tags": [
+        "mão",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Quem inerva os interósseos da mão?",
+      "verso": "**Ramo profundo do nervo ulnar.**\n\n**Não confunda:** Não é o mediano.",
+      "tags": [
+        "mão",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Arcos palmares",
+      "verso": "**Superficial:** principalmente **a. ulnar**. **Profundo:** principalmente **a. radial**.",
+      "tags": [
+        "mão"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "V ou F — A artéria ulnar é a principal formadora do arco palmar profundo.",
+      "verso": "**FALSO.** Forma principalmente o **superficial**; o profundo é da radial.",
+      "tags": [
+        "mão",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Por que a infecção da bainha do 5º dedo sobe para o antebraço?",
+      "verso": "A bainha do 5º dedo é **contínua com a bursa ulnar** (palma/punho).\n\n**Não confunda:** Bainhas do 2º–4º dedos são isoladas.",
+      "tags": [
+        "mão",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "Corte superficial no punho medial: o que sangra e qual nervo sofre?",
+      "verso": "**A. ulnar** e **n. ulnar**, superficiais ao retináculo (canal de Guyon).",
+      "tags": [
+        "mão",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

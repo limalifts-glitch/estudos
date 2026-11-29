@@ -1,0 +1,210 @@
+{
+  "id": "neuro-pratica-tonus-trofismo",
+  "materia": "Semiologia neurológica",
+  "grupo": "Exame neurológico na prática",
+  "tema": "Trofismo e tônus",
+  "modulo": "M4",
+  "fonte": "Roteiro detalhado do exame neurológico (Medicina UFPE) e pacotes de semiologia neurológica",
+  "criadoEm": "2026-11-29",
+  "roteiro": "**Trofismo** — inspeção e palpação comparativas; **medir circunferências** em pontos simétricos (ex.: 10 cm acima da patela).\n| Achado | Significado |\n|---|---|\n| Atrofia **distal**, com fasciculações, arreflexia | **Neurogênica** (NMI: neuropatia, corno anterior, raiz) |\n| Atrofia **proximal**, reflexos preservados até tarde, sem alteração sensitiva | **Miopática** |\n| Pseudo-hipertrofia de panturrilhas | **Duchenne** |\n| Atrofia leve global do lado plégico | Desuso (lesão central) |\n\n**Tônus** — com o paciente relaxado: **inspeção** (relevo), **palpação** (consistência) e **movimentação passiva** (extensibilidade e passividade: balançar mão/pé).\n| Tipo | Como é | Onde |\n|---|---|---|\n| **Espasticidade** | Elástica, **eletiva** (flexores do MS, extensores do MI), resistência que cede no fim = **sinal do canivete**; depende da velocidade | **Piramidal** (NMS) |\n| **Rigidez** | Plástica, **global**, uniforme em todo o arco (**cano de chumbo**) ou em sacadas (**roda denteada**, com tremor) | **Extrapiramidal** (Parkinson) |\n| **Hipotonia** | Músculo flácido, hiperextensibilidade, **hiperpassividade**, reflexos **pendulares** | **NMI** (arco reflexo) ou **cerebelo**; fase aguda do AVC/choque medular |\n\n- **Sinal do cachecol:** o braço cruza o pescoço com facilidade = hiperextensibilidade (hipotonia).\n- Descartar dor, artrose e contraturas antes de concluir.",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Na movimentação passiva do cotovelo de um paciente com AVC antigo, há grande resistência no início, que cede bruscamente. O achado é:",
+      "alternativas": [
+        {
+          "texto": "Rigidez em roda denteada",
+          "correta": false
+        },
+        {
+          "texto": "Espasticidade (sinal do canivete)",
+          "correta": true
+        },
+        {
+          "texto": "Rigidez plástica em cano de chumbo",
+          "correta": false
+        },
+        {
+          "texto": "Hipotonia",
+          "correta": false
+        },
+        {
+          "texto": "Paratonia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Resistência elástica que **cede** = **canivete** → **espasticidade** piramidal (lesão do NMS).",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "tônus"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Paciente com bradicinesia e tremor de repouso. À movimentação passiva do punho, há resistência uniforme em todo o arco, interrompida em pequenos \"trancos\". O achado é:",
+      "alternativas": [
+        {
+          "texto": "Espasticidade",
+          "correta": false
+        },
+        {
+          "texto": "Sinal do canivete",
+          "correta": false
+        },
+        {
+          "texto": "Rigidez com sinal da roda denteada",
+          "correta": true
+        },
+        {
+          "texto": "Hipotonia cerebelar",
+          "correta": false
+        },
+        {
+          "texto": "Clônus",
+          "correta": false
+        }
+      ],
+      "explicacao": "Rigidez **plástica** (extrapiramidal) + tremor sobreposto = **roda denteada**.",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "tônus"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Qual achado sugere atrofia de origem NEUROGÊNICA (NMI) e não miopática?",
+      "alternativas": [
+        {
+          "texto": "Distribuição proximal e simétrica",
+          "correta": false
+        },
+        {
+          "texto": "Reflexos preservados até fases tardias",
+          "correta": false
+        },
+        {
+          "texto": "Atrofia distal com fasciculações e arreflexia",
+          "correta": true
+        },
+        {
+          "texto": "Pseudo-hipertrofia de panturrilhas",
+          "correta": false
+        },
+        {
+          "texto": "Ausência de alteração sensitiva",
+          "correta": false
+        }
+      ],
+      "explicacao": "NMI: atrofia **distal**, **fasciculações**, hipotonia e **arreflexia** (com ou sem perda sensitiva). Miopatia: **proximal**, reflexos preservados, sem fasciculações.",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "trofismo"
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "discursiva",
+      "enunciado": "Descreva como avaliar o tônus muscular no exame neurológico.",
+      "gabarito": "Paciente relaxado e distraído. 1) **Inspeção:** relevo muscular (hipotônico achatado; hipertônico saliente). 2) **Palpação** comparativa da consistência. 3) **Movimentação passiva** de cada articulação (punho, cotovelo, joelho, tornozelo), variando a velocidade: **extensibilidade** (amplitude; sinal do cachecol) e **passividade** (balançar o membro). Classificar: espasticidade (canivete, eletiva, piramidal), rigidez (plástica, global, cano de chumbo/roda denteada, extrapiramidal) ou hipotonia (NMI, cerebelo).",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "tônus"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Espasticidade × rigidez",
+      "verso": "**Espasticidade:** elástica, eletiva, **canivete**, depende da velocidade → **piramidal**.\n**Rigidez:** plástica, global, **cano de chumbo/roda denteada** → **extrapiramidal**.",
+      "tags": [
+        "exame prático",
+        "tônus"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Sinal do canivete",
+      "verso": "Resistência que **cede bruscamente** → espasticidade piramidal.",
+      "tags": [
+        "exame prático",
+        "tônus",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Roda denteada",
+      "verso": "Rigidez com tremor sobreposto → **Parkinson**.",
+      "tags": [
+        "exame prático",
+        "tônus",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Hipotonia: duas causas principais",
+      "verso": "**NMI** (arco reflexo) e **cerebelo** (reflexos pendulares).",
+      "tags": [
+        "exame prático",
+        "tônus",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — A espasticidade predomina nos extensores do membro superior.",
+      "verso": "**FALSO.** Predomina nos **flexores do membro superior** e **extensores do inferior** (Wernicke-Mann).",
+      "tags": [
+        "exame prático",
+        "tônus",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Sinal do cachecol",
+      "verso": "Braço cruza o pescoço com facilidade = **hiperextensibilidade** (hipotonia).",
+      "tags": [
+        "exame prático",
+        "tônus",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Atrofia neurogênica × miopática",
+      "verso": "**Neurogênica:** distal, fasciculações, arreflexia.\n**Miopática:** proximal, reflexos preservados, sem fasciculações.",
+      "tags": [
+        "exame prático",
+        "trofismo"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Como documentar atrofia?",
+      "verso": "Medir **circunferências** em pontos simétricos e comparar.",
+      "tags": [
+        "exame prático",
+        "trofismo",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

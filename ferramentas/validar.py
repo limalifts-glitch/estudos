@@ -70,6 +70,8 @@ def validar_pacote(p):
             E.append(f'campo "{f}" ausente.')
     if p.get('grupo') is not None and not s(p.get('grupo')):
         W.append('"grupo" deve ser um texto.')
+    if p.get('roteiro') is not None and not s(p.get('roteiro')):
+        W.append('"roteiro" deve ser um texto (markdown).')
     qs, cs = p.get('questoes', []), p.get('flashcards', [])
     if not isinstance(qs, list) or not isinstance(cs, list):
         E.append('"questoes" e "flashcards" devem ser listas.')

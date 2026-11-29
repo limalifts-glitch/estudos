@@ -50,6 +50,10 @@
     { "id": "c02", "tipo": "cloze", "tags": ["exame clínico"], "texto": "Cada esternocleidomastóideo gira a cabeça para o lado {{c1::oposto}}; os dois juntos {{c2::fletem}} a cabeça." },
     { "id": "c03", "tipo": "basico", "tags": ["exame clínico"], "frente": "Exame do NC XI", "verso": "Inspeção e palpação (trofismo, fasciculações, ombro caído); girar a cabeça contra resistência (ECM contralateral); elevar os ombros contra resistência (trapézio); empurrar a parede." },
     { "id": "c04", "tipo": "basico", "tags": ["exame clínico"], "frente": "Escápula alada: trapézio × serrátil anterior", "verso": "**Trapézio (XI):** ombro caído, escápula desloca-se lateralmente, mais visível ao abduzir o braço.\n**Serrátil anterior (torácico longo):** borda medial e ângulo inferior salientes ao empurrar a parede." },
-    { "id": "c05", "tipo": "basico", "tags": ["anamnese"], "frente": "Queixas sugestivas de lesão do XI", "verso": "Dor no ombro, ombro mais baixo, fraqueza para elevar o ombro ou girar a cabeça, postura assimétrica da cabeça." }
+    { "id": "c05", "tipo": "basico", "tags": ["anamnese"], "frente": "Queixas sugestivas de lesão do XI", "verso": "Dor no ombro, ombro mais baixo, fraqueza para elevar o ombro ou girar a cabeça, postura assimétrica da cabeça." },
+    {"id": "cp01", "tipo": "basico", "frente": "Teste do ECM direito", "verso": "Pedir para **virar a cabeça para a esquerda** contra resistência.", "tags": ["NC XI", "pergunta de prova"]},
+    {"id": "cp02", "tipo": "basico", "frente": "V ou F — Na lesão do XI, o ombro do lado afetado fica mais alto.", "verso": "**FALSO.** Fica **caído** (trapézio fraco), com dificuldade de elevar.", "tags": ["NC XI", "V ou F"]},
+    {"id": "cp03", "tipo": "basico", "frente": "Causa iatrogênica clássica de lesão do XI", "verso": "Biópsia/esvaziamento de linfonodo no **trígono cervical posterior**.", "tags": ["NC XI", "pergunta de prova"]},
+    {"id": "cp04", "tipo": "basico", "frente": "Músculos inervados pelo XI", "verso": "**Esternocleidomastoideo** e **trapézio**.", "tags": ["NC XI", "pergunta de prova"]}
   ]
 }

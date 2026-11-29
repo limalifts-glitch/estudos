@@ -93,6 +93,11 @@
     { "id": "c05", "tipo": "basico", "tags": ["disfagia"], "frente": "Disfagia neurogênica × de condução", "verso": "**Neurogênica (orofaríngea):** pior para **líquidos** (líquido > sólido > pastoso), engasgo, refluxo nasal.\n**Condução (obstrutiva, ex.: tumor de esôfago):** pior para **sólidos**." },
     { "id": "c06", "tipo": "basico", "tags": ["reflexo nauseoso"], "frente": "Reflexo nauseoso", "verso": "Tocar o pilar posterior/terço posterior da língua → elevação do palato e constrição da faringe. **Aferência: IX; eferência: X.** Ausência bilateral pode ser normal (~1/3 das pessoas)." },
     { "id": "c07", "tipo": "basico", "tags": ["língua"], "frente": "Inervação da língua", "verso": "| | 2/3 anteriores | 1/3 posterior |\n|---|---|---|\n| Motricidade | XII | XII |\n| Sensibilidade geral | V (lingual) | IX (e X) |\n| Gustação | VII (corda do tímpano) | IX (e X) |" },
-    { "id": "c08", "tipo": "basico", "tags": ["exame clínico"], "frente": "Para que serve o \"pá-tá-cá\"?", "verso": "Testa a articulação: **pá** = lábios (VII), **tá** = ponta da língua (XII), **cá** = palato/faringe (IX/X)." }
+    { "id": "c08", "tipo": "basico", "tags": ["exame clínico"], "frente": "Para que serve o \"pá-tá-cá\"?", "verso": "Testa a articulação: **pá** = lábios (VII), **tá** = ponta da língua (XII), **cá** = palato/faringe (IX/X)." },
+    {"id": "cp01", "tipo": "basico", "frente": "Úvula desviada para a direita ao dizer \"Á\"", "verso": "Lesão do **IX/X esquerdo** (desvia para o lado **são**).", "tags": ["NC IX-X", "pergunta de prova"]},
+    {"id": "cp02", "tipo": "basico", "frente": "V ou F — O reflexo nauseoso tem aferência pelo vago e eferência pelo glossofaríngeo.", "verso": "**FALSO.** Aferência **IX**, eferência **X**.", "tags": ["NC IX-X", "V ou F"]},
+    {"id": "cp03", "tipo": "basico", "frente": "Rouquidão por lesão do nervo laríngeo recorrente", "verso": "Ramo do **vago**: paralisia de prega vocal (cirurgia de tireoide, aneurisma de aorta à esquerda).", "tags": ["NC X", "pergunta de prova"]},
+    {"id": "cp04", "tipo": "basico", "frente": "Voz anasalada e regurgitação nasal", "verso": "Insuficiência do **véu palatino** (IX/X).", "tags": ["NC IX-X", "pergunta de prova"]},
+    {"id": "cp05", "tipo": "basico", "frente": "Forame de saída do IX, X e XI", "verso": "**Forame jugular** (rasgado posterior).", "tags": ["NC IX-X", "pergunta de prova"]}
   ]
 }

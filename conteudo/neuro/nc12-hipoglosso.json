@@ -82,6 +82,10 @@
     { "id": "c02", "tipo": "basico", "tags": ["localização"], "frente": "Língua: lesão central × periférica", "verso": "**Central (NMS):** protrusão desvia para o lado **oposto à lesão cerebral**; sem atrofia.\n**Periférica (NMI):** desvia para o lado **da lesão**; atrofia e fasciculações." },
     { "id": "c03", "tipo": "cloze", "tags": ["anatomia"], "texto": "O XII é nervo {{c1::puramente motor}}, emerge do sulco {{c2::pré-olivar}} e sai do crânio pelo {{c3::canal do hipoglosso}}." },
     { "id": "c04", "tipo": "basico", "tags": ["exame clínico"], "frente": "Exame do NC XII", "verso": "Inspeção em repouso (posição, trofismo, sulcos, **fasciculações**), protrusão e lateralização, força (empurrar a bochecha com a língua contra o dedo do examinador), articulação (\"lata\", \"tatu\", \"carro\")." },
-    { "id": "c05", "tipo": "basico", "tags": ["anamnese"], "frente": "Queixas sugestivas de lesão do XII", "verso": "Disartria (consoantes linguais), sensação de \"língua grande\" ou corpo estranho na boca, dificuldade de manipular o alimento." }
+    { "id": "c05", "tipo": "basico", "tags": ["anamnese"], "frente": "Queixas sugestivas de lesão do XII", "verso": "Disartria (consoantes linguais), sensação de \"língua grande\" ou corpo estranho na boca, dificuldade de manipular o alimento." },
+    {"id": "cp01", "tipo": "basico", "frente": "V ou F — Na lesão periférica do XII, a língua desvia para o lado são.", "verso": "**FALSO.** Desvia para o lado **lesado** na protrusão.", "tags": ["NC XII", "V ou F"]},
+    {"id": "cp02", "tipo": "basico", "frente": "Língua com atrofia e fasciculações bilaterais", "verso": "**NMI** bilateral — pensar em **ELA** (forma bulbar).", "tags": ["NC XII", "pergunta de prova"]},
+    {"id": "cp03", "tipo": "basico", "frente": "Lesão central do XII", "verso": "Desvio para o lado **oposto à lesão cerebral** (lado da hemiparesia), **sem** atrofia.", "tags": ["NC XII", "pergunta de prova"]},
+    {"id": "cp04", "tipo": "basico", "frente": "Forame do XII", "verso": "**Canal do hipoglosso** (forame condiliano anterior).", "tags": ["NC XII", "pergunta de prova"]}
   ]
 }

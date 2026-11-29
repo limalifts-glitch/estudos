@@ -1,0 +1,450 @@
+{
+  "id": "topo-ombro-axila",
+  "materia": "ICTC",
+  "grupo": "Anatomia: membro superior",
+  "tema": "Ombro e axila",
+  "modulo": "M4",
+  "fonte": "Aula de ombro e axila (Anatomia topográfica), roteiros da prova prática e questões de anatomia das provas de ICTC",
+  "criadoEm": "2026-11-29",
+  "roteiro": "**Fossa axilar** (pirâmide)\n| Parede | Formada por |\n|---|---|\n| Ápice (canal cervicoaxilar) | Clavícula, **1ª costela**, borda superior da escápula |\n| Base | Pele e fáscia axilar |\n| Anterior | **Peitoral maior** e **peitoral menor** (+ subclávio) |\n| Posterior | **Subescapular, redondo maior, latíssimo do dorso** |\n| Medial | Parede torácica + **serrátil anterior** |\n| Lateral | **Sulco intertubercular** do úmero |\n\n**Artéria axilar** (da borda lateral da 1ª costela à borda inferior do **redondo maior**), dividida em 3 partes pelo **peitoral MENOR**:\n| Parte | Ramos |\n|---|---|\n| 1ª (medial ao peitoral menor) | Torácica superior |\n| 2ª (posterior) | **Toracoacromial** e **torácica lateral** |\n| 3ª (lateral) | **Subescapular** (→ circunflexa da escápula + toracodorsal) e **circunflexas anterior e posterior do úmero** |\n\n**Espaços do ombro**\n| Espaço | Limites | Conteúdo |\n|---|---|---|\n| **Quadrangular** | Sup.: redondo **menor** · Inf.: redondo **maior** · Medial: cabeça longa do tríceps · Lateral: colo cirúrgico do úmero | **N. axilar + a. circunflexa posterior do úmero** |\n| **Triangular** | Sup.: redondo menor · Inf.: redondo maior · Lateral: cabeça longa do tríceps | **A. circunflexa da escápula** |\n| **Intervalo triangular** (hiato do tríceps) | Sup.: redondo maior · Medial: cabeça longa · Lateral: úmero/cabeça lateral | **N. radial + a. braquial profunda** |\n\n- **Linfonodos axilares:** peitorais (anteriores, mama), subescapulares (posteriores), **umerais/laterais** (maior parte do membro superior), centrais, apicais.\n- Esvaziamento axilar: cuidado com **n. torácico longo** (serrátil → escápula alada) e **n. toracodorsal** (latíssimo).\n- **Rede anastomótica da escápula:** dorsal da escápula + **supraescapular** (do tronco **tireocervical**) + subescapular/circunflexa da escápula.\n- Fratura do **colo cirúrgico** do úmero → **n. axilar** (deltoide e redondo menor). Fratura da **diáfise** → **n. radial** (sulco do radial).\n- Plexo braquial: **lateral** → musculocutâneo + raiz lateral do mediano · **medial** → ulnar + raiz medial do mediano · **posterior** → axilar + radial.\n- Manguito rotador: supraespinal (inicia abdução), infraespinal e redondo menor (rotação lateral), subescapular (rotação medial). **Deltoide não faz parte.**",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "A artéria supraescapular, importante vaso da irrigação colateral da escápula, origina-se da:",
+      "alternativas": [
+        {
+          "texto": "A. axilar (2ª porção)",
+          "correta": false
+        },
+        {
+          "texto": "A. subclávia (diretamente)",
+          "correta": false
+        },
+        {
+          "texto": "A. axilar (3ª porção)",
+          "correta": false
+        },
+        {
+          "texto": "Tronco tireocervical",
+          "correta": true
+        }
+      ],
+      "explicacao": "A **supraescapular** sai do **tronco tireocervical** (ramo da subclávia) e participa da rede anastomótica da escápula com a dorsal da escápula e a subescapular.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "artéria axilar"
+      ],
+      "referencia": "Banco ICTC — turma 129"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Assinale a alternativa que representa um ramo originado da TERCEIRA parte da artéria axilar:",
+      "alternativas": [
+        {
+          "texto": "Artéria torácica superior",
+          "correta": false,
+          "comentario": "1ª parte."
+        },
+        {
+          "texto": "Artéria torácica lateral",
+          "correta": false,
+          "comentario": "2ª parte."
+        },
+        {
+          "texto": "Artéria torácica interna",
+          "correta": false,
+          "comentario": "Ramo da subclávia."
+        },
+        {
+          "texto": "Artéria toracoacromial",
+          "correta": false,
+          "comentario": "2ª parte."
+        },
+        {
+          "texto": "Artéria subescapular",
+          "correta": true
+        }
+      ],
+      "explicacao": "3ª parte (lateral ao peitoral menor): **subescapular** e **circunflexas anterior e posterior do úmero**.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "artéria axilar"
+      ],
+      "referencia": "Banco ICTC — turma 129",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Marque a resposta INCORRETA (versão da turma 145):",
+      "alternativas": [
+        {
+          "texto": "Uma fratura de colo do úmero pode ocasionar lesão do nervo axilar",
+          "correta": false
+        },
+        {
+          "texto": "A linfa de todo o membro superior é drenada para os linfonodos subescapulares",
+          "correta": true
+        },
+        {
+          "texto": "É preciso ter cuidado com o nervo toracodorsal ao realizar cirurgias na axila",
+          "correta": false
+        },
+        {
+          "texto": "A artéria circunflexa da escápula passa da região axilar para a região posterior da escápula através do espaço triangular",
+          "correta": false
+        },
+        {
+          "texto": "Junto com a artéria subescapular, participam da rede anastomótica da escápula as artérias dorsal da escápula e supraescapular",
+          "correta": false
+        }
+      ],
+      "explicacao": "A maior parte da linfa do membro superior vai para os **linfonodos umerais (laterais)**, não para os subescapulares. Compare com a versão da turma 147/151: lá a frase dos linfonodos vem **certa** (\"laterais\") e o erro passa a ser \"espaço **quadrangular**\".",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "axila",
+        "palavra trocada"
+      ],
+      "referencia": "Banco ICTC — turma 145",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Marque a resposta INCORRETA (versão das turmas 147 e 151):",
+      "alternativas": [
+        {
+          "texto": "Uma fratura de colo do úmero pode ocasionar lesão do nervo axilar",
+          "correta": false
+        },
+        {
+          "texto": "A linfa de todo o membro superior é drenada para os linfonodos laterais",
+          "correta": false
+        },
+        {
+          "texto": "É preciso ter cuidado com o nervo toracodorsal ao realizar cirurgias na axila",
+          "correta": false
+        },
+        {
+          "texto": "A artéria circunflexa da escápula passa da região axilar para a região posterior da escápula através do espaço quadrangular",
+          "correta": true
+        },
+        {
+          "texto": "Junto com a artéria subescapular, participam da rede anastomótica da escápula as artérias dorsal da escápula e supraescapular",
+          "correta": false
+        }
+      ],
+      "explicacao": "A circunflexa da escápula passa pelo espaço **triangular**. Pelo **quadrangular** passam o **nervo axilar** e a **circunflexa posterior do úmero**. Mesma questão da turma 145 com duas palavras trocadas — e o gabarito muda.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "axila",
+        "palavra trocada"
+      ],
+      "referencia": "Banco ICTC — turmas 147 (formulário corrigido) e 151",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Atleta de vôlei, 22 anos, com dor na região posterior do ombro direito e leve fraqueza ao \"cortar\" a bola (abdução e rotação lateral). Há discreta hipotrofia do deltoide. A RM mostra compressão nervosa crônica no ESPAÇO QUADRANGULAR por um cisto sinovial. Assinale a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "O espaço quadrangular é delimitado superiormente pelo redondo maior, inferiormente pelo redondo menor, lateralmente pelo úmero e medialmente pela cabeça longa do tríceps",
+          "correta": false,
+          "comentario": "Inverte os redondos: **superior = menor**, **inferior = maior**."
+        },
+        {
+          "texto": "A estrutura nervosa comprimida é o nervo axilar, que caminha acompanhado pela artéria circunflexa posterior do úmero",
+          "correta": true
+        },
+        {
+          "texto": "O nervo acometido também inerva o redondo maior, justificando o déficit na rotação lateral",
+          "correta": false,
+          "comentario": "O axilar inerva **deltoide e redondo menor**; o redondo maior é do subescapular inferior (e faz rotação **medial**)."
+        },
+        {
+          "texto": "Se o cisto estivesse no espaço triangular, a estrutura em risco seria o nervo radial",
+          "correta": false,
+          "comentario": "No triangular só passa a **a. circunflexa da escápula**; o radial está no **intervalo** triangular."
+        },
+        {
+          "texto": "A cabeça longa do bíceps separa o espaço quadrangular do intervalo triangular",
+          "correta": false,
+          "comentario": "É a cabeça longa do **tríceps**."
+        }
+      ],
+      "explicacao": "Síndrome do espaço quadrangular: compressão do **nervo axilar** (+ a. circunflexa posterior do úmero) → fraqueza de abdução (deltoide) e rotação lateral (redondo menor), hipotrofia do deltoide.",
+      "dificuldade": "dificil",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "espaços do ombro",
+        "palavra trocada"
+      ],
+      "referencia": "Prova de ICTC de 01/07/26 (Q12); gabarito revisado (sem gabarito oficial)",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Relação INCORRETA entre a estrutura e o espaço por onde ela passa:",
+      "alternativas": [
+        {
+          "texto": "Nervo axilar — espaço quadrangular",
+          "correta": false
+        },
+        {
+          "texto": "Artéria braquial profunda — intervalo triangular (hiato do tríceps)",
+          "correta": false
+        },
+        {
+          "texto": "Nervo radial — intervalo triangular (hiato do tríceps)",
+          "correta": false
+        },
+        {
+          "texto": "Artéria circunflexa anterior do úmero — espaço triangular",
+          "correta": true
+        },
+        {
+          "texto": "Artéria circunflexa da escápula — espaço triangular",
+          "correta": false
+        }
+      ],
+      "explicacao": "A circunflexa **anterior** do úmero contorna o colo cirúrgico pela frente e não passa por esses espaços; a **posterior** passa pelo **quadrangular**. (Na lembrança da turma 150, a alternativa B veio escrita \"femoral profunda\" — erro de transcrição.)",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "espaços do ombro"
+      ],
+      "referencia": "Banco ICTC — turma 150 (questão lembrada); gabarito revisado",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "Numa cirurgia de remoção de linfonodos axilares para biópsia, a equipe quer um plano de acesso superficial à fossa axilar, usando como referência os músculos que delimitam as pregas axilares. Quais músculos orientam esse plano?",
+      "alternativas": [
+        {
+          "texto": "Latíssimo do dorso e peitoral maior",
+          "correta": true
+        },
+        {
+          "texto": "Peitoral maior e supraespinal",
+          "correta": false
+        },
+        {
+          "texto": "Serrátil anterior e subclávio",
+          "correta": false
+        },
+        {
+          "texto": "Infraespinal e peitoral maior",
+          "correta": false
+        },
+        {
+          "texto": "Peitoral maior e subescapular",
+          "correta": false
+        }
+      ],
+      "explicacao": "As **pregas axilares** são formadas pelo **peitoral maior (anterior)** e pelo **latíssimo do dorso (posterior)**; os linfonodos superficiais ficam entre elas, superficialmente aos músculos profundos (subescapular, serrátil).",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "axila"
+      ],
+      "referencia": "Banco ICTC — turmas 154 e 155 (gabarito oficial: A)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Paciente após mastectomia com esvaziamento axilar apresenta \"escápula alada\". Qual nervo foi lesado?",
+      "alternativas": [
+        {
+          "texto": "Toracodorsal",
+          "correta": false,
+          "comentario": "Latíssimo do dorso: fraqueza de extensão/adução do braço."
+        },
+        {
+          "texto": "Torácico longo",
+          "correta": true
+        },
+        {
+          "texto": "Axilar",
+          "correta": false
+        },
+        {
+          "texto": "Supraescapular",
+          "correta": false
+        },
+        {
+          "texto": "Peitoral medial",
+          "correta": false
+        }
+      ],
+      "explicacao": "O **n. torácico longo** corre sobre o **serrátil anterior** na parede medial da axila; sem o serrátil, a borda medial da escápula se descola (escápula alada).",
+      "dificuldade": "facil",
+      "tags": [
+        "axila"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Paredes da axila",
+      "verso": "**Anterior:** peitoral maior e menor · **Posterior:** subescapular, redondo maior, latíssimo · **Medial:** serrátil anterior · **Lateral:** sulco intertubercular · **Ápice:** clavícula, 1ª costela, escápula.",
+      "tags": [
+        "axila"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "O que divide a artéria axilar em 3 partes?",
+      "verso": "**Peitoral MENOR.**\n\n**Não confunda:** Não é o peitoral maior.",
+      "tags": [
+        "artéria axilar",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Ramos da artéria axilar por parte",
+      "verso": "**1ª:** torácica superior · **2ª:** toracoacromial, torácica lateral · **3ª:** subescapular, circunflexas anterior e posterior do úmero.",
+      "tags": [
+        "artéria axilar"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — A artéria axilar termina na borda inferior do redondo menor.",
+      "verso": "**FALSO.** Termina na borda inferior do **redondo maior** (vira braquial).",
+      "tags": [
+        "artéria axilar",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Espaço quadrangular",
+      "verso": "**Limites:** sup. redondo **menor**, inf. redondo **maior**, medial cabeça longa do tríceps, lateral colo cirúrgico do úmero.\n**Conteúdo:** **n. axilar + a. circunflexa posterior do úmero**.",
+      "tags": [
+        "espaços do ombro"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — O espaço quadrangular é limitado superiormente pelo redondo maior.",
+      "verso": "**FALSO.** Superior = redondo **menor**; inferior = redondo **maior**.",
+      "tags": [
+        "espaços do ombro",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — A artéria circunflexa da escápula passa pelo espaço quadrangular.",
+      "verso": "**FALSO.** Passa pelo **triangular**.",
+      "tags": [
+        "espaços do ombro",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "O que passa no intervalo triangular (hiato do tríceps)?",
+      "verso": "**N. radial + a. braquial profunda.**\n\n**Não confunda:** Triangular = circunflexa da escápula; quadrangular = axilar + circunflexa posterior.",
+      "tags": [
+        "espaços do ombro",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — O nervo axilar inerva o redondo maior.",
+      "verso": "**FALSO.** Inerva **deltoide e redondo menor**. Redondo maior = n. subescapular inferior.",
+      "tags": [
+        "nervo axilar",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Origem da artéria supraescapular",
+      "verso": "**Tronco tireocervical** (da subclávia).\n\n**Não confunda:** Não é da axilar.",
+      "tags": [
+        "rede anastomótica",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "V ou F — A linfa de quase todo o membro superior drena para os linfonodos subescapulares.",
+      "verso": "**FALSO.** Drena para os **umerais (laterais)**.",
+      "tags": [
+        "linfonodos",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Nervos em risco no esvaziamento axilar",
+      "verso": "**Torácico longo** (escápula alada) e **toracodorsal** (latíssimo do dorso).",
+      "tags": [
+        "axila",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "Fratura do colo cirúrgico × diáfise do úmero",
+      "verso": "**Colo cirúrgico:** n. axilar. **Diáfise (meio):** n. radial.",
+      "tags": [
+        "fraturas",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c14",
+      "tipo": "basico",
+      "frente": "Fascículos do plexo braquial",
+      "verso": "**Lateral:** musculocutâneo + raiz lateral do mediano · **Medial:** ulnar + raiz medial do mediano · **Posterior:** axilar + radial.",
+      "tags": [
+        "plexo braquial"
+      ]
+    },
+    {
+      "id": "c15",
+      "tipo": "basico",
+      "frente": "V ou F — O deltoide faz parte do manguito rotador.",
+      "verso": "**FALSO.** Manguito: supraespinal, infraespinal, redondo menor, subescapular.",
+      "tags": [
+        "manguito",
+        "V ou F"
+      ]
+    }
+  ]
+}

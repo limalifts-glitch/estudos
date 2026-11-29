@@ -1,0 +1,640 @@
+{
+  "id": "ictc-antibioticoterapia",
+  "materia": "ICTC",
+  "grupo": "Cirurgia: assuntos da prova",
+  "tema": "Antibioticoterapia e infecção em cirurgia",
+  "modulo": "M4",
+  "fonte": "Questões das 2ª provas de ICTC (turmas 129–154)",
+  "criadoEm": "2026-11-29",
+  "roteiro": "| Classificação da ferida | Exemplos | Profilaxia |\n|---|---|---|\n| **Limpa** | Herniorrafia, tireoidectomia, cirurgia sem abrir tratos | Só se prótese/tela ou alto risco |\n| **Potencialmente contaminada** | Abre trato digestivo, biliar, respiratório ou urinário **sem** extravasamento (ex.: **colecistectomia**) | Sim |\n| **Contaminada** | Extravasamento grosseiro, inflamação aguda sem pus, ferida traumática recente, quebra de técnica | Sim (terapêutica conforme o caso) |\n| **Infectada (suja)** | Pus, víscera perfurada, ferida traumática antiga (> 6 h) | Tratamento (não é profilaxia) |\n\n- Profilaxia: **cefazolina**, **até 60 min antes da incisão**, repetir se cirurgia > 4 h ou sangramento > 1,5 L, **não estender além de 24 h**.\n- Prevenir infecção do sítio: evitar hipotermia, **FiO₂ alta** (80%) no per e pós-imediato, controle glicêmico, tricotomia só se necessária e logo antes.\n- Tratamento da infecção de ferida: **abrir a ferida, drenar e fazer curativos** (antibiótico só se celulite/sistêmico).\n- Infecção hospitalar: a partir de **72 h** da internação (se incubação desconhecida); predominam **gram-negativos multirresistentes**.\n- Lavagem das mãos: medida isolada mais importante; **luvas não dispensam** a lavagem.\n- Bacteriostáticos: tetraciclinas, macrolídeos, clindamicina, cloranfenicol, sulfas. Bactericidas: **β-lactâmicos** (penicilinas, cefalosporinas, carbapenêmicos), aminoglicosídeos, **fluoroquinolonas**, vancomicina.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Paciente que apresenta hiperemia (hipertermia) nas primeiras 48–72 horas do pós-operatório; é mais provável que se trate de:",
+      "alternativas": [
+        {
+          "texto": "Complicação infecciosa do ato operatório por contaminação transoperatória, devendo-se iniciar antibioticoterapia",
+          "correta": false,
+          "comentario": "Infecção de ferida aparece após o 5º dia."
+        },
+        {
+          "texto": "Atelectasia, devendo-se orientar o paciente a realizar exercícios respiratórios após exame físico, não havendo, a princípio, indicação de antibioticoterapia",
+          "correta": true
+        },
+        {
+          "texto": "Complicação respiratória infecciosa, devendo-se iniciar imediatamente antibioticoterapia profilática",
+          "correta": false,
+          "comentario": "Profilaxia não trata infecção."
+        },
+        {
+          "texto": "Fístula e abscesso pós-operatório, sendo indicada reintervenção",
+          "correta": false,
+          "comentario": "São mais tardios."
+        }
+      ],
+      "explicacao": "Febre nas primeiras 48–72 h = **atelectasia** (regra dos 5 W). Um dos compilados marca A — está errado; gabarito revisado: **B**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "febre"
+      ],
+      "referencia": "Banco ICTC — turma 129; gabarito revisado (compilados divergem)"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Paciente jovem é submetido a herniorrafia inguinal indireta direita e evolui com infecção da ferida operatória. Podemos deduzir que:",
+      "alternativas": [
+        {
+          "texto": "Havia fatores predisponentes à infecção que não foram considerados",
+          "correta": false
+        },
+        {
+          "texto": "Ocorreu falha na técnica asséptica",
+          "correta": true
+        },
+        {
+          "texto": "O paciente tem alguma doença associada latente (diabetes, por exemplo)",
+          "correta": false
+        },
+        {
+          "texto": "Estatisticamente essa cirurgia tem potencial de infecção de 10%, intrínseco ao ato",
+          "correta": false,
+          "comentario": "Cirurgia limpa: < 2–5%."
+        },
+        {
+          "texto": "Nenhuma das respostas",
+          "correta": false
+        }
+      ],
+      "explicacao": "Herniorrafia é **cirurgia limpa** em paciente jovem: infecção sugere **quebra da técnica asséptica** (gabarito da banca).",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "infecção de ferida"
+      ],
+      "referencia": "Banco ICTC — turma 129"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Segundo a Portaria MS 2.616/98, a lavagem das mãos é a ação isolada mais importante para prevenir infecção hospitalar. Assinale a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "O uso de luvas dispensa a lavagem das mãos após contato com mucosas, sangue ou outros fluidos corpóreos",
+          "correta": true
+        },
+        {
+          "texto": "A lavagem e a antissepsia cirúrgica das mãos devem ser realizadas antes de procedimentos cirúrgicos",
+          "correta": false
+        },
+        {
+          "texto": "A decisão de lavar as mãos com antisséptico deve considerar o tipo de contato, o grau de contaminação, as condições do paciente e o procedimento",
+          "correta": false
+        },
+        {
+          "texto": "A distribuição e localização de pias são fundamentais para a obrigatoriedade da prática",
+          "correta": false
+        },
+        {
+          "texto": "Recomenda-se lavagem com antisséptico na assistência a pacientes críticos e no contato direto com feridas",
+          "correta": false
+        }
+      ],
+      "explicacao": "Luvas **não dispensam** a lavagem das mãos (podem ter microfuros e as mãos se contaminam ao retirá-las).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "lavagem das mãos"
+      ],
+      "referencia": "Banco ICTC — turma 129"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Para prevenir infecção da ferida operatória, deve-se:",
+      "alternativas": [
+        {
+          "texto": "Evitar hipotermia e manter FiO₂ acima de 80% no perioperatório e pós-operatório imediato",
+          "correta": true
+        },
+        {
+          "texto": "Realizar tricotomia na véspera, preferencialmente na residência do paciente",
+          "correta": false,
+          "comentario": "Logo antes, com tricotomizador."
+        },
+        {
+          "texto": "Iniciar antibioticoprofilaxia no mínimo seis horas antes da cirurgia",
+          "correta": false,
+          "comentario": "Até 60 min antes da incisão."
+        },
+        {
+          "texto": "Realizar hemostasia exaustiva com ligadura ou cauterização de todos os vasos",
+          "correta": false,
+          "comentario": "Excesso de tecido necrótico/fios favorece infecção."
+        },
+        {
+          "texto": "Fechar a pele com pontos simples amplamente espaçados",
+          "correta": false
+        }
+      ],
+      "explicacao": "Normotermia e **oxigenação alta** melhoram a função dos neutrófilos e a perfusão da ferida.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prevenção"
+      ],
+      "referencia": "Banco ICTC — turma 129"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Paciente submetido a cirurgia abdominal evolui com febre de 38,5 °C. Não havia infecção preexistente e o procedimento transcorreu sem intercorrências. O local mais provável da infecção é:",
+      "alternativas": [
+        {
+          "texto": "Trato urinário",
+          "correta": false
+        },
+        {
+          "texto": "Ferida cirúrgica",
+          "correta": false
+        },
+        {
+          "texto": "Pulmão",
+          "correta": true
+        },
+        {
+          "texto": "Peritônio",
+          "correta": false
+        }
+      ],
+      "explicacao": "Os compilados divergem (B × C). Sem informar o dia, a banca considerou **pulmão** (complicação respiratória é a causa mais comum de febre no pós-operatório de abdome superior). Se a questão disser **5º–7º dia**, pense em **ferida**.",
+      "dificuldade": "dificil",
+      "tags": [
+        "banco de questões",
+        "febre"
+      ],
+      "referencia": "Banco ICTC — turma 129; gabarito revisado (compilados divergem)"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "A infecção da ferida operatória é complicação frequente nas cirurgias contaminadas; seu tratamento, na maioria dos casos, consiste em:",
+      "alternativas": [
+        {
+          "texto": "Uso de antibiótico sistêmico",
+          "correta": false
+        },
+        {
+          "texto": "Abertura da ferida e curativos",
+          "correta": true
+        },
+        {
+          "texto": "Câmara hiperbárica",
+          "correta": false
+        },
+        {
+          "texto": "Manter a ferida fechada e iniciar antibiótico sistêmico",
+          "correta": false
+        },
+        {
+          "texto": "Repouso e antibioticoterapia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Infecção de ferida = **abrir, drenar e fazer curativo**. Antibiótico só se celulite extensa, sinais sistêmicos ou imunossupressão.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "infecção de ferida"
+      ],
+      "referencia": "Banco ICTC — turmas 129 e 145"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "Qual das cirurgias abaixo é classificada como POTENCIALMENTE CONTAMINADA, de acordo com o grau de contaminação?",
+      "alternativas": [
+        {
+          "texto": "Colecistectomia videolaparoscópica",
+          "correta": true
+        },
+        {
+          "texto": "Apendicectomia convencional por laparotomia",
+          "correta": false,
+          "comentario": "Apendicite = inflamação aguda: contaminada/infectada."
+        },
+        {
+          "texto": "Apendicectomia videolaparoscópica",
+          "correta": false,
+          "comentario": "Mesmo raciocínio: a via não muda a classificação."
+        },
+        {
+          "texto": "Hernioplastia inguinal convencional",
+          "correta": false,
+          "comentario": "Limpa."
+        },
+        {
+          "texto": "Hernioplastia inguinal laparoscópica",
+          "correta": false,
+          "comentario": "Limpa."
+        }
+      ],
+      "explicacao": "Potencialmente contaminada = abertura **controlada** de trato colonizado (biliar, digestivo, respiratório, urinário) **sem extravasamento** → colecistectomia eletiva.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "classificação"
+      ],
+      "referencia": "Banco ICTC — turmas 148, 151 e 154"
+    },
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "enunciado": "Qual dos fatores abaixo NÃO é fator definitivo de risco de infecção relacionado ao HOSPEDEIRO?",
+      "alternativas": [
+        {
+          "texto": "Infecção à distância",
+          "correta": false
+        },
+        {
+          "texto": "Idade avançada",
+          "correta": false
+        },
+        {
+          "texto": "Obesidade",
+          "correta": false
+        },
+        {
+          "texto": "Classificação ASA",
+          "correta": false
+        },
+        {
+          "texto": "Cirurgião inexperiente",
+          "correta": true
+        }
+      ],
+      "explicacao": "Cirurgião inexperiente é fator relacionado ao **procedimento/equipe**, não ao hospedeiro (paciente).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "fatores de risco"
+      ],
+      "referencia": "Banco ICTC — turma 148"
+    },
+    {
+      "id": "b09",
+      "tipo": "multipla",
+      "enunciado": "Em relação às infecções hospitalares, podemos afirmar que:",
+      "alternativas": [
+        {
+          "texto": "São menos frequentes em enfermarias com muitos leitos",
+          "correta": false
+        },
+        {
+          "texto": "Independem dos tipos de patologia da enfermaria",
+          "correta": false
+        },
+        {
+          "texto": "São geralmente provocadas por bactérias gram-negativas resistentes a quase todos os antibióticos",
+          "correta": true
+        },
+        {
+          "texto": "São geralmente provocadas por bactérias gram-positivas resistentes a quase todos os antibióticos",
+          "correta": false
+        },
+        {
+          "texto": "São geralmente provocadas por gram-negativos resistentes à penicilina cristalina",
+          "correta": false
+        }
+      ],
+      "explicacao": "Os compilados divergem (C × D); a resposta clássica do livro é **gram-negativos multirresistentes** (Pseudomonas, Klebsiella, Acinetobacter, enterobactérias).",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "infecção hospitalar"
+      ],
+      "referencia": "Banco ICTC — turma 129; gabarito revisado (compilados divergem)"
+    },
+    {
+      "id": "b10",
+      "tipo": "multipla",
+      "enunciado": "Ferida com características de infecção por anaeróbio; o Gram mostrou BACILOS GRAM-POSITIVOS. O germe provável é:",
+      "alternativas": [
+        {
+          "texto": "Bacteroides sp.",
+          "correta": false,
+          "comentario": "Bacilo gram-**negativo** anaeróbio."
+        },
+        {
+          "texto": "Clostridium",
+          "correta": true
+        },
+        {
+          "texto": "Peptococcus",
+          "correta": false,
+          "comentario": "Coco gram-positivo."
+        },
+        {
+          "texto": "Pseudomonas",
+          "correta": false,
+          "comentario": "Gram-negativo aeróbio."
+        },
+        {
+          "texto": "Diphtheroides",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Clostridium** = bacilo gram-positivo **anaeróbio** formador de esporos (gangrena gasosa — *C. perfringens*).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "microbiologia"
+      ],
+      "referencia": "Banco ICTC — turmas 148 e 151"
+    },
+    {
+      "id": "b11",
+      "tipo": "multipla",
+      "enunciado": "Em relação à antibioticoterapia profilática: I. É indicada principalmente em cirurgias limpas. II. Deve ser iniciada no pós-operatório imediato. III. Deve ser iniciada no pré-operatório. Assinale:",
+      "alternativas": [
+        {
+          "texto": "Somente I está correta",
+          "correta": false
+        },
+        {
+          "texto": "Somente II está correta",
+          "correta": false
+        },
+        {
+          "texto": "Somente III está correta",
+          "correta": true
+        },
+        {
+          "texto": "Somente I e III estão corretas",
+          "correta": false
+        },
+        {
+          "texto": "Somente II e III estão corretas",
+          "correta": false
+        }
+      ],
+      "explicacao": "I: errada — a profilaxia é indicada principalmente nas **potencialmente contaminadas e contaminadas** (nas limpas, só com prótese/alto risco). II: errada. III: correta (até 60 min antes da incisão).",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "profilaxia"
+      ],
+      "referencia": "Banco ICTC — turmas 148 e 154",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b12",
+      "tipo": "multipla",
+      "enunciado": "Dentre os antibióticos abaixo, qual apresenta mecanismo de ação sobre a parede celular bacteriana?",
+      "alternativas": [
+        {
+          "texto": "Penicilinas",
+          "correta": false
+        },
+        {
+          "texto": "Carbapenêmicos",
+          "correta": false
+        },
+        {
+          "texto": "Sulbactam-ampicilina",
+          "correta": false
+        },
+        {
+          "texto": "As alternativas A, B e C estão corretas",
+          "correta": true
+        },
+        {
+          "texto": "As alternativas A, B e C estão incorretas",
+          "correta": false
+        }
+      ],
+      "explicacao": "Todos são **β-lactâmicos**: inibem as PBPs (síntese de peptidoglicano da parede).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "mecanismo"
+      ],
+      "referencia": "Banco ICTC — turma 148",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b13",
+      "tipo": "multipla",
+      "enunciado": "Qual dos antibióticos abaixo tem ação BACTERIOSTÁTICA? (questão adaptada)",
+      "alternativas": [
+        {
+          "texto": "Penicilinas",
+          "correta": false
+        },
+        {
+          "texto": "Cefazolina",
+          "correta": false
+        },
+        {
+          "texto": "Clindamicina",
+          "correta": true
+        },
+        {
+          "texto": "Cefalotina",
+          "correta": false
+        },
+        {
+          "texto": "Meropenem",
+          "correta": false
+        }
+      ],
+      "explicacao": "Na prova (turmas 148, 151 e 154), a alternativa C era **ciprofloxacino** e o gabarito oficial marcou C. Mas **fluoroquinolonas são bactericidas** (inibem a DNA-girase). Por isso a questão foi adaptada: bacteriostáticos são **clindamicina**, macrolídeos, tetraciclinas, cloranfenicol e sulfas.\n\n**Na prova:** se aparecer de novo com ciprofloxacino, ele é a única alternativa que não é β-lactâmico — é o que a banca espera.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "mecanismo"
+      ],
+      "referencia": "Banco ICTC — turmas 148, 151 e 154; gabarito revisado (alternativa adaptada)",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b14",
+      "tipo": "multipla",
+      "enunciado": "Sobre infecção hospitalar, é correto afirmar que:",
+      "alternativas": [
+        {
+          "texto": "Pacientes vindos de outro hospital já infectados são considerados portadores de infecção hospitalar da unidade que os recebeu",
+          "correta": false,
+          "comentario": "É do hospital de **origem**."
+        },
+        {
+          "texto": "Será considerada hospitalar toda infecção que se manifestar a partir de 72 h após a admissão, quando o período de incubação for desconhecido",
+          "correta": true
+        },
+        {
+          "texto": "Infecção hospitalar é aquela que se manifesta durante a internação até a alta",
+          "correta": false,
+          "comentario": "Inclui manifestações após a alta relacionadas à internação/procedimento."
+        },
+        {
+          "texto": "É hospitalar a infecção em período de incubação no momento da admissão",
+          "correta": false,
+          "comentario": "Essa é **comunitária**."
+        },
+        {
+          "texto": "O diagnóstico deve descartar métodos de imagem e laboratoriais para reduzir custos",
+          "correta": false
+        }
+      ],
+      "explicacao": "Portaria 2.616/98: infecção hospitalar é a adquirida após a admissão; quando a incubação é desconhecida, considera-se hospitalar a que surge **após 72 h** da internação.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "infecção hospitalar"
+      ],
+      "referencia": "Banco ICTC — turma 129"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Classificação da ferida operatória",
+      "verso": "**Limpa:** não abre trato (hérnia). **Potencialmente contaminada:** abre trato sem extravasamento (colecistectomia). **Contaminada:** extravasamento, inflamação aguda sem pus. **Infectada:** pus, víscera perfurada.",
+      "tags": [
+        "classificação"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Colecistectomia videolaparoscópica eletiva: classificação",
+      "verso": "**Potencialmente contaminada.**\n\n**Não confunda:** Hernioplastia = limpa; apendicite = contaminada/infectada (aberta ou por vídeo).",
+      "tags": [
+        "classificação",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Profilaxia antibiótica: quando começar?",
+      "verso": "**Até 60 min antes da incisão** (cefazolina); repetir se > 4 h; não passar de 24 h.\n\n**Não confunda:** \"6 h antes\" e \"no pós-operatório imediato\" são as erradas.",
+      "tags": [
+        "profilaxia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — A profilaxia antibiótica é indicada principalmente em cirurgias limpas.",
+      "verso": "**FALSO.** Principalmente nas **potencialmente contaminadas** e contaminadas.",
+      "tags": [
+        "profilaxia",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Tratamento da infecção de ferida operatória",
+      "verso": "**Abrir a ferida e fazer curativos** (drenagem).\n\n**Não confunda:** Antibiótico isolado com a ferida fechada é a errada.",
+      "tags": [
+        "infecção de ferida",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — O uso de luvas dispensa a lavagem das mãos.",
+      "verso": "**FALSO.** Nunca dispensa.",
+      "tags": [
+        "lavagem das mãos",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Bacilo gram-positivo anaeróbio em ferida",
+      "verso": "***Clostridium*** (gangrena gasosa).\n\n**Não confunda:** *Bacteroides* é gram-**negativo**.",
+      "tags": [
+        "microbiologia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Infecção hospitalar: a partir de quando (incubação desconhecida)?",
+      "verso": "**72 h** após a admissão.\n\n**Não confunda:** Em incubação na admissão = comunitária.",
+      "tags": [
+        "infecção hospitalar",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Germes predominantes na infecção hospitalar",
+      "verso": "**Gram-negativos multirresistentes.**",
+      "tags": [
+        "infecção hospitalar",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "V ou F — Cirurgião inexperiente é fator de risco do hospedeiro.",
+      "verso": "**FALSO.** É fator do **procedimento**. Do hospedeiro: idade, obesidade, ASA, infecção à distância, diabetes, desnutrição.",
+      "tags": [
+        "fatores de risco",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Bactericidas × bacteriostáticos",
+      "verso": "**Bactericidas:** β-lactâmicos, aminoglicosídeos, fluoroquinolonas (cipro), vancomicina, metronidazol.\n**Bacteriostáticos:** tetraciclinas, macrolídeos, clindamicina, cloranfenicol, sulfas, linezolida.",
+      "tags": [
+        "mecanismo"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "V ou F — Penicilinas, carbapenêmicos e ampicilina-sulbactam agem na parede celular.",
+      "verso": "**VERDADEIRO.** Todos são β-lactâmicos.",
+      "tags": [
+        "mecanismo",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "Medidas perioperatórias que reduzem infecção do sítio",
+      "verso": "Evitar **hipotermia**, **FiO₂ alta**, controle glicêmico, tricotomia só se necessária (logo antes), profilaxia no tempo certo.",
+      "tags": [
+        "prevenção",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c14",
+      "tipo": "basico",
+      "frente": "Herniorrafia (cirurgia limpa) em jovem infectou. Interpretação da banca",
+      "verso": "**Falha na técnica asséptica.**",
+      "tags": [
+        "infecção de ferida",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

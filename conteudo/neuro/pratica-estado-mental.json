@@ -1,0 +1,267 @@
+{
+  "id": "neuro-pratica-estado-mental",
+  "materia": "Semiologia neurológica",
+  "grupo": "Exame neurológico na prática",
+  "tema": "Estado mental e linguagem",
+  "modulo": "M4",
+  "fonte": "Roteiro detalhado do exame neurológico (Medicina UFPE) e pacotes de semiologia neurológica",
+  "criadoEm": "2026-11-29",
+  "roteiro": "| Etapa | Como fazer | Alterado → significado |\n|---|---|---|\n| Nível de consciência | Observar, chamar, estímulo doloroso; **Glasgow** (3–15) | Sonolência, torpor, coma |\n| Orientação | Tempo (dia, mês, ano), espaço (local, cidade), pessoa | Desorientação temporal é a 1ª a aparecer (delirium, demência) |\n| Atenção | Soletrar MUNDO de trás para frente; 100 − 7 seriado | Delirium (desatenção é central) |\n| Memória | Registrar 3 palavras e evocar após alguns minutos; fatos recentes e antigos | Evocação ruim: Alzheimer (hipocampo) |\n| **Linguagem** (4 pontos) | **Percepção auditiva** (apontar objeto, ordens simples → complexas) · **percepção visual** (ordem escrita, ler e resumir) · **expressão verbal** (fala espontânea, automática — dias da semana, nomeação, **repetição**) · **expressão gráfica** (escrever nome, ditado, cópia) | Afasias |\n| Praxias | Gestos simbólicos (dar tchau, continência) e uso de objetos imaginários (pentear-se) | **Apraxia** ideomotora (parietal esquerdo) |\n| Gnosias | Reconhecer objeto pelo tato (**estereognosia**), visão, som | Agnosia (parietal/occipital) |\n| Rastreio | **MEEM** (0–30, corte pela escolaridade) ou **MoCA** (mais sensível a função executiva) | Comprometimento cognitivo |\n\n| Afasia | Fala | Compreensão | Repetição | Lesão |\n|---|---|---|---|---|\n| **Broca** (expressão) | **Não fluente**, agramatical, esforço | **Preservada** | Alterada | Frontal inferior esquerdo |\n| **Wernicke** (percepção) | **Fluente**, parafasias, jargão, neologismos | **Ruim** (não percebe o erro) | Alterada | Temporal superior posterior esquerdo |\n| Condução | Fluente | Preservada | **Muito alterada** | Fascículo arqueado |\n| Global | Não fluente | Ruim | Alterada | Território extenso da ACM |\n| Anômica (amnéstica) | Fluente com pausas e **perífrases** | Preservada | Preservada | Variada (difusa) |",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Paciente fala com dificuldade, em frases curtas e telegráficas (\"eu... casa... ir\"), mas executa corretamente ordens complexas e se frustra com os próprios erros. A afasia é do tipo:",
+      "alternativas": [
+        {
+          "texto": "Broca (expressão)",
+          "correta": true
+        },
+        {
+          "texto": "Wernicke (percepção)",
+          "correta": false,
+          "comentario": "Na de Wernicke a fala é **fluente** e a compreensão ruim."
+        },
+        {
+          "texto": "Condução",
+          "correta": false
+        },
+        {
+          "texto": "Global",
+          "correta": false
+        },
+        {
+          "texto": "Anômica",
+          "correta": false
+        }
+      ],
+      "explicacao": "Não fluente + compreensão preservada + consciência do déficit = **Broca** (frontal inferior esquerdo, ACM superior). Costuma vir com hemiparesia direita braquiofacial.",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "afasia"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Paciente fala muito, fluentemente, mas com palavras trocadas e inventadas, não entende o que lhe é dito e não percebe os erros. A afasia é:",
+      "alternativas": [
+        {
+          "texto": "Broca",
+          "correta": false
+        },
+        {
+          "texto": "Wernicke",
+          "correta": true
+        },
+        {
+          "texto": "Condução",
+          "correta": false
+        },
+        {
+          "texto": "Transcortical motora",
+          "correta": false
+        },
+        {
+          "texto": "Anômica",
+          "correta": false
+        }
+      ],
+      "explicacao": "Fluente com **parafasias/neologismos (jargonofasia)** e **compreensão ruim** = **Wernicke** (temporal posterior esquerdo, ACM inferior).",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "afasia"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Para diferenciar afasia de condução das demais, a prova mais útil é:",
+      "alternativas": [
+        {
+          "texto": "Nomeação de objetos",
+          "correta": false
+        },
+        {
+          "texto": "Repetição de frases",
+          "correta": true
+        },
+        {
+          "texto": "Fala automática (dias da semana)",
+          "correta": false
+        },
+        {
+          "texto": "Escrita do nome",
+          "correta": false
+        },
+        {
+          "texto": "Compreensão de ordens simples",
+          "correta": false
+        }
+      ],
+      "explicacao": "Na afasia de **condução** (fascículo arqueado) a fala é fluente e a compreensão boa, mas a **repetição** está desproporcionalmente alterada.",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "afasia"
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Pede-se ao paciente que mostre como se penteia e como se despede acenando. Ele entende a ordem, tem força normal, mas não consegue executar os gestos. O achado é:",
+      "alternativas": [
+        {
+          "texto": "Agnosia",
+          "correta": false
+        },
+        {
+          "texto": "Apraxia (ideomotora)",
+          "correta": true
+        },
+        {
+          "texto": "Afasia de Wernicke",
+          "correta": false
+        },
+        {
+          "texto": "Ataxia",
+          "correta": false
+        },
+        {
+          "texto": "Paresia",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Apraxia** = incapacidade de executar gestos aprendidos **sem** déficit motor, sensitivo ou de compreensão. Ideomotora: lesão **parietal esquerda**.",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "praxia"
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "discursiva",
+      "enunciado": "Como testar a linguagem no exame neurológico, segundo o roteiro (4 pontos)?",
+      "gabarito": "1) **Percepção auditiva:** apontar objetos nomeados ou descritos; ordens simples e complexas (prova dos papéis).\n2) **Percepção visual:** cumprir ordem escrita; ler em voz alta e resumir.\n3) **Expressão verbal:** fala espontânea (fluência, parafasias, prosódia), fala automática (dias da semana, meses), nomeação de objetos, repetição, frases elaboradas.\n4) **Expressão gráfica:** escrever nome/endereço, nomear por escrito, cópia, ditado, cálculo.",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "linguagem"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Os 4 pontos do exame da linguagem",
+      "verso": "**Percepção auditiva · percepção visual · expressão verbal · expressão gráfica.**",
+      "tags": [
+        "exame prático",
+        "linguagem"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Afasia de Broca",
+      "verso": "**Não fluente**, compreensão **preservada**, repetição alterada; frontal inferior esquerdo.\n\n**Não confunda:** Wernicke é fluente com compreensão ruim.",
+      "tags": [
+        "exame prático",
+        "afasia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Afasia de Wernicke",
+      "verso": "**Fluente**, parafasias e neologismos, compreensão **ruim**, não percebe o erro; temporal posterior esquerdo.",
+      "tags": [
+        "exame prático",
+        "afasia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Afasia de condução: o que mais se altera?",
+      "verso": "**Repetição** (fascículo arqueado).",
+      "tags": [
+        "exame prático",
+        "afasia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Perífrase",
+      "verso": "\"Rodeia\" a palavra sem conseguir dizê-la — típica da **afasia anômica**.",
+      "tags": [
+        "exame prático",
+        "afasia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — Na afasia de Broca o paciente compreende mal o que lhe é dito.",
+      "verso": "**FALSO.** A compreensão está **preservada**.",
+      "tags": [
+        "exame prático",
+        "afasia",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Apraxia × agnosia",
+      "verso": "**Apraxia:** não executa gestos (sem déficit motor). **Agnosia:** não reconhece (sem déficit sensorial).",
+      "tags": [
+        "exame prático",
+        "praxia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Teste rápido de atenção",
+      "verso": "Soletrar **MUNDO de trás para frente** ou **100 − 7** seriado.",
+      "tags": [
+        "exame prático",
+        "estado mental",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — O MoCA é mais sensível que o MEEM para alterações executivas e comprometimento leve.",
+      "verso": "**VERDADEIRO.** MEEM: 30 pontos, corte pela escolaridade.",
+      "tags": [
+        "exame prático",
+        "estado mental",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Primeira orientação a se perder no delirium/demência",
+      "verso": "**Temporal.**",
+      "tags": [
+        "exame prático",
+        "estado mental",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

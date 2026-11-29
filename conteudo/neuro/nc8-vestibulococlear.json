@@ -168,6 +168,11 @@
     { "id": "c09", "tipo": "basico", "tags": ["VPPB"], "frente": "VPPB: diagnóstico e tratamento", "verso": "Vertigem de segundos com mudança de posição. **Diagnóstico:** Dix-Hallpike (canal posterior). **Tratamento:** manobra de Epley." },
     { "id": "c10", "tipo": "basico", "tags": ["prova calórica"], "frente": "Prova calórica (COWS)", "verso": "Fase **rápida**: **C**old → **O**pposite; **W**arm → **S**ame.\nÁgua fria na orelha D: fase lenta para D, rápida para E. Sem resposta = lesão do tronco (coma)." },
     { "id": "c11", "tipo": "basico", "tags": ["vestibular"], "frente": "Tontura × vertigem", "verso": "**Tontura:** sensação vaga de desequilíbrio.\n**Vertigem:** ilusão de movimento (rotatória), típica de doença vestibular." },
-    { "id": "c12", "tipo": "basico", "tags": ["audição"], "frente": "Comportamentos de quem ouve mal", "verso": "Fala alto, pede para repetir (\"hã?\"), vira o melhor ouvido para quem fala, põe a mão em concha atrás da orelha, olha para os lábios." }
+    { "id": "c12", "tipo": "basico", "tags": ["audição"], "frente": "Comportamentos de quem ouve mal", "verso": "Fala alto, pede para repetir (\"hã?\"), vira o melhor ouvido para quem fala, põe a mão em concha atrás da orelha, olha para os lábios." },
+    {"id": "cp01", "tipo": "basico", "frente": "Weber lateraliza para a esquerda com Rinne positivo bilateral", "verso": "**Neurossensorial direita** (Weber vai para o lado **são** na neurossensorial).", "tags": ["NC VIII", "pergunta de prova"]},
+    {"id": "cp02", "tipo": "basico", "frente": "V ou F — Na perda condutiva, o Rinne é positivo.", "verso": "**FALSO.** É **negativo** (via óssea > aérea).", "tags": ["NC VIII", "V ou F"]},
+    {"id": "cp03", "tipo": "basico", "frente": "HINTS que sugere AVC (e não neurite vestibular)", "verso": "**Head impulse normal**, nistagmo que **muda de direção**, **skew** presente.", "tags": ["NC VIII", "pergunta de prova"]},
+    {"id": "cp04", "tipo": "basico", "frente": "Dix-Hallpike positivo", "verso": "**VPPB** (canal posterior): nistagmo torcional com latência, fatigável.", "tags": ["NC VIII", "pergunta de prova"]},
+    {"id": "cp05", "tipo": "basico", "frente": "V ou F — Na prova calórica com água fria, o nistagmo bate para o lado oposto ao irrigado.", "verso": "**VERDADEIRO.** COWS: Cold → Opposite, Warm → Same.", "tags": ["NC VIII", "V ou F"]}
   ]
 }

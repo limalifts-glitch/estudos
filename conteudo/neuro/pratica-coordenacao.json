@@ -1,0 +1,255 @@
+{
+  "id": "neuro-pratica-coordenacao",
+  "materia": "Semiologia neurológica",
+  "grupo": "Exame neurológico na prática",
+  "tema": "Coordenação e equilíbrio",
+  "modulo": "M4",
+  "fonte": "Roteiro detalhado do exame neurológico (Medicina UFPE) e pacotes de semiologia neurológica",
+  "criadoEm": "2026-11-29",
+  "roteiro": "**Primeiro passo:** diferenciar ataxia **sensitiva** (cordão posterior), **cerebelar** e **vestibular**.\n\n| Prova | Como fazer | Alterada em |\n|---|---|---|\n| **Romberg** | Em pé, pés juntos, braços ao lado; **olhos abertos e depois fechados**; examinador protegendo | **Positivo** = só cai/oscila muito **ao fechar os olhos** → **sensitiva**. Vestibular: cai após latência, para o **lado lesado**, e a direção muda com a posição da cabeça. **Cerebelar: instável já de olhos abertos — Romberg não se aplica (negativo)** |\n| Romberg sensibilizado | Um pé à frente do outro (tandem) ou apoio unipodal | Déficits leves |\n| **Índex-nariz** | Braço estendido, levar o indicador à ponta do nariz, olhos abertos e fechados, cada lado | Cerebelar: **dismetria**, decomposição, **tremor de intenção** (não melhora com a visão). Sensitiva: erra **de olhos fechados** |\n| **Calcanhar-joelho** | Deitado, levar o calcanhar ao joelho oposto e deslizar pela crista da tíbia | Mesmo raciocínio nos MMII |\n| **Diadococinesia** | Pronação/supinação rápidas, bater a mão na coxa | **Disdiadococinesia** (lento, irregular) no lado cerebelar |\n| **Rebote (Stewart-Holmes)** | Paciente flete o antebraço contra resistência; examinador solta de repente (protegendo o rosto) | Cerebelar: o braço **não freia** e bate no rosto |\n| Braços estendidos (olhos fechados) | Desvio dos índices | **Cerebelar:** um braço desvia para o lado lesado · **Vestibular:** os dois desviam para o lado lesado · Sensitiva: movimentos pseudoatetoides |\n\n- **Neocerebelo** (hemisférios): provas **apendiculares** alteradas, do **mesmo lado** da lesão, hipotonia, tremor de intenção, fala escandida.\n- **Paleo/arquicerebelo** (vérmis): ataxia **axial** (tronco), marcha ebriosa, base alargada; provas apendiculares quase normais.",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Paciente fica estável de pé com os pés juntos e olhos abertos, mas oscila muito e quase cai assim que fecha os olhos, para qualquer lado. A lesão está em:",
+      "alternativas": [
+        {
+          "texto": "Hemisfério cerebelar",
+          "correta": false
+        },
+        {
+          "texto": "Cordão posterior (propriocepção) — ataxia sensitiva",
+          "correta": true
+        },
+        {
+          "texto": "Vérmis cerebelar",
+          "correta": false
+        },
+        {
+          "texto": "Via piramidal",
+          "correta": false
+        },
+        {
+          "texto": "Núcleos da base",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Romberg positivo** = a visão compensava a falta de **propriocepção** (cordão posterior: tabes, deficiência de B12, polineuropatia). No cerebelar, a instabilidade existe já de olhos abertos.",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "Romberg"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Na prova índex-nariz à direita, o dedo oscila cada vez mais ao se aproximar do nariz e passa do alvo, igualmente com olhos abertos ou fechados. O achado e a lesão são:",
+      "alternativas": [
+        {
+          "texto": "Ataxia sensitiva; cordão posterior direito",
+          "correta": false
+        },
+        {
+          "texto": "Dismetria e tremor de intenção; hemisfério cerebelar direito",
+          "correta": true
+        },
+        {
+          "texto": "Tremor de repouso; Parkinson",
+          "correta": false
+        },
+        {
+          "texto": "Dismetria; hemisfério cerebelar esquerdo",
+          "correta": false
+        },
+        {
+          "texto": "Apraxia; parietal esquerdo",
+          "correta": false
+        }
+      ],
+      "explicacao": "Tremor de **intenção** + **dismetria** que **não melhora com a visão** = **cerebelo**, do **mesmo lado** (o cerebelo controla o hemicorpo ipsilateral).",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "coordenação"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Na prova de Romberg, o paciente cai sempre para a esquerda após alguns segundos de olhos fechados; ao girar a cabeça para a direita, passa a cair para trás. A lesão é:",
+      "alternativas": [
+        {
+          "texto": "Cerebelar esquerda",
+          "correta": false
+        },
+        {
+          "texto": "Cordão posterior esquerdo",
+          "correta": false
+        },
+        {
+          "texto": "Vestibular esquerda",
+          "correta": true
+        },
+        {
+          "texto": "Vestibular direita",
+          "correta": false
+        },
+        {
+          "texto": "Piramidal",
+          "correta": false
+        }
+      ],
+      "explicacao": "Queda **com latência**, para o **lado lesado**, que **muda com a posição da cabeça** = **vestibular** (\"Romberg estereotipado\"). A cerebelar não muda com a cabeça.",
+      "dificuldade": "dificil",
+      "tags": [
+        "exame prático",
+        "Romberg"
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Paciente alcoolista com marcha de base alargada e instabilidade do tronco, mas com índex-nariz e calcanhar-joelho praticamente normais. A lesão predomina em:",
+      "alternativas": [
+        {
+          "texto": "Hemisférios cerebelares",
+          "correta": false
+        },
+        {
+          "texto": "Vérmis cerebelar (ataxia axial)",
+          "correta": true
+        },
+        {
+          "texto": "Cordões posteriores",
+          "correta": false
+        },
+        {
+          "texto": "Nervos periféricos",
+          "correta": false
+        },
+        {
+          "texto": "Labirinto",
+          "correta": false
+        }
+      ],
+      "explicacao": "Degeneração alcoólica atinge o **vérmis** anterior: ataxia **axial**/marcha, com provas apendiculares quase normais.",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "coordenação"
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "discursiva",
+      "enunciado": "Como você pesquisa a prova do rebote (Stewart-Holmes) e o que significa o resultado positivo?",
+      "gabarito": "Paciente sentado, **flete o antebraço contra a resistência** da mão do examinador, que **solta de repente**, protegendo o rosto do paciente com a outra mão. Normal: o movimento é freado imediatamente. **Positivo**: o braço não freia (assinergia, falta de controle do antagonista) e vai em direção ao rosto → **síndrome cerebelar** ipsilateral.",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "coordenação"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Romberg positivo significa…",
+      "verso": "Oscila/cai **só de olhos fechados** → **ataxia sensitiva** (cordão posterior).\n\n**Não confunda:** Cerebelar já é instável de olhos abertos.",
+      "tags": [
+        "exame prático",
+        "Romberg",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "V ou F — Pacientes cerebelares têm sinal de Romberg positivo.",
+      "verso": "**FALSO.** São instáveis **mesmo de olhos abertos**; o Romberg não discrimina (considera-se negativo).",
+      "tags": [
+        "exame prático",
+        "Romberg",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Romberg vestibular",
+      "verso": "Queda **com latência** para o **lado lesado**, que **muda com a posição da cabeça**.",
+      "tags": [
+        "exame prático",
+        "Romberg",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Ataxia sensitiva × cerebelar no índex-nariz",
+      "verso": "**Sensitiva:** erra **só de olhos fechados**.\n**Cerebelar:** dismetria e tremor de intenção **mesmo de olhos abertos**, do lado da lesão.",
+      "tags": [
+        "exame prático",
+        "coordenação"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Lado da lesão cerebelar em relação aos sinais",
+      "verso": "**Mesmo lado** (ipsilateral).",
+      "tags": [
+        "exame prático",
+        "coordenação",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Disdiadococinesia",
+      "verso": "Movimentos alternados rápidos lentos e irregulares → **cerebelo**.",
+      "tags": [
+        "exame prático",
+        "coordenação",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Vérmis × hemisfério cerebelar",
+      "verso": "**Vérmis:** ataxia axial, marcha ebriosa. **Hemisfério:** ataxia apendicular ipsilateral, tremor de intenção.",
+      "tags": [
+        "exame prático",
+        "coordenação",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Desvio dos braços estendidos de olhos fechados: cerebelar × vestibular",
+      "verso": "**Cerebelar:** um braço desvia para o lado lesado. **Vestibular:** os **dois** desviam para o lado lesado.",
+      "tags": [
+        "exame prático",
+        "coordenação",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — Na prova do rebote, o examinador deve proteger o rosto do paciente.",
+      "verso": "**VERDADEIRO.** O braço cerebelar não freia e pode atingir o rosto.",
+      "tags": [
+        "exame prático",
+        "coordenação",
+        "V ou F"
+      ]
+    }
+  ]
+}

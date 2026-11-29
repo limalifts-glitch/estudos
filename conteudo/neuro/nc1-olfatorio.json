@@ -134,6 +134,10 @@
     { "id": "c10", "tipo": "cloze", "tags": ["neurodegenerativas"], "texto": "A hiposmia é sintoma {{c1::prodrômico}} da doença de Parkinson, junto com constipação e {{c2::transtorno comportamental do sono REM}}." },
     { "id": "c11", "tipo": "basico", "tags": ["distúrbios"], "frente": "Anosmia, hiposmia, hiperosmia, parosmia e cacosmia", "verso": "- **Anosmia:** perda do olfato\n- **Hiposmia:** redução\n- **Hiperosmia:** aumento (funcional, enxaqueca)\n- **Parosmia:** percepção distorcida de um odor\n- **Cacosmia:** percepção de odor desagradável" },
     { "id": "c12", "tipo": "basico", "tags": ["distúrbios"], "frente": "Crise uncinada", "verso": "Crise do lobo temporal mesial (úncus) com **aura olfatória/gustativa desagradável** e automatismos orais (estalar de lábios)." },
-    { "id": "c13", "tipo": "basico", "tags": ["distúrbios"], "frente": "Por que o paciente com anosmia se queixa de \"perda do paladar\"?", "verso": "Porque o **sabor** é uma síntese de gustação + olfato; sem olfato, os alimentos perdem o sabor." }
+    { "id": "c13", "tipo": "basico", "tags": ["distúrbios"], "frente": "Por que o paciente com anosmia se queixa de \"perda do paladar\"?", "verso": "Porque o **sabor** é uma síntese de gustação + olfato; sem olfato, os alimentos perdem o sabor." },
+    {"id": "cp01", "tipo": "basico", "frente": "Anosmia unilateral + atrofia óptica ipsilateral + papiledema contralateral", "verso": "**Síndrome de Foster Kennedy** (meningioma da goteira olfatória/frontal).", "tags": ["NC I", "pergunta de prova"]},
+    {"id": "cp02", "tipo": "basico", "frente": "V ou F — Amônia é uma boa substância para testar o olfato.", "verso": "**FALSO.** Irritantes estimulam o **trigêmeo**; use café, cravo, sabonete.", "tags": ["NC I", "V ou F"]},
+    {"id": "cp03", "tipo": "basico", "frente": "Crises uncinadas", "verso": "Alucinações olfatórias desagradáveis (cacosmia) → foco no **úncus** (lobo temporal).", "tags": ["NC I", "pergunta de prova"]},
+    {"id": "cp04", "tipo": "basico", "frente": "V ou F — Parosmia indica geralmente lesão periférica do nervo olfatório.", "verso": "**FALSO.** Distorção da percepção de um odor real costuma ser **central** (temporal) ou pós-viral.", "tags": ["NC I", "V ou F"]}
   ]
 }

@@ -168,6 +168,11 @@
     { "id": "c10", "tipo": "basico", "tags": ["exame clínico"], "frente": "Exame sensitivo da face: cuidados", "verso": "Comparar lados e ramos; perguntar se é igual (sem sugerir diferença); comparar perioral × posterior; comparar dor × tato (dissociação); propriocepção não é testável na face." },
     { "id": "c11", "tipo": "basico", "tags": ["exame motor"], "frente": "Mandíbula pendente (fraqueza bilateral grave da mastigação)", "verso": "Sugere doença do neurônio motor, da junção neuromuscular (ex.: miastenia) ou miopatia." },
     { "id": "c12", "tipo": "basico", "tags": ["reflexos"], "frente": "Reflexo esternutatório", "verso": "Estímulo da mucosa nasal → franzir do nariz, fechar dos olhos, \"espirro\". Aferência **V1**; útil para conferir o reflexo corneano." },
-    { "id": "c13", "tipo": "basico", "tags": ["dor"], "frente": "Neuralgia do trigêmeo", "verso": "Dor em choque, paroxística, em território de V2/V3, desencadeada por gatilhos (mastigar, escovar dentes). Associada a compressão vascular da raiz sensitiva." }
+    { "id": "c13", "tipo": "basico", "tags": ["dor"], "frente": "Neuralgia do trigêmeo", "verso": "Dor em choque, paroxística, em território de V2/V3, desencadeada por gatilhos (mastigar, escovar dentes). Associada a compressão vascular da raiz sensitiva." },
+    {"id": "cp01", "tipo": "basico", "frente": "Forames dos ramos do V", "verso": "**V1** fissura orbital superior · **V2** forame redondo · **V3** forame oval.", "tags": ["NC V", "pergunta de prova"]},
+    {"id": "cp02", "tipo": "basico", "frente": "V ou F — Na lesão motora do V, a mandíbula desvia para o lado são ao abrir a boca.", "verso": "**FALSO.** Desvia para o lado **lesado**.", "tags": ["NC V", "V ou F"]},
+    {"id": "cp03", "tipo": "basico", "frente": "Ângulo da mandíbula na sensibilidade da face", "verso": "É inervado por **C2–C3** (auricular magno), **não** pelo trigêmeo — útil para detectar simulação.", "tags": ["NC V", "pergunta de prova"]},
+    {"id": "cp04", "tipo": "basico", "frente": "Padrão \"em casca de cebola\" na face", "verso": "Lesão do **núcleo espinal do V** (bulbo/medula cervical alta): perda concêntrica de dor e temperatura.", "tags": ["NC V", "pergunta de prova"]},
+    {"id": "cp05", "tipo": "basico", "frente": "V ou F — O reflexo mandibular exaltado sugere lesão supranuclear (acima da ponte).", "verso": "**VERDADEIRO.** Normalmente é ausente ou mínimo.", "tags": ["NC V", "V ou F"]}
   ]
 }

@@ -1,0 +1,637 @@
+{
+  "id": "topo-estacoes-imagem",
+  "materia": "ICTC",
+  "grupo": "Anatomia: prova prática",
+  "tema": "Estações em imagem",
+  "modulo": "M4",
+  "fonte": "Prova prática de anatomia topográfica com gabarito (compilado de provas de ICTC)",
+  "criadoEm": "2026-11-29",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "**Estação 1** — Qual estrutura está apontada (vistas medial e lateral do osso do quadril)?",
+      "alternativas": [
+        {
+          "texto": "Canal obturatório",
+          "correta": true
+        },
+        {
+          "texto": "Forame isquiático menor",
+          "correta": false
+        },
+        {
+          "texto": "Forame isquiático maior",
+          "correta": false
+        },
+        {
+          "texto": "Canal pudendo (de Alcock)",
+          "correta": false
+        },
+        {
+          "texto": "Anel femoral",
+          "correta": false
+        }
+      ],
+      "explicacao": "Abertura na parte superior da **membrana obturadora** por onde passam o **nervo e os vasos obturatórios**.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "estação",
+        "imagem"
+      ],
+      "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
+      "imagem": "img/topografica/estacao-01.jpg"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "**Estação 2** — Qual estrutura está apontada (vista posterior da coxa)?",
+      "alternativas": [
+        {
+          "texto": "Nervo isquiático",
+          "correta": true
+        },
+        {
+          "texto": "Nervo femoral",
+          "correta": false
+        },
+        {
+          "texto": "Nervo obturatório",
+          "correta": false
+        },
+        {
+          "texto": "Artéria femoral profunda",
+          "correta": false
+        },
+        {
+          "texto": "Nervo cutâneo femoral posterior",
+          "correta": false
+        }
+      ],
+      "explicacao": "Maior nervo do corpo, desce no compartimento posterior da coxa, profundo ao bíceps femoral, e se divide (geralmente na fossa poplítea) em tibial e fibular comum.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "estação",
+        "imagem"
+      ],
+      "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
+      "imagem": "img/topografica/estacao-02.jpg"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "**Estação 3** — Qual músculo está apontado (planta do pé)?",
+      "alternativas": [
+        {
+          "texto": "Músculo quadrado plantar",
+          "correta": true
+        },
+        {
+          "texto": "Flexor curto dos dedos",
+          "correta": false
+        },
+        {
+          "texto": "Abdutor do hálux",
+          "correta": false
+        },
+        {
+          "texto": "Lumbricais",
+          "correta": false
+        },
+        {
+          "texto": "Adutor do hálux",
+          "correta": false
+        }
+      ],
+      "explicacao": "2ª camada plantar: o **quadrado plantar** insere-se no tendão do flexor longo dos dedos.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "estação",
+        "imagem"
+      ],
+      "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
+      "imagem": "img/topografica/estacao-03.jpg"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "**Estação 4** — Qual estrutura está apontada (dorso do pé)?",
+      "alternativas": [
+        {
+          "texto": "Artéria dorsal do pé",
+          "correta": true
+        },
+        {
+          "texto": "Artéria tibial anterior",
+          "correta": false
+        },
+        {
+          "texto": "Artéria arqueada",
+          "correta": false
+        },
+        {
+          "texto": "Artéria fibular",
+          "correta": false
+        },
+        {
+          "texto": "Artéria plantar medial",
+          "correta": false
+        }
+      ],
+      "explicacao": "Continuação da **tibial anterior** após o retináculo dos extensores; pulso pedioso, lateral ao tendão do extensor longo do hálux.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "estação",
+        "imagem"
+      ],
+      "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
+      "imagem": "img/topografica/estacao-04.jpg"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "**Estação 5** — Qual estrutura está apontada (região inguinal)?",
+      "alternativas": [
+        {
+          "texto": "Anel inguinal superficial",
+          "correta": true
+        },
+        {
+          "texto": "Anel inguinal profundo",
+          "correta": false
+        },
+        {
+          "texto": "Anel femoral",
+          "correta": false
+        },
+        {
+          "texto": "Trígono de Hesselbach",
+          "correta": false
+        },
+        {
+          "texto": "Canal obturatório",
+          "correta": false
+        }
+      ],
+      "explicacao": "Abertura na aponeurose do **oblíquo externo**, acima e lateral ao tubérculo púbico.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "estação",
+        "imagem"
+      ],
+      "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
+      "imagem": "img/topografica/estacao-05.jpg"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "**Estação 6** — Qual estrutura está apontada (punho, vista anterior)?",
+      "alternativas": [
+        {
+          "texto": "Retináculo dos flexores",
+          "correta": true
+        },
+        {
+          "texto": "Retináculo dos extensores",
+          "correta": false
+        },
+        {
+          "texto": "Aponeurose palmar",
+          "correta": false
+        },
+        {
+          "texto": "Ligamento carpal palmar",
+          "correta": false
+        },
+        {
+          "texto": "Ligamento pisohamato",
+          "correta": false
+        }
+      ],
+      "explicacao": "O **retináculo dos flexores** (ligamento carpal transverso) é o teto do **túnel do carpo** (mediano + 9 tendões).",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "estação",
+        "imagem"
+      ],
+      "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
+      "imagem": "img/topografica/estacao-06.jpg"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "**Estação 7** — Qual estrutura está apontada (antebraço, região do cotovelo)?",
+      "alternativas": [
+        {
+          "texto": "Ramo profundo do nervo radial",
+          "correta": true
+        },
+        {
+          "texto": "Ramo superficial do nervo radial",
+          "correta": false
+        },
+        {
+          "texto": "Nervo mediano",
+          "correta": false
+        },
+        {
+          "texto": "Nervo ulnar",
+          "correta": false
+        },
+        {
+          "texto": "Nervo musculocutâneo",
+          "correta": false
+        }
+      ],
+      "explicacao": "Na fossa cubital o radial divide-se: o **ramo profundo** (interósseo posterior) atravessa o supinador e inerva o compartimento posterior; o superficial é sensitivo.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "estação",
+        "imagem"
+      ],
+      "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
+      "imagem": "img/topografica/estacao-07.jpg"
+    },
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "enunciado": "**Estação 8** — Qual músculo está apontado (face)?",
+      "alternativas": [
+        {
+          "texto": "Músculo orbicular do olho, parte palpebral",
+          "correta": true
+        },
+        {
+          "texto": "Músculo orbicular do olho, parte orbital",
+          "correta": false
+        },
+        {
+          "texto": "Músculo levantador da pálpebra superior",
+          "correta": false
+        },
+        {
+          "texto": "Músculo corrugador do supercílio",
+          "correta": false
+        },
+        {
+          "texto": "Músculo prócero",
+          "correta": false
+        }
+      ],
+      "explicacao": "A **parte palpebral** fica nas pálpebras e fecha o olho suavemente (piscar); a orbital, ao redor da órbita, fecha com força. Inervação: **n. facial (VII)**.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "estação",
+        "imagem"
+      ],
+      "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
+      "imagem": "img/topografica/estacao-08.jpg"
+    },
+    {
+      "id": "b09",
+      "tipo": "multipla",
+      "enunciado": "**Estação 9** — Qual estrutura está apontada (pescoço, bifurcação carotídea)?",
+      "alternativas": [
+        {
+          "texto": "Seio carotídeo",
+          "correta": true
+        },
+        {
+          "texto": "Corpo (glomo) carotídeo",
+          "correta": false
+        },
+        {
+          "texto": "Artéria carótida externa",
+          "correta": false
+        },
+        {
+          "texto": "Bulbo da veia jugular interna",
+          "correta": false
+        },
+        {
+          "texto": "Artéria tireóidea superior",
+          "correta": false
+        }
+      ],
+      "explicacao": "Dilatação no início da **carótida interna**: **barorreceptor** (n. glossofaríngeo). O corpo carotídeo é **quimiorreceptor**.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "estação",
+        "imagem"
+      ],
+      "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
+      "imagem": "img/topografica/estacao-09.jpg"
+    },
+    {
+      "id": "b10",
+      "tipo": "multipla",
+      "enunciado": "**Estação 10** — Qual estrutura está apontada (perna direita, vista posterior)?",
+      "alternativas": [
+        {
+          "texto": "Músculo gastrocnêmio, cabeça medial",
+          "correta": true
+        },
+        {
+          "texto": "Músculo gastrocnêmio, cabeça lateral",
+          "correta": false
+        },
+        {
+          "texto": "Músculo sóleo",
+          "correta": false
+        },
+        {
+          "texto": "Músculo plantar",
+          "correta": false
+        },
+        {
+          "texto": "Músculo semimembranáceo",
+          "correta": false
+        }
+      ],
+      "explicacao": "A cabeça **medial** é maior e desce mais; ambas as cabeças limitam inferiormente a fossa poplítea.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "estação",
+        "imagem"
+      ],
+      "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
+      "imagem": "img/topografica/estacao-10.jpg"
+    },
+    {
+      "id": "b11",
+      "tipo": "multipla",
+      "enunciado": "**Estação 11** — Integração com anatomia radiológica: em que lobo está a consolidação pulmonar destas radiografias (PA e perfil)?",
+      "alternativas": [
+        {
+          "texto": "Lobo inferior direito",
+          "correta": true
+        },
+        {
+          "texto": "Lobo médio",
+          "correta": false
+        },
+        {
+          "texto": "Lobo superior direito",
+          "correta": false
+        },
+        {
+          "texto": "Língula",
+          "correta": false
+        },
+        {
+          "texto": "Lobo inferior esquerdo",
+          "correta": false
+        }
+      ],
+      "explicacao": "Gabarito do compilado: **lobo inferior direito**. Como raciocinar: no **perfil**, o lobo inferior fica **posterior à fissura oblíqua** e o médio fica anterior (entre a horizontal e a oblíqua). No **PA**, o lobo **médio** apaga a **borda cardíaca direita** e o **inferior** apaga a **cúpula diafragmática** (sinal da silhueta).",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "estação",
+        "imagem"
+      ],
+      "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
+      "imagem": "img/topografica/estacao-11.jpg"
+    },
+    {
+      "id": "b12",
+      "tipo": "multipla",
+      "enunciado": "**Estação 12** — Integração com anatomia radiológica: quais estruturas estão apontadas nesta TC axial de abdome?",
+      "alternativas": [
+        {
+          "texto": "Músculos retos do abdome",
+          "correta": true
+        },
+        {
+          "texto": "Músculos oblíquos externos",
+          "correta": false
+        },
+        {
+          "texto": "Músculos psoas maiores",
+          "correta": false
+        },
+        {
+          "texto": "Músculos transversos do abdome",
+          "correta": false
+        },
+        {
+          "texto": "Linha alba",
+          "correta": false
+        }
+      ],
+      "explicacao": "Os **retos** ficam de cada lado da linha alba, na parede anterior, dentro da bainha do reto.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "estação",
+        "imagem"
+      ],
+      "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
+      "imagem": "img/topografica/estacao-12.jpg"
+    },
+    {
+      "id": "b13",
+      "tipo": "multipla",
+      "enunciado": "**Estação 13** — Qual é o músculo apontado (períneo feminino)?",
+      "alternativas": [
+        {
+          "texto": "Músculo transverso superficial do períneo",
+          "correta": true
+        },
+        {
+          "texto": "Músculo bulboesponjoso",
+          "correta": false
+        },
+        {
+          "texto": "Músculo isquiocavernoso",
+          "correta": false
+        },
+        {
+          "texto": "Músculo esfíncter externo do ânus",
+          "correta": false
+        },
+        {
+          "texto": "Músculo levantador do ânus",
+          "correta": false
+        }
+      ],
+      "explicacao": "Corre transversalmente do túber isquiático ao **corpo do períneo**, no espaço superficial.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "estação",
+        "imagem"
+      ],
+      "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
+      "imagem": "img/topografica/estacao-13.jpg"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Estação 1: Qual estrutura está apontada (vistas medial e lateral do osso do quadril)?",
+      "verso": "**Canal obturatório.** Abertura na parte superior da **membrana obturadora** por onde passam o **nervo e os vasos obturatórios**.",
+      "tags": [
+        "estação",
+        "imagem"
+      ],
+      "imagem": "img/topografica/estacao-01.jpg"
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Estação 2: Qual estrutura está apontada (vista posterior da coxa)?",
+      "verso": "**Nervo isquiático.** Maior nervo do corpo, desce no compartimento posterior da coxa, profundo ao bíceps femoral, e se divide (geralmente na fossa poplítea) em tibial e fibular comum.",
+      "tags": [
+        "estação",
+        "imagem"
+      ],
+      "imagem": "img/topografica/estacao-02.jpg"
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Estação 3: Qual músculo está apontado (planta do pé)?",
+      "verso": "**Músculo quadrado plantar.** 2ª camada plantar: o **quadrado plantar** insere-se no tendão do flexor longo dos dedos.",
+      "tags": [
+        "estação",
+        "imagem"
+      ],
+      "imagem": "img/topografica/estacao-03.jpg"
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Estação 4: Qual estrutura está apontada (dorso do pé)?",
+      "verso": "**Artéria dorsal do pé.** Continuação da **tibial anterior** após o retináculo dos extensores; pulso pedioso, lateral ao tendão do extensor longo do hálux.",
+      "tags": [
+        "estação",
+        "imagem"
+      ],
+      "imagem": "img/topografica/estacao-04.jpg"
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Estação 5: Qual estrutura está apontada (região inguinal)?",
+      "verso": "**Anel inguinal superficial.** Abertura na aponeurose do **oblíquo externo**, acima e lateral ao tubérculo púbico.",
+      "tags": [
+        "estação",
+        "imagem"
+      ],
+      "imagem": "img/topografica/estacao-05.jpg"
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Estação 6: Qual estrutura está apontada (punho, vista anterior)?",
+      "verso": "**Retináculo dos flexores.** O **retináculo dos flexores** (ligamento carpal transverso) é o teto do **túnel do carpo** (mediano + 9 tendões).",
+      "tags": [
+        "estação",
+        "imagem"
+      ],
+      "imagem": "img/topografica/estacao-06.jpg"
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Estação 7: Qual estrutura está apontada (antebraço, região do cotovelo)?",
+      "verso": "**Ramo profundo do nervo radial.** Na fossa cubital o radial divide-se: o **ramo profundo** (interósseo posterior) atravessa o supinador e inerva o compartimento posterior; o superficial é sensitivo.",
+      "tags": [
+        "estação",
+        "imagem"
+      ],
+      "imagem": "img/topografica/estacao-07.jpg"
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Estação 8: Qual músculo está apontado (face)?",
+      "verso": "**Músculo orbicular do olho, parte palpebral.** A **parte palpebral** fica nas pálpebras e fecha o olho suavemente (piscar); a orbital, ao redor da órbita, fecha com força. Inervação: **n. facial (VII)**.",
+      "tags": [
+        "estação",
+        "imagem"
+      ],
+      "imagem": "img/topografica/estacao-08.jpg"
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Estação 9: Qual estrutura está apontada (pescoço, bifurcação carotídea)?",
+      "verso": "**Seio carotídeo.** Dilatação no início da **carótida interna**: **barorreceptor** (n. glossofaríngeo). O corpo carotídeo é **quimiorreceptor**.",
+      "tags": [
+        "estação",
+        "imagem"
+      ],
+      "imagem": "img/topografica/estacao-09.jpg"
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Estação 10: Qual estrutura está apontada (perna direita, vista posterior)?",
+      "verso": "**Músculo gastrocnêmio, cabeça medial.** A cabeça **medial** é maior e desce mais; ambas as cabeças limitam inferiormente a fossa poplítea.",
+      "tags": [
+        "estação",
+        "imagem"
+      ],
+      "imagem": "img/topografica/estacao-10.jpg"
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Estação 11: Integração com anatomia radiológica: em que lobo está a consolidação pulmonar destas radiografias (PA e perfil)?",
+      "verso": "**Lobo inferior direito.** Gabarito do compilado: **lobo inferior direito**. Como raciocinar: no **perfil**, o lobo inferior fica **posterior à fissura oblíqua** e o médio fica anterior (entre a horizontal e a oblíqua). No **PA**, o lobo **médio** apaga a **borda cardíaca direita** e o **inferior** apaga a **cúpula diafragmática** (sinal da silhueta).",
+      "tags": [
+        "estação",
+        "imagem"
+      ],
+      "imagem": "img/topografica/estacao-11.jpg"
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Estação 12: Integração com anatomia radiológica: quais estruturas estão apontadas nesta TC axial de abdome?",
+      "verso": "**Músculos retos do abdome.** Os **retos** ficam de cada lado da linha alba, na parede anterior, dentro da bainha do reto.",
+      "tags": [
+        "estação",
+        "imagem"
+      ],
+      "imagem": "img/topografica/estacao-12.jpg"
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "Estação 13: Qual é o músculo apontado (períneo feminino)?",
+      "verso": "**Músculo transverso superficial do períneo.** Corre transversalmente do túber isquiático ao **corpo do períneo**, no espaço superficial.",
+      "tags": [
+        "estação",
+        "imagem"
+      ],
+      "imagem": "img/topografica/estacao-13.jpg"
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "id": "neuro-pratica-inspecao-marcha",
+  "materia": "Semiologia neurológica",
+  "grupo": "Exame neurológico na prática",
+  "tema": "Inspeção, marcha e fala",
+  "modulo": "M4",
+  "fonte": "Roteiro detalhado do exame neurológico (Medicina UFPE) e pacotes de semiologia neurológica",
+  "criadoEm": "2026-11-29",
+  "roteiro": "**Ordem do exame (roteiro UFPE):** inspeção → dominância → nervos cranianos → trofismo → tônus → força → reflexos → coordenação → sensibilidade → motilidade automática (fala, marcha, mímica) → funções corticais. Na prática, a marcha e a fala já são observadas na entrada do paciente.\n\n**Como pedir a marcha:** andar normalmente, ida e volta, **na ponta dos pés**, **nos calcanhares**, **em linha (tandem)**, de olhos fechados, fazer meia-volta.\n\n| Marcha | Como é | Significado |\n|---|---|---|\n| **Ceifante** (espástica, helicópode) | Membro inferior estendido, descreve semicírculo; braço fletido (Wernicke-Mann) | **Hemiparesia piramidal** (AVC) |\n| **Em tesoura** | Coxas aduzidas, joelhos que se cruzam, ponta dos pés | Paraparesia espástica (paralisia cerebral, doença de Little) |\n| **Escarvante** | Eleva muito a coxa para o pé caído não arrastar | **Pé caído**: lesão do **n. fibular comum** ou radiculopatia L5 |\n| **Talonante** (calcaneante) | Base alargada, bate o calcanhar, olha para os pés; piora de olhos fechados | **Ataxia sensitiva** (cordão posterior, tabes) |\n| **Ebriosa** (cerebelar) | Base alargada, cambaleante, desvia para o lado da lesão; não melhora com a visão | **Cerebelo** |\n| **Em estrela** (Babinski-Weil) | Desvio para o mesmo lado ao andar para frente e para trás, desenhando uma estrela | **Vestibular** |\n| **Parkinsoniana** (festinante) | Passos curtos, tronco fletido, em bloco, sem balanço dos braços, acelera sem parar | **Síndrome parkinsoniana** |\n| **Anserina** | Oscila a pelve, base larga, hiperlordose | **Miopatia** (fraqueza da cintura pélvica) |\n\n**Fala:** escandida (sílabas separadas) = **cerebelo** · monótona, baixa = **Parkinson** · anasalada = **IX/X** ou miastenia · explosiva = coreia/pseudobulbar · disartria = articulação (motora) × **afasia** = linguagem (cortical).",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Ao observar a marcha, você nota que o paciente eleva exageradamente o joelho direito e o pé direito \"cai\", tocando o chão primeiro com a ponta. Qual o achado e a lesão provável?",
+      "alternativas": [
+        {
+          "texto": "Marcha ceifante; lesão piramidal",
+          "correta": false,
+          "comentario": "Na ceifante o membro está **estendido** e circunda."
+        },
+        {
+          "texto": "Marcha escarvante; lesão do nervo fibular comum (ou raiz L5)",
+          "correta": true
+        },
+        {
+          "texto": "Marcha talonante; lesão do cordão posterior",
+          "correta": false,
+          "comentario": "Talonante bate o **calcanhar**."
+        },
+        {
+          "texto": "Marcha anserina; miopatia",
+          "correta": false
+        },
+        {
+          "texto": "Marcha ebriosa; lesão cerebelar",
+          "correta": false
+        }
+      ],
+      "explicacao": "Pé caído (fraqueza de dorsiflexão: tibial anterior) → o paciente **eleva o joelho** para compensar = **escarvante**. Causa típica: compressão do fibular comum no colo da fíbula ou radiculopatia L5.",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "marcha"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Paciente com marcha de base alargada, batendo o calcanhar no chão e olhando para os pés; ao fechar os olhos, quase cai. A lesão está em:",
+      "alternativas": [
+        {
+          "texto": "Cerebelo",
+          "correta": false,
+          "comentario": "A ataxia cerebelar não piora tanto com os olhos fechados."
+        },
+        {
+          "texto": "Cordão posterior da medula (ataxia sensitiva)",
+          "correta": true
+        },
+        {
+          "texto": "Via piramidal",
+          "correta": false
+        },
+        {
+          "texto": "Núcleos da base",
+          "correta": false
+        },
+        {
+          "texto": "Nervo fibular",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Marcha talonante** + piora sem a visão = perda da **propriocepção** (cordão posterior: tabes dorsalis, deficiência de B12).",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "marcha"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Paciente pós-AVC com o membro superior fletido junto ao tronco e o membro inferior estendido, que descreve um semicírculo a cada passo. Essa marcha e postura são chamadas:",
+      "alternativas": [
+        {
+          "texto": "Marcha ceifante com atitude de Wernicke-Mann",
+          "correta": true
+        },
+        {
+          "texto": "Marcha em tesoura",
+          "correta": false
+        },
+        {
+          "texto": "Marcha festinante",
+          "correta": false
+        },
+        {
+          "texto": "Marcha anserina",
+          "correta": false
+        },
+        {
+          "texto": "Marcha em estrela",
+          "correta": false
+        }
+      ],
+      "explicacao": "Espasticidade piramidal é **eletiva**: predomina nos **flexores do membro superior** e **extensores do inferior** → Wernicke-Mann + marcha ceifante.",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "marcha"
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Paciente fala separando as sílabas, com ritmo irregular e volume variável (\"fala escandida\"). Esse achado sugere lesão:",
+      "alternativas": [
+        {
+          "texto": "Cerebelar",
+          "correta": true
+        },
+        {
+          "texto": "Do nervo vago",
+          "correta": false
+        },
+        {
+          "texto": "De Broca",
+          "correta": false
+        },
+        {
+          "texto": "Extrapiramidal (Parkinson)",
+          "correta": false
+        },
+        {
+          "texto": "Do hipoglosso",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Fala escandida** (silabada) é disartria **atáxica**, típica do **cerebelo** (tríade de Charcot da esclerose múltipla: nistagmo, tremor de intenção, fala escandida).",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "fala"
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "discursiva",
+      "enunciado": "Como você examina a marcha de um paciente na prática? Cite as etapas.",
+      "gabarito": "Observar a marcha espontânea (base, passos, balanço dos braços, postura); pedir ida e volta e **meia-volta**; andar na **ponta dos pés** (S1: tríceps sural) e nos **calcanhares** (L4–L5: dorsiflexores); **marcha em tandem** (pé ante pé, sensibiliza ataxia); andar **de olhos fechados** (ataxia sensitiva e vestibular); quando possível, subir/descer escada.",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "marcha"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Marcha ceifante",
+      "verso": "Membro inferior **estendido** que circunda + membro superior fletido (Wernicke-Mann) → **hemiparesia piramidal**.",
+      "tags": [
+        "exame prático",
+        "marcha"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Marcha escarvante: mecanismo e causa",
+      "verso": "Pé caído → eleva o joelho. **N. fibular comum** ou raiz **L5**.\n\n**Não confunda:** Não confundir com talonante (sensitiva).",
+      "tags": [
+        "exame prático",
+        "marcha",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Marcha talonante (calcaneante)",
+      "verso": "**Ataxia sensitiva** (cordão posterior): base larga, bate o calcanhar, piora de olhos fechados.",
+      "tags": [
+        "exame prático",
+        "marcha",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Marcha ebriosa",
+      "verso": "**Cerebelar**: base larga, cambaleia, desvia para o lado da lesão, **não** melhora muito com a visão.",
+      "tags": [
+        "exame prático",
+        "marcha",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Marcha em estrela (Babinski-Weil)",
+      "verso": "**Vestibular**: desvia sempre para o mesmo lado ao andar para frente e para trás.",
+      "tags": [
+        "exame prático",
+        "marcha",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Marcha festinante",
+      "verso": "**Parkinson**: passos curtos, em bloco, tronco fletido, sem balanço dos braços, acelera involuntariamente.",
+      "tags": [
+        "exame prático",
+        "marcha",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Marcha anserina",
+      "verso": "**Miopatia** (cintura pélvica fraca): oscila a pelve, base larga, hiperlordose.",
+      "tags": [
+        "exame prático",
+        "marcha",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — Andar nos calcanhares testa principalmente a raiz S1.",
+      "verso": "**FALSO.** Calcanhares = dorsiflexão (**L4–L5**). Ponta dos pés = flexão plantar (**S1**).",
+      "tags": [
+        "exame prático",
+        "marcha",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Fala escandida",
+      "verso": "**Cerebelo** (disartria atáxica).\n\n**Não confunda:** Monótona e baixa = Parkinson; anasalada = IX/X.",
+      "tags": [
+        "exame prático",
+        "fala",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "V ou F — Disartria é um distúrbio da linguagem de origem cortical.",
+      "verso": "**FALSO.** Disartria = **articulação** (motora). Distúrbio de linguagem = **afasia**.",
+      "tags": [
+        "exame prático",
+        "fala",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Ordem do exame neurológico (roteiro UFPE)",
+      "verso": "Inspeção → NC → trofismo → tônus → força → reflexos → coordenação → sensibilidade → fala/marcha/mímica → funções corticais.",
+      "tags": [
+        "exame prático",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

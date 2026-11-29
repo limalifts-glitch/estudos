@@ -1,0 +1,323 @@
+{
+  "id": "topo-braco-fossa-cubital",
+  "materia": "ICTC",
+  "grupo": "Anatomia: membro superior",
+  "tema": "Braço e fossa cubital",
+  "modulo": "M4",
+  "fonte": "Resumo de cotovelo a mão (turma 151), roteiros da prova prática e questões de anatomia das provas de ICTC",
+  "criadoEm": "2026-11-29",
+  "roteiro": "**Fossa cubital**\n| Item | Estrutura |\n|---|---|\n| Limite superior | Linha entre os **epicôndilos** do úmero |\n| Limite medial | **Pronador redondo** |\n| Limite lateral | **Braquiorradial** |\n| Assoalho | Braquial (medial) e supinador (lateral) |\n| Teto | Fáscia, **aponeurose bicipital** |\n| Conteúdo (lateral → medial) | (n. radial) · **T**endão do bíceps · **A**rtéria braquial · **N**ervo mediano → **TAN** |\n\n- **Veias superficiais:** cefálica (lateral), basílica (medial), **intermédia do cotovelo** (punção). A intermédia é **superficial** e fica separada da a. braquial pela **aponeurose bicipital**. A veia cefálica **não** é conteúdo da fossa.\n- **A. braquial:** medial ao úmero, pulso no **sulco bicipital medial**; na fossa cubital fica anterior e se divide em **radial e ulnar**. O **n. mediano** a acompanha no braço (relação íntima).\n- **N. radial** no braço: sulco do nervo radial (fratura da diáfise) → ramo profundo (interósseo posterior) e superficial na fossa cubital.\n- **Epicôndilo lateral:** origem dos extensores (epicondilite lateral = \"cotovelo de tenista\"). **Epicôndilo medial:** flexores e **pronador redondo**.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Na epicondilite lateral há inflamação dos tendões extensores que se originam no epicôndilo lateral. Qual músculo NÃO se origina no epicôndilo lateral?",
+      "alternativas": [
+        {
+          "texto": "Supinador",
+          "correta": false
+        },
+        {
+          "texto": "Pronador redondo",
+          "correta": true
+        },
+        {
+          "texto": "Extensor radial longo do carpo",
+          "correta": false
+        },
+        {
+          "texto": "Extensor dos dedos",
+          "correta": false
+        },
+        {
+          "texto": "Ancôneo",
+          "correta": false
+        }
+      ],
+      "explicacao": "O **pronador redondo** origina-se do **epicôndilo medial** (tendão comum dos flexores) e do processo coronoide da ulna.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "cotovelo"
+      ],
+      "referencia": "Banco ICTC — turma 129"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Analise as frases a respeito da irrigação do membro superior e assinale a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "A subclávia direita nasce do tronco braquiocefálico, é cruzada posteriormente pelo escaleno anterior e termina na borda medial da 1ª costela",
+          "correta": false,
+          "comentario": "Passa **posterior** ao escaleno anterior (é cruzada anteriormente) e termina na borda **lateral** da 1ª costela."
+        },
+        {
+          "texto": "A axilar divide-se em três partes pelo peitoral maior e termina na borda inferior do redondo menor",
+          "correta": false,
+          "comentario": "Peitoral **menor** e redondo **maior**."
+        },
+        {
+          "texto": "A braquial tem trajeto medial ao úmero, pulsa no sulco bicipital medial, depois situa-se ventralmente na fossa cubital e divide-se em ulnar e radial",
+          "correta": true
+        },
+        {
+          "texto": "A ulnar é a principal contribuinte do arco palmar profundo e participa do superficial",
+          "correta": false,
+          "comentario": "Principal do arco **superficial**."
+        },
+        {
+          "texto": "Entre os ramos da braquial destacam-se a interóssea comum, a recorrente radial e a maior parte do arco palmar profundo",
+          "correta": false,
+          "comentario": "Esses são ramos da ulnar/radial."
+        }
+      ],
+      "explicacao": "Cada alternativa errada troca uma palavra: posterior/anterior, medial/lateral, maior/menor, superficial/profundo.",
+      "dificuldade": "dificil",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "irrigação",
+        "palavra trocada"
+      ],
+      "referencia": "Banco ICTC — turma 129; gabarito revisado (o compilado deixou \"?\")"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Qual nervo mantém íntima relação com a artéria braquial?",
+      "alternativas": [
+        {
+          "texto": "Nervo musculocutâneo",
+          "correta": false
+        },
+        {
+          "texto": "Nervo mediano",
+          "correta": true
+        },
+        {
+          "texto": "Nervo axilar",
+          "correta": false
+        },
+        {
+          "texto": "Nervo ulnar",
+          "correta": false,
+          "comentario": "Afasta-se para trás do epicôndilo medial."
+        },
+        {
+          "texto": "Nervo radial",
+          "correta": false,
+          "comentario": "Vai para o compartimento posterior."
+        }
+      ],
+      "explicacao": "O **mediano** acompanha a a. braquial por todo o braço (cruza-a de lateral para medial) e fica medial a ela na fossa cubital (TAN).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "braço"
+      ],
+      "referencia": "Banco ICTC — turma 129"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Marque a resposta INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "Na fratura da porção média do úmero pode haver lesão do nervo radial, comprometendo a musculatura posterior do antebraço",
+          "correta": false
+        },
+        {
+          "texto": "O nervo radial é conteúdo da porção mais lateral da fossa cubital",
+          "correta": false
+        },
+        {
+          "texto": "O nervo mediano atravessa todo o compartimento posterior do braço, mas não inerva nenhuma estrutura desta região",
+          "correta": true
+        },
+        {
+          "texto": "Artéria e nervo ulnares ficam superficiais ao retináculo dos flexores, não sendo comprometidos na síndrome do túnel do carpo",
+          "correta": false
+        },
+        {
+          "texto": "Infecções na bainha sinovial flexora do 5º dedo podem se propagar ao compartimento anterior do antebraço, por ser bainha contínua",
+          "correta": false
+        }
+      ],
+      "explicacao": "O mediano atravessa o compartimento **anterior** do braço sem dar ramos. Troca: anterior × posterior.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "braço",
+        "palavra trocada"
+      ],
+      "referencia": "Banco ICTC — turmas 145, 147 e 151 (repetida)"
+    },
+    {
+      "id": "b05",
+      "tipo": "caso_clinico",
+      "titulo": "Vasos superficiais do cotovelo",
+      "caso": "Na turma 150 caiu \"Sobre os vasos dos membros superiores, marque a correta\". Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A veia intermédia do cotovelo é separada da artéria braquial pela aponeurose do músculo bíceps (aponeurose bicipital).",
+          "resposta": true,
+          "explicacao": "Essa foi a alternativa correta: protege a artéria na punção venosa."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A veia cefálica corre pela face medial do antebraço e do braço.",
+          "resposta": false,
+          "explicacao": "A cefálica é **lateral**; a basílica é **medial**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A veia intermédia do cotovelo passa posteriormente à artéria braquial na fossa cubital.",
+          "resposta": false,
+          "explicacao": "É **superficial** (anterior) à aponeurose bicipital."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A veia cefálica é conteúdo profundo da fossa cubital.",
+          "resposta": false,
+          "explicacao": "É superficial; o conteúdo é TAN (tendão, artéria, nervo)."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "fossa cubital"
+      ],
+      "referencia": "Banco ICTC — turma 150 (questão lembrada)"
+    },
+    {
+      "id": "q01",
+      "tipo": "discursiva",
+      "enunciado": "Estação da prova prática: localize a fossa cubital, cite os limites, o conteúdo e uma aplicação clínica.",
+      "gabarito": "**Localização:** depressão triangular anterior ao cotovelo.\n**Limites:** superior — linha entre os epicôndilos; medial — pronador redondo; lateral — braquiorradial.\n**Conteúdo (lateral → medial):** tendão do bíceps, artéria braquial, nervo mediano (**TAN**); o n. radial fica lateralmente.\n**Aplicação:** punção venosa na v. intermédia do cotovelo (superficial, protegida pela aponeurose bicipital), aferição da PA, cateterismo; lesão do mediano em fraturas supracondilianas.",
+      "dificuldade": "medio",
+      "tags": [
+        "estação",
+        "fossa cubital"
+      ],
+      "referencia": "Roteiro da prova prática (estratégia: localizar → limites → conteúdo → aplicação)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Fossa cubital: limites",
+      "verso": "**Superior:** linha dos epicôndilos · **Medial:** pronador redondo · **Lateral:** braquiorradial · **Assoalho:** braquial e supinador · **Teto:** aponeurose bicipital.",
+      "tags": [
+        "fossa cubital"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Conteúdo da fossa cubital (lateral → medial)",
+      "verso": "**TAN:** tendão do bíceps → artéria braquial → nervo mediano.\n\n**Não confunda:** A veia cefálica **não** é conteúdo (é superficial).",
+      "tags": [
+        "fossa cubital",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — O limite medial da fossa cubital é o braquiorradial.",
+      "verso": "**FALSO.** Medial = **pronador redondo**; lateral = **braquiorradial**.",
+      "tags": [
+        "fossa cubital",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Nervo com relação íntima com a artéria braquial",
+      "verso": "**Mediano.**",
+      "tags": [
+        "braço",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — O nervo mediano atravessa o compartimento posterior do braço sem dar ramos.",
+      "verso": "**FALSO.** Atravessa o **anterior** sem dar ramos.",
+      "tags": [
+        "braço",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Onde se palpa a artéria braquial no braço?",
+      "verso": "**Sulco bicipital medial.**",
+      "tags": [
+        "braço",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Músculo que NÃO se origina no epicôndilo lateral",
+      "verso": "**Pronador redondo** (epicôndilo medial).",
+      "tags": [
+        "cotovelo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "O que protege a artéria braquial na punção da veia intermédia do cotovelo?",
+      "verso": "**Aponeurose bicipital.**",
+      "tags": [
+        "fossa cubital",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — A artéria axilar é dividida em três partes pelo peitoral maior.",
+      "verso": "**FALSO.** Pelo peitoral **menor**.",
+      "tags": [
+        "irrigação",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "V ou F — A subclávia termina na borda lateral da 1ª costela.",
+      "verso": "**VERDADEIRO.** Ali passa a se chamar artéria axilar.",
+      "tags": [
+        "irrigação",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Cotovelo de tenista × cotovelo de golfista",
+      "verso": "**Tenista:** epicondilite **lateral** (extensores). **Golfista:** epicondilite **medial** (flexores/pronador).",
+      "tags": [
+        "cotovelo",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

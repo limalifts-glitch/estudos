@@ -220,6 +220,11 @@
     { "id": "c15", "tipo": "basico", "tags": ["exame clínico"], "frente": "Como fazer a campimetria por confrontação?", "verso": "Frente a frente a ~60 cm, cada um oclui o olho correspondente; mexer o dedo nos quatro quadrantes, um a um e depois simultaneamente (para detectar extinção)." },
     { "id": "c16", "tipo": "basico", "tags": ["pupila"], "frente": "Via do reflexo fotomotor", "verso": "Retina → nervo óptico → quiasma → trato → **núcleos pré-tectais** (bilateral) → **Edinger-Westphal** → NC III → gânglio ciliar → esfíncter da pupila." },
     { "id": "c17", "tipo": "basico", "tags": ["vias visuais"], "frente": "Áreas visuais de Brodmann", "verso": "**17:** córtex visual primário (calcarino).\n**18 e 19:** associação visual; o **19** participa dos movimentos oculares de perseguição/reflexos." },
-    { "id": "c18", "tipo": "basico", "tags": ["campo visual"], "frente": "Escotoma positivo × negativo", "verso": "**Positivo:** mancha escura percebida → doença de **retina/mácula**.\n**Negativo:** \"buraco\" apagado no campo → doença do **nervo óptico**." }
+    { "id": "c18", "tipo": "basico", "tags": ["campo visual"], "frente": "Escotoma positivo × negativo", "verso": "**Positivo:** mancha escura percebida → doença de **retina/mácula**.\n**Negativo:** \"buraco\" apagado no campo → doença do **nervo óptico**." },
+    {"id": "cp01", "tipo": "basico", "frente": "Hemianopsia bitemporal: onde é a lesão?", "verso": "**Quiasma** (ex.: adenoma de hipófise).\n\n**Não confunda:** Trato óptico = hemianopsia homônima.", "tags": ["NC II", "pergunta de prova"]},
+    {"id": "cp02", "tipo": "basico", "frente": "V ou F — Lesão do trato óptico direito causa hemianopsia homônima direita.", "verso": "**FALSO.** Causa hemianopsia homônima **esquerda** (contralateral).", "tags": ["NC II", "V ou F"]},
+    {"id": "cp03", "tipo": "basico", "frente": "Quadrantanopsia superior homônima", "verso": "Lesão da **radiação óptica temporal** (alça de Meyer) contralateral — \"pie in the sky\".", "tags": ["NC II", "pergunta de prova"]},
+    {"id": "cp04", "tipo": "basico", "frente": "V ou F — Na lesão do nervo óptico direito, a luz no olho direito provoca miose consensual no esquerdo.", "verso": "**FALSO.** A via **aferente** está lesada: nenhum dos dois contrai com luz no direito.", "tags": ["NC II", "pupilas", "V ou F"]},
+    {"id": "cp05", "tipo": "basico", "frente": "Papiledema: o que é", "verso": "Edema bilateral do disco óptico por **hipertensão intracraniana**.", "tags": ["NC II", "pergunta de prova"]}
   ]
 }

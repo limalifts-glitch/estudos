@@ -71,6 +71,16 @@ export function iniciarQuestoes(itens, { titulo = 'Questões', limite = 0, aleat
 }
 
 // ===== Tela de configuração =====
+// Filtros de origem (tags dos pacotes) oferecidos na tela de configurar questões.
+const TAGS_ORIGEM = [
+  ['banco de questões', 'Questões de provas'],
+  ['prova ICTC', 'Anatomia da prova de ICTC'],
+  ['palavra trocada', 'Pegadinhas de palavra trocada'],
+  ['imagem', 'Com imagem'],
+  ['exame prático', 'Exame prático'],
+];
+const temTag = (q, t) => t === 'imagem' ? !!(q.imagem || q.caso?.imagem) : q.tags.includes(t);
+
 export function renderConfig(root) {
   const params = parametros();
   const ms = materias();
@@ -83,7 +93,7 @@ export function renderConfig(root) {
   if (prova) { (prova.materias || []).forEach(m => selM.add(m)); (prova.temas || []).forEach(t => selT.add(t)); }
   if (params.get('m')) selM.add(params.get('m'));
   if (params.get('m') && params.get('t')) selT.add(chaveTema(params.get('m'), params.get('t')));
-  const f = { tipos: new Set(), difs: new Set(), filtro: params.get('filtro') || 'todas', qtd: 10, aleatorio: true, embaralharAlt: getMeta('embaralharAlt', true) };
+  const f = { tipos: new Set(), difs: new Set(), tags: new Set(), filtro: params.get('filtro') || 'todas', qtd: 10, aleatorio: true, embaralharAlt: getMeta('embaralharAlt', true) };
 
   const filtrar = () => {
     const esc_ = { materias: [...selM], temas: [...selT] };
@@ -93,11 +103,14 @@ export function renderConfig(root) {
       noEscopo(q, esc_) &&
       (!f.tipos.size || f.tipos.has(q.caso ? 'caso_clinico' : q.tipo)) &&
       (!f.difs.size || f.difs.has(q.dificuldade)) &&
+      (!f.tags.size || [...f.tags].every(t => temTag(q, t))) &&
       (f.filtro === 'todas' || (f.filtro === 'novas' && !respondidas.has(q.uid)) || (f.filtro === 'erradas' && erradas.has(q.uid))));
   };
 
   const desenhar = () => {
     const disp = filtrar();
+    const noEsc = todasQuestoes().filter(q => noEscopo(q, { materias: [...selM], temas: [...selT] }));
+    const tagsUteis = TAGS_ORIGEM.filter(([t]) => f.tags.has(t) || noEsc.some(q => temTag(q, t)));
     root.innerHTML = `
     <div class="cabecalho"><h1>Questões</h1><p>${prova ? `Escopo da prova <b>${esc(prova.nome)}</b>.` : 'Monte sua sessão. Sem filtros = tudo.'}</p></div>
     <div class="cartao">
@@ -110,6 +123,8 @@ export function renderConfig(root) {
           return `${g ? `<div class="grupo-rot"><span>${esc(g)}</span><button class="chip chip-peq" data-a="g" data-v="${esc(chaves.join('\u0002'))}" aria-pressed="${todos}">${todos ? 'Desmarcar grupo' : 'Marcar grupo'}</button></div>` : ''}
           <div class="chips">${chaves.map((k, i) => `<button class="chip" data-a="t" data-v="${esc(k)}" aria-pressed="${selT.has(k)}">${esc(nos[i].tema)}</button>`).join('')}</div>`;
         }).join('')}</div>`).join('')}
+      ${tagsUteis.length ? `<div class="campo-grupo"><div class="tit">Origem <span class="mudo peq">(nenhuma = todas)</span></div>
+        <div class="chips">${tagsUteis.map(([t, rot]) => `<button class="chip" data-a="tag" data-v="${esc(t)}" aria-pressed="${f.tags.has(t)}">${rot}</button>`).join('')}</div></div>` : ''}
       <details ${f.tipos.size || f.difs.size ? 'open' : ''}><summary>Tipo e dificuldade</summary>
         <div class="campo-grupo"><div class="chips">${Object.entries(NOME_TIPO).map(([k, v]) => `<button class="chip" data-a="tipo" data-v="${k}" aria-pressed="${f.tipos.has(k)}">${v}</button>`).join('')}</div></div>
         <div class="campo-grupo"><div class="chips">${Object.entries(NOME_DIF).map(([k, v]) => `<button class="chip" data-a="dif" data-v="${k}" aria-pressed="${f.difs.has(k)}">${v}</button>`).join('')}</div></div>
@@ -140,6 +155,7 @@ export function renderConfig(root) {
     }
     else if (a === 'tipo') alterna(f.tipos);
     else if (a === 'dif') alterna(f.difs);
+    else if (a === 'tag') alterna(f.tags);
     else if (a === 'filtro') f.filtro = v;
     else if (a === 'qtd') f.qtd = Number(v);
     else if (a === 'iniciar') {

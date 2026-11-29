@@ -1,0 +1,278 @@
+{
+  "id": "ictc-minimamente-invasiva",
+  "materia": "ICTC",
+  "grupo": "Cirurgia: assuntos da prova",
+  "tema": "Cirurgia minimamente invasiva",
+  "modulo": "M4",
+  "fonte": "Questões das 2ª provas de ICTC (turmas 148–155)",
+  "criadoEm": "2026-11-29",
+  "roteiro": "| Tópico | Pontos que caem |\n|---|---|\n| Pneumoperitônio | **CO₂** a **12–15 mmHg**; técnica **fechada** (agulha de Veress) ou **aberta** (Hasson, preferida se cirurgia prévia); **retirar o CO₂** ao final (dor no ombro por irritação frênica) |\n| Efeitos | **Hipercapnia** (absorção de CO₂) e acidose; ↑ pressão intra-abdominal → elevação das cúpulas, ↓ complacência e ↑ pressão de pico; ↓ retorno venoso e ↓ débito cardíaco; ↑ RVS e PA |\n| Benefícios | Menos dor e analgésico, menos aderências, menor exposição das cavidades, menos infecção de ferida, retorno precoce |\n| **Não** é benefício | \"Antissepsia em campo menor\" e \"necessidade de treinamento específico\" (é desvantagem) |\n| Ergonomia | Monitor **na altura dos olhos ou ligeiramente abaixo**; mesa ajustada ao procedimento (≈ altura do quadril/cotovelos); trocartes em triangulação |",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Quanto à técnica do pneumoperitônio, marque a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "A técnica fechada caracteriza-se pela introdução da agulha de Veress através da aponeurose, após incisão da pele, até a cavidade",
+          "correta": false
+        },
+        {
+          "texto": "Cirurgia prévia sugere que o pneumoperitônio seja feito pela técnica aberta de Hasson",
+          "correta": false
+        },
+        {
+          "texto": "A pressão final do pneumoperitônio usualmente fica entre 12 e 15 mmHg",
+          "correta": false
+        },
+        {
+          "texto": "Após a cirurgia, não há necessidade de retirar o CO₂ da cavidade abdominal",
+          "correta": true
+        },
+        {
+          "texto": "Todas incorretas",
+          "correta": false
+        }
+      ],
+      "explicacao": "O CO₂ residual deve ser **esvaziado**: causa dor no ombro (irritação do nervo frênico) e mais absorção de CO₂.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "pneumoperitônio"
+      ],
+      "referencia": "Banco ICTC — turma 148",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Quanto às alterações provocadas pelo pneumoperitônio, marque a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "Diminuição do CO₂",
+          "correta": true
+        },
+        {
+          "texto": "Elevação das cúpulas diafragmáticas",
+          "correta": false
+        },
+        {
+          "texto": "Diminuição do retorno venoso",
+          "correta": false
+        },
+        {
+          "texto": "Diminuição do débito cardíaco",
+          "correta": false
+        },
+        {
+          "texto": "Todas as respostas",
+          "correta": false
+        }
+      ],
+      "explicacao": "O CO₂ é **absorvido** pelo peritônio: ocorre **hipercapnia** (aumento), não diminuição. Troca clássica: aumento × diminuição.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "pneumoperitônio"
+      ],
+      "referencia": "Banco ICTC — turmas 148, 151 e 154",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Entre as características e potenciais benefícios da cirurgia minimamente invasiva estão os citados abaixo, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Redução da possibilidade de contaminação, logo a antissepsia é realizada para um campo operatório menor",
+          "correta": true
+        },
+        {
+          "texto": "Menor exposição das superfícies cavitárias",
+          "correta": false
+        },
+        {
+          "texto": "Redução na formação de aderências",
+          "correta": false
+        },
+        {
+          "texto": "Menor necessidade de analgésicos no pós-operatório",
+          "correta": false
+        },
+        {
+          "texto": "Necessidade de treinamento específico em cirurgia minimamente invasiva",
+          "correta": false
+        }
+      ],
+      "explicacao": "A antissepsia é feita na **mesma área** de uma cirurgia aberta (pode ser preciso converter). Gabarito da banca: A. Note que \"necessidade de treinamento\" é **característica** (desvantagem), por isso está entre as citadas.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "benefícios"
+      ],
+      "referencia": "Banco ICTC — turmas 148, 151, 154 e 155"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Durante colecistectomia laparoscópica, o anestesiologista observa aumento da pressão arterial e da pressão de pico das vias aéreas após insuflação de CO₂. Qual o mecanismo?",
+      "alternativas": [
+        {
+          "texto": "Aumento do retorno venoso e redução da resistência vascular sistêmica",
+          "correta": false
+        },
+        {
+          "texto": "Hipercapnia e aumento da pressão intra-abdominal, levando a maior resistência vascular sistêmica e compressão diafragmática",
+          "correta": true
+        },
+        {
+          "texto": "Hipocapnia e diminuição da complacência pulmonar, com redução da pressão intratorácica",
+          "correta": false
+        },
+        {
+          "texto": "Absorção de CO₂ e redução da pré-carga ventricular esquerda",
+          "correta": false
+        },
+        {
+          "texto": "Nenhuma das anteriores",
+          "correta": false
+        }
+      ],
+      "explicacao": "A **hipercapnia** ativa o simpático e a **pressão intra-abdominal** comprime vasos (↑ RVS → ↑ PA) e empurra o diafragma (↓ complacência → ↑ pressão de pico).",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "fisiologia"
+      ],
+      "referencia": "Banco ICTC — turma 155",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Em relação à ergonomia na cirurgia laparoscópica, qual alternativa está CORRETA?",
+      "alternativas": [
+        {
+          "texto": "O monitor deve estar ao nível dos olhos ou ligeiramente abaixo, para reduzir a extensão cervical",
+          "correta": true
+        },
+        {
+          "texto": "A altura da mesa deve estar sempre no nível dos cotovelos do cirurgião, mesmo em procedimentos diferentes",
+          "correta": false,
+          "comentario": "Ajusta-se ao procedimento e ao instrumental."
+        },
+        {
+          "texto": "O posicionamento dos trocartes não influencia a fadiga muscular",
+          "correta": false
+        },
+        {
+          "texto": "A posição do monitor não influencia o desempenho do cirurgião",
+          "correta": false
+        },
+        {
+          "texto": "Nenhuma das anteriores",
+          "correta": false
+        }
+      ],
+      "explicacao": "Monitor **à frente, na altura dos olhos ou um pouco abaixo** (olhar levemente para baixo); triangulação dos trocartes; mesa ajustada a cada caso.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "ergonomia"
+      ],
+      "referencia": "Banco ICTC — turma 155",
+      "fixarOrdem": true
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Gás e pressão do pneumoperitônio",
+      "verso": "**CO₂**, **12–15 mmHg**.",
+      "tags": [
+        "pneumoperitônio",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Técnica de pneumoperitônio em paciente com cirurgia abdominal prévia",
+      "verso": "**Aberta (Hasson).**\n\n**Não confunda:** A fechada usa a agulha de **Veress**.",
+      "tags": [
+        "pneumoperitônio",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — O pneumoperitônio causa diminuição do CO₂ sanguíneo.",
+      "verso": "**FALSO.** Causa **hipercapnia** (absorção peritoneal de CO₂).",
+      "tags": [
+        "fisiologia",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — Ao fim da laparoscopia não é preciso retirar o CO₂.",
+      "verso": "**FALSO.** Deve-se esvaziar (dor no ombro por irritação frênica).",
+      "tags": [
+        "pneumoperitônio",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — O pneumoperitônio diminui o retorno venoso e o débito cardíaco.",
+      "verso": "**VERDADEIRO.** Compressão da cava pela pressão intra-abdominal.",
+      "tags": [
+        "fisiologia",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Por que a PA e a pressão de pico sobem na insuflação?",
+      "verso": "**Hipercapnia + ↑ pressão intra-abdominal** → ↑ RVS e compressão diafragmática.\n\n**Não confunda:** Não é hipocapnia.",
+      "tags": [
+        "fisiologia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — Na videolaparoscopia a antissepsia é feita num campo menor.",
+      "verso": "**FALSO.** Mesmo campo da cirurgia aberta (pode haver conversão).",
+      "tags": [
+        "benefícios",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Benefícios da cirurgia minimamente invasiva",
+      "verso": "Menos dor e analgésicos · menos aderências · menor exposição das cavidades · menos infecção de ferida · alta e retorno precoces · melhor estética.",
+      "tags": [
+        "benefícios"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Altura ideal do monitor na laparoscopia",
+      "verso": "**Nível dos olhos ou ligeiramente abaixo.**",
+      "tags": [
+        "ergonomia",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

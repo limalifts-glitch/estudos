@@ -1,10 +1,50 @@
 {
-  "versao": 2,
-  "atualizadoEm": "2026-11-28",
+  "versao": 3,
+  "atualizadoEm": "2026-11-29",
   "pacotes": [
     { "arquivo": "anatomia/introducao.json", "materia": "Anatomia", "tema": "Introdução à anatomia" },
     { "arquivo": "anatomia/osteologia.json", "materia": "Anatomia", "tema": "Osteologia (generalidades)" },
     { "arquivo": "anatomia/artrologia.json", "materia": "Anatomia", "tema": "Artrologia (generalidades)" },
+
+    { "arquivo": "ictc/pre-operatorio.json", "materia": "ICTC", "grupo": "Cirurgia: assuntos da prova", "tema": "Cuidados pré-operatórios" },
+    { "arquivo": "ictc/pos-operatorio.json", "materia": "ICTC", "grupo": "Cirurgia: assuntos da prova", "tema": "Cuidados pós-operatórios" },
+    { "arquivo": "ictc/nutricao-remit.json", "materia": "ICTC", "grupo": "Cirurgia: assuntos da prova", "tema": "Nutrição em cirurgia e resposta metabólica ao trauma" },
+    { "arquivo": "ictc/agua-eletrolitos.json", "materia": "ICTC", "grupo": "Cirurgia: assuntos da prova", "tema": "Água e eletrólitos" },
+    { "arquivo": "ictc/transplantes.json", "materia": "ICTC", "grupo": "Cirurgia: assuntos da prova", "tema": "Transplante de órgãos" },
+    { "arquivo": "ictc/minimamente-invasiva.json", "materia": "ICTC", "grupo": "Cirurgia: assuntos da prova", "tema": "Cirurgia minimamente invasiva" },
+    { "arquivo": "ictc/antibioticoterapia.json", "materia": "ICTC", "grupo": "Cirurgia: assuntos da prova", "tema": "Antibioticoterapia e infecção em cirurgia" },
+    { "arquivo": "ictc/cicatrizacao.json", "materia": "ICTC", "grupo": "Cirurgia: assuntos da prova", "tema": "Cicatrização de feridas" },
+
+    { "arquivo": "ictc/choque.json", "materia": "ICTC", "grupo": "Cirurgia: fora da lista da prova", "tema": "Choque: fisiopatologia e tratamento" },
+    { "arquivo": "ictc/oncologica.json", "materia": "ICTC", "grupo": "Cirurgia: fora da lista da prova", "tema": "Princípios da cirurgia oncológica" },
+    { "arquivo": "ictc/terminologia-ostomias.json", "materia": "ICTC", "grupo": "Cirurgia: fora da lista da prova", "tema": "Terminologia cirúrgica, incisões e ostomias" },
+
+    { "arquivo": "topografica/ombro-axila.json", "materia": "ICTC", "grupo": "Anatomia: membro superior", "tema": "Ombro e axila" },
+    { "arquivo": "topografica/braco-fossa-cubital.json", "materia": "ICTC", "grupo": "Anatomia: membro superior", "tema": "Braço e fossa cubital" },
+    { "arquivo": "topografica/antebraco-punho-mao.json", "materia": "ICTC", "grupo": "Anatomia: membro superior", "tema": "Antebraço, punho e mão" },
+
+    { "arquivo": "topografica/regiao-glutea.json", "materia": "ICTC", "grupo": "Anatomia: membro inferior", "tema": "Região glútea" },
+    { "arquivo": "topografica/coxa-trigono-femoral.json", "materia": "ICTC", "grupo": "Anatomia: membro inferior", "tema": "Coxa e trígono femoral" },
+    { "arquivo": "topografica/joelho-fossa-poplitea.json", "materia": "ICTC", "grupo": "Anatomia: membro inferior", "tema": "Joelho e fossa poplítea" },
+    { "arquivo": "topografica/perna-tornozelo-pe.json", "materia": "ICTC", "grupo": "Anatomia: membro inferior", "tema": "Perna, tornozelo e pé" },
+
+    { "arquivo": "topografica/canal-inguinal.json", "materia": "ICTC", "grupo": "Anatomia: parede abdominal, pelve e períneo", "tema": "Canal inguinal e hérnias" },
+    { "arquivo": "topografica/pelve-assoalho.json", "materia": "ICTC", "grupo": "Anatomia: parede abdominal, pelve e períneo", "tema": "Pelve e assoalho pélvico" },
+    { "arquivo": "topografica/perineo.json", "materia": "ICTC", "grupo": "Anatomia: parede abdominal, pelve e períneo", "tema": "Períneo" },
+
+    { "arquivo": "topografica/estacoes-imagem.json", "materia": "ICTC", "grupo": "Anatomia: prova prática", "tema": "Estações em imagem" },
+    { "arquivo": "topografica/roteiro-estacoes.json", "materia": "ICTC", "grupo": "Anatomia: prova prática", "tema": "Roteiro de estação: limites, conteúdo e aplicação" },
+
+    { "arquivo": "neuro/pratica-inspecao-marcha.json", "materia": "Semiologia neurológica", "grupo": "Exame neurológico na prática", "tema": "Inspeção, marcha e fala" },
+    { "arquivo": "neuro/pratica-estado-mental.json", "materia": "Semiologia neurológica", "grupo": "Exame neurológico na prática", "tema": "Estado mental e linguagem" },
+    { "arquivo": "neuro/pratica-nervos-cranianos.json", "materia": "Semiologia neurológica", "grupo": "Exame neurológico na prática", "tema": "Nervos cranianos à beira do leito" },
+    { "arquivo": "neuro/pratica-tonus-trofismo.json", "materia": "Semiologia neurológica", "grupo": "Exame neurológico na prática", "tema": "Trofismo e tônus" },
+    { "arquivo": "neuro/pratica-forca.json", "materia": "Semiologia neurológica", "grupo": "Exame neurológico na prática", "tema": "Força e manobras deficitárias" },
+    { "arquivo": "neuro/pratica-reflexos.json", "materia": "Semiologia neurológica", "grupo": "Exame neurológico na prática", "tema": "Reflexos" },
+    { "arquivo": "neuro/pratica-coordenacao.json", "materia": "Semiologia neurológica", "grupo": "Exame neurológico na prática", "tema": "Coordenação e equilíbrio" },
+    { "arquivo": "neuro/pratica-sensibilidade.json", "materia": "Semiologia neurológica", "grupo": "Exame neurológico na prática", "tema": "Sensibilidade" },
+    { "arquivo": "neuro/pratica-movimentos-involuntarios.json", "materia": "Semiologia neurológica", "grupo": "Exame neurológico na prática", "tema": "Movimentos involuntários" },
+    { "arquivo": "neuro/pratica-sinais-meningeos.json", "materia": "Semiologia neurológica", "grupo": "Exame neurológico na prática", "tema": "Sinais meníngeos e radiculares" },
 
     { "arquivo": "neuro/nc1-olfatorio.json", "materia": "Semiologia neurológica", "grupo": "Nervos cranianos", "tema": "NC I — Olfatório" },
     { "arquivo": "neuro/nc2-optico.json", "materia": "Semiologia neurológica", "grupo": "Nervos cranianos", "tema": "NC II — Óptico" },

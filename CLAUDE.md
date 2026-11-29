@@ -1,6 +1,6 @@
 # Estudos — plataforma de questões e flashcards (Medicina)
 
-PWA estática (HTML/CSS/JS puro, sem build, sem dependências). O aluno é de Medicina (M1 em 2025/2026).
+PWA estática (HTML/CSS/JS puro, sem build, sem dependências). O aluno é de Medicina na UFPE (M4 no 2º semestre de 2026).
 O usuário manda materiais (PDF, slides, fotos, resumos); eu gero **pacotes JSON** que entram aqui.
 
 ## Fluxo ao receber material
@@ -23,6 +23,12 @@ Correções de atividades continuam no chat. Se o usuário pedir, as questões e
 - Questões do material original (provas/bancos): ids `bNN` com o número da questão, tag `banco de questões` e `referencia`. Conferir o gabarito: se o gabarito do material estiver errado ou ausente, corrigir e escrever "gabarito revisado" na referência.
 - Questões "assinale as corretas" (várias certas) viram `caso_clinico` com `"rotulo": "Julgue as afirmações"` e subquestões `certo_errado`, uma por afirmação. (`rotulo` substitui o rótulo "Caso clínico" exibido.)
 - PDFs com texto embaralhado (fonte deslocada: "6HPLRORJLD" = "Semiologia") podem ser decodificados somando 29 ao código de cada caractere.
+- **Questões de prova entram junto do assunto**: as questões de anatomia das provas de ICTC vão para os pacotes de anatomia topográfica (tag `prova ICTC`), as de cirurgia para o pacote do tema. A banca reaproveita questões trocando **uma palavra** (maior/menor, magna/parva, triangular/quadrangular, sacroespinal/sacrotuberal, superficial/profundo, correta/incorreta): quando houver duas versões, **mantenha as duas** (tag `palavra trocada`) e explique a troca. Questão com duas respostas certas (ou nenhuma) vira `caso_clinico` "Julgue as afirmações" ou é adaptada, com "gabarito revisado".
+- **Flashcards no formato da prova** (pedido do aluno, vale para todos os assuntos), misturando: **pergunta de prova** (frente = pergunta curta como a banca faz; verso = resposta + "**Não confunda:** …" com o distrator típico; tag `pergunta de prova`) e **V ou F com troca** (frente "V ou F — afirmação", às vezes com a palavra trocada; verso "**VERDADEIRO.**/**FALSO.** correção"; tag `V ou F`).
+- **Roteiro** (`"roteiro"` no pacote, markdown): consulta rápida exibida no topo da página do tema (tabelas "como fazer → normal → alterado"). Use em temas práticos (exame neurológico, estações de anatomia) e para resumir o que cai.
+- Matéria **ICTC** = prova de ICTC: grupos "Cirurgia: assuntos da prova", "Cirurgia: fora da lista da prova" e "Anatomia: …" (anatomia topográfica cai na mesma prova). Semiologia neurológica tem o grupo "Exame neurológico na prática" (foco no exame).
+- Nunca copiar dados pessoais de colegas que aparecem nos materiais (nomes em resumos, CPF/e-mail em prints de formulário, faixas de videochamada nas imagens).
+- Ao acrescentar itens a um pacote antigo escrito à mão, insira no fim do array sem reformatar o arquivo (diff pequeno).
 
 ## Esquema do pacote
 ```json
@@ -32,6 +38,7 @@ Correções de atividades continuam no chat. Se o usuário pedir, as questões e
   "grupo": "Nervos cranianos",           // opcional: nível 2 (conjunto de temas), ex.: Semiologia neurológica › Nervos cranianos › NC I
   "tema": "Osteologia (generalidades)",  // nível 3; temas iguais de pacotes diferentes se juntam
   "modulo": "M1",                        // opcional (filtro por módulo)
+  "roteiro": "| Etapa | Como fazer |\n|---|---|\n...", // opcional: consulta rápida no topo da página do tema
   "fonte": "Resumo de osteologia (aula 3)",
   "criadoEm": "2026-11-27",
   "questoes": [

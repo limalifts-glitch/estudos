@@ -1,0 +1,733 @@
+{
+  "id": "ictc-choque",
+  "materia": "ICTC",
+  "grupo": "Cirurgia: fora da lista da prova",
+  "tema": "Choque: fisiopatologia e tratamento",
+  "modulo": "M4",
+  "fonte": "Compilado de questões da 2ª prova de ICTC e prova de 01/07/26",
+  "criadoEm": "2026-11-29",
+  "roteiro": "| Tipo | Pré-carga | Contratilidade / DC | RVS | Exemplo |\n|---|---|---|---|---|\n| Hipovolêmico | ↓ | DC ↓ | ↑ | **Hemorragia** (causa mais comum), diarreia, queimadura |\n| Cardiogênico | **↑** | **↓** | ↑ | IAM, arritmias (arritmia sugere cardiogênico) |\n| Obstrutivo | ↓ (enchimento) | DC ↓ | ↑ | Tamponamento, pneumotórax hipertensivo, TEP |\n| Distributivo séptico | ↓ (relativa) | DC ↑ (fase quente), dif. A-V O₂ ↓ | **↓** | Sepse |\n| Neurogênico | ↓ | ↓ FC (bradicardia) | **↓** (perda do tônus) | Trauma raquimedular |\n\n- Evento comum a todos: **perfusão tecidual inadequada**. Melhor parâmetro de perfusão: **diurese horária** (e lactato).\n- Hipotensão é sinal **tardio**. DO₂ depende do **conteúdo arterial** de O₂ (CaO₂), não do venoso.\n- SIRS (2 de 4): T > 38 ou < 36 °C · FC > 90 · FR > 20 (ou PaCO₂ < 32) · leucócitos > 12.000 ou < 4.000 (ou > 10% bastões). **Hipotensão não é critério.**\n- Choque séptico: culturas + **antibiótico de amplo espectro na 1ª hora** + cristaloide 30 mL/kg; **noradrenalina** se hipotensão refratária. Lactato é **bom** marcador prognóstico.\n- Alterações: **acidose láctica**, hipercalemia e hiponatremia (falha da bomba Na⁺/K⁺); disfunções: SARA, **IRA pré-renal**, depressão miocárdica, CIVD.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "A SEPSE, por definição clássica, é acompanhada de SIRS, caracterizada por 2 destas situações, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Temperatura > 38 °C ou < 36 °C",
+          "correta": false
+        },
+        {
+          "texto": "FC > 90 bpm",
+          "correta": false
+        },
+        {
+          "texto": "FR > 20 irpm",
+          "correta": false
+        },
+        {
+          "texto": "Leucocitose > 12.000/mm³ ou leucopenia < 4.000/mm³",
+          "correta": false
+        },
+        {
+          "texto": "Hipotensão arterial com PA mínima < 40 mmHg",
+          "correta": true
+        }
+      ],
+      "explicacao": "Hipotensão **não** é critério de SIRS. Os 4 critérios: temperatura, FC, FR e leucócitos.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "sepse"
+      ],
+      "referencia": "Banco ICTC (compilado da 2ª prova); turmas 145 e 147",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "A hipóxia tecidual do choque pode ser consequência dos fatores abaixo, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Depressão miocárdica",
+          "correta": false
+        },
+        {
+          "texto": "Aumento das necessidades metabólicas",
+          "correta": false
+        },
+        {
+          "texto": "Elevação da pré-carga",
+          "correta": true
+        },
+        {
+          "texto": "Disfunção microcirculatória",
+          "correta": false
+        },
+        {
+          "texto": "Redução da liberação de oxigênio aos tecidos",
+          "correta": false
+        }
+      ],
+      "explicacao": "Pré-carga **elevada** não causa hipóxia (o problema é pré-carga baixa, bomba falha ou microcirculação). Troca clássica: elevação × redução.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "fisiopatologia"
+      ],
+      "referencia": "Banco ICTC (compilado da 2ª prova); turmas 145, 147 e 155"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Em relação aos tipos de choque, é VERDADEIRO:",
+      "alternativas": [
+        {
+          "texto": "Os sintomas do hipovolêmico incluem pele quente, taquicardia, oligúria e febre",
+          "correta": false,
+          "comentario": "Pele **fria** e pálida."
+        },
+        {
+          "texto": "No cardiogênico, estase jugular, abafamento de bulhas e arritmias estão sempre presentes",
+          "correta": false,
+          "comentario": "\"Sempre\" é a pegadinha."
+        },
+        {
+          "texto": "O achado de arritmias num paciente em choque pode direcionar o raciocínio para choque cardiogênico",
+          "correta": true
+        },
+        {
+          "texto": "A história clínica raramente ajuda; preferem-se medidas hemodinâmicas invasivas",
+          "correta": false,
+          "comentario": "A história é fundamental."
+        },
+        {
+          "texto": "No séptico precoce predominam pele úmida e fria, palidez, oligúria e baixo débito",
+          "correta": false,
+          "comentario": "A fase precoce é **quente** (hiperdinâmica)."
+        }
+      ],
+      "explicacao": "Arritmia é causa e sinal de **choque cardiogênico**.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "tipos"
+      ],
+      "referencia": "Banco ICTC (compilado da 2ª prova); turma 147"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "No choque séptico, qual afirmativa está ERRADA?",
+      "alternativas": [
+        {
+          "texto": "A queda de plaquetas pode estar relacionada à CIVD",
+          "correta": false
+        },
+        {
+          "texto": "A avaliação do lactato sérico não tem sido considerada um bom fator prognóstico",
+          "correta": true
+        },
+        {
+          "texto": "Elevação do D-dímero e do TP relaciona-se a mau prognóstico",
+          "correta": false
+        },
+        {
+          "texto": "A elevação do lactato nem sempre se acompanha de queda do bicarbonato",
+          "correta": false
+        },
+        {
+          "texto": "As hemoculturas são positivas em cerca de 50% dos casos",
+          "correta": false
+        }
+      ],
+      "explicacao": "O **lactato É** um bom marcador prognóstico (e guia a ressuscitação). A pegadinha é o \"**não**\".",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "sepse"
+      ],
+      "referencia": "Banco ICTC (compilado da 2ª prova); turmas 145, 147 e 155"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Sobre as causas de choque e suas consequências, é VERDADEIRA:",
+      "alternativas": [
+        {
+          "texto": "O hipovolêmico pode ser causado por desidratação, perda sanguínea ou diarreia e cursa com diminuição do débito e do índice cardíaco",
+          "correta": true
+        },
+        {
+          "texto": "O cardiogênico tem como alterações principais vasoplegia periférica e aumento do débito cardíaco",
+          "correta": false,
+          "comentario": "Débito **baixo** e vasoconstrição."
+        },
+        {
+          "texto": "O hipovolêmico pode ser causado por abscesso valvar com toxemia, com aumento do índice cardíaco",
+          "correta": false,
+          "comentario": "Isso é séptico."
+        },
+        {
+          "texto": "O neurogênico é causado mais frequentemente por anestesia geral e cursa com aumento do tônus vasomotor",
+          "correta": false,
+          "comentario": "**Perda** do tônus."
+        },
+        {
+          "texto": "Na fase tardia do séptico os índices são hiperdinâmicos com adequada liberação de O₂",
+          "correta": false,
+          "comentario": "A fase tardia é hipodinâmica."
+        }
+      ],
+      "explicacao": "Hipovolemia → ↓ pré-carga → ↓ débito e índice cardíaco.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "tipos"
+      ],
+      "referencia": "Banco ICTC (compilado da 2ª prova); turma 147"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "(UESPI 2021) O choque hipovolêmico ocorre por déficit de volume; a causa mais comum é:",
+      "alternativas": [
+        {
+          "texto": "Queimaduras",
+          "correta": false
+        },
+        {
+          "texto": "Diarreia e vômitos",
+          "correta": false
+        },
+        {
+          "texto": "Perda sanguínea",
+          "correta": true
+        },
+        {
+          "texto": "Sequestro para o terceiro espaço",
+          "correta": false
+        },
+        {
+          "texto": "Choque elétrico",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Hemorragia** é a causa mais comum de choque hipovolêmico (e de choque no trauma).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "hipovolêmico"
+      ],
+      "referencia": "Banco ICTC (compilado da 2ª prova); turma 155"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "A Síndrome da Resposta Inflamatória Sistêmica caracteriza-se por todos os itens abaixo, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Temperatura > 38 °C ou < 36 °C",
+          "correta": false
+        },
+        {
+          "texto": "PA mínima abaixo de 50 mmHg",
+          "correta": true
+        },
+        {
+          "texto": "Pulso > 90 bpm",
+          "correta": false
+        },
+        {
+          "texto": "FR > 20 irpm",
+          "correta": false
+        },
+        {
+          "texto": "Leucócitos > 12.000 ou < 4.000/mm³ ou > 10% de formas imaturas",
+          "correta": false
+        }
+      ],
+      "explicacao": "Mesma questão do critério de SIRS com outra roupa: **pressão arterial não entra**. (Na prova a alternativa de FR estava escrita \"120 irpm\" — erro de digitação; o critério é > 20.)",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "sepse"
+      ],
+      "referencia": "Banco ICTC (compilado da 2ª prova); gabarito revisado (erro de digitação corrigido)",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "enunciado": "O objetivo principal da reanimação hemodinâmica no choque séptico grave inclui todos os itens abaixo, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Reposição de volume adequada",
+          "correta": false
+        },
+        {
+          "texto": "Controle rigoroso da pressão arterial",
+          "correta": false
+        },
+        {
+          "texto": "Manter contratilidade miocárdica adequada",
+          "correta": false
+        },
+        {
+          "texto": "Controle da taquicardia para evitar aumento do consumo de O₂ pelo miocárdio",
+          "correta": false
+        },
+        {
+          "texto": "Combater a acidose metabólica com bicarbonato IV para manter o pH em torno de 7,5",
+          "correta": true
+        }
+      ],
+      "explicacao": "Bicarbonato não é rotina (só em pH < 7,15–7,2 com LRA) e **pH 7,5 não é meta**. O compilado marcou \"reposição de volume\", que é justamente o pilar da ressuscitação — gabarito revisado.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "sepse"
+      ],
+      "referencia": "Banco ICTC (compilado da 2ª prova); gabarito revisado"
+    },
+    {
+      "id": "b09",
+      "tipo": "multipla",
+      "enunciado": "São fatores de risco para choque séptico, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Estados de imunodeficiência",
+          "correta": false
+        },
+        {
+          "texto": "Presença de próteses",
+          "correta": false
+        },
+        {
+          "texto": "Uso de antimicrobianos",
+          "correta": true
+        },
+        {
+          "texto": "Cateter venoso central de longa duração",
+          "correta": false
+        },
+        {
+          "texto": "Sonda vesical prolongada",
+          "correta": false
+        }
+      ],
+      "explicacao": "Gabarito da banca: uso de antimicrobianos (é tratamento). Dispositivos invasivos e imunossupressão são fatores de risco.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "sepse"
+      ],
+      "referencia": "Banco ICTC (compilado da 2ª prova)"
+    },
+    {
+      "id": "b10",
+      "tipo": "multipla",
+      "enunciado": "Paciente com choque séptico confirmado deve apresentar:",
+      "alternativas": [
+        {
+          "texto": "DC alto, diferença arteriovenosa de O₂ alta e RVP baixa",
+          "correta": false
+        },
+        {
+          "texto": "DC baixo, diferença A-V normal e RVP baixa",
+          "correta": false
+        },
+        {
+          "texto": "DC alto, diferença arteriovenosa de O₂ baixa e RVP baixa",
+          "correta": true
+        },
+        {
+          "texto": "DC baixo, diferença A-V alta e RVP alta",
+          "correta": false
+        },
+        {
+          "texto": "DC baixo, diferença A-V baixa e RVP normal",
+          "correta": false
+        }
+      ],
+      "explicacao": "Séptico (hiperdinâmico): vasodilatação (**RVP ↓**), **DC ↑** e os tecidos **não extraem** O₂ (shunt/disfunção mitocondrial) → **diferença A-V ↓** (SvO₂ alta).",
+      "dificuldade": "dificil",
+      "tags": [
+        "banco de questões",
+        "hemodinâmica"
+      ],
+      "referencia": "Banco ICTC (compilado da 2ª prova)"
+    },
+    {
+      "id": "b11",
+      "tipo": "multipla",
+      "enunciado": "O evento fisiopatológico comum a todos os tipos de choque é:",
+      "alternativas": [
+        {
+          "texto": "Perfusão tecidual inadequada",
+          "correta": true
+        },
+        {
+          "texto": "Diminuição do débito cardíaco",
+          "correta": false,
+          "comentario": "No séptico o DC pode estar alto."
+        },
+        {
+          "texto": "Elevação da RVP",
+          "correta": false,
+          "comentario": "No séptico e neurogênico cai."
+        },
+        {
+          "texto": "Hipovolemia",
+          "correta": false
+        },
+        {
+          "texto": "Hipotensão arterial",
+          "correta": false,
+          "comentario": "Pode haver choque sem hipotensão (compensado)."
+        }
+      ],
+      "explicacao": "Choque = **oferta de O₂ insuficiente para a demanda tecidual**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "definição"
+      ],
+      "referencia": "Banco ICTC (compilado da 2ª prova)"
+    },
+    {
+      "id": "b12",
+      "tipo": "multipla",
+      "enunciado": "A perfusão tissular de um paciente em choque é melhor avaliada por:",
+      "alternativas": [
+        {
+          "texto": "Pressão venosa central",
+          "correta": false
+        },
+        {
+          "texto": "Diurese horária",
+          "correta": true
+        },
+        {
+          "texto": "Pressão arterial",
+          "correta": false
+        },
+        {
+          "texto": "Hematócrito",
+          "correta": false
+        },
+        {
+          "texto": "Elasticidade e turgor da pele",
+          "correta": false
+        }
+      ],
+      "explicacao": "O rim é sensor de perfusão: meta **≥ 0,5 mL/kg/h**. (Lactato e TEC também.)",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "monitorização"
+      ],
+      "referencia": "Banco ICTC (compilado da 2ª prova)"
+    },
+    {
+      "id": "b13",
+      "tipo": "multipla",
+      "enunciado": "Durante o choque, várias alterações bioquímicas podem aparecer. Assinale a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "Alcalose metabólica precoce e hipercalemia",
+          "correta": false
+        },
+        {
+          "texto": "Acidose láctica, hipercalemia e hiponatremia, pela anaerobiose e falha da bomba Na⁺/K⁺-ATPase",
+          "correta": true
+        },
+        {
+          "texto": "Acidose láctica, hipocalemia e hiponatremia, pela anaerobiose e falha da bomba",
+          "correta": false
+        },
+        {
+          "texto": "Alcalose respiratória, hiponatremia e hipercalemia é a tríade mais provável",
+          "correta": false
+        },
+        {
+          "texto": "A e D corretas",
+          "correta": false
+        }
+      ],
+      "explicacao": "Sem ATP a bomba falha: **K⁺ sai** (hipercalemia) e **Na⁺ entra** na célula (hiponatremia); anaerobiose → **lactato**. Troca: hipercalemia × hipocalemia.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "bioquímica"
+      ],
+      "referencia": "Banco ICTC (compilado da 2ª prova)"
+    },
+    {
+      "id": "b14",
+      "tipo": "multipla",
+      "enunciado": "Quais disfunções orgânicas são esperadas no choque séptico grave?",
+      "alternativas": [
+        {
+          "texto": "SARA, IRA pós-renal e depressão miocárdica com vasoplegia",
+          "correta": false
+        },
+        {
+          "texto": "SARA, IRA pré-renal inicialmente e depressão miocárdica com vasoplegia",
+          "correta": true
+        },
+        {
+          "texto": "Depressão miocárdica com vasoespasmo, CIVD e IRA renal precoce",
+          "correta": false
+        },
+        {
+          "texto": "Depressão miocárdica com IRA pré-renal precoce e SARA",
+          "correta": false
+        },
+        {
+          "texto": "C e D corretas",
+          "correta": false
+        }
+      ],
+      "explicacao": "IRA começa **pré-renal** (hipoperfusão); há **vasoplegia** (não vasoespasmo).",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "disfunções"
+      ],
+      "referencia": "Banco ICTC (compilado da 2ª prova)"
+    },
+    {
+      "id": "b15",
+      "tipo": "multipla",
+      "enunciado": "No choque séptico:",
+      "alternativas": [
+        {
+          "texto": "A antibioticoterapia deve começar quando chegarem as culturas",
+          "correta": false
+        },
+        {
+          "texto": "A hidratação adequada e o início empírico e precoce de antibiótico de amplo espectro aumentam a sobrevida",
+          "correta": true
+        },
+        {
+          "texto": "Antibiótico empírico deve ser sempre evitado",
+          "correta": false
+        },
+        {
+          "texto": "Noradrenalina deve ser sempre usada em todos os admitidos com hipotensão",
+          "correta": false,
+          "comentario": "Primeiro volume."
+        },
+        {
+          "texto": "Antibiótico tópico no sítio (peritonite) dá melhores resultados",
+          "correta": false
+        }
+      ],
+      "explicacao": "Colher culturas e **iniciar antibiótico na 1ª hora** + volume. Esperar cultura aumenta a mortalidade.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "sepse"
+      ],
+      "referencia": "Banco ICTC (compilado da 2ª prova)"
+    },
+    {
+      "id": "b16",
+      "tipo": "multipla",
+      "enunciado": "Em relação à fisiopatologia do choque, assinale a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "A oferta de O₂ aos tecidos depende diretamente da FC, pré-carga, contratilidade, RVP e do conteúdo VENOSO de O₂",
+          "correta": false,
+          "comentario": "Depende do conteúdo **arterial** (CaO₂)."
+        },
+        {
+          "texto": "A pré-carga encontra-se diminuída nos choques hipovolêmico, distributivo e obstrutivo",
+          "correta": true
+        },
+        {
+          "texto": "No shunt arteriovenoso, durante a vasoconstrição, o esfíncter pré-capilar fica totalmente aberto para garantir a perfusão",
+          "correta": false,
+          "comentario": "Ele **fecha** (desvia o fluxo)."
+        },
+        {
+          "texto": "No tamponamento e no pneumotórax hipertensivo a contratilidade está prejudicada e a pós-carga aumentada",
+          "correta": false,
+          "comentario": "O problema é de **enchimento** (pré-carga)."
+        },
+        {
+          "texto": "No cardiogênico, pré-carga, contratilidade e RVP estão elevadas",
+          "correta": false,
+          "comentario": "A contratilidade está **reduzida**."
+        }
+      ],
+      "explicacao": "DO₂ = DC × **CaO₂**. Pré-carga: ↓ no hipovolêmico, distributivo (vasodilatação) e obstrutivo (enchimento impedido); ↑ só no cardiogênico.",
+      "dificuldade": "dificil",
+      "tags": [
+        "banco de questões",
+        "fisiopatologia"
+      ],
+      "referencia": "Prova de 01/07/26 (Q1); gabarito revisado (sem gabarito oficial)"
+    },
+    {
+      "id": "b17",
+      "tipo": "multipla",
+      "enunciado": "No tocante à avaliação e ao tratamento do choque, é CORRETO afirmar:",
+      "alternativas": [
+        {
+          "texto": "A queda da PA é sinal precoce e necessário para o diagnóstico",
+          "correta": false,
+          "comentario": "É **tardio** e não obrigatório."
+        },
+        {
+          "texto": "Extremidades frias e cianóticas estão sempre presentes",
+          "correta": false,
+          "comentario": "No séptico precoce as extremidades são quentes."
+        },
+        {
+          "texto": "Em paciente intubado, VCI < 1,5 cm, VVS > 12% e DPP > 8% são critérios para o diagnóstico de choque",
+          "correta": false,
+          "comentario": "São preditores de **fluido-responsividade**, não de diagnóstico."
+        },
+        {
+          "texto": "No hipovolêmico por trauma e no séptico por peritonite, a ressuscitação inicial deve ser feita com transfusão para Hb > 7",
+          "correta": false,
+          "comentario": "Começa com cristaloide (no trauma, hemoderivados conforme a perda)."
+        },
+        {
+          "texto": "Pelas diretrizes atuais, no choque séptico o antibiótico de amplo espectro deve ser iniciado na primeira hora e a noradrenalina é a vasoativa de escolha na hipoperfusão refratária a cristaloides",
+          "correta": true
+        }
+      ],
+      "explicacao": "Surviving Sepsis: **antibiótico na 1ª hora**, 30 mL/kg de cristaloide, **noradrenalina** como 1ª vasoativa (PAM ≥ 65).",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "tratamento"
+      ],
+      "referencia": "Prova de 01/07/26 (Q2); gabarito revisado (sem gabarito oficial)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Evento comum a todos os tipos de choque",
+      "verso": "**Perfusão tecidual inadequada.**\n\n**Não confunda:** Não é hipotensão nem DC baixo.",
+      "tags": [
+        "definição",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Melhor parâmetro clínico de perfusão no choque",
+      "verso": "**Diurese horária** (≥ 0,5 mL/kg/h).",
+      "tags": [
+        "monitorização",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — Hipotensão é critério de SIRS.",
+      "verso": "**FALSO.** SIRS: temperatura, FC > 90, FR > 20, leucócitos.",
+      "tags": [
+        "sepse",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — O lactato não é bom fator prognóstico na sepse.",
+      "verso": "**FALSO.** É bom marcador prognóstico e guia a ressuscitação.",
+      "tags": [
+        "sepse",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Perfil hemodinâmico do séptico",
+      "verso": "**DC ↑, RVP ↓, diferença A-V de O₂ ↓** (SvO₂ alta).",
+      "tags": [
+        "hemodinâmica"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — A pré-carga está elevada no choque obstrutivo.",
+      "verso": "**FALSO.** Está **reduzida** (enchimento impedido). Só no cardiogênico ela sobe.",
+      "tags": [
+        "fisiopatologia",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — A oferta de O₂ depende do conteúdo venoso de O₂.",
+      "verso": "**FALSO.** Depende do conteúdo **arterial** (DO₂ = DC × CaO₂).",
+      "tags": [
+        "fisiopatologia",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Causa mais comum de choque hipovolêmico",
+      "verso": "**Hemorragia.**",
+      "tags": [
+        "hipovolêmico",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Choque séptico: tempo para o antibiótico e vasoativo de escolha",
+      "verso": "**1ª hora**; **noradrenalina**.",
+      "tags": [
+        "tratamento",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Alterações bioquímicas do choque",
+      "verso": "**Acidose láctica, hipercalemia, hiponatremia** (falha da bomba Na⁺/K⁺).\n\n**Não confunda:** Não é hipocalemia.",
+      "tags": [
+        "bioquímica",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Choque neurogênico: tônus vasomotor e FC",
+      "verso": "**Perda do tônus** (RVS ↓) com **bradicardia**.\n\n**Não confunda:** Não há aumento do tônus.",
+      "tags": [
+        "tipos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "V ou F — Arritmia num paciente em choque sugere choque cardiogênico.",
+      "verso": "**VERDADEIRO.** É causa e marcador do cardiogênico.",
+      "tags": [
+        "tipos",
+        "V ou F"
+      ]
+    }
+  ]
+}

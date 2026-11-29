@@ -255,6 +255,11 @@
     { "id": "c14", "tipo": "cloze", "tags": ["controle supranuclear"], "texto": "Sacadas voluntárias dependem do campo ocular frontal (área {{c1::8}}); perseguição e movimentos reflexos dependem das áreas {{c2::18 e 19}}." },
     { "id": "c15", "tipo": "basico", "tags": ["controle supranuclear"], "frente": "Os seis sistemas de movimento ocular", "verso": "Sacádico, perseguição lenta, vergência, fixação, optocinético e reflexo vestíbulo-ocular." },
     { "id": "c16", "tipo": "basico", "tags": ["pupila"], "frente": "Miose × midríase (limites)", "verso": "**Miose:** < 2 mm. **Midríase:** > 6 mm. Anisocoria ≥ 2 mm é considerada importante." },
-    { "id": "c17", "tipo": "basico", "tags": ["NC III", "anatomia"], "frente": "Divisões do NC III", "verso": "**Superior:** reto superior + levantador da pálpebra.\n**Inferior:** reto medial, reto inferior, oblíquo inferior e fibras para o gânglio ciliar (pupila)." }
+    { "id": "c17", "tipo": "basico", "tags": ["NC III", "anatomia"], "frente": "Divisões do NC III", "verso": "**Superior:** reto superior + levantador da pálpebra.\n**Inferior:** reto medial, reto inferior, oblíquo inferior e fibras para o gânglio ciliar (pupila)." },
+    {"id": "cp01", "tipo": "basico", "frente": "Paralisia do III com midríase: compressiva ou isquêmica?", "verso": "**Compressiva** (aneurisma de comunicante posterior): as fibras pupilares são **periféricas**.\n\n**Não confunda:** Isquêmica (DM) costuma **poupar a pupila**.", "tags": ["NC III", "pergunta de prova"]},
+    {"id": "cp02", "tipo": "basico", "frente": "V ou F — Na paralisia do IV par, a diplopia piora ao olhar para cima.", "verso": "**FALSO.** Piora ao olhar **para baixo** (descer escadas, ler) e para o lado oposto; o paciente inclina a cabeça para o lado **são**.", "tags": ["NC IV", "V ou F"]},
+    {"id": "cp03", "tipo": "basico", "frente": "Olho \"para baixo e para fora\" + ptose", "verso": "**III par** (ações do IV e VI sem oposição).", "tags": ["NC III", "pergunta de prova"]},
+    {"id": "cp04", "tipo": "basico", "frente": "V ou F — A lesão do VI par causa estrabismo divergente.", "verso": "**FALSO.** Causa estrabismo **convergente** (não abduz).", "tags": ["NC VI", "V ou F"]},
+    {"id": "cp05", "tipo": "basico", "frente": "Oftalmoplegia internuclear", "verso": "Lesão do **fascículo longitudinal medial**: o olho ipsilateral não aduz, nistagmo no que abduz; convergência preservada (EM).", "tags": ["olhar conjugado", "pergunta de prova"]}
   ]
 }

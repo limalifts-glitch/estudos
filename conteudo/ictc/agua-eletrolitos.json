@@ -1,0 +1,336 @@
+{
+  "id": "ictc-agua-eletrolitos",
+  "materia": "ICTC",
+  "grupo": "Cirurgia: assuntos da prova",
+  "tema": "Água e eletrólitos",
+  "modulo": "M4",
+  "fonte": "Resumo de distúrbios hidroeletrolíticos (ICTC)",
+  "criadoEm": "2026-11-29",
+  "roteiro": "| Eletrólito | Normal | Pontos-chave |\n|---|---|---|\n| Na⁺ | 135–145 mEq/L | Principal determinante da osmolaridade (290–310 mOsm/L). Corrigir hiponatremia crônica **devagar** (mielinólise pontina) |\n| K⁺ | 3,5–5,0 mEq/L | Hipo: onda **U**, T achatada, íleo, fraqueza. Hiper: **T apiculada**, QRS largo, perda da P |\n| Cl⁻ | 96–106 mEq/L | Perdido no **vômito/aspiração gástrica** |\n| Ca²⁺ | 9–11 mg/dL | Gluconato de cálcio estabiliza a membrana na hipercalemia |\n| Mg²⁺ | 1,7–2,3 | Hipomagnesemia acompanha hipocalemia refratária |\n\n- Água corporal: **60%** do peso (homem), **50%** (mulher). Perda insensível ~**15 mL/kg/dia**; cada °C de febre ↑ ~250 mL.\n- Gástrico = **Cl⁻** e H⁺ (vômitos → alcalose metabólica hipoclorêmica e hipocalêmica). Pancreático/biliar = Na⁺ e **HCO₃⁻**.\n- Desidratação: leve 3% (sede) · moderada 6–10% (mucosas secas, turgor ↓) · grave > 10% (hipotensão, oligúria).\n- KCl IV: máx. **10 mEq/h** em veia periférica (20 mEq/h central); nunca em bolus; evitar soro glicosado na reposição.\n- Hipercalemia: **gluconato de cálcio** (protege o coração) → **glicose + insulina**, β2-agonista, bicarbonato (se acidose) → resinas/diurético → **diálise**.",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Paciente com vômitos incoercíveis por estenose pilórica. O distúrbio esperado é:",
+      "alternativas": [
+        {
+          "texto": "Acidose metabólica hiperclorêmica",
+          "correta": false
+        },
+        {
+          "texto": "Alcalose metabólica hipoclorêmica e hipocalêmica",
+          "correta": true
+        },
+        {
+          "texto": "Acidose metabólica com hipercalemia",
+          "correta": false
+        },
+        {
+          "texto": "Alcalose respiratória isolada",
+          "correta": false
+        },
+        {
+          "texto": "Hiponatremia com hipercalemia",
+          "correta": false
+        }
+      ],
+      "explicacao": "O suco gástrico perde **H⁺ e Cl⁻** → alcalose metabólica hipoclorêmica; a hipovolemia ativa a aldosterona e o rim troca Na⁺ por K⁺ e H⁺ (hipocalemia e acidúria paradoxal).",
+      "dificuldade": "medio",
+      "tags": [
+        "distúrbio ácido-base"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Na hiponatremia crônica, a correção rápida do sódio pode causar:",
+      "alternativas": [
+        {
+          "texto": "Edema cerebral",
+          "correta": false
+        },
+        {
+          "texto": "Desmielinização osmótica (mielinólise pontina)",
+          "correta": true
+        },
+        {
+          "texto": "Hemorragia subaracnóidea",
+          "correta": false
+        },
+        {
+          "texto": "Hipercalemia",
+          "correta": false
+        },
+        {
+          "texto": "Hipocalcemia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Na hiponatremia o neurônio se adapta perdendo osmólitos; subir o Na⁺ rápido desidrata as células → **desmielinização osmótica**. Já a correção rápida da **hiper**natremia causa **edema cerebral**.",
+      "dificuldade": "medio",
+      "tags": [
+        "sódio"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Paciente com K⁺ = 7,0 mEq/L e ondas T apiculadas no ECG. Qual a PRIMEIRA medida?",
+      "alternativas": [
+        {
+          "texto": "Gluconato de cálcio 10% IV",
+          "correta": true
+        },
+        {
+          "texto": "Furosemida",
+          "correta": false
+        },
+        {
+          "texto": "Resina de troca (poliestirenossulfonato)",
+          "correta": false
+        },
+        {
+          "texto": "Hemodiálise imediata",
+          "correta": false
+        },
+        {
+          "texto": "Restrição dietética de potássio",
+          "correta": false
+        }
+      ],
+      "explicacao": "Com alteração no ECG, primeiro **estabiliza a membrana cardíaca** (gluconato de cálcio — não reduz o K⁺). Depois desloca K⁺ para dentro da célula (glicose + insulina, β2-agonista, bicarbonato) e então remove (diurético, resina, diálise).",
+      "dificuldade": "medio",
+      "tags": [
+        "potássio"
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Sobre a reposição de potássio, assinale a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "Pode ser feita em bolus IV na hipocalemia grave",
+          "correta": false,
+          "comentario": "Bolus de KCl pode causar parada cardíaca."
+        },
+        {
+          "texto": "Em veia periférica, a velocidade máxima é de cerca de 10 mEq/h",
+          "correta": true
+        },
+        {
+          "texto": "Deve ser diluído preferencialmente em soro glicosado",
+          "correta": false,
+          "comentario": "A glicose estimula insulina, que joga o K⁺ para dentro da célula."
+        },
+        {
+          "texto": "K⁺ entre 3,0 e 3,5 exige sempre reposição venosa",
+          "correta": false,
+          "comentario": "Nessa faixa a reposição é, em geral, oral."
+        },
+        {
+          "texto": "A hipomagnesemia não interfere na reposição",
+          "correta": false,
+          "comentario": "Hipomagnesemia causa hipocalemia refratária: corrigir o Mg²⁺."
+        }
+      ],
+      "explicacao": "KCl IV: **≤ 10 mEq/h periférico** (dor/flebite), ≤ 20 mEq/h em acesso central com monitorização; diluído em **soro fisiológico**.",
+      "dificuldade": "medio",
+      "tags": [
+        "potássio"
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "caso_clinico",
+      "titulo": "Água corporal e perdas",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A água corporal total corresponde a cerca de 60% do peso no homem e 50% na mulher.",
+          "resposta": true,
+          "explicacao": "Mulheres têm mais tecido adiposo, pobre em água."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "As perdas insensíveis são de cerca de 15 mL/kg/dia e aumentam com a febre.",
+          "resposta": true,
+          "explicacao": "~250 mL a mais por grau de febre."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A secreção pancreática é rica em bicarbonato; sua perda (fístula) tende a causar alcalose.",
+          "resposta": false,
+          "explicacao": "Perder **bicarbonato** causa **acidose** metabólica."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "No choque hipovolêmico, a frequência cardíaca e a diurese alteram-se antes da pressão arterial.",
+          "resposta": true,
+          "explicacao": "A hipotensão é sinal **tardio** (perda > 30% da volemia)."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "água corporal"
+      ]
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "Hipernatremia com déficit de volume em paciente idoso. Qual alternativa está CORRETA sobre o tratamento?",
+      "alternativas": [
+        {
+          "texto": "Repor rapidamente com água destilada IV",
+          "correta": false,
+          "comentario": "Água pura IV causa hemólise; e correção rápida causa edema cerebral."
+        },
+        {
+          "texto": "Restaurar a volemia e corrigir a água livre lentamente, por exemplo com NaCl 0,45%",
+          "correta": true
+        },
+        {
+          "texto": "Usar NaCl 3%",
+          "correta": false,
+          "comentario": "Piora a hipernatremia."
+        },
+        {
+          "texto": "Restringir líquidos",
+          "correta": false,
+          "comentario": "A causa principal é falta de água."
+        },
+        {
+          "texto": "A correção deve normalizar o sódio em menos de 6 h",
+          "correta": false,
+          "comentario": "Correção lenta (~10 mEq/L/dia)."
+        }
+      ],
+      "explicacao": "Hipernatremia = **déficit de água livre**. Restaura a volemia e corrige devagar com solução hipotônica (NaCl 0,45% ou SG 5%), estimando o déficit de água.",
+      "dificuldade": "medio",
+      "tags": [
+        "sódio"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Valores normais",
+      "verso": "Na⁺ **135–145** · K⁺ **3,5–5,0** · Cl⁻ **96–106** mEq/L · Ca²⁺ **9–11** mg/dL · Mg²⁺ **1,7–2,3** · Osmolaridade **290–310** mOsm/L",
+      "tags": [
+        "valores"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Vômitos/aspiração gástrica: distúrbio esperado",
+      "verso": "**Alcalose metabólica hipoclorêmica e hipocalêmica.**\n\n**Não confunda:** Fístula pancreática/diarreia → acidose (perda de HCO₃⁻).",
+      "tags": [
+        "ácido-base",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Hipercalemia com alteração no ECG: 1ª medida",
+      "verso": "**Gluconato de cálcio** (estabiliza a membrana; não baixa o K⁺).\n\n**Não confunda:** Depois: glicose + insulina, β2, bicarbonato; diálise se refratária.",
+      "tags": [
+        "potássio",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "ECG: hipo × hipercalemia",
+      "verso": "**Hipo:** T achatada, **onda U**, infra de ST.\n**Hiper:** **T apiculada**, PR longo, perda da P, QRS largo → onda sinusoidal.",
+      "tags": [
+        "potássio"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — KCl pode ser reposto em veia periférica a 40 mEq/h.",
+      "verso": "**FALSO.** Máx. ~**10 mEq/h** periférico (20 mEq/h central, monitorizado).",
+      "tags": [
+        "potássio",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — Reposição de K⁺ deve ser feita em soro glicosado.",
+      "verso": "**FALSO.** Glicose → insulina → K⁺ entra na célula. Use **soro fisiológico**.",
+      "tags": [
+        "potássio",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — Corrigir hiponatremia crônica rapidamente pode causar mielinólise pontina.",
+      "verso": "**VERDADEIRO.** Desmielinização osmótica.",
+      "tags": [
+        "sódio",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — A correção rápida da hipernatremia causa desmielinização osmótica.",
+      "verso": "**FALSO.** Causa **edema cerebral**. Desmielinização é na correção rápida da **hipo**natremia.",
+      "tags": [
+        "sódio",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Graus de desidratação",
+      "verso": "**Leve (3%)**: sede · **Moderada (6–10%)**: mucosas secas, turgor ↓, sede intensa · **Grave (> 10%)**: hipotensão, oligúria.",
+      "tags": [
+        "água corporal"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Pseudo-hiponatremia: causas",
+      "verso": "Hiperglicemia, hipertrigliceridemia grave, hiperproteinemia. A **osmolaridade sérica** diferencia.",
+      "tags": [
+        "sódio",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Hipocalemia refratária à reposição: o que checar?",
+      "verso": "**Magnésio** (hipomagnesemia impede a correção do K⁺).",
+      "tags": [
+        "magnésio",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "V ou F — A hipotensão é sinal precoce de hipovolemia.",
+      "verso": "**FALSO.** É **tardia**: antes vêm taquicardia e queda da diurese.",
+      "tags": [
+        "água corporal",
+        "V ou F"
+      ]
+    }
+  ]
+}

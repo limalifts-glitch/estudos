@@ -98,6 +98,8 @@ export function renderTema(root) {
 
   root.innerHTML = `
     <div class="cabecalho"><a href="#/biblioteca" class="peq">‹ Biblioteca</a><h1 style="margin-top:4px">${esc(t)}</h1><p>${esc(m)}${n.grupo ? ` › ${esc(n.grupo)}` : ''}</p></div>
+    ${n.roteiros.length ? `<details class="cartao roteiro" open><summary><h2>Roteiro</h2><span class="mudo peq">consulta rápida</span></summary>
+      ${n.roteiros.map(r => `<div class="roteiro-txt">${md(r.texto)}</div>${n.roteiros.length > 1 ? `<p class="peq mudo">Fonte: ${esc(r.fonte)}</p>` : ''}`).join('')}</details>` : ''}
     <div class="grade">
       <div class="cartao kpi"><div class="num">${n.q.length}</div><div class="rot">questões${ac != null ? ` · ${ac}% acerto` : ''}</div></div>
       <div class="cartao kpi"><div class="num">${devidos}</div><div class="rot">cards para hoje</div></div>

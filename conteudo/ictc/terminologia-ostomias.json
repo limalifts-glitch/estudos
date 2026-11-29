@@ -1,0 +1,268 @@
+{
+  "id": "ictc-terminologia-ostomias",
+  "materia": "ICTC",
+  "grupo": "Cirurgia: fora da lista da prova",
+  "tema": "Terminologia cirúrgica, incisões e ostomias",
+  "modulo": "M4",
+  "fonte": "Questões lembradas das 2ª provas de ICTC (turmas 150 e 151)",
+  "criadoEm": "2026-11-29",
+  "roteiro": "| Sufixo | Significado | Exemplo |\n|---|---|---|\n| **-ectomia** | Retirada (parcial ou total) de órgão | Gastrectomia, hepatectomia, segmentectomia |\n| **-ostomia** | Comunicação de víscera com o exterior (boca/estoma) | **Gastrostomia** (alimentação), colostomia, ileostomia |\n| **-otomia** | Abertura (incisão) | Laparotomia, toracotomia, traqueotomia |\n| **-rafia** | Sutura | Herniorrafia, colporrafia |\n| **-pexia** | Fixação | Orquidopexia, nefropexia |\n| **-plastia** | Reconstrução/remodelação | Hernioplastia, piloroplastia |\n| **-scopia** | Visualização com instrumento | Laparoscopia |\n\n| Incisão | Tipo | Uso |\n|---|---|---|\n| Mediana | Longitudinal | Laparotomia exploradora |\n| Paramediana (ex.: **Lennander**, pararretal interna) | **Longitudinal** | Acesso lateral à linha média |\n| **Kocher** (subcostal) | Oblíqua | Vesícula/vias biliares |\n| **McBurney** | Oblíqua | Apendicectomia |\n| **Pfannenstiel** | **Transversa** suprapúbica | Ginecologia/obstetrícia (cesárea) |\n| **Elliot-Babcock** | Transversa/oblíqua na FID | Apendicectomia |\n\n- Cricotireoidostomia: via aérea cirúrgica **de emergência**, rápida, na membrana cricotireóidea; maior risco de **estenose subglótica** que a traqueostomia → converter em traqueostomia em poucos dias.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Qual ostomia é utilizada para fornecer alimentação?",
+      "alternativas": [
+        {
+          "texto": "Ileostomia",
+          "correta": false
+        },
+        {
+          "texto": "Colostomia",
+          "correta": false
+        },
+        {
+          "texto": "Gastrostomia",
+          "correta": true
+        },
+        {
+          "texto": "Esofagostomia",
+          "correta": false,
+          "comentario": "Usada para drenar saliva (esôfago excluído)."
+        },
+        {
+          "texto": "Cecostomia",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Gastrostomia** (ou jejunostomia) é a via de alimentação enteral de longo prazo. Íleo/colostomias são de eliminação.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "ostomias"
+      ],
+      "referencia": "Banco ICTC — turma 150 (lembrada)"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "São exemplos de procedimentos em que uma víscera é parcial ou totalmente ressecada, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Segmentectomia",
+          "correta": false
+        },
+        {
+          "texto": "Hepatectomia",
+          "correta": false
+        },
+        {
+          "texto": "Gastrectomia",
+          "correta": false
+        },
+        {
+          "texto": "Colectomia",
+          "correta": false
+        },
+        {
+          "texto": "Gastrostomia",
+          "correta": true
+        }
+      ],
+      "explicacao": "**-ectomia** = retirada; **-ostomia** = boca/comunicação com o exterior.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "sufixos"
+      ],
+      "referencia": "Banco ICTC — turmas 150 e 151 (lembradas)"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "São exemplos de incisões transversais ou oblíquas, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "McBurney",
+          "correta": false
+        },
+        {
+          "texto": "Pfannenstiel",
+          "correta": false
+        },
+        {
+          "texto": "Kocher",
+          "correta": false
+        },
+        {
+          "texto": "Elliot-Babcock",
+          "correta": false
+        },
+        {
+          "texto": "Lennander (paramediana pararretal interna)",
+          "correta": true
+        }
+      ],
+      "explicacao": "Paramedianas (como **Lennander**) são **longitudinais**. McBurney e Kocher são oblíquas; Pfannenstiel e Elliot-Babcock, transversas.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "incisões"
+      ],
+      "referencia": "Banco ICTC — turmas 150 e 151 (lembradas)"
+    },
+    {
+      "id": "b04",
+      "tipo": "caso_clinico",
+      "titulo": "Cricotireoidostomia",
+      "caso": "Na turma 150 caiu \"Sobre a cricotireoidostomia, NÃO é correto afirmar\". Julgue as afirmações que apareceram:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "É um procedimento rápido.",
+          "resposta": true,
+          "explicacao": "Por isso é a via aérea cirúrgica de emergência."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A estenose (subglótica) é mínima, menor que a da traqueostomia.",
+          "resposta": false,
+          "explicacao": "O risco de **estenose subglótica é maior** que na traqueostomia."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "É contraindicada em urgência e emergência.",
+          "resposta": false,
+          "explicacao": "É justamente indicada na emergência (\"não intubo, não oxigeno\")."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Tem risco de estenose maior que a traqueostomia.",
+          "resposta": true,
+          "explicacao": "Por isso é convertida em traqueostomia precocemente."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "via aérea"
+      ],
+      "referencia": "Banco ICTC — turma 150 (questão lembrada); gabarito revisado"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Sobre os cuidados com a colostomia, assinale a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "O banho pode ser feito com ou sem a bolsa",
+          "correta": false
+        },
+        {
+          "texto": "A bolsa deve ser esvaziada quando estiver com 1/3 a 1/2 da capacidade",
+          "correta": false
+        },
+        {
+          "texto": "Filtros de carvão ativado ajudam a reduzir o odor dos gases",
+          "correta": false
+        },
+        {
+          "texto": "A pele ao redor do estoma deve ser mantida limpa e seca",
+          "correta": false
+        },
+        {
+          "texto": "O estoma saudável é pálido e seco",
+          "correta": true,
+          "comentario": "O estoma normal é **vermelho vivo, úmido e brilhante**; pálido/escuro sugere isquemia."
+        }
+      ],
+      "explicacao": "Na turma 150 caiu uma questão de cuidados com colostomia (higiene, banho, gases, carvão ativado) em que **todas estavam corretas**. Estoma saudável: vermelho, úmido, brilhante.",
+      "dificuldade": "facil",
+      "tags": [
+        "ostomias"
+      ],
+      "referencia": "Baseada na questão lembrada da turma 150"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Sufixos cirúrgicos",
+      "verso": "**-ectomia** retirar · **-ostomia** boca para o exterior · **-otomia** abrir · **-rafia** suturar · **-pexia** fixar · **-plastia** reconstruir.",
+      "tags": [
+        "sufixos"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Ostomia para alimentação",
+      "verso": "**Gastrostomia** (ou jejunostomia).",
+      "tags": [
+        "ostomias",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — Gastrostomia é um procedimento de ressecção de víscera.",
+      "verso": "**FALSO.** -ostomia = comunicação com o exterior; ressecção = -ectomia.",
+      "tags": [
+        "sufixos",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Incisão de Lennander",
+      "verso": "**Paramediana pararretal interna** — **longitudinal**.\n\n**Não confunda:** Não é transversa nem oblíqua.",
+      "tags": [
+        "incisões",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Incisões e seus tipos",
+      "verso": "**McBurney:** oblíqua (apêndice) · **Kocher:** subcostal oblíqua (vesícula) · **Pfannenstiel:** transversa suprapúbica · **Mediana/paramediana:** longitudinais.",
+      "tags": [
+        "incisões"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — A cricotireoidostomia tem menor risco de estenose que a traqueostomia.",
+      "verso": "**FALSO.** Tem **maior** risco de estenose subglótica.",
+      "tags": [
+        "via aérea",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — A cricotireoidostomia é contraindicada na emergência.",
+      "verso": "**FALSO.** É a via aérea cirúrgica **de emergência**.",
+      "tags": [
+        "via aérea",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Aspecto do estoma saudável",
+      "verso": "**Vermelho vivo, úmido e brilhante.**\n\n**Não confunda:** Pálido, escuro ou seco = isquemia.",
+      "tags": [
+        "ostomias",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

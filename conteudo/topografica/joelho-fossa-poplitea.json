@@ -1,0 +1,304 @@
+{
+  "id": "topo-joelho-fossa-poplitea",
+  "materia": "ICTC",
+  "grupo": "Anatomia: membro inferior",
+  "tema": "Joelho e fossa poplítea",
+  "modulo": "M4",
+  "fonte": "Aula de membros inferiores, guia de MMSS e MMII, roteiros da prova prática e questões de anatomia das provas de ICTC",
+  "criadoEm": "2026-11-29",
+  "roteiro": "**Fossa poplítea** (losango atrás do joelho)\n| Limite | Estrutura |\n|---|---|\n| Superolateral | **Bíceps femoral** |\n| Superomedial | **Semimembranáceo** e **semitendíneo** |\n| Inferolateral | Cabeça **lateral** do gastrocnêmio (+ plantar) |\n| Inferomedial | Cabeça **medial** do gastrocnêmio |\n| Teto | Fáscia poplítea (perfurada pela **safena parva**) |\n| Assoalho | Face poplítea do fêmur, cápsula do joelho, músculo poplíteo |\n\n**Conteúdo** (do superficial ao profundo): **n. tibial → v. poplítea → a. poplítea** (a artéria é a **mais profunda**); o **n. fibular comum** segue o tendão do bíceps lateralmente; linfonodos poplíteos.\n- O isquiático costuma se dividir no **ápice (ângulo superior)** da fossa.\n- **Safena parva** (atrás do maléolo lateral, com o n. sural) → desemboca na **v. poplítea**.\n- Joelho: sinovial **gínglimo modificado**; rotação só com o joelho **fletido**. Ligamentos meniscofemorais (anterior e posterior) fixam o **menisco lateral** ao fêmur.\n- Aplicações: pulso poplíteo, cisto de Baker, aneurisma poplíteo, avaliação vascular.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Cite os limites da fossa poplítea, superiores e inferiores:",
+      "alternativas": [
+        {
+          "texto": "Semitendíneo e semimembranáceo (superomedial); bíceps femoral (superolateral); cabeças medial e lateral do gastrocnêmio (limite inferior)",
+          "correta": true
+        },
+        {
+          "texto": "Gastrocnêmio (cabeças medial e lateral no limite inferior); semitendíneo e semimembranáceo (medial e lateral superiores, respectivamente)",
+          "correta": false
+        },
+        {
+          "texto": "Bíceps femoral (cabeças lateral e medial superiores); gastrocnêmio (limite inferior)",
+          "correta": false
+        },
+        {
+          "texto": "Plantar (medial superior); bíceps femoral (lateral superior); semitendíneo e semimembranáceo (inferiores)",
+          "correta": false
+        },
+        {
+          "texto": "Não há resposta adequada",
+          "correta": false
+        }
+      ],
+      "explicacao": "Superolateral = **bíceps femoral**; superomedial = **semimembranáceo/semitendíneo**; inferiores = **cabeças do gastrocnêmio**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "fossa poplítea"
+      ],
+      "referencia": "Banco ICTC — turma 145 (formulário corrigido)",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Na avaliação de dor na região posterior do joelho, palpa-se a fossa poplítea. Sobre suas estruturas neurovasculares, assinale a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "A artéria poplítea é superficial na fossa, sendo a estrutura mais vulnerável a traumas diretos",
+          "correta": false,
+          "comentario": "É a mais **profunda**."
+        },
+        {
+          "texto": "A veia poplítea acompanha a artéria e se posiciona anteriormente em todo o trajeto",
+          "correta": false,
+          "comentario": "Fica **superficial** (posterior) à artéria."
+        },
+        {
+          "texto": "A artéria poplítea é continuação da femoral e é a mais profunda, geralmente com a mesma disposição de alteridade dos vasos femorais no trígono femoral",
+          "correta": false,
+          "comentario": "A disposição muda: no trígono a veia é medial à artéria; na fossa poplítea a veia fica superficial (posterior) a ela."
+        },
+        {
+          "texto": "O nervo fibular comum segue um trajeto medial e continua profundamente ao sóleo",
+          "correta": false,
+          "comentario": "Segue **lateralmente**, junto ao bíceps, e contorna o colo da fíbula."
+        },
+        {
+          "texto": "Os nervos tibial e fibular comum são ramos terminais do isquiático e passam pela fossa poplítea, sendo o fibular comum mais lateral",
+          "correta": true
+        }
+      ],
+      "explicacao": "Do superficial ao profundo: **n. tibial → v. poplítea → a. poplítea**. O fibular comum fica lateral, junto ao bíceps femoral.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "fossa poplítea",
+        "palavra trocada"
+      ],
+      "referencia": "Banco ICTC — turmas 154 e 155 (gabarito oficial: E)"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Com relação à articulação do joelho, qual estrutura dá estabilidade ao menisco lateral com a extremidade distal do fêmur?",
+      "alternativas": [
+        {
+          "texto": "Ligamento colateral fibular",
+          "correta": false,
+          "comentario": "Não se fixa no menisco lateral."
+        },
+        {
+          "texto": "Ligamento meniscofemoral posterior",
+          "correta": true
+        },
+        {
+          "texto": "Ligamento meniscal transverso",
+          "correta": false,
+          "comentario": "Une os dois meniscos anteriormente."
+        },
+        {
+          "texto": "Ligamento \"meniscofemural lateral\"",
+          "correta": false,
+          "comentario": "Não existe com esse nome."
+        },
+        {
+          "texto": "Ligamento colateral tibial",
+          "correta": false,
+          "comentario": "Fixa-se no menisco **medial**."
+        }
+      ],
+      "explicacao": "Os **ligamentos meniscofemorais** (anterior/Humphrey e posterior/Wrisberg) unem o corno posterior do **menisco lateral** ao côndilo medial do fêmur.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "joelho"
+      ],
+      "referencia": "Banco ICTC — turma 145"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "\"A articulação do joelho é nossa maior articulação e mais superficial.\" Sobre o joelho e a perna, é correto afirmar:",
+      "alternativas": [
+        {
+          "texto": "O nervo isquiático geralmente termina no ângulo superior da fossa poplítea, dividindo-se em tibial e fibular comum",
+          "correta": true
+        },
+        {
+          "texto": "Na região crural posterior há uma cavidade cheia de gordura, a fossa poplítea",
+          "correta": false,
+          "comentario": "A fossa poplítea é posterior ao **joelho** (região genicular), não à perna."
+        },
+        {
+          "texto": "Tíbia e fíbula, totalmente paralelas, apresentam entre si a sindesmose tibiofibular",
+          "correta": false,
+          "comentario": "Não são totalmente paralelas; e a articulação tibiofibular proximal é sinovial."
+        },
+        {
+          "texto": "O joelho é gínglimo e permite pequenas rotações em qualquer posição",
+          "correta": false,
+          "comentario": "Rotação só com o joelho **fletido**."
+        },
+        {
+          "texto": "A fáscia da perna é forte e não perfurada, contínua com a fáscia lata",
+          "correta": false,
+          "comentario": "É perfurada (ex.: safena parva)."
+        }
+      ],
+      "explicacao": "O isquiático se divide geralmente no **ápice** da fossa poplítea (às vezes mais alto, na coxa).",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "joelho"
+      ],
+      "referencia": "Banco ICTC — turma 147 (formulário corrigido: A)"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Paciente idoso com TVP e coágulo extenso na veia safena parva. Após sair da safena parva, o coágulo passaria por qual veia no caminho ao coração?",
+      "alternativas": [
+        {
+          "texto": "Ilíaca externa",
+          "correta": false
+        },
+        {
+          "texto": "Femoral profunda",
+          "correta": false
+        },
+        {
+          "texto": "Femoral",
+          "correta": false
+        },
+        {
+          "texto": "Poplítea",
+          "correta": true
+        },
+        {
+          "texto": "Safena magna",
+          "correta": false
+        }
+      ],
+      "explicacao": "Safena **parva → poplítea** → femoral → ilíaca externa → ilíaca comum → cava inferior.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "drenagem venosa"
+      ],
+      "referencia": "Banco ICTC — turma 148"
+    },
+    {
+      "id": "q01",
+      "tipo": "discursiva",
+      "enunciado": "Estação da prova prática: fossa poplítea — limites, conteúdo e aplicação.",
+      "gabarito": "**Limites:** superolateral — bíceps femoral; superomedial — semimembranáceo e semitendíneo; inferiores — cabeças medial e lateral do gastrocnêmio.\n**Conteúdo (superficial → profundo):** **n. tibial, v. poplítea, a. poplítea**; n. fibular comum lateral (junto ao bíceps); linfonodos; terminação da safena parva.\n**Aplicação:** pulso poplíteo e avaliação vascular; no pé diabético, avaliar também os pulsos tibial posterior e dorsal do pé.",
+      "dificuldade": "medio",
+      "tags": [
+        "estação",
+        "fossa poplítea"
+      ],
+      "referencia": "Roteiro da prova prática"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Fossa poplítea: limites",
+      "verso": "**Superolateral:** bíceps femoral · **Superomedial:** semimembranáceo/semitendíneo · **Inferiores:** cabeças lateral e medial do gastrocnêmio.",
+      "tags": [
+        "fossa poplítea"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Fossa poplítea: conteúdo do superficial ao profundo",
+      "verso": "**N. tibial → v. poplítea → a. poplítea.**\n\n**Não confunda:** A artéria é a **mais profunda**.",
+      "tags": [
+        "fossa poplítea",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — A artéria poplítea é a estrutura mais superficial da fossa poplítea.",
+      "verso": "**FALSO.** É a **mais profunda**; o mais superficial é o n. tibial.",
+      "tags": [
+        "fossa poplítea",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — O nervo fibular comum segue o lado medial da fossa poplítea.",
+      "verso": "**FALSO.** Segue **lateralmente**, junto ao bíceps femoral.",
+      "tags": [
+        "fossa poplítea",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Onde o isquiático costuma se dividir?",
+      "verso": "No **ápice (ângulo superior) da fossa poplítea**.",
+      "tags": [
+        "isquiático",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Safena parva desemboca onde?",
+      "verso": "**Veia poplítea.**\n\n**Não confunda:** Safena magna → femoral (hiato safeno).",
+      "tags": [
+        "drenagem venosa",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "O que fixa o menisco lateral ao fêmur?",
+      "verso": "**Ligamentos meniscofemorais** (anterior e posterior).\n\n**Não confunda:** Colateral tibial = menisco medial.",
+      "tags": [
+        "joelho",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — O joelho permite rotação em qualquer posição.",
+      "verso": "**FALSO.** Só com o joelho **fletido** (em extensão, travado).",
+      "tags": [
+        "joelho",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — A fáscia da perna não é perfurada.",
+      "verso": "**FALSO.** É perfurada, por exemplo, pela safena parva.",
+      "tags": [
+        "joelho",
+        "V ou F"
+      ]
+    }
+  ]
+}

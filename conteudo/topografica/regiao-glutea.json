@@ -1,0 +1,217 @@
+{
+  "id": "topo-regiao-glutea",
+  "materia": "ICTC",
+  "grupo": "Anatomia: membro inferior",
+  "tema": "Região glútea",
+  "modulo": "M4",
+  "fonte": "Aula de membros inferiores (Anatomia topográfica), roteiros da prova prática e questões de anatomia das provas de ICTC",
+  "criadoEm": "2026-11-29",
+  "roteiro": "| Item | Estrutura |\n|---|---|\n| Músculo-chave (referência) | **Piriforme** — divide o forame isquiático maior em supra e infrapiriforme |\n| Suprapiriforme | **N. e vasos glúteos superiores** |\n| Infrapiriforme | **N. isquiático**, n. e vasos glúteos inferiores, n. cutâneo femoral posterior, **n. pudendo** e vasos pudendos internos |\n| N. glúteo superior | Glúteo **médio**, glúteo **mínimo** e tensor da fáscia lata (abdução, estabiliza a pelve) |\n| N. glúteo inferior | Glúteo **máximo** (extensão do quadril: levantar da cadeira, subir escada) |\n\n- **Sinal de Trendelenburg:** lesão do **glúteo superior** → ao apoiar no lado lesado, a pelve **cai do lado oposto** (sem apoio).\n- **Injeção IM:** quadrante **superolateral** (evita o isquiático).\n- **Síndrome do piriforme:** compressão do isquiático → dor glútea irradiada; o isquiático inerva isquiotibiais (estendem a coxa e fletem a perna) e **todos** os músculos da perna e do pé.\n- **Colo do fêmur:** a fratura lesa a **circunflexa femoral medial** → **necrose da cabeça do fêmur**.\n- Ligamentos do quadril: iliofemoral (o mais forte, \"Y\" de Bigelow), pubofemoral, isquiofemoral.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "A síndrome do músculo piriforme pode causar perda de força de alguns músculos. Qual grupo muscular NÃO será afetado?",
+      "alternativas": [
+        {
+          "texto": "Plantar (flexores plantares)",
+          "correta": false
+        },
+        {
+          "texto": "Grupo extensor da perna (compartimento anterior da perna)",
+          "correta": false
+        },
+        {
+          "texto": "Grupo flexor da perna (isquiotibiais/posterior)",
+          "correta": false
+        },
+        {
+          "texto": "Grupo flexor da coxa",
+          "correta": true
+        },
+        {
+          "texto": "Extensor da coxa (isquiotibiais)",
+          "correta": false
+        }
+      ],
+      "explicacao": "O isquiático inerva os **isquiotibiais** (estendem a coxa e fletem a perna) e, pelos ramos tibial e fibular, **toda a perna e o pé** (inclusive o compartimento anterior, chamado \"extensor\" da perna). Os **flexores da coxa** (iliopsoas, reto femoral, sartório) são do **n. femoral**/plexo lombar.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "piriforme"
+      ],
+      "referencia": "Banco ICTC — turma 151 (questão lembrada); gabarito revisado (sem gabarito oficial)"
+    },
+    {
+      "id": "b02",
+      "tipo": "caso_clinico",
+      "titulo": "Glútea, quadril e drenagem",
+      "caso": "Na turma 150 caiu um V ou F. Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Lesão do nervo glúteo inferior afeta os músculos glúteo médio e mínimo.",
+          "resposta": false,
+          "explicacao": "Glúteo **inferior** → glúteo **máximo**. Médio e mínimo são do glúteo **superior**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A fratura do colo do fêmur pode lesar as artérias circunflexas que irrigam a cabeça do fêmur e causar necrose.",
+          "resposta": true,
+          "explicacao": "Principalmente a **circunflexa femoral medial**. (A lembrança da prova escreveu \"cabeça do úmero\" — erro de transcrição.)"
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A veia safena parva desemboca na veia femoral.",
+          "resposta": false,
+          "explicacao": "A safena **parva** desemboca na **poplítea**; a **magna** é que desemboca na femoral."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "glútea",
+        "palavra trocada"
+      ],
+      "referencia": "Banco ICTC — turma 150 (questão lembrada)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Paciente em pé apoiado sobre o membro inferior direito: a pelve cai para o lado esquerdo. Qual nervo está lesado?",
+      "alternativas": [
+        {
+          "texto": "Glúteo superior esquerdo",
+          "correta": false
+        },
+        {
+          "texto": "Glúteo superior direito",
+          "correta": true
+        },
+        {
+          "texto": "Glúteo inferior direito",
+          "correta": false
+        },
+        {
+          "texto": "Isquiático direito",
+          "correta": false
+        },
+        {
+          "texto": "Femoral direito",
+          "correta": false
+        }
+      ],
+      "explicacao": "Trendelenburg: os abdutores (médio e mínimo) do lado **de apoio** seguram a pelve. Se a pelve cai do lado **sem apoio (esquerdo)**, os abdutores **direitos** estão fracos → **glúteo superior direito**.",
+      "dificuldade": "dificil",
+      "tags": [
+        "Trendelenburg"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "discursiva",
+      "enunciado": "Estação da prova prática: região glútea — referência, principal nervo e duas aplicações clínicas.",
+      "gabarito": "**Referência:** músculo **piriforme**.\n**Principal nervo:** **isquiático**, que sai **abaixo** do piriforme (forame infrapiriforme) na maioria das pessoas.\n**Aplicações:** síndrome do piriforme (dor glútea irradiada); **injeção IM no quadrante superolateral**; lesão do **glúteo superior** → sinal de **Trendelenburg** (queda da pelve do lado sem apoio).",
+      "dificuldade": "medio",
+      "tags": [
+        "estação",
+        "glútea"
+      ],
+      "referencia": "Roteiro da prova prática"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Músculo de referência da região glútea",
+      "verso": "**Piriforme.**",
+      "tags": [
+        "glútea",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Forame supra × infrapiriforme",
+      "verso": "**Supra:** n. e vasos glúteos superiores. **Infra:** n. isquiático, glúteos inferiores, cutâneo femoral posterior, pudendo, vasos pudendos internos.",
+      "tags": [
+        "glútea"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — Na maioria das pessoas, o nervo isquiático sai acima do piriforme.",
+      "verso": "**FALSO.** Sai **abaixo** (infrapiriforme).",
+      "tags": [
+        "glútea",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — O nervo glúteo inferior inerva os glúteos médio e mínimo.",
+      "verso": "**FALSO.** Glúteo **inferior** → **máximo**; **superior** → médio, mínimo e tensor da fáscia lata.",
+      "tags": [
+        "nervos glúteos",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Sinal de Trendelenburg: lado lesado",
+      "verso": "A pelve cai do lado **sem apoio**; a lesão (glúteo superior) é do lado **de apoio**.",
+      "tags": [
+        "Trendelenburg",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Local seguro para injeção IM glútea",
+      "verso": "**Quadrante superolateral.**\n\n**Não confunda:** Região medial/inferior = risco ao isquiático.",
+      "tags": [
+        "glútea",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — A fratura do colo do fêmur pode causar necrose da cabeça do fêmur.",
+      "verso": "**VERDADEIRO.** Lesão da **circunflexa femoral medial**.",
+      "tags": [
+        "quadril",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "O que o isquiático inerva?",
+      "verso": "Isquiotibiais (+ parte do adutor magno) e **todos os músculos da perna e do pé** (tibial + fibular comum).\n\n**Não confunda:** Flexores da coxa e quadríceps = femoral.",
+      "tags": [
+        "piriforme",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Ligamento mais forte do quadril",
+      "verso": "**Iliofemoral** (\"Y\" de Bigelow).",
+      "tags": [
+        "quadril",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

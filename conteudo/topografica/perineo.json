@@ -1,0 +1,160 @@
+{
+  "id": "topo-perineo",
+  "materia": "ICTC",
+  "grupo": "Anatomia: parede abdominal, pelve e períneo",
+  "tema": "Períneo",
+  "modulo": "M4",
+  "fonte": "Aula de ligamento inguinal, pelve e períneo e questões de anatomia das provas de ICTC",
+  "criadoEm": "2026-11-29",
+  "roteiro": "- **Limites (losango):** sínfise púbica, ramos isquiopúbicos, **túberes isquiáticos**, ligamentos sacrotuberais, cóccix.\n- A linha entre os túberes isquiáticos divide em **trígono urogenital (anterior)** e **trígono anal (posterior)**.\n- **Membrana do períneo** (fixa no arco púbico) separa o **espaço superficial** e o **profundo** do trígono urogenital.\n| Espaço | Músculos |\n|---|---|\n| Superficial | **Transverso superficial do períneo, bulboesponjoso, isquiocavernoso** (fáscia de Colles por baixo da pele) |\n| Profundo | Transverso profundo do períneo, **esfíncter externo da uretra** (e uretrovaginal) |\n\n- **Corpo do períneo:** no **ponto médio da linha entre os túberes isquiáticos**; ponto de convergência de bulboesponjoso, esfíncter externo do ânus, transversos superficial e profundo, fibras do esfíncter da uretra, levantador do ânus e túnica muscular do reto. Ruptura no parto → perda de sustentação → **prolapso** (bexiga pela uretra, útero/vagina pelo óstio vaginal). Episiotomia protege-o.\n- **Irrigação:** a. pudenda interna (retal inferior, perineal). **Inervação:** n. **pudendo** (retal inferior, perineal).",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "O corpo do períneo é a sustentação final das vísceras pélvicas e pode romper no parto. Sobre o períneo, é correto afirmar:",
+      "alternativas": [
+        {
+          "texto": "A distensão ou ruptura das fixações dos músculos perineais ao corpo do períneo pode levar a prolapso da bexiga (através da uretra) e do útero/vagina (através do óstio vaginal)",
+          "correta": false
+        },
+        {
+          "texto": "O corpo do períneo localiza-se no ponto central do períneo: o ponto médio da linha que une os túberes isquiáticos",
+          "correta": false
+        },
+        {
+          "texto": "O corpo do períneo é o local de convergência de bulboesponjoso, esfíncter externo do ânus, transversos superficial e profundo, fibras do esfíncter externo da uretra, levantador do ânus e túnica muscular do reto",
+          "correta": false
+        },
+        {
+          "texto": "As alternativas (a), (b) e (c) estão erradas",
+          "correta": false
+        },
+        {
+          "texto": "As alternativas (a), (b) e (c) estão corretas",
+          "correta": true
+        }
+      ],
+      "explicacao": "As três afirmações estão corretas e resumem o corpo do períneo: **localização, músculos que convergem e clínica (prolapso)**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "períneo"
+      ],
+      "referencia": "Banco ICTC — turma 147 (formulário corrigido: E)",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b02",
+      "tipo": "caso_clinico",
+      "titulo": "Períneo (turma 148)",
+      "caso": "Questão \"assinale a CORRETA\" (resposta: todas corretas), com as afirmações reescritas. Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O corpo do períneo é a sustentação final das vísceras pélvicas; sua ruptura no parto pode levar a prolapso de bexiga, útero e vagina.",
+          "resposta": true,
+          "explicacao": "Correta."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Os músculos do espaço superficial do períneo são o transverso superficial, o isquiocavernoso e o bulboesponjoso.",
+          "resposta": true,
+          "explicacao": "Correta."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Os músculos do espaço superficial do períneo são o transverso PROFUNDO e o esfíncter externo da uretra.",
+          "resposta": false,
+          "explicacao": "Esses são do espaço **profundo** — troca que pode aparecer."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A membrana do períneo separa os espaços superficial e profundo do trígono urogenital.",
+          "resposta": true,
+          "explicacao": "Correta."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "períneo",
+        "palavra trocada"
+      ],
+      "referencia": "Banco ICTC — turma 148 (adaptada com a palavra trocada)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Onde fica o corpo do períneo?",
+      "verso": "**Ponto médio da linha entre os túberes isquiáticos.**",
+      "tags": [
+        "períneo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Músculos do espaço superficial × profundo",
+      "verso": "**Superficial:** transverso superficial, bulboesponjoso, isquiocavernoso.\n**Profundo:** transverso profundo, esfíncter externo da uretra.",
+      "tags": [
+        "períneo"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — O transverso profundo do períneo pertence ao espaço superficial.",
+      "verso": "**FALSO.** É do espaço **profundo**.",
+      "tags": [
+        "períneo",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "O que separa os espaços superficial e profundo do períneo?",
+      "verso": "**Membrana do períneo.**",
+      "tags": [
+        "períneo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Trígonos do períneo",
+      "verso": "**Urogenital** (anterior) e **anal** (posterior), separados pela linha entre os túberes isquiáticos.",
+      "tags": [
+        "períneo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Ruptura do corpo do períneo no parto: consequência",
+      "verso": "Perda da sustentação do assoalho → **prolapso** (bexiga, útero, vagina).",
+      "tags": [
+        "períneo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Nervo e artéria do períneo",
+      "verso": "**N. pudendo** e **a. pudenda interna**.",
+      "tags": [
+        "períneo",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

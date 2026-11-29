@@ -371,6 +371,14 @@ details.grupo:not([open]) > summary::before { content: "▸"; }
 details.grupo > summary > span:first-child { flex: 1; }
 details.grupo > summary .mudo { text-transform: none; letter-spacing: 0; color: var(--muted); }
 details.grupo .lista { padding-left: 8px; }
+details.roteiro > summary { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; cursor: pointer; list-style: none; }
+details.roteiro > summary::-webkit-details-marker { display: none; }
+details.roteiro > summary h2 { margin: 0; }
+details.roteiro > summary h2::before { content: "▾ "; color: var(--primary); }
+details.roteiro:not([open]) > summary h2::before { content: "▸ "; }
+.roteiro-txt { line-height: 1.55; }
+.roteiro-txt .h { font-weight: 700; color: var(--primary); margin: 14px 0 4px; }
+.roteiro-txt .tbl td:first-child { font-weight: 600; }
 .grupo-rot { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 10px 0 6px; font-size: .8rem; font-weight: 700; color: var(--primary); text-transform: uppercase; letter-spacing: .03em; }
 .chip.chip-peq { min-height: 28px; padding: 2px 10px; font-size: .75rem; text-transform: none; letter-spacing: 0; font-weight: 600; }
 details[open] > summary { margin-bottom: 6px; }

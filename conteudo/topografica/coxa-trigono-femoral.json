@@ -1,0 +1,299 @@
+{
+  "id": "topo-coxa-trigono-femoral",
+  "materia": "ICTC",
+  "grupo": "Anatomia: membro inferior",
+  "tema": "Coxa e trígono femoral",
+  "modulo": "M4",
+  "fonte": "Aula de membros inferiores, guia de MMSS e MMII, roteiros da prova prática e questões de anatomia das provas de ICTC",
+  "criadoEm": "2026-11-29",
+  "roteiro": "**Trígono femoral**\n| Item | Estrutura |\n|---|---|\n| Superior (base) | **Ligamento inguinal** |\n| Lateral | **Sartório** |\n| Medial | **Adutor longo** |\n| Assoalho (parede posterior) | **Iliopsoas** (lateral) e **pectíneo** (medial), com suas fáscias |\n| Teto (parede anterior) | **Fáscia lata** (com a fáscia cribriforme no hiato safeno) |\n| Conteúdo (lateral → medial) | **N**ervo femoral · **A**rtéria femoral · **V**eia femoral · (linfáticos/canal femoral) → **NAV(L)** |\n\n- **Bainha femoral** envolve artéria, veia e canal femoral — **não** o nervo.\n- **Canal dos adutores (Hunter):** do **ápice do trígono femoral** ao **hiato dos adutores** (terço médio da coxa); contém vasos femorais, **n. safeno** e n. para o vasto medial. No hiato, os vasos viram **poplíteos**.\n- **Hiato safeno:** abertura na fáscia lata, ~4 cm inferolateral ao tubérculo púbico, fechada pela **fáscia cribriforme** (perfurada); passa a **v. safena MAGNA**.\n- **Forame obturado:** fechado pela membrana obturadora, exceto o **canal obturatório** (n. e vasos obturatórios).\n- **Forames isquiáticos** (separados pelo **lig. sacroespinal** e espinha isquiática): **maior** → pelve ↔ glútea; **menor** → períneo.\n- **Isquiático:** maior nervo do corpo; tibial + fibular comum na mesma bainha; inerva isquiotibiais e parte do adutor magno.\n- **Acesso femoral:** veia **medial** à artéria, 1–2 cm abaixo do ligamento inguinal.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Quanto ao quadril e à coxa, assinale a INCORRETA (versão da turma 147):",
+      "alternativas": [
+        {
+          "texto": "O forame obturado é fechado quase completamente pela membrana obturadora, deixando o canal obturatório para o nervo e os vasos obturatórios",
+          "correta": false
+        },
+        {
+          "texto": "O forame isquiático é subdividido pelo ligamento sacrotuberal e pela espinha isquiática em forames menor e maior",
+          "correta": true
+        },
+        {
+          "texto": "O canal dos adutores, no terço médio da coxa, vai do ápice do trígono femoral até o hiato dos adutores",
+          "correta": false
+        },
+        {
+          "texto": "O isquiático inerva os isquiotibiais e o adutor magno e consiste em dois nervos (tibial e fibular comum) na mesma bainha",
+          "correta": false
+        },
+        {
+          "texto": "O hiato safeno, na fáscia lata, é fechado pela fáscia cribriforme, perfurada pelos linfáticos e pela veia safena magna",
+          "correta": false
+        }
+      ],
+      "explicacao": "Quem separa os forames isquiáticos maior e menor é o **sacroespinal** (com a espinha isquiática). Compare com a versão da turma 145: lá vem \"sacroespinal\" (certo) e o erro passa a ser \"safena **parva**\".",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "coxa",
+        "palavra trocada"
+      ],
+      "referencia": "Banco ICTC — turma 147 (formulário corrigido: B)",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Quanto ao quadril e à coxa, assinale a INCORRETA (versão da turma 145):",
+      "alternativas": [
+        {
+          "texto": "O forame obturado é fechado quase completamente pela membrana obturadora, deixando o canal obturatório para o nervo e os vasos obturatórios",
+          "correta": false
+        },
+        {
+          "texto": "O forame isquiático é subdividido pelo ligamento sacroespinal e pela espinha isquiática em forames menor e maior",
+          "correta": false
+        },
+        {
+          "texto": "O canal dos adutores, no terço médio da coxa, vai do ápice do trígono femoral até o hiato dos adutores",
+          "correta": false
+        },
+        {
+          "texto": "O isquiático inerva os isquiotibiais e o adutor magno e consiste em dois nervos (tibial e fibular comum) na mesma bainha",
+          "correta": false
+        },
+        {
+          "texto": "O hiato safeno, na fáscia lata, é fechado pela fáscia cribriforme, perfurada pelos linfáticos e pela veia safena parva",
+          "correta": true
+        }
+      ],
+      "explicacao": "Pelo hiato safeno passa a **safena magna** (que desemboca na femoral). A **parva** vai para a poplítea. Mesma questão da turma 147 com outra palavra trocada.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "coxa",
+        "palavra trocada"
+      ],
+      "referencia": "Banco ICTC — turma 145 (formulário corrigido: E)",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "O trígono femoral é limitado superiormente pelo ligamento inguinal, medialmente pelo adutor longo e lateralmente pelo sartório. Sobre a delimitação fascial do trígono, assinale a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "A fáscia lata forma a delimitação medial do trígono, enquanto a fáscia superficial delimita a parte posterior",
+          "correta": false
+        },
+        {
+          "texto": "O iliopsoas, junto com sua fáscia, delimita a parede posterior do trígono, enquanto a parede anterior é delimitada pela fáscia da coxa",
+          "correta": true
+        },
+        {
+          "texto": "A fáscia superficial do trígono é responsável por delimitar a base, ligando-o à cavidade pélvica",
+          "correta": false
+        },
+        {
+          "texto": "A fáscia do trígono é formada exclusivamente pela fáscia lata, que atua como sustentação de todas as paredes",
+          "correta": false
+        },
+        {
+          "texto": "A fáscia lata, que cobre o sartório, forma a parede lateral do trígono",
+          "correta": false
+        }
+      ],
+      "explicacao": "Assoalho (posterior) = **iliopsoas e pectíneo** com suas fáscias; teto (anterior) = **fáscia lata** (fáscia da coxa).",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova ICTC",
+        "trígono femoral"
+      ],
+      "referencia": "Banco ICTC — turmas 154 e 155 (gabarito oficial: B)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Ordem das estruturas no trígono femoral, de LATERAL para MEDIAL:",
+      "alternativas": [
+        {
+          "texto": "Veia, artéria, nervo femorais",
+          "correta": false
+        },
+        {
+          "texto": "Nervo, artéria, veia femorais",
+          "correta": true
+        },
+        {
+          "texto": "Artéria, nervo, veia femorais",
+          "correta": false
+        },
+        {
+          "texto": "Nervo, veia, artéria femorais",
+          "correta": false
+        },
+        {
+          "texto": "Artéria, veia, nervo femorais",
+          "correta": false
+        }
+      ],
+      "explicacao": "**NAV(L)**: nervo (lateral), artéria, veia, linfáticos (medial). Pegadinha da prova prática: inverter a ordem.",
+      "dificuldade": "facil",
+      "tags": [
+        "trígono femoral"
+      ],
+      "fixarOrdem": true
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Para puncionar a veia femoral, o ponto de referência é:",
+      "alternativas": [
+        {
+          "texto": "Lateral à artéria femoral, logo acima do ligamento inguinal",
+          "correta": false
+        },
+        {
+          "texto": "Medial à artéria femoral, 1–2 cm abaixo do ligamento inguinal",
+          "correta": true
+        },
+        {
+          "texto": "Lateral ao nervo femoral, no ápice do trígono",
+          "correta": false
+        },
+        {
+          "texto": "No canal dos adutores, terço médio da coxa",
+          "correta": false
+        },
+        {
+          "texto": "Medial ao tubérculo púbico",
+          "correta": false
+        }
+      ],
+      "explicacao": "Palpa-se o pulso femoral; a **veia fica medial** à artéria, 1–2 cm abaixo do ligamento inguinal (acima dele, risco de hematoma retroperitoneal).",
+      "dificuldade": "facil",
+      "tags": [
+        "acesso femoral"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "discursiva",
+      "enunciado": "Estação da prova prática: trígono femoral — limites, conteúdo e aplicações.",
+      "gabarito": "**Limites:** superior — ligamento inguinal; lateral — sartório; medial — adutor longo. Assoalho: iliopsoas e pectíneo; teto: fáscia lata.\n**Conteúdo (lateral → medial):** **nervo, artéria e veia femorais (NAV)** + linfáticos.\n**Aplicações:** cateterismo/punção arterial e venosa femoral, gasometria femoral, cateterismo cardíaco.",
+      "dificuldade": "medio",
+      "tags": [
+        "estação",
+        "trígono femoral"
+      ],
+      "referencia": "Roteiro da prova prática"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Trígono femoral: limites",
+      "verso": "**Superior:** ligamento inguinal · **Lateral:** sartório · **Medial:** adutor longo · **Assoalho:** iliopsoas e pectíneo · **Teto:** fáscia lata.",
+      "tags": [
+        "trígono femoral"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Trígono femoral: ordem lateral → medial",
+      "verso": "**NAV(L):** nervo, artéria, veia, linfáticos.\n\n**Não confunda:** Inverter a ordem é a pegadinha.",
+      "tags": [
+        "trígono femoral",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — A bainha femoral envolve o nervo femoral.",
+      "verso": "**FALSO.** Envolve **artéria, veia e canal femoral**; o nervo fica fora.",
+      "tags": [
+        "trígono femoral",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — Pelo hiato safeno passa a veia safena parva.",
+      "verso": "**FALSO.** Passa a **safena magna**.",
+      "tags": [
+        "hiato safeno",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — Os forames isquiáticos maior e menor são separados pelo ligamento sacrotuberal.",
+      "verso": "**FALSO.** Pelo **sacroespinal** (e espinha isquiática).",
+      "tags": [
+        "forames",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Canal dos adutores (Hunter): de onde a onde e o que contém",
+      "verso": "Do **ápice do trígono femoral** ao **hiato dos adutores**; vasos femorais, **n. safeno**, n. do vasto medial.",
+      "tags": [
+        "canal dos adutores",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "O que passa no canal obturatório?",
+      "verso": "**Nervo e vasos obturatórios.**",
+      "tags": [
+        "forames",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Ponto de punção da veia femoral",
+      "verso": "**Medial à artéria**, 1–2 cm **abaixo** do ligamento inguinal.",
+      "tags": [
+        "acesso femoral",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Componentes do nervo isquiático",
+      "verso": "**Tibial + fibular comum** na mesma bainha.",
+      "tags": [
+        "isquiático",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "V ou F — O hiato safeno é fechado pela fáscia cribriforme.",
+      "verso": "**VERDADEIRO.** Ela é perfurada por linfáticos e pela safena magna.",
+      "tags": [
+        "hiato safeno",
+        "V ou F"
+      ]
+    }
+  ]
+}

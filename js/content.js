@@ -46,6 +46,7 @@ export function validarPacote(p) {
   if (typeof p.id !== 'string' || !/^[a-z0-9][a-z0-9-]*$/.test(p.id)) E.push('Campo "id" do pacote ausente ou inválido (use minúsculas, números e hífens, ex.: "anatomia-osteologia").');
   for (const f of ['materia', 'tema']) if (!str(p[f])) E.push(`Campo "${f}" ausente.`);
   if (p.grupo != null && !str(p.grupo)) W.push('Campo "grupo" deve ser um texto (ex.: "Nervos cranianos").');
+  if (p.roteiro != null && !str(p.roteiro)) W.push('Campo "roteiro" deve ser um texto (markdown).');
   const qs = p.questoes ?? [], cs = p.flashcards ?? [];
   if (!Array.isArray(qs)) E.push('"questoes" deve ser uma lista.');
   if (!Array.isArray(cs)) E.push('"flashcards" deve ser uma lista.');
@@ -95,7 +96,7 @@ function caminhoImg(src, origem) {
 function no(materia, tema, grupo) {
   if (!C.arvore.has(materia)) C.arvore.set(materia, new Map());
   const m = C.arvore.get(materia);
-  if (!m.has(tema)) m.set(tema, { materia, tema, grupo: grupo || null, modulos: new Set(), packs: [], q: [], k: [] });
+  if (!m.has(tema)) m.set(tema, { materia, tema, grupo: grupo || null, modulos: new Set(), packs: [], q: [], k: [], roteiros: [] });
   const n = m.get(tema);
   if (!n.grupo && grupo) n.grupo = grupo;
   return n;
@@ -119,6 +120,7 @@ function adicionar(p, origem, arquivo) {
   const pack = { id: p.id, materia, grupo, tema, modulo: p.modulo || null, fonte: p.fonte || '', criadoEm: p.criadoEm || '', origem, arquivo: arquivo || null, q: [], k: [], bruto: p };
   const n = no(materia, tema, grupo);
   if (p.modulo) n.modulos.add(p.modulo);
+  if (str(p.roteiro)) n.roteiros.push({ texto: p.roteiro, fonte: p.fonte || p.id });
 
   (p.questoes || []).forEach(q => {
     const comuns = { ...base, tags: q.tags || [], dificuldade: q.dificuldade || null, referencia: q.referencia || '' };

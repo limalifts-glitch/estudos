@@ -1,0 +1,300 @@
+{
+  "id": "neuro-pratica-forca",
+  "materia": "Semiologia neurológica",
+  "grupo": "Exame neurológico na prática",
+  "tema": "Força e manobras deficitárias",
+  "modulo": "M4",
+  "fonte": "Roteiro detalhado do exame neurológico (Medicina UFPE) e pacotes de semiologia neurológica",
+  "criadoEm": "2026-11-29",
+  "roteiro": "**Força segmentar** — movimento contra resistência, sempre comparando lados; grau **MRC**:\n| Grau | Achado |\n|---|---|\n| 0 | Nenhuma contração |\n| 1 | Contração palpável, sem movimento |\n| 2 | Move **sem gravidade** (no plano do leito) |\n| 3 | Vence a **gravidade**, não a resistência |\n| 4 | Vence resistência, mas fraco |\n| 5 | Normal |\n\n**Manobras deficitárias** (revelam paresias leves):\n| Manobra | Como fazer | Positiva quando |\n|---|---|---|\n| **Braços estendidos** (MMSS) | Sentado/em pé, braços à frente, palmas para cima, **olhos fechados** | O braço parético **prona e cai** |\n| **Raimiste** (MMSS) | Decúbito dorsal, cotovelos a 90° apoiados, mãos e dedos estendidos | Mão/antebraço **caem** sobre o tronco |\n| **Mingazzini** (MMII) | Decúbito **dorsal**, coxas e pernas fletidas a **90°** | Queda da **perna** (quadríceps) e/ou da **coxa** (iliopsoas) |\n| **Barré** (MMII) | Decúbito **ventral**, pernas fletidas a 90° sobre as coxas | A perna **cai** (flexores da perna) |\n| Queda em abdução | Decúbito dorsal, pés apoiados, joelhos fletidos | O joelho **cai para fora** |\n| **Wartenberg** | Decúbito dorsal, calcanhares apoiados, joelhos fletidos | A perna se estende progressivamente |\n\n**Padrões:** distal e simétrico = polineuropatia · proximal = miopatia · **hemiparesia proporcionada** (braço = perna) = **cápsula interna** · **desproporcionada** = córtex (braquiofacial = ACM; crural = ACA) · paraparesia = medula · **paralisia alterna** (NC de um lado + hemiparesia do outro) = **tronco** (Weber: III; Millard-Gubler: VI/VII).",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Paciente em decúbito dorsal com coxas e pernas fletidas a 90°. Após alguns segundos, a perna esquerda cai, mas a coxa se mantém. Qual a manobra e o grupo muscular em déficit?",
+      "alternativas": [
+        {
+          "texto": "Barré; flexores da perna",
+          "correta": false
+        },
+        {
+          "texto": "Mingazzini; quadríceps esquerdo",
+          "correta": true
+        },
+        {
+          "texto": "Mingazzini; iliopsoas esquerdo",
+          "correta": false
+        },
+        {
+          "texto": "Raimiste; extensores do punho",
+          "correta": false
+        },
+        {
+          "texto": "Wartenberg; flexores da coxa",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Mingazzini** (decúbito dorsal): queda da **perna** = **quadríceps**; queda da **coxa** = **iliopsoas**.",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "manobras"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Em decúbito VENTRAL, com as pernas fletidas a 90°, a perna direita cai lentamente. Qual manobra e o que ela mostra?",
+      "alternativas": [
+        {
+          "texto": "Barré; déficit dos flexores da perna direita",
+          "correta": true
+        },
+        {
+          "texto": "Mingazzini; déficit do quadríceps direito",
+          "correta": false
+        },
+        {
+          "texto": "Barré; déficit do quadríceps direito",
+          "correta": false
+        },
+        {
+          "texto": "Lasègue; radiculopatia",
+          "correta": false
+        },
+        {
+          "texto": "Raimiste; déficit do iliopsoas",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Barré** = decúbito ventral → testa os **flexores da perna** (isquiotibiais).",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "manobras"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "O paciente consegue mover o joelho deslizando o pé no leito, mas não consegue levantar a perna contra a gravidade. A força é grau:",
+      "alternativas": [
+        {
+          "texto": "1",
+          "correta": false
+        },
+        {
+          "texto": "2",
+          "correta": true
+        },
+        {
+          "texto": "3",
+          "correta": false
+        },
+        {
+          "texto": "4",
+          "correta": false
+        },
+        {
+          "texto": "0",
+          "correta": false
+        }
+      ],
+      "explicacao": "Grau **2**: movimento só com a gravidade eliminada. Grau 3: vence a gravidade. Grau 1: só contração palpável.",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "força"
+      ],
+      "fixarOrdem": true
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Hemiparesia direita com braço e perna igualmente fracos (proporcionada), sem afasia nem alteração sensitiva cortical. A lesão mais provável está em:",
+      "alternativas": [
+        {
+          "texto": "Córtex motor (território da ACM)",
+          "correta": false
+        },
+        {
+          "texto": "Cápsula interna esquerda",
+          "correta": true
+        },
+        {
+          "texto": "Medula cervical direita",
+          "correta": false
+        },
+        {
+          "texto": "Nervos periféricos",
+          "correta": false
+        },
+        {
+          "texto": "Córtex frontal medial (ACA)",
+          "correta": false
+        }
+      ],
+      "explicacao": "Na **cápsula interna** as fibras estão concentradas: hemiparesia **proporcionada**. Lesão cortical dá **desproporcionada** (ACM: braquiofacial; ACA: crural).",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "topografia"
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Paciente com ptose e midríase à direita (III par) e hemiparesia à esquerda. Essa paralisia alterna localiza a lesão em:",
+      "alternativas": [
+        {
+          "texto": "Mesencéfalo direito (síndrome de Weber)",
+          "correta": true
+        },
+        {
+          "texto": "Ponte direita (Millard-Gubler)",
+          "correta": false
+        },
+        {
+          "texto": "Bulbo lateral (Wallenberg)",
+          "correta": false
+        },
+        {
+          "texto": "Cápsula interna esquerda",
+          "correta": false
+        },
+        {
+          "texto": "Córtex frontal direito",
+          "correta": false
+        }
+      ],
+      "explicacao": "Paralisia **alterna**: NC do lado da lesão + hemiparesia contralateral. III par = **mesencéfalo** (Weber). VI/VII = ponte (Millard-Gubler).",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "topografia"
+      ]
+    },
+    {
+      "id": "q06",
+      "tipo": "discursiva",
+      "enunciado": "Descreva a manobra dos braços estendidos e o que significa o resultado positivo.",
+      "gabarito": "Paciente sentado ou em pé, **braços estendidos à frente**, na horizontal, **palmas para cima**, dedos afastados, **olhos fechados**, por 20–30 s. Positiva: o braço parético **prona** e **desce** lentamente (deriva pronadora) → **paresia piramidal** leve. Se o braço sobe/desvia com olhos fechados, pensar em déficit **proprioceptivo**; se desvia lateralmente, cerebelar/vestibular.",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "manobras"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Escala MRC de força",
+      "verso": "**0** nada · **1** contração sem movimento · **2** sem gravidade · **3** vence gravidade · **4** vence resistência parcialmente · **5** normal.",
+      "tags": [
+        "exame prático",
+        "força"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Mingazzini: posição e interpretação",
+      "verso": "Decúbito **dorsal**, quadril e joelho a 90°. Cai a **perna** = quadríceps; cai a **coxa** = iliopsoas.\n\n**Não confunda:** Barré é em decúbito ventral.",
+      "tags": [
+        "exame prático",
+        "manobras",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Barré (membros inferiores)",
+      "verso": "Decúbito **ventral**, pernas fletidas a 90°: queda = déficit dos **flexores da perna**.",
+      "tags": [
+        "exame prático",
+        "manobras",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Manobra dos braços estendidos positiva",
+      "verso": "O braço parético **prona e cai** (olhos fechados).",
+      "tags": [
+        "exame prático",
+        "manobras",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Raimiste",
+      "verso": "Decúbito dorsal, cotovelos a 90° apoiados, mãos estendidas: a mão/antebraço parético **cai** sobre o tronco.",
+      "tags": [
+        "exame prático",
+        "manobras",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — Grau 3 de força significa vencer resistência leve.",
+      "verso": "**FALSO.** Grau 3 = vence só a **gravidade**; resistência = grau 4.",
+      "tags": [
+        "exame prático",
+        "força",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Hemiparesia proporcionada × desproporcionada",
+      "verso": "**Proporcionada:** cápsula interna. **Desproporcionada:** córtex (ACM braquiofacial; ACA crural).",
+      "tags": [
+        "exame prático",
+        "topografia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Paralisia alterna",
+      "verso": "NC do lado da lesão + hemiparesia **contralateral** → **tronco encefálico** (III mesencéfalo; VI/VII ponte; XII bulbo).",
+      "tags": [
+        "exame prático",
+        "topografia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Fraqueza distal e simétrica nos 4 membros",
+      "verso": "**Polineuropatia.**\n\n**Não confunda:** Proximal = miopatia.",
+      "tags": [
+        "exame prático",
+        "topografia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "V ou F — Andar na ponta dos pés testa a flexão plantar (S1).",
+      "verso": "**VERDADEIRO.** E nos calcanhares, a dorsiflexão (L4–L5).",
+      "tags": [
+        "exame prático",
+        "força",
+        "V ou F"
+      ]
+    }
+  ]
+}

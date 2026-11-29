@@ -1,0 +1,459 @@
+{
+  "id": "ictc-cicatrizacao",
+  "materia": "ICTC",
+  "grupo": "Cirurgia: assuntos da prova",
+  "tema": "Cicatrização de feridas",
+  "modulo": "M4",
+  "fonte": "Aula de cicatrização de feridas (ICTC) e questões das 2ª provas (turmas 151–155)",
+  "criadoEm": "2026-11-29",
+  "roteiro": "| Fase | Duração | Células predominantes | Eventos |\n|---|---|---|---|\n| **Inflamatória** (hemostasia + inflamação) | até ~4 dias | **Plaquetas → neutrófilos** (1ºs) → **macrófagos** (2ºs) | Vasoconstrição e **trombo de fibrina** (1º evento), PDGF; vasodilatação, limpeza da ferida. Matriz inicial: **fibronectina + colágeno III** |\n| **Proliferativa** | ~4 dias a 3 semanas | **Fibroblastos** (linfócitos atingem o pico ~7º dia) | Angiogênese, fibroplasia, epitelização; **tecido de granulação** (leito capilar, fibroblastos, macrófagos, colágeno frouxo, fibronectina, ácido hialurônico) |\n| **Maturação / remodelamento** | semanas a 1 ano+ | **Miofibroblastos** | Contração da ferida; colágeno III → **colágeno I** (resistência) |\n\n- **Macrófago** = célula essencial (\"maestro\") da cicatrização.\n- Colágenos mais importantes: **I e III**.\n- **1ª intenção:** bordas aproximadas (sutura, enxerto, retalho). **2ª intenção:** ferida aberta, fecha por granulação, contração e reepitelização. **3ª intenção:** deixa aberta e fecha depois.\n- Prejudicam: **infecção** (a que mais atrapalha), isquemia, desnutrição (albumina < 2 g/dL), **deficiência de vitamina C** (e A, zinco, ferro), **corticoides** (principal droga), diabetes, tabagismo, idade, corpo estranho.\n- Queloide ultrapassa os limites da ferida; cicatriz hipertrófica fica dentro deles. Úlcera de **Marjolin** = carcinoma espinocelular em cicatriz/ferida crônica (queimadura).",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Qual a fase da cicatrização caracterizada pela formação de tecido de granulação, com leito capilar, fibroblastos, macrófagos e frouxo arranjo de colágeno, fibronectina e ácido hialurônico?",
+      "alternativas": [
+        {
+          "texto": "Fase de maturação",
+          "correta": false
+        },
+        {
+          "texto": "Fase proliferativa",
+          "correta": true
+        },
+        {
+          "texto": "Fase de remodelação",
+          "correta": false
+        },
+        {
+          "texto": "Fase de hemostasia",
+          "correta": false
+        },
+        {
+          "texto": "Fase inflamatória",
+          "correta": false
+        }
+      ],
+      "explicacao": "Tecido de granulação = marca da fase **proliferativa** (angiogênese + fibroplasia + epitelização).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "fases"
+      ],
+      "referencia": "Banco ICTC — turma 155 e prova de 01/07/26"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "O fator que mais dificulta a cicatrização das feridas é:",
+      "alternativas": [
+        {
+          "texto": "Anemia",
+          "correta": false
+        },
+        {
+          "texto": "Diabetes mellitus",
+          "correta": false
+        },
+        {
+          "texto": "Infecção tecidual local",
+          "correta": true
+        },
+        {
+          "texto": "Obesidade",
+          "correta": false
+        },
+        {
+          "texto": "Desnutrição",
+          "correta": false
+        }
+      ],
+      "explicacao": "Todos atrapalham, mas a **infecção local** é o fator que mais compromete (prolonga a inflamação, destrói tecido e degrada colágeno).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "fatores"
+      ],
+      "referencia": "Banco ICTC — turmas 154, 155 e prova de 01/07/26"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Qual hipovitaminose está mais associada à deficiência de cicatrização?",
+      "alternativas": [
+        {
+          "texto": "Vitamina A",
+          "correta": false
+        },
+        {
+          "texto": "Vitamina B",
+          "correta": false
+        },
+        {
+          "texto": "Vitamina C",
+          "correta": true
+        },
+        {
+          "texto": "Vitamina D",
+          "correta": false
+        },
+        {
+          "texto": "Vitamina E",
+          "correta": false
+        }
+      ],
+      "explicacao": "A **vitamina C** é cofator da hidroxilação de prolina e lisina na síntese do **colágeno** (escorbuto: feridas que não fecham). A vitamina A ajuda a reverter o efeito do corticoide.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "fatores"
+      ],
+      "referencia": "Banco ICTC — turmas 154, 155 e prova de 01/07/26"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Ferida cirúrgica com pouca reação tissular, com bordas aproximadas por sutura, cicatriza por:",
+      "alternativas": [
+        {
+          "texto": "Primeira intenção",
+          "correta": true
+        },
+        {
+          "texto": "Segunda intenção",
+          "correta": false,
+          "comentario": "Ferida deixada aberta, fecha por granulação."
+        },
+        {
+          "texto": "Terceira intenção",
+          "correta": false,
+          "comentario": "Fechamento primário retardado."
+        },
+        {
+          "texto": "Fechamento atrófico",
+          "correta": false
+        },
+        {
+          "texto": "Regeneração",
+          "correta": false
+        }
+      ],
+      "explicacao": "Bordas aproximadas (sutura, enxerto, retalho) = **primeira intenção**: pouca reação, cicatriz fina.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "tipos de fechamento"
+      ],
+      "referencia": "Banco ICTC — turma 151 e aula de cicatrização"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Sobre a celularidade predominante em cada fase da cicatrização, assinale a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "Predomínio de macrófagos na fase inflamatória",
+          "correta": false
+        },
+        {
+          "texto": "Predomínio de linfócitos na fase de maturação",
+          "correta": true
+        },
+        {
+          "texto": "Predomínio de miofibroblastos na fase de maturação",
+          "correta": false
+        },
+        {
+          "texto": "Predomínio de neutrófilos na fase inflamatória",
+          "correta": false
+        },
+        {
+          "texto": "Predomínio de fibroblastos na fase proliferativa",
+          "correta": false
+        }
+      ],
+      "explicacao": "Na aula: neutrófilos e macrófagos → inflamatória; **fibroblastos** → proliferativa (linfócitos aparecem tardiamente, pico no 7º dia); **miofibroblastos** → maturação.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "células"
+      ],
+      "referencia": "Banco ICTC — turma 151 (questão lembrada); gabarito revisado"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "O evento que ocorre inicialmente, na primeira fase da cicatrização de feridas, é:",
+      "alternativas": [
+        {
+          "texto": "Migração de fagócitos",
+          "correta": false
+        },
+        {
+          "texto": "Migração de neutrófilos",
+          "correta": false
+        },
+        {
+          "texto": "Aumento da vascularização",
+          "correta": false
+        },
+        {
+          "texto": "Formação do trombo",
+          "correta": true
+        }
+      ],
+      "explicacao": "A fase inflamatória começa pela **hemostasia**: vasoconstrição, adesão plaquetária ao colágeno exposto e **trombo de fibrina** (libera PDGF). Depois vêm vasodilatação e migração celular.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "fases"
+      ],
+      "referencia": "Questão da aula de cicatrização (ICTC); também cobrada na turma 151"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "Durante o reparo de feridas, as células consideradas essenciais para o sucesso da cicatrização são:",
+      "alternativas": [
+        {
+          "texto": "Linfócitos",
+          "correta": false
+        },
+        {
+          "texto": "Monócitos",
+          "correta": false
+        },
+        {
+          "texto": "Neutrófilos",
+          "correta": false,
+          "comentario": "Não são essenciais: feridas cicatrizam mesmo sem neutrófilos."
+        },
+        {
+          "texto": "Macrófagos",
+          "correta": true
+        }
+      ],
+      "explicacao": "O **macrófago** é o \"maestro\": controla citocinas, a proliferação de fibroblastos, a síntese de matriz e a angiogênese.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "células"
+      ],
+      "referencia": "Questão da aula de cicatrização (ICTC)"
+    },
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "enunciado": "Os colágenos de maior importância na cicatrização em humanos são dos tipos:",
+      "alternativas": [
+        {
+          "texto": "I e II",
+          "correta": false
+        },
+        {
+          "texto": "I e III",
+          "correta": true
+        },
+        {
+          "texto": "II e IX",
+          "correta": false
+        },
+        {
+          "texto": "II e VI",
+          "correta": false
+        },
+        {
+          "texto": "III e XII",
+          "correta": false
+        }
+      ],
+      "explicacao": "Matriz inicial: **colágeno III**; maturação: troca para **colágeno I** (resistência da cicatriz).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "colágeno"
+      ],
+      "referencia": "Questão da aula de cicatrização (ICTC)"
+    },
+    {
+      "id": "b09",
+      "tipo": "multipla",
+      "enunciado": "Em condições saudáveis, a cicatrização das feridas ocorre em três fases que se sobrepõem, na seguinte ordem:",
+      "alternativas": [
+        {
+          "texto": "Proliferação / inflamação / maturação",
+          "correta": false
+        },
+        {
+          "texto": "Vasodilatação / inflamação / hemostasia",
+          "correta": false
+        },
+        {
+          "texto": "Inflamação / proliferação / maturação",
+          "correta": true
+        },
+        {
+          "texto": "Quimiotaxia / fagocitose / aderência",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Inflamatória → proliferativa → maturação** (as fases se sobrepõem).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "fases"
+      ],
+      "referencia": "Questão da aula de cicatrização (ICTC)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Ordem das fases da cicatrização",
+      "verso": "**Inflamatória → proliferativa → maturação (remodelamento).**",
+      "tags": [
+        "fases",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Primeiro evento da cicatrização",
+      "verso": "**Formação do trombo** (hemostasia).\n\n**Não confunda:** Migração de neutrófilos vem depois.",
+      "tags": [
+        "fases",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Tecido de granulação aparece em qual fase?",
+      "verso": "**Proliferativa.**",
+      "tags": [
+        "fases",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Células por fase",
+      "verso": "**Inflamatória:** neutrófilos (1ºs) e macrófagos (2ºs).\n**Proliferativa:** fibroblastos.\n**Maturação:** miofibroblastos (contração).",
+      "tags": [
+        "células"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — Linfócitos predominam na fase de maturação.",
+      "verso": "**FALSO.** Na maturação predominam **miofibroblastos**.",
+      "tags": [
+        "células",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — Neutrófilos são as células essenciais da cicatrização.",
+      "verso": "**FALSO.** Os essenciais são os **macrófagos**.",
+      "tags": [
+        "células",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Colágeno inicial × colágeno final",
+      "verso": "Inicial: **tipo III** (com fibronectina). Final: **tipo I** (resistência).\n\n**Não confunda:** Os importantes são I e III.",
+      "tags": [
+        "colágeno",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Fator que MAIS dificulta a cicatrização",
+      "verso": "**Infecção local.**",
+      "tags": [
+        "fatores",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Hipovitaminose mais ligada a cicatrização ruim",
+      "verso": "**Vitamina C** (síntese de colágeno).\n\n**Não confunda:** A vitamina A reverte o efeito do corticoide.",
+      "tags": [
+        "fatores",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Principal droga que prejudica a cicatrização",
+      "verso": "**Corticoides.**",
+      "tags": [
+        "fatores",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "1ª, 2ª e 3ª intenção",
+      "verso": "**1ª:** bordas aproximadas (sutura, enxerto, retalho).\n**2ª:** ferida aberta → granulação + contração + epitelização.\n**3ª:** deixada aberta e fechada depois (fechamento primário retardado).",
+      "tags": [
+        "tipos de fechamento"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "V ou F — A cicatrização por primeira intenção não forma cicatriz.",
+      "verso": "**FALSO.** Forma cicatriz (fina). Sem cicatriz = **regeneração** (feto < 20 semanas, fígado).",
+      "tags": [
+        "tipos de fechamento",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "Queloide × cicatriz hipertrófica",
+      "verso": "**Queloide** ultrapassa os limites da ferida e não regride; **hipertrófica** fica nos limites e pode regredir.",
+      "tags": [
+        "cicatriz patológica",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c14",
+      "tipo": "basico",
+      "frente": "Úlcera de Marjolin",
+      "verso": "**Carcinoma espinocelular** em cicatriz ou ferida crônica (queimadura).",
+      "tags": [
+        "cicatriz patológica",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c15",
+      "tipo": "basico",
+      "frente": "Cicatrização fetal (< 20 semanas)",
+      "verso": "Regeneração: inflamação mais curta, predomínio de **colágeno III**, menos citocinas.",
+      "tags": [
+        "cicatriz patológica",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

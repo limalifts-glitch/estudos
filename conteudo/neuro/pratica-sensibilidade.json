@@ -1,0 +1,288 @@
+{
+  "id": "neuro-pratica-sensibilidade",
+  "materia": "Semiologia neurológica",
+  "grupo": "Exame neurológico na prática",
+  "tema": "Sensibilidade",
+  "modulo": "M4",
+  "fonte": "Roteiro detalhado do exame neurológico (Medicina UFPE) e pacotes de semiologia neurológica",
+  "criadoEm": "2026-11-29",
+  "roteiro": "**Regras:** paciente de **olhos fechados**, sem sugestionar (\"diga quando sentir\", e não \"está sentindo a agulhada?\"), **comparar pontos homólogos**, ir do normal para o alterado e **mapear os limites**.\n\n| Modalidade | Instrumento / como | Via |\n|---|---|---|\n| Tátil | Algodão ou pincel, leve, pelos dermátomos | Coluna posterior + espinotalâmica anterior |\n| **Dolorosa** | Agulha/alfinete descartável; pontas romba × afiada | **Espinotalâmica lateral** (cruza na medula) |\n| **Térmica** | Tubos com água fria e quente (ou diapasão frio) | **Espinotalâmica lateral** |\n| **Vibratória** (palestesia) | **Diapasão de 128 Hz** em proeminências ósseas, **de distal para proximal** (hálux, maléolos, tíbia, crista ilíaca; dedos, punho, cotovelo); comparar com o examinador | **Coluna posterior** (cruza no bulbo) |\n| **Cinético-postural** (batiestesia) | Segurar o hálux/dedo pelas **laterais**, mover para cima/baixo e perguntar a direção | **Coluna posterior** |\n| Estereognosia | Reconhecer objeto na mão (moeda, chave) de olhos fechados | Córtex parietal |\n| Grafestesia | Reconhecer número desenhado na palma | Parietal |\n| Discriminação de 2 pontos | Compasso; polpa dos dedos ~3–5 mm | Parietal / coluna posterior |\n| **Extinção** | Tocar os dois lados ao mesmo tempo: só percebe um | **Parietal** contralateral ao lado não percebido |\n\n**Padrões:** **bota e luva** = polineuropatia · **dermatômico** = raiz · **nível sensitivo** = medula · **Brown-Séquard** = propriocepção do lado da lesão + dor/temperatura do lado oposto · **suspenso/em capa** (perde dor e temperatura, preserva tato) = siringomielia · hemicorpo (face + braço + perna) = tálamo/cápsula/córtex · **alterno** (face de um lado, corpo do outro) = **bulbo** (Wallenberg).",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Paciente diabético perde a sensibilidade vibratória nos pés até os tornozelos, simetricamente, e a dolorosa em \"meia\". O padrão é:",
+      "alternativas": [
+        {
+          "texto": "Radicular L5",
+          "correta": false
+        },
+        {
+          "texto": "Nível sensitivo medular",
+          "correta": false
+        },
+        {
+          "texto": "Polineuropatia distal (bota e luva)",
+          "correta": true
+        },
+        {
+          "texto": "Brown-Séquard",
+          "correta": false
+        },
+        {
+          "texto": "Lesão talâmica",
+          "correta": false
+        }
+      ],
+      "explicacao": "Polineuropatia de fibras longas: perda **distal e simétrica**, começando nos pés (**bota**), depois nas mãos (**luva**).",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "sensibilidade"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Para pesquisar a sensibilidade vibratória corretamente, deve-se usar:",
+      "alternativas": [
+        {
+          "texto": "Diapasão de 512 Hz no meio da tíbia",
+          "correta": false
+        },
+        {
+          "texto": "Diapasão de 128 Hz em proeminências ósseas, começando pelas mais distais",
+          "correta": true
+        },
+        {
+          "texto": "Agulha nos dermátomos",
+          "correta": false
+        },
+        {
+          "texto": "Algodão nas polpas digitais",
+          "correta": false
+        },
+        {
+          "texto": "Tubos de água quente e fria",
+          "correta": false
+        }
+      ],
+      "explicacao": "**128 Hz** (o de 512 Hz é para Weber/Rinne), sobre **proeminências ósseas**, **de distal para proximal**; se percebe no hálux, as proximais estão normais.",
+      "dificuldade": "facil",
+      "tags": [
+        "exame prático",
+        "sensibilidade"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Ao pesquisar a cinético-postural no hálux, qual a técnica correta?",
+      "alternativas": [
+        {
+          "texto": "Segurar o hálux pelas faces dorsal e plantar e mover amplamente",
+          "correta": false
+        },
+        {
+          "texto": "Segurar o hálux pelas faces laterais, fazer pequenos movimentos e pedir que o paciente, de olhos fechados, diga se foi para cima ou para baixo",
+          "correta": true
+        },
+        {
+          "texto": "Pedir que o paciente mova o hálux sozinho",
+          "correta": false
+        },
+        {
+          "texto": "Usar o diapasão no hálux",
+          "correta": false
+        },
+        {
+          "texto": "Fazer o teste de olhos abertos para ganhar confiança",
+          "correta": false
+        }
+      ],
+      "explicacao": "Segurar pelas **laterais** evita que a pressão no dorso/planta \"entregue\" a direção (informação tátil).",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "sensibilidade"
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Paciente com lesão medular hemisseccional à direita em T10. Abaixo da lesão, espera-se:",
+      "alternativas": [
+        {
+          "texto": "Perda de propriocepção e de dor à esquerda",
+          "correta": false
+        },
+        {
+          "texto": "Perda de propriocepção e força à direita e de dor/temperatura à esquerda",
+          "correta": true
+        },
+        {
+          "texto": "Perda de dor e temperatura à direita e de propriocepção à esquerda",
+          "correta": false
+        },
+        {
+          "texto": "Perda total bilateral",
+          "correta": false
+        },
+        {
+          "texto": "Perda de dor e temperatura em capa",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Brown-Séquard:** coluna posterior e trato corticoespinal (cruzam **acima**) → déficit **ipsilateral**; espinotalâmico (cruza na medula) → dor e temperatura **contralaterais**.",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "padrões"
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Tocados os dois lados ao mesmo tempo, o paciente só refere o lado direito, embora perceba cada lado isoladamente. O achado sugere lesão:",
+      "alternativas": [
+        {
+          "texto": "Cerebelo direito",
+          "correta": false
+        },
+        {
+          "texto": "Parietal direita (extinção do lado esquerdo)",
+          "correta": true
+        },
+        {
+          "texto": "Parietal esquerda",
+          "correta": false
+        },
+        {
+          "texto": "Cordão posterior esquerdo",
+          "correta": false
+        },
+        {
+          "texto": "Nervo periférico esquerdo",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Extinção sensitiva**: o estímulo ignorado é o **contralateral** à lesão **parietal**. Ignora o esquerdo → parietal **direito** (frequente com heminegligência).",
+      "dificuldade": "medio",
+      "tags": [
+        "exame prático",
+        "córtex"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Regras do exame de sensibilidade",
+      "verso": "Olhos fechados, **não sugestionar**, comparar homólogos, mapear do alterado para o normal.",
+      "tags": [
+        "exame prático",
+        "sensibilidade",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Diapasão da sensibilidade vibratória",
+      "verso": "**128 Hz**, proeminências ósseas, **distal → proximal**.\n\n**Não confunda:** 512 Hz é para Weber/Rinne.",
+      "tags": [
+        "exame prático",
+        "sensibilidade",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Como segurar o hálux na cinético-postural",
+      "verso": "Pelas **faces laterais**, movimentos pequenos.",
+      "tags": [
+        "exame prático",
+        "sensibilidade",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Vias: coluna posterior × espinotalâmica",
+      "verso": "**Coluna posterior:** vibração, posição, tato fino — cruza no **bulbo**.\n**Espinotalâmica:** dor e temperatura — cruza **na medula** (1–2 segmentos acima).",
+      "tags": [
+        "exame prático",
+        "vias"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Padrão em bota e luva",
+      "verso": "**Polineuropatia** (DM, álcool).",
+      "tags": [
+        "exame prático",
+        "padrões",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Brown-Séquard",
+      "verso": "Abaixo da lesão: **propriocepção e força ipsilaterais**; **dor/temperatura contralaterais**.",
+      "tags": [
+        "exame prático",
+        "padrões",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Perda de dor e temperatura em capa com tato preservado",
+      "verso": "**Siringomielia** (dissociação siringomiélica).",
+      "tags": [
+        "exame prático",
+        "padrões",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Alteração sensitiva alterna (face de um lado, corpo do outro)",
+      "verso": "**Bulbo lateral** (Wallenberg).",
+      "tags": [
+        "exame prático",
+        "padrões",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — Estereognosia e grafestesia avaliam o córtex parietal.",
+      "verso": "**VERDADEIRO.** Pressupõem sensibilidades primárias preservadas.",
+      "tags": [
+        "exame prático",
+        "córtex",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "V ou F — Na extinção sensitiva, o lado não percebido é ipsilateral à lesão parietal.",
+      "verso": "**FALSO.** É o **contralateral**.",
+      "tags": [
+        "exame prático",
+        "córtex",
+        "V ou F"
+      ]
+    }
+  ]
+}

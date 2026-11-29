@@ -117,6 +117,11 @@
     { "id": "c05", "tipo": "basico", "tags": ["exame clínico"], "frente": "Exame motor do VII", "verso": "**Inspeção:** assimetrias, rugas, piscar, fenda palpebral, sulco nasolabial.\n**Manobras:** elevar sobrancelhas/franzir testa, fechar os olhos com força, mostrar os dentes, assobiar/encher as bochechas — sempre contra resistência." },
     { "id": "c06", "tipo": "basico", "tags": ["reflexos"], "frente": "Reflexo orbicular dos olhos (glabelar) e sinal de Myerson", "verso": "Percutir a glabela → piscar bilateral, que se esgota em ~3 percussões. Persistir após > 5 percussões = **sinal de Myerson** (parkinsonismo)." },
     { "id": "c07", "tipo": "basico", "tags": ["paralisia facial"], "frente": "Hiperacusia na paralisia facial", "verso": "Indica lesão do nervo para o **estapédio** (lesão dentro do canal facial, proximal)." },
-    { "id": "c08", "tipo": "basico", "tags": ["paralisia facial"], "frente": "Sinal de Bell", "verso": "Ao tentar fechar os olhos, o olho do lado paralisado (periférica) não fecha e o globo **rola para cima**, mostrando a esclera." }
+    { "id": "c08", "tipo": "basico", "tags": ["paralisia facial"], "frente": "Sinal de Bell", "verso": "Ao tentar fechar os olhos, o olho do lado paralisado (periférica) não fecha e o globo **rola para cima**, mostrando a esclera." },
+    {"id": "cp01", "tipo": "basico", "frente": "Paralisia facial periférica × central", "verso": "**Periférica:** toda a hemiface, Bell. **Central:** só a metade **inferior**, testa poupada, contralateral à lesão.", "tags": ["NC VII", "pergunta de prova"]},
+    {"id": "cp02", "tipo": "basico", "frente": "V ou F — Na paralisia facial central, o paciente não consegue enrugar a testa.", "verso": "**FALSO.** A testa é **poupada** (inervação cortical bilateral).", "tags": ["NC VII", "V ou F"]},
+    {"id": "cp03", "tipo": "basico", "frente": "Hiperacusia na paralisia de Bell", "verso": "Lesão **proximal** ao ramo do **estapédio**.", "tags": ["NC VII", "pergunta de prova"]},
+    {"id": "cp04", "tipo": "basico", "frente": "Gustação dos 2/3 anteriores da língua", "verso": "**Corda do tímpano** (VII).\n\n**Não confunda:** 1/3 posterior = IX.", "tags": ["NC VII", "pergunta de prova"]},
+    {"id": "cp05", "tipo": "basico", "frente": "V ou F — O reflexo glabelar inesgotável é típico da doença de Parkinson.", "verso": "**VERDADEIRO.** Sinal de Myerson.", "tags": ["NC VII", "V ou F"]}
   ]
 }
