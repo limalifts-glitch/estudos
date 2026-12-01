@@ -7,8 +7,9 @@ import { renderCards, iniciarCards, contarDevidos, teclaCards } from './cards.js
 import { renderProvas, provasFuturas, resetEdicaoProva } from './calendar.js';
 import { renderPainel, sequencia, feitosHoje } from './stats.js';
 import { renderBiblioteca, renderTema } from './biblioteca.js';
+import { atualizarProtegido } from './protegido.js';
 import { renderCriar, renderFerramentas, aplicarTema } from './ferramentas.js';
-import { esc, diasAte, rotuloDias, fmtData, plural, rota } from './util.js';
+import { esc, diasAte, rotuloDias, fmtData, plural, rota, toast } from './util.js';
 
 const tela = document.getElementById('tela');
 
@@ -139,6 +140,10 @@ async function iniciar() {
   await carregarConteudo();
   window.addEventListener('hashchange', navegar);
   navegar();
+  atualizarProtegido().then(r => {
+    if (r === 'senha') toast('A senha do conteúdo protegido mudou: digite a nova em Ferramentas.', 6000);
+    if (r === 'atualizado') { toast('Conteúdo protegido atualizado.'); if (!['/quiz', '/cards', '/criar', '/ferramentas'].includes(rotaAtual)) navegar(); }
+  });
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     navigator.serviceWorker.register('service-worker.js').catch(err => console.warn('SW', err));
   }

@@ -2,6 +2,7 @@
 
 import { S, salvar, getMeta, setMeta, exportarBackup, importarBackup, apagarProgresso } from './db.js';
 import { C, validarPacote, reconstruir, carregarConteudo, materias, temasDe } from './content.js';
+import { desbloquear, bloquear, desbloqueado } from './protegido.js';
 import { esc, toast, baixar, lerArquivo, slug, uid, chaveDia, plural } from './util.js';
 
 export const VERSAO_APP = '1.0.0';
@@ -120,7 +121,8 @@ function relatorio(el, { ok, erros }) {
 }
 
 export function renderFerramentas(root) {
-  const locais = [...S.custom.values()].filter(r => !r.excluido && r.pacote);
+  const locais = [...S.custom.values()].filter(r => !r.excluido && r.pacote && !r.protegido);
+  const prot = [...S.custom.values()].filter(r => r.protegido && r.pacote);
   const avisos = C.avisos;
   root.innerHTML = `
     <div class="cabecalho"><h1>Ferramentas</h1><p>Importar conteúdo, backup e configurações.</p></div>
@@ -140,6 +142,15 @@ export function renderFerramentas(root) {
         <span class="linha"><button class="btn peq" data-a="exp-pacote" data-id="${esc(r.id)}" title="Baixar para mandar ao Claude e publicar no site">Baixar</button>
         <button class="btn peq perigo" data-a="del-pacote" data-id="${esc(r.id)}">Excluir</button></span></li>`).join('')}</ul>
         <p class="peq mudo">Baixe um pacote local e mande para o Claude publicar no site: assim ele aparece no celular e no PC.</p>` : ''}
+    </div>
+
+    <div class="cartao">
+      <h2>Conteúdo protegido</h2>
+      ${desbloqueado() && prot.length ? `<p class="peq">🔓 Desbloqueado neste aparelho: ${prot.map(r => `<b>${esc(r.pacote.tema)}</b> (${(r.pacote.flashcards || []).length} cards)`).join(', ')}.</p>
+        <button class="btn peq" data-a="bloquear">Bloquear neste aparelho</button>`
+      : `<p class="peq mudo">Material pessoal (figuras do Netter). Digite a senha uma vez neste aparelho; depois funciona offline e se atualiza sozinho.</p>
+        <form id="f-senha"><label class="campo"><span>Senha</span><input type="password" id="t-senha" autocomplete="off" required></label>
+        <button class="btn prim" type="submit">Desbloquear</button></form><div id="r-senha" style="margin-top:10px"></div>`}
     </div>
 
     <div class="cartao">
@@ -185,6 +196,21 @@ export function renderFerramentas(root) {
     renderFerramentas(root);
     relatorio(root.querySelector('#r-pacote'), res);
   };
+  const fs = root.querySelector('#f-senha');
+  if (fs) fs.onsubmit = async e => {
+    e.preventDefault();
+    const b = fs.querySelector('button'), campo = fs.querySelector('input');
+    b.disabled = true; b.textContent = 'Baixando e abrindo…'; root.querySelector('#r-senha').replaceChildren();
+    try {
+      const l = await desbloquear(campo.value);
+      campo.value = '';
+      toast(`Desbloqueado: ${plural(l.length, 'pacote', 'pacotes')}`);
+      if (location.hash.startsWith('#/ferramentas')) renderFerramentas(root);
+    } catch (err) {
+      b.disabled = false; b.textContent = 'Desbloquear';
+      root.querySelector('#r-senha')?.replaceChildren(Object.assign(document.createElement('div'), { className: 'aviso bad', textContent: err.message }));
+    }
+  };
   root.querySelector('#f-backup').onchange = async e => {
     const file = e.target.files[0];
     e.target.value = '';
@@ -217,6 +243,8 @@ export function renderFerramentas(root) {
     } else if (a === 'del-pacote') {
       const r = S.custom.get(b.dataset.id);
       if (r && confirm(`Excluir o pacote local "${r.pacote.tema}"?`)) { await salvar('custom', { id: r.id, excluido: true, atualizado: Date.now() }); reconstruir(); renderFerramentas(root); toast('Excluído'); }
+    } else if (a === 'bloquear') {
+      if (confirm('Tirar o conteúdo protegido deste aparelho? Seu progresso fica guardado.')) { await bloquear(); renderFerramentas(root); }
     } else if (a === 'exp-backup') {
       baixar(`estudos-backup-${chaveDia()}.json`, JSON.stringify(exportarBackup()));
       await setMeta('ultimoBackup', Date.now());

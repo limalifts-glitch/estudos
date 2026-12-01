@@ -117,8 +117,8 @@ export function exportarBackup() {
     log: S.log.map(({ _k, ...r }) => r),
     erros: [...S.erros.values()],
     provas: [...S.provas.values()],
-    custom: [...S.custom.values()],
-    meta: [...S.meta.values()],
+    custom: [...S.custom.values()].filter(r => !r.protegido), // o conteúdo protegido volta com a senha
+    meta: [...S.meta.values()].filter(r => r.k !== 'chaveProtegida' && r.k !== 'protegidoVersao'),
   };
 }
 

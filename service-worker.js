@@ -1,6 +1,6 @@
 // Service worker: deixa o app e o conteúdo disponíveis offline.
 // IMPORTANTE: ao mudar qualquer arquivo do app (html/css/js), aumente VERSAO.
-const VERSAO = 'estudos-v4';
+const VERSAO = 'estudos-v5';
 
 const SHELL = [
   './',
@@ -17,6 +17,7 @@ const SHELL = [
   'js/calendar.js',
   'js/biblioteca.js',
   'js/ferramentas.js',
+  'js/protegido.js',
   'manifest.webmanifest',
   'icons/icon-192.png',
   'icons/icon-512.png',
@@ -82,5 +83,6 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
+  if (url.pathname.endsWith('.bin')) return; // pacote protegido: fica no IndexedDB, não no cache
   e.respondWith(url.pathname.includes('/conteudo/') ? redePrimeiro(req) : cachePrimeiro(e));
 });
