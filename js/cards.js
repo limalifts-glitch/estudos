@@ -7,8 +7,10 @@ import { capPara, prioridade } from './calendar.js';
 import { linkDuvida } from './duvidas.js';
 import { esc, md, MIN, fimDoDia, inicioDoDia, fmtIntervalo, ir, toast, pct, plural } from './util.js';
 
-const APRENDER_ADIANTADO = 20 * MIN; // cards em aprendizado que vencem em até 20 min entram na sessão
+const APRENDER_ADIANTADO = 20 * MIN; // cards em aprendizado que vencem em até 20 min entram na sessão (na espera)
+const DISTANCIA = 5; // mínimo de outros cards antes de repetir um, enquanto houver cards por fazer
 let sessao = null;
+let relogio = 0;
 
 export function novosHoje() {
   const ini = inicioDoDia();
@@ -38,7 +40,8 @@ function montarFila(escopo, modo) {
   if (modo === 'tudo') {
     // Revisão completa (ex.: véspera de prova): não vistos e vencidos primeiro, depois o resto.
     const peso = k => { const s = S.cards.get(k.uid); if (!s || s.state === 'new') return 0; return s.due <= fim ? 1 : 2; };
-    return ks.map(k => ({ k, p: peso(k), d: S.cards.get(k.uid)?.due || 0 })).sort((a, b) => a.p - b.p || a.d - b.d).map(x => x.k.uid);
+    const fila = ks.map(k => ({ k, p: peso(k), d: S.cards.get(k.uid)?.due || 0 })).sort((a, b) => a.p - b.p || a.d - b.d).map(x => x.k.uid);
+    return separarEspera(fila, agora);
   }
   const aprendendo = [], revisao = [], novos = [];
   for (const k of ks) {
@@ -52,17 +55,50 @@ function montarFila(escopo, modo) {
   aprendendo.sort((a, b) => a.s.due - b.s.due);
   const restam = Math.max(0, limiteNovos() - novosHoje());
   novos.sort((a, b) => prioridade(a) - prioridade(b));
-  return [...aprendendo.map(x => x.k.uid), ...revisao.map(x => x.k.uid), ...novos.slice(0, restam).map(k => k.uid)];
+  return separarEspera([...aprendendo.map(x => x.k.uid), ...revisao.map(x => x.k.uid), ...novos.slice(0, restam).map(k => k.uid)], agora);
 }
 
+// Cards em aprendizado cujo tempo ainda não passou ficam na espera, fora da fila.
+function separarEspera(uids, agora) {
+  const fila = [], espera = [];
+  for (const uid of uids) {
+    const s = S.cards.get(uid);
+    if (s && (s.state === 'learning' || s.state === 'relearning') && s.due > agora) espera.push({ uid, due: s.due, n: -DISTANCIA, visto: s.last });
+    else fila.push(uid);
+  }
+  return { fila, espera };
+}
+
+// Escolhe o próximo card: 1) quem já cumpriu o tempo; 2) cards ainda não feitos; 3) a espera, só se o aluno quiser adiantar.
+function proximo(agora = Date.now()) {
+  const { fila, espera } = sessao;
+  const livre = fila.length === 0;
+  const tirar = e => { espera.splice(espera.indexOf(e), 1); return e.uid; };
+  const prontos = espera.filter(e => e.due <= agora && (livre || sessao.feitos - e.n >= DISTANCIA)).sort((a, b) => a.due - b.due);
+  if (prontos.length) return tirar(prontos[0]);
+  if (!livre) {
+    // Cloze da mesma nota (c1, c2...) não sai em sequência: um entrega a resposta do outro.
+    const i = fila.findIndex(u => !sessao.recentes.includes(chaveNota(u)));
+    return fila.splice(Math.max(0, i), 1)[0];
+  }
+  if (sessao.adiantar) {
+    const e = espera.filter(x => x.uid !== sessao.ultimo).sort((a, b) => a.visto - b.visto)[0];
+    if (e) return tirar(e);
+    sessao.adiantar = false;
+  }
+  return null;
+}
+const chaveNota = uid => uid.replace(/~c\d+$/, '');
+const restantes = () => sessao.fila.length + sessao.espera.length + (sessao.atual ? 1 : 0);
+
 export function iniciarCards({ escopo = null, modo = 'devidos', titulo = 'Flashcards', origem } = {}) {
-  const fila = montarFila(escopo, modo);
-  if (!fila.length) {
+  const { fila, espera } = montarFila(escopo, modo);
+  if (!fila.length && !espera.length) {
     const { novos } = contarDevidos(escopo);
     toast(novos && modo !== 'tudo' ? 'Limite de cards novos de hoje atingido. Ajuste em Ferramentas.' : 'Nenhum flashcard para revisar agora 🎉');
     return;
   }
-  sessao = { titulo, escopo, modo, fila, feitos: 0, acertos: 0, virado: false, desfazer: null, origem: origem || location.hash.slice(1) || '/', inicio: Date.now(), total: fila.length };
+  sessao = { titulo, escopo, modo, fila, espera, atual: null, ultimo: null, recentes: [], adiantar: false, feitos: 0, acertos: 0, virado: false, desfazer: null, origem: origem || location.hash.slice(1) || '/', inicio: Date.now() };
   ir('/cards');
 }
 
@@ -91,10 +127,12 @@ export function frenteVerso(k) {
 
 export function renderCards(root) {
   if (!sessao) { ir('/'); return; }
-  if (!sessao.fila.length) return renderFim(root);
-  const uid = sessao.fila[0];
+  clearTimeout(relogio);
+  if (!sessao.atual) { sessao.atual = proximo(); sessao.virado = false; }
+  if (!sessao.atual) return sessao.espera.length ? renderPausa(root) : renderFim(root);
+  const uid = sessao.atual;
   const k = C.K.get(uid);
-  if (!k) { sessao.fila.shift(); return renderCards(root); }
+  if (!k) { sessao.atual = null; return renderCards(root); }
   const s = S.cards.get(uid) || estadoNovo(uid);
   const cap = capPara(k);
   const v = sessao.virado;
@@ -105,8 +143,8 @@ export function renderCards(root) {
   root.innerHTML = `
     <div class="sessao-topo">
       <button class="icone-btn" data-a="sair" title="Encerrar" aria-label="Encerrar sessão">✕</button>
-      <div class="barra" aria-hidden="true"><i style="width:${pct(sessao.feitos, sessao.feitos + sessao.fila.length)}%"></i></div>
-      <span class="cont">${plural(sessao.fila.length, 'restante', 'restantes')}</span>
+      <div class="barra" aria-hidden="true"><i style="width:${pct(sessao.feitos, sessao.feitos + restantes())}%"></i></div>
+      <span class="cont">${plural(restantes(), 'restante', 'restantes')}</span>
     </div>
     <div class="cartao flash" data-a="virar" role="button" tabindex="0" aria-label="${v ? 'Resposta' : 'Toque para ver a resposta'}">
       <div class="meta-q" style="justify-content:center"><span class="tag prim">${esc(k.tema)}</span>${rotulo}${cap ? '<span class="tag warn" title="Intervalo limitado pela prova">prova</span>' : ''}</div>
@@ -134,7 +172,7 @@ export function renderCards(root) {
 function acaoCard(a, v, root) {
   if (!sessao) return;
   if (a === 'sair') {
-    const o = sessao.origem; sessao = null;
+    const o = sessao.origem; sessao = null; clearTimeout(relogio);
     location.hash = '#' + (o.startsWith('/cards') ? '/' : o);
     return;
   }
@@ -142,30 +180,29 @@ function acaoCard(a, v, root) {
     const d = sessao.desfazer;
     if (d.antes) salvar('cards', d.antes); else remover('cards', d.uid);
     d.log.then(desregistrar);
-    sessao.fila = d.fila; sessao.feitos--; if (d.ok) sessao.acertos--;
+    Object.assign(sessao, d.estado);
     sessao.virado = true; sessao.desfazer = null;
     renderCards(root); return;
   }
-  if (!sessao.fila.length) return;
+  if (a === 'adiantar') { sessao.adiantar = true; renderCards(root); return; }
+  if (!sessao.atual) return;
   if (a === 'virar') { if (!sessao.virado) { sessao.virado = true; renderCards(root); } return; }
   if (a === 'nota' && sessao.virado) {
     const nota = Number(v);
-    const uid = sessao.fila[0];
+    const uid = sessao.atual;
     const k = C.K.get(uid);
     const antes = S.cards.get(uid) || null;
     const agora = Date.now();
     const novo = agendar(antes || estadoNovo(uid), nota, agora, capPara(k));
-    const filaAntes = sessao.fila.slice();
+    const estado = { atual: uid, ultimo: sessao.ultimo, fila: sessao.fila.slice(), espera: sessao.espera.slice(), recentes: sessao.recentes.slice(), adiantar: sessao.adiantar, feitos: sessao.feitos, acertos: sessao.acertos };
     salvar('cards', novo);
     const log = registrar({ kind: 'c', id: uid, m: k.materia, t: k.tema, ok: nota > 1, r: nota, ts: agora });
-    sessao.fila.shift();
-    // Ainda em aprendizado e volta logo: reaparece mais tarde nesta sessão.
-    if (novo.state !== 'review' && novo.due <= agora + APRENDER_ADIANTADO) {
-      const pos = Math.min(sessao.fila.length, nota === 1 ? 3 : 6);
-      sessao.fila.splice(pos, 0, uid);
-    }
+    sessao.atual = null; sessao.ultimo = uid;
+    sessao.recentes = [...sessao.recentes, chaveNota(uid)].slice(-DISTANCIA);
     sessao.feitos++; if (nota > 1) sessao.acertos++;
-    sessao.desfazer = { uid, antes, log, fila: filaAntes, ok: nota > 1 };
+    // Ainda em aprendizado: volta nesta sessão, depois do tempo mostrado no botão.
+    if (novo.state !== 'review' && novo.due <= agora + APRENDER_ADIANTADO) sessao.espera.push({ uid, due: novo.due, n: sessao.feitos, visto: agora });
+    sessao.desfazer = { uid, antes, log, estado };
     sessao.virado = false;
     renderCards(root);
   }
@@ -177,10 +214,31 @@ export function teclaCards(e, root) {
   const k = e.key.toLowerCase();
   if (k === 'escape') { acaoCard('sair', null, root); return true; }
   if (k === 'z') { acaoCard('desfazer', null, root); return true; }
-  if (!sessao.fila.length) return false;
+  if (!sessao.atual) { if (k === 'enter' && sessao.espera.length && !e.target.matches('button, a')) { acaoCard('adiantar', null, root); return true; } return false; }
   if (k === ' ' || k === 'enter') { if (!sessao.virado) acaoCard('virar', null, root); else if (k === 'enter') acaoCard('nota', '3', root); return true; }
   if (sessao.virado && /^[1-4]$/.test(k)) { acaoCard('nota', k, root); return true; }
   return false;
+}
+
+// Só restam cards cujo tempo ainda não passou: espera (e continua sozinho) ou adianta, se o aluno quiser.
+function renderPausa(root) {
+  const agora = Date.now();
+  const prox = Math.min(...sessao.espera.map(e => e.due));
+  const desta = sessao;
+  root.innerHTML = `
+    <div class="cartao placar">
+      <h1>Por agora, é só</h1>
+      <p>${sessao.espera.length === 1 ? 'Falta 1 card, que volta' : `Faltam ${sessao.espera.length} cards. O primeiro volta`} em <b>${fmtIntervalo(Math.max(MIN, Math.ceil((prox - agora) / MIN) * MIN))}</b>.</p>
+      <p class="peq mudo">Se você deixar esta tela aberta, a revisão continua sozinha.</p>
+      <div class="botoes" style="justify-content:center">
+        ${sessao.espera.some(e => e.uid !== sessao.ultimo) ? '<button class="btn prim" data-a="adiantar">Adiantar</button>' : ''}
+        ${sessao.desfazer ? '<button class="btn" data-a="desfazer">↶ Desfazer última</button>' : ''}
+        <button class="btn" data-a="sair">Encerrar</button>
+      </div>
+    </div>`;
+  root.onclick = e => { const b = e.target.closest('[data-a]'); if (b) acaoCard(b.dataset.a, null, root); };
+  clearTimeout(relogio);
+  relogio = setTimeout(() => { if (sessao === desta && !sessao.atual && location.hash.startsWith('#/cards')) renderCards(root); }, Math.min(15000, Math.max(300, prox - agora + 50)));
 }
 
 function renderFim(root) {

@@ -68,7 +68,7 @@ Correções de atividades continuam no chat. Se o usuário pedir, as questões e
 - `index.html`: shell; rotas por hash (`#/`, `#/biblioteca`, `#/tema?m=&t=`, `#/questoes`, `#/quiz`, `#/cards`, `#/erros`, `#/provas`, `#/painel`, `#/criar`, `#/ferramentas`).
 - `js/db.js`: IndexedDB `estudos` (stores: cards, log, erros, provas, custom, meta) com espelho em memória `S`; backup/mesclagem.
 - `js/content.js`: carrega `conteudo/manifest.json` + pacotes + pacotes locais (`S.custom`), valida e indexa (`C.Q`, `C.K`, `C.arvore`).
-- `js/srs.js`: SM-2 (passos 1 e 10 min; notas 1–4). `js/calendar.js`: provas e `capPara()`, que limita o intervalo à metade dos dias até a prova.
+- `js/srs.js`: SM-2 (passos 1 e 10 min; notas 1–4). `js/calendar.js`: provas e `capPara()`, que limita o intervalo à metade dos dias até a prova. Na sessão (`js/cards.js`, `proximo()`), card em aprendizado só volta depois do tempo do botão e de 5 outros cards; se só restar a espera, aparece a pausa com "Adiantar".
 - `js/quiz.js`: questões e caderno de erros (sai após 3 acertos em dias diferentes; o acerto no dia do erro não conta).
 - `js/cards.js`, `js/stats.js`, `js/biblioteca.js`, `js/ferramentas.js`, `js/app.js`.
 - Chat de dúvidas: `ferramentas/duvidas/index.html` é publicado como Artifact privado no claude.ai (usa a conta Claude do aluno, sem chave nem custo de API; histórico privado em `data/users/<id>`). `js/duvidas.js` monta os links (`#i-<pacote>--<item>`, `#t-<matéria>--<tema>`). `conhecimento.json` é gerado e não vai para o git. Conteúdo protegido/local não entra na base.
