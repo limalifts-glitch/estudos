@@ -1,0 +1,518 @@
+{
+  "id": "semio-end-hipofise",
+  "materia": "Semiologia clínica",
+  "grupo": "Sistema endócrino",
+  "tema": "Hipófise, crescimento, obesidade e Cushing",
+  "modulo": "M4",
+  "fonte": "Aula de semiologia do sistema endócrino, provas de semiologia e banco de endócrino",
+  "criadoEm": "2026-12-01",
+  "roteiro": "| Baixa estatura | **Deficiência de GH (nanismo hipofisário)** | **Acondroplasia / hipocondroplasia** |\n|---|---|---|\n| Proporção | **Proporcional** (MMSS/MMII mantida) | **Desproporcional**, encurtamento **rizomélico** |\n| Face | **Fronte olímpica, nariz em sela** | Macrocefalia, fronte proeminente, hipoplasia da face |\n| Outros | Obesidade centrípeta, pele e cabelos finos | Mãos pequenas **em tridente** |\n\n**Tumores hipofisários:** GH → acromegalia · prolactina → **amenorreia e galactorreia** · ACTH → Cushing. **Macroadenoma > 1 cm:** cefaleia, **hemianopsia bitemporal** (quiasma), III, IV, V, VI (seio cavernoso), pan-hipopituitarismo.\n**Acromegalia:** extremidades aumentadas (100%), prognatismo, afastamento dos **incisivos**, macroglossia, voz grave, sudorese, artralgia, visceromegalia, diabetes. Antes do fechamento das epífises = **gigantismo**.\n**Cushing:** fácies em lua cheia, **obesidade centrípeta**, **estrias violáceas**, pletora, **fraqueza proximal**, hirsutismo.\n\n| IMC (OMS) | | Cintura (aula, IDF) | |\n|---|---|---|---|\n| 25–30 | Sobrepeso | Mulher | normal < **80** cm |\n| 30–35 | Obesidade I | Homem | normal < **94** cm |\n| 35–40 | Obesidade II | Cintura/quadril | mulher ≤ 0,8 · homem ≤ 0,9 |\n| > 40 | Obesidade III | Risco **muito** alto | mulher > 88 · homem > 102 |\n\nCintura: menor circunferência entre a **última costela e a crista ilíaca**. Quadril: altura do **trocânter**. No obeso procure **acantose nigricans** (resistência à insulina), **xantoma eruptivo** (triglicerídeos) e **estrias violáceas** (Cushing), e use **manguito adequado**. Obesidade é quase sempre **exógena**; hipotalâmica/hormonal é rara (~5%).",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Dentre as características da síndrome de Cushing, assinale a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "Estrias violáceas no abdome",
+          "correta": false
+        },
+        {
+          "texto": "Fraqueza muscular proximal",
+          "correta": false
+        },
+        {
+          "texto": "Obesidade periférica",
+          "correta": true
+        },
+        {
+          "texto": "Fácies em lua cheia",
+          "correta": false
+        }
+      ],
+      "explicacao": "A obesidade é **centrípeta** (membros finos). Troca: periférica × centrípeta.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "Cushing",
+        "palavra trocada"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial)"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Mulher de 35 anos com cefaleia, dificuldade visual e amenorreia há 6 meses; RM com adenoma de hipófise de 2,7 cm. Assinale a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "A amenorreia pode ser por deficiência de LH e FSH",
+          "correta": false
+        },
+        {
+          "texto": "A compressão do quiasma pode causar perda da visão lateral (hemianopsia heterônima bilateral)",
+          "correta": false
+        },
+        {
+          "texto": "O diabetes insípido é deficiência de ADH, com poliúria importante",
+          "correta": false
+        },
+        {
+          "texto": "O acometimento de III, IV e VI pode causar diplopia",
+          "correta": false
+        },
+        {
+          "texto": "A cefaleia e a dificuldade visual não podem ser atribuídas ao adenoma",
+          "correta": true
+        }
+      ],
+      "explicacao": "2,7 cm = **macroadenoma**, com efeito de massa.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "hipófise"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial)"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Marque a alternativa correta:",
+      "alternativas": [
+        {
+          "texto": "A fácies da acromegalia corresponde a prognatismo, afastamento dos incisivos e alargamento da fronte",
+          "correta": true
+        },
+        {
+          "texto": "Chvostek é feito com o esfigmomanômetro para diagnosticar hipercalcemia",
+          "correta": false,
+          "comentario": "Com esfigmo é o **Trousseau**, e é **hipo**calcemia."
+        },
+        {
+          "texto": "Pemberton é a retração palpebral do hipertireoidismo",
+          "correta": false,
+          "comentario": "É pletora facial ao **elevar os braços** (bócio mergulhante)."
+        },
+        {
+          "texto": "Gordura visceral, estrias violáceas e pletora são da insuficiência adrenal",
+          "correta": false,
+          "comentario": "São de **Cushing**."
+        },
+        {
+          "texto": "No hiperparatireoidismo há rosário raquítico e genu varum/valgo",
+          "correta": false,
+          "comentario": "São do raquitismo (a aula coloca em **hipo**paratireoidismo)."
+        }
+      ],
+      "explicacao": "Cada errada troca um nome ou o sentido.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "acromegalia",
+        "palavra trocada"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial)"
+    },
+    {
+      "id": "b04",
+      "tipo": "caso_clinico",
+      "titulo": "Nanismo hipofisário ou acondroplasia?",
+      "caso": "Questão de relacionar (formulário corrigido). Julgue se o achado pertence à **deficiência de GH**:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Fronte olímpica e nariz em sela.",
+          "resposta": true,
+          "explicacao": "Deficiência de GH."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Obesidade centrípeta, pele e cabelos finos, proporção MMSS/MMII mantida.",
+          "resposta": true,
+          "explicacao": "Deficiência de GH."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Baixa estatura desproporcionada com encurtamento rizomélico.",
+          "resposta": false,
+          "explicacao": "**Acondroplasia.**"
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Mãos pequenas em tridente e macrocefalia relativa.",
+          "resposta": false,
+          "explicacao": "**Acondroplasia.**"
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "crescimento"
+      ],
+      "referencia": "Questão de prova (formulário corrigido)"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "I. Homem com cintura > 80 cm tem risco elevado. II. Mulher com cintura > 88 cm tem risco MUITO elevado. III. Segundo Lipschitz, IMC > 27 caracteriza excesso de peso no idoso.",
+      "alternativas": [
+        {
+          "texto": "I, II e III",
+          "correta": false
+        },
+        {
+          "texto": "I e III",
+          "correta": false
+        },
+        {
+          "texto": "I e II",
+          "correta": false
+        },
+        {
+          "texto": "II e III",
+          "correta": true
+        }
+      ],
+      "explicacao": "O corte do **homem** é 94 (elevado) e 102 (muito elevado); **80** é o da mulher. Lipschitz vale para **idosos** (o original escreve \"obesidade\").",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "obesidade",
+        "palavra trocada"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Mulher com face arredondada, bochechas avermelhadas e hirsutismo tem excesso de:",
+      "alternativas": [
+        {
+          "texto": "GH",
+          "correta": false
+        },
+        {
+          "texto": "Testosterona",
+          "correta": false
+        },
+        {
+          "texto": "Estrogênio",
+          "correta": false
+        },
+        {
+          "texto": "Glicocorticoides",
+          "correta": true
+        },
+        {
+          "texto": "Progesterona",
+          "correta": false
+        }
+      ],
+      "explicacao": "Cushing.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "Cushing"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "IMC de 32 kg/m² é:",
+      "alternativas": [
+        {
+          "texto": "Normal",
+          "correta": false
+        },
+        {
+          "texto": "Obeso",
+          "correta": true
+        },
+        {
+          "texto": "Sobrepeso",
+          "correta": false
+        },
+        {
+          "texto": "Emagrecido",
+          "correta": false
+        }
+      ],
+      "explicacao": "30–35 = obesidade classe I.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "obesidade"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+    },
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "enunciado": "São manifestações da síndrome metabólica: I. Resistência insulínica; II. Obesidade centrípeta; III. Dislipidemia aterogênica.",
+      "alternativas": [
+        {
+          "texto": "I e II",
+          "correta": false
+        },
+        {
+          "texto": "I e III",
+          "correta": false
+        },
+        {
+          "texto": "II e III",
+          "correta": false
+        },
+        {
+          "texto": "I, II e III",
+          "correta": true
+        }
+      ],
+      "explicacao": "Somam-se HAS e glicemia alterada: alto risco aterosclerótico.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "obesidade"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida (3 versões no banco)",
+      "fixarOrdem": true
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Como se mede a circunferência abdominal segundo a aula?",
+      "alternativas": [
+        {
+          "texto": "Na altura da cicatriz umbilical",
+          "correta": false
+        },
+        {
+          "texto": "Na menor circunferência entre a última costela e a crista ilíaca",
+          "correta": true
+        },
+        {
+          "texto": "Na altura do trocânter",
+          "correta": false,
+          "comentario": "Isso é o quadril."
+        },
+        {
+          "texto": "Na linha dos mamilos",
+          "correta": false
+        }
+      ],
+      "explicacao": "Quadril: no **trocânter** do fêmur.",
+      "dificuldade": "facil",
+      "tags": [
+        "obesidade"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "caso_clinico",
+      "titulo": "Jovem que parou de crescer",
+      "caso": "Homem de 19 anos operado de craniofaringioma há 5 anos, usando irregularmente hormônio tireoidiano e cortisol. Não cresce desde a cirurgia e não tem desenvolvimento puberal. Altura 1,46 m, idade óssea 12 anos.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "O diagnóstico sindrômico é:",
+          "alternativas": [
+            {
+              "texto": "Acondroplasia",
+              "correta": false
+            },
+            {
+              "texto": "Pan-hipopituitarismo",
+              "correta": true
+            },
+            {
+              "texto": "Cushing",
+              "correta": false
+            },
+            {
+              "texto": "Puberdade precoce",
+              "correta": false
+            }
+          ],
+          "explicacao": "Déficit de GH, TSH, ACTH e gonadotrofinas."
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "A idade óssea atrasada significa que:",
+          "alternativas": [
+            {
+              "texto": "Não há mais potencial de crescimento",
+              "correta": false
+            },
+            {
+              "texto": "Ainda há potencial de crescimento com reposição de GH",
+              "correta": true
+            },
+            {
+              "texto": "É baixa estatura familiar",
+              "correta": false
+            },
+            {
+              "texto": "Há puberdade completa",
+              "correta": false
+            }
+          ],
+          "explicacao": "Epífises abertas: no caso da aula, cresceu 15 cm com GH."
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "O volume testicular é medido com:",
+          "alternativas": [
+            {
+              "texto": "Paquímetro",
+              "correta": false
+            },
+            {
+              "texto": "Orquidômetro de Prader",
+              "correta": true
+            },
+            {
+              "texto": "Estesiômetro",
+              "correta": false
+            },
+            {
+              "texto": "Goniômetro",
+              "correta": false
+            }
+          ],
+          "explicacao": "Faz parte do estadiamento puberal."
+        }
+      ],
+      "dificuldade": "medio",
+      "tags": [
+        "crescimento"
+      ],
+      "referencia": "Caso da aula de endócrino"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Nanismo hipofisário × acondroplasia",
+      "verso": "**GH:** proporcional, fronte olímpica, nariz em sela, obesidade centrípeta.\n**Acondroplasia:** desproporcional, rizomélica, macrocefalia, mãos em tridente.",
+      "tags": [
+        "crescimento"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "V ou F — Na deficiência de GH a baixa estatura é desproporcional.",
+      "verso": "**FALSO.** É **proporcional**; desproporcional é a acondroplasia.",
+      "tags": [
+        "crescimento",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Campo visual do macroadenoma de hipófise",
+      "verso": "**Hemianopsia bitemporal** (quiasma).",
+      "tags": [
+        "hipófise",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Amenorreia + galactorreia",
+      "verso": "**Prolactinoma.**",
+      "tags": [
+        "hipófise",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — A obesidade do Cushing é periférica.",
+      "verso": "**FALSO.** **Centrípeta**, com fraqueza proximal e estrias **violáceas**.",
+      "tags": [
+        "Cushing",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Prognatismo, afastamento dos incisivos, mãos e pés grandes",
+      "verso": "**Acromegalia** (GH).\n\n**Não confunda:** Na criança = gigantismo.",
+      "tags": [
+        "acromegalia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Cortes de cintura (risco elevado / muito elevado)",
+      "verso": "Mulher **80 / 88** · Homem **94 / 102** cm.",
+      "tags": [
+        "obesidade",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Mancha escura aveludada no pescoço do obeso",
+      "verso": "**Acantose nigricans** → resistência à insulina.\n\n**Não confunda:** Xantoma eruptivo → triglicerídeos altos.",
+      "tags": [
+        "obesidade",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — A causa hormonal/hipotalâmica é a mais comum de obesidade.",
+      "verso": "**FALSO.** A **exógena** é a mais comum; hipotalâmica ~5%.",
+      "tags": [
+        "obesidade",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Pares cranianos no seio cavernoso comprimidos pelo adenoma",
+      "verso": "**III, IV, V e VI.**",
+      "tags": [
+        "hipófise",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "V ou F — Diabetes insípido é deficiência de insulina.",
+      "verso": "**FALSO.** É deficiência (ou resistência) de **ADH**, com poliúria.",
+      "tags": [
+        "hipófise",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Instrumento para volume testicular",
+      "verso": "**Orquidômetro de Prader.**",
+      "tags": [
+        "crescimento",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

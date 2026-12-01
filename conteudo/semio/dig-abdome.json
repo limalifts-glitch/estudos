@@ -1,0 +1,879 @@
+{
+  "id": "semio-dig-abdome",
+  "materia": "Semiologia clínica",
+  "grupo": "Sistema digestivo",
+  "tema": "Exame do abdome e abdome agudo",
+  "modulo": "M4",
+  "fonte": "Aula de exame físico digestivo, provas de semiologia e banco de gastro",
+  "criadoEm": "2026-12-01",
+  "roteiro": "**Ordem no abdome:** inspeção → **ausculta** → percussão → palpação. A ausculta vem antes porque percutir e palpar mudam os ruídos.\n\n| Etapa | Como fazer | Achados |\n|---|---|---|\n| Inspeção | Forma, cicatrizes, hérnias, circulação colateral, ondas peristálticas | Avental (obeso), gravídico, **batráquio (ascite)** |\n| Ausculta | **4 quadrantes, ≥ 1 min** | Hipoativos: **íleo paralítico** · Hiperativos: diarreia · **\"de luta\"/metálicos: obstrução** |\n| Percussão | Hepatimetria, **espaço de Traube**, manobras de ascite | Perda da macicez hepática = **Jobert** (pneumoperitônio) |\n| Palpação | Decúbito dorsal, examinador à **direita**, começar **longe da dor** | Superficial: parede · Profunda: ceco, sigmoide, borda hepática, massas |\n\n| Sinal | O que é | Indica |\n|---|---|---|\n| **Murphy** | Parada da inspiração ao comprimir o ponto cístico | **Colecistite aguda** |\n| **Blumberg** | Dor à **descompressão** brusca | **Irritação peritoneal** (McBurney = apendicite) |\n| **Rovsing** | Comprimir a FI **esquerda** e doer na **direita** | Apendicite |\n| **Psoas** | Dor à **extensão** da coxa direita | Apendicite retrocecal |\n| **Obturador** | Dor à **rotação interna** da coxa fletida | Apendicite pélvica |\n| **Jobert** | Timpanismo sobre o fígado | Perfuração de víscera oca |\n| **Cullen / Grey-Turner** | Equimose **periumbilical** / nos **flancos** | Pancreatite necro-hemorrágica, hemorragia retroperitoneal |\n| **Kehr** | Dor no ombro esquerdo | Rotura esplênica |\n\n**Abdome agudo:** inflamatório (apendicite, colecistite, diverticulite) · perfurativo (úlcera) · hemorrágico (ectópica rota) · obstrutivo (hérnia, bridas) · vascular (isquemia mesentérica).\n**Velocidade da dor:** súbita (s–min) = perfuração/ruptura · 1–2 h = cólicas e isquemia · horas = inflamação.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Que manobra seria mais útil em paciente com dor epigástrica irradiada para o hipocôndrio direito e a ponta da escápula direita há 12 horas?",
+      "alternativas": [
+        {
+          "texto": "Blumberg (descompressão brusca)",
+          "correta": false
+        },
+        {
+          "texto": "Mathieu, para palpar a borda hepática",
+          "correta": false
+        },
+        {
+          "texto": "Hepatimetria",
+          "correta": false
+        },
+        {
+          "texto": "Murphy: compressão do ponto cístico durante a inspiração profunda",
+          "correta": true
+        }
+      ],
+      "explicacao": "Dor biliar há 12 h: suspeita de **colecistite** → Murphy.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "sinais"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial)"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Paciente de 30 anos com dor súbita e intensa no epigástrio. Duas horas depois: abdome em tábua e TIMPANISMO à percussão do hipocôndrio direito. Hipótese:",
+      "alternativas": [
+        {
+          "texto": "Gravidez ectópica rota",
+          "correta": false
+        },
+        {
+          "texto": "Colecistite aguda",
+          "correta": false
+        },
+        {
+          "texto": "Apendicite aguda",
+          "correta": false
+        },
+        {
+          "texto": "Pancreatite aguda",
+          "correta": false,
+          "comentario": "O abdome não fica em tábua e não há pneumoperitônio."
+        },
+        {
+          "texto": "Úlcera péptica perfurada",
+          "correta": true
+        }
+      ],
+      "explicacao": "Dor súbita + **abdome em tábua** + perda da macicez hepática (**Jobert**) = perfuração.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "abdome agudo"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial) — turma 147"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Qual paciente deve apresentar sinais MAIS acentuados de irritação peritoneal?",
+      "alternativas": [
+        {
+          "texto": "Mulher de 22 anos com gravidez ectópica rota",
+          "correta": false,
+          "comentario": "Sangue irrita menos."
+        },
+        {
+          "texto": "Homem de 56 anos com perfuração de úlcera duodenal",
+          "correta": true
+        },
+        {
+          "texto": "Mulher de 80 anos com trombose da mesentérica superior",
+          "correta": false,
+          "comentario": "Dor desproporcional ao exame."
+        },
+        {
+          "texto": "Homem de 18 anos com apendicite perfurada",
+          "correta": false,
+          "comentario": "Irrita, mas menos que o suco gástrico."
+        }
+      ],
+      "explicacao": "O **conteúdo gastroduodenal** causa peritonite **química** imediata e intensa.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "abdome agudo"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial) — turma 146"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "O sinal de Murphy relaciona-se a:",
+      "alternativas": [
+        {
+          "texto": "Colecistite",
+          "correta": true
+        },
+        {
+          "texto": "Pielonefrite",
+          "correta": false,
+          "comentario": "Giordano."
+        },
+        {
+          "texto": "Pancreatite",
+          "correta": false
+        },
+        {
+          "texto": "Ascite",
+          "correta": false
+        }
+      ],
+      "explicacao": "Interrupção da inspiração à compressão do ponto cístico.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "sinais"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado (aparece 5 vezes)"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Em que situação o sinal de Blumberg é mais característico?",
+      "alternativas": [
+        {
+          "texto": "Obstrução intestinal",
+          "correta": false
+        },
+        {
+          "texto": "Pancreatite",
+          "correta": false
+        },
+        {
+          "texto": "Isquemia mesentérica",
+          "correta": false
+        },
+        {
+          "texto": "Perfuração de úlcera gástrica",
+          "correta": true
+        }
+      ],
+      "explicacao": "Blumberg = **irritação peritoneal**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "sinais"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Correlacione: 1. Murphy; 2. Blumberg; 3. Obturador — a. Psoíte; b. Peritonite; c. Colecistite.",
+      "alternativas": [
+        {
+          "texto": "1a 2b 3c",
+          "correta": false
+        },
+        {
+          "texto": "1b 2c 3a",
+          "correta": false
+        },
+        {
+          "texto": "1c 2a 3b",
+          "correta": false
+        },
+        {
+          "texto": "1c 2b 3a",
+          "correta": true
+        },
+        {
+          "texto": "1b 2b 3c",
+          "correta": false
+        }
+      ],
+      "explicacao": "O obturador (e o psoas) indicam irritação da musculatura junto ao apêndice inflamado.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "sinais"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "O sinal de Rovsing é pesquisado por manobra que provoca:",
+      "alternativas": [
+        {
+          "texto": "Dor à extensão do quadril direito",
+          "correta": false,
+          "comentario": "Psoas."
+        },
+        {
+          "texto": "Aumento da dor à tosse",
+          "correta": false
+        },
+        {
+          "texto": "Dor à rotação interna do quadril direito",
+          "correta": false,
+          "comentario": "Obturador."
+        },
+        {
+          "texto": "Dor no quadrante inferior direito à palpação do esquerdo",
+          "correta": true
+        },
+        {
+          "texto": "Dor à punho-percussão renal",
+          "correta": false,
+          "comentario": "Giordano."
+        }
+      ],
+      "explicacao": "O deslocamento dos gases distende o ceco inflamado.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "sinais"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "enunciado": "Menino de 9 anos: dor umbilical há 24 h, febre e vômitos; a dor migrou para a fossa ilíaca direita, com dor à descompressão. O sinal é:",
+      "alternativas": [
+        {
+          "texto": "Obturador",
+          "correta": false
+        },
+        {
+          "texto": "Gordon",
+          "correta": false
+        },
+        {
+          "texto": "Blumberg",
+          "correta": true
+        },
+        {
+          "texto": "Romberg",
+          "correta": false
+        }
+      ],
+      "explicacao": "Dor que **migra** do umbigo para a FID = apendicite; dor à descompressão = **Blumberg**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "apendicite"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b09",
+      "tipo": "multipla",
+      "enunciado": "Menino de 12 anos com dor periumbilical, defesa e forte dor na fossa ilíaca direita quando a ESQUERDA é palpada; duas horas depois, abdome em tábua sem ruídos. I. Há sinal de Blumberg. II. Há sinal de Rovsing. III. Há sinal de Kehr. IV. Apendicite é forte hipótese, e psoas e obturador complementam.",
+      "alternativas": [
+        {
+          "texto": "I e II",
+          "correta": false
+        },
+        {
+          "texto": "I e III",
+          "correta": false
+        },
+        {
+          "texto": "II e IV",
+          "correta": true
+        },
+        {
+          "texto": "I, II e IV",
+          "correta": false
+        },
+        {
+          "texto": "Todas",
+          "correta": false
+        }
+      ],
+      "explicacao": "O caso descreve **Rovsing**; a descompressão (Blumberg) **não foi pesquisada** no texto; Kehr é dor no ombro esquerdo.",
+      "dificuldade": "dificil",
+      "tags": [
+        "banco de questões",
+        "apendicite"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b10",
+      "tipo": "multipla",
+      "enunciado": "Idoso com febre, náuseas, leucocitose e dor à descompressão na fossa ilíaca ESQUERDA:",
+      "alternativas": [
+        {
+          "texto": "Pancreatite",
+          "correta": false
+        },
+        {
+          "texto": "Colecistite",
+          "correta": false
+        },
+        {
+          "texto": "Gastrite erosiva",
+          "correta": false
+        },
+        {
+          "texto": "Diverticulite",
+          "correta": true
+        },
+        {
+          "texto": "Apendicite",
+          "correta": false,
+          "comentario": "À direita."
+        }
+      ],
+      "explicacao": "\"Apendicite do lado esquerdo\" no idoso.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "abdome agudo"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b11",
+      "tipo": "multipla",
+      "enunciado": "Ruídos hidroaéreos metálicos à ausculta indicam:",
+      "alternativas": [
+        {
+          "texto": "Diarreia",
+          "correta": false
+        },
+        {
+          "texto": "Apendicite",
+          "correta": false
+        },
+        {
+          "texto": "Irritação peritoneal",
+          "correta": false,
+          "comentario": "Ruídos diminuídos."
+        },
+        {
+          "texto": "Obstrução intestinal",
+          "correta": true
+        }
+      ],
+      "explicacao": "Alça lutando contra o obstáculo: **ruídos de luta/metálicos** (fase inicial).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "ausculta"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b12",
+      "tipo": "multipla",
+      "enunciado": "A peritonite por perfuração costuma causar todos, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Contratura da musculatura",
+          "correta": false
+        },
+        {
+          "texto": "Dor à descompressão",
+          "correta": false
+        },
+        {
+          "texto": "Peristaltismo aumentado",
+          "correta": true
+        },
+        {
+          "texto": "Abdome em tábua",
+          "correta": false
+        }
+      ],
+      "explicacao": "Peritonite → **íleo paralítico**: ruídos diminuídos ou ausentes.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "abdome agudo"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b13",
+      "tipo": "multipla",
+      "enunciado": "Paciente com pancreatite tem equimose PERIUMBILICAL. O sinal é:",
+      "alternativas": [
+        {
+          "texto": "Homan",
+          "correta": false
+        },
+        {
+          "texto": "Janeway",
+          "correta": false
+        },
+        {
+          "texto": "Osler",
+          "correta": false
+        },
+        {
+          "texto": "Cullen",
+          "correta": true
+        }
+      ],
+      "explicacao": "**Cullen** = umbigo; **Grey-Turner** = flancos.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "sinais"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b14",
+      "tipo": "multipla",
+      "enunciado": "Dor em faixa no andar superior, intensa e contínua, após grande ingestão de álcool e comida; paciente em posição fetal, com defesa sem contratura:",
+      "alternativas": [
+        {
+          "texto": "Colecistite",
+          "correta": false
+        },
+        {
+          "texto": "Gastroenterite",
+          "correta": false
+        },
+        {
+          "texto": "Pancreatite aguda",
+          "correta": true
+        },
+        {
+          "texto": "Cólica ureteral",
+          "correta": false,
+          "comentario": "Paciente inquieto."
+        }
+      ],
+      "explicacao": "Dor **em faixa** para o dorso, posição antálgica (prece/fetal). Com Cullen e Grey-Turner, pense em necro-hemorrágica.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "abdome agudo"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b15",
+      "tipo": "multipla",
+      "enunciado": "Associe: (1) úlcera perfurada, (2) peritonite, (3) obstrução, (4) íleo paralítico, (5) sangramento — (a) rigidez, RHA diminuídos, timpanismo supra-hepático; (b) RHA ausentes, Blumberg, rigidez; (c) severa distensão, peristaltismo visível, sem Blumberg; (d) distensão, RHA ausentes, sem dor local; (e) choque, palidez, melena.",
+      "alternativas": [
+        {
+          "texto": "1c 2e 3b 4a 5d",
+          "correta": false
+        },
+        {
+          "texto": "1a 2c 3e 4d 5b",
+          "correta": false
+        },
+        {
+          "texto": "1a 2b 3c 4d 5e",
+          "correta": true
+        },
+        {
+          "texto": "1c 2b 3d 4e 5d",
+          "correta": false
+        },
+        {
+          "texto": "1d 2b 3e 4d 5c",
+          "correta": false
+        }
+      ],
+      "explicacao": "Timpanismo hepático = perfuração; peristalse visível = obstrução; distensão silenciosa e indolor = íleo.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "abdome agudo"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b16",
+      "tipo": "multipla",
+      "enunciado": "Massa pulsante no abdome de um homem de 60 anos sugere:",
+      "alternativas": [
+        {
+          "texto": "Aneurisma de aorta",
+          "correta": true
+        },
+        {
+          "texto": "Tumor de cólon transverso",
+          "correta": false
+        },
+        {
+          "texto": "Tumor de rim direito",
+          "correta": false
+        },
+        {
+          "texto": "Volvo",
+          "correta": false
+        }
+      ],
+      "explicacao": "Massa pulsátil e expansiva na linha média.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "palpação"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b17",
+      "tipo": "multipla",
+      "enunciado": "Idoso de 75 anos, cardiopata isquêmico, com perda de peso, dor 30 min após as refeições, medo de comer e sopro abdominal:",
+      "alternativas": [
+        {
+          "texto": "Colelitíase",
+          "correta": false
+        },
+        {
+          "texto": "Diverticulose",
+          "correta": false
+        },
+        {
+          "texto": "Isquemia mesentérica crônica",
+          "correta": true
+        },
+        {
+          "texto": "Pancreatite crônica",
+          "correta": false
+        },
+        {
+          "texto": "Úlcera perfurada",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Angina abdominal:** dor pós-prandial + sitofobia + emagrecimento + sopro. (O banco traz esta resposta.)",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "dor"
+      ],
+      "referencia": "Banco de gastro"
+    },
+    {
+      "id": "b18",
+      "tipo": "multipla",
+      "enunciado": "Homem de 40 anos, alcoolista, com dor epigástrica episódica, perda de peso, esteatorreia e diabetes:",
+      "alternativas": [
+        {
+          "texto": "Colelitíase",
+          "correta": false
+        },
+        {
+          "texto": "Diverticulose",
+          "correta": false
+        },
+        {
+          "texto": "Isquemia mesentérica",
+          "correta": false
+        },
+        {
+          "texto": "Pancreatite crônica",
+          "correta": true
+        },
+        {
+          "texto": "Úlcera perfurada",
+          "correta": false
+        }
+      ],
+      "explicacao": "Falência **exócrina** (esteatorreia) + **endócrina** (diabetes). (O banco traz esta resposta.)",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "dor"
+      ],
+      "referencia": "Banco de gastro"
+    },
+    {
+      "id": "b19",
+      "tipo": "multipla",
+      "enunciado": "São complicações da pancreatite crônica, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Ascite pancreática",
+          "correta": false
+        },
+        {
+          "texto": "Derrame e tamponamento pericárdico",
+          "correta": true
+        },
+        {
+          "texto": "Obstrução do colédoco",
+          "correta": false
+        },
+        {
+          "texto": "Trombose da veia esplênica",
+          "correta": false
+        },
+        {
+          "texto": "Úlcera péptica",
+          "correta": false
+        }
+      ],
+      "explicacao": "Derrame pericárdico não é complicação habitual. A trombose da **veia esplênica** dá varizes gástricas isoladas.",
+      "dificuldade": "dificil",
+      "tags": [
+        "banco de questões",
+        "pâncreas"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Observe a figura. O examinador flete a coxa e roda internamente o quadril do paciente. Dor nessa manobra sugere:",
+      "alternativas": [
+        {
+          "texto": "Colecistite",
+          "correta": false
+        },
+        {
+          "texto": "Apendicite em posição pélvica (sinal do obturador)",
+          "correta": true
+        },
+        {
+          "texto": "Pielonefrite",
+          "correta": false
+        },
+        {
+          "texto": "Apendicite retrocecal (sinal do psoas)",
+          "correta": false,
+          "comentario": "O psoas é pesquisado com **extensão** da coxa."
+        }
+      ],
+      "explicacao": "**Obturador = rotação interna.** **Psoas = extensão.**",
+      "dificuldade": "medio",
+      "tags": [
+        "imagem",
+        "apendicite"
+      ],
+      "referencia": "Figura da aula de digestivo",
+      "imagem": "img/semio/dig-obturador-psoas.jpg"
+    },
+    {
+      "id": "q02",
+      "tipo": "caso_clinico",
+      "titulo": "Mulher jovem com dor em fossa ilíaca",
+      "caso": "Advogada de 25 anos, desconforto abdominal vago há 12 h que, nas últimas 4 h, se localizou no abdome inferior. Anorexia, sem febre. Corrimento vaginal amarelado há 15 dias. T 37,4 °C, FC 108, PA 120x80. Abdome flácido, doloroso na FID; Blumberg e Rovsing positivos.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "Pela velocidade de instalação, o abdome agudo é:",
+          "alternativas": [
+            {
+              "texto": "Perfurativo",
+              "correta": false
+            },
+            {
+              "texto": "Inflamatório",
+              "correta": true
+            },
+            {
+              "texto": "Vascular",
+              "correta": false
+            },
+            {
+              "texto": "Hemorrágico",
+              "correta": false
+            }
+          ],
+          "explicacao": "Dor **gradual** (horas) = inflamatório."
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "A hipótese mais provável é:",
+          "alternativas": [
+            {
+              "texto": "Apendicite aguda",
+              "correta": true
+            },
+            {
+              "texto": "Úlcera perfurada",
+              "correta": false
+            },
+            {
+              "texto": "Cólica renal",
+              "correta": false
+            },
+            {
+              "texto": "Pancreatite",
+              "correta": false
+            }
+          ],
+          "explicacao": "Dor que migra e localiza na FID + anorexia + **Blumberg e Rovsing**. O corrimento obriga a considerar doença inflamatória pélvica: faça **toque vaginal** e **β-hCG**."
+        }
+      ],
+      "dificuldade": "medio",
+      "tags": [
+        "apendicite"
+      ],
+      "referencia": "Caso da aula de digestivo"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Ordem do exame do abdome",
+      "verso": "Inspeção → **ausculta** → percussão → palpação.\n\n**Não confunda:** A palpação altera os ruídos.",
+      "tags": [
+        "exame",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "V ou F — A palpação do abdome deve começar pelo quadrante da dor.",
+      "verso": "**FALSO.** Começa pelo **oposto** à dor, com o examinador à **direita**.",
+      "tags": [
+        "palpação",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Murphy × Blumberg",
+      "verso": "**Murphy:** para a inspiração no ponto cístico → colecistite.\n**Blumberg:** dor à descompressão → irritação peritoneal.\n\n**Não confunda:** Giordano = rim.",
+      "tags": [
+        "sinais",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — O sinal do psoas é dor à rotação interna da coxa.",
+      "verso": "**FALSO.** Psoas = **extensão**; **obturador** = rotação interna.",
+      "tags": [
+        "apendicite",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Palpar a FI esquerda e doer na direita",
+      "verso": "**Rovsing** (apendicite).",
+      "tags": [
+        "apendicite",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — Cullen é a equimose dos flancos.",
+      "verso": "**FALSO.** Cullen = **umbigo**; Grey-Turner = **flancos**.",
+      "tags": [
+        "sinais",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Timpanismo sobre a área hepática",
+      "verso": "**Jobert** → pneumoperitônio (perfuração).",
+      "tags": [
+        "sinais",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — No íleo paralítico os ruídos são metálicos e aumentados.",
+      "verso": "**FALSO.** São **hipoativos/ausentes**; metálicos = **obstrução**.",
+      "tags": [
+        "ausculta",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Dor abdominal súbita, em segundos",
+      "verso": "**Perfuração ou ruptura.**\n\n**Não confunda:** 1–2 h: cólica/isquemia; várias horas: inflamação.",
+      "tags": [
+        "abdome agudo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Abdome agudo com os sinais peritoneais mais intensos",
+      "verso": "**Úlcera perfurada** (peritonite química).",
+      "tags": [
+        "abdome agudo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Idoso com dor na FI esquerda, febre e Blumberg",
+      "verso": "**Diverticulite.**",
+      "tags": [
+        "abdome agudo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Dor desproporcional ao exame em idoso com arritmia",
+      "verso": "**Isquemia mesentérica** (vascular).",
+      "tags": [
+        "abdome agudo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "V ou F — Na cólica renal o paciente fica imóvel no leito.",
+      "verso": "**FALSO.** Fica **inquieto**; imóvel é na **peritonite**.",
+      "tags": [
+        "dor",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c14",
+      "tipo": "basico",
+      "frente": "Dor no ombro esquerdo após trauma abdominal",
+      "verso": "**Kehr** → rotura do baço.",
+      "tags": [
+        "sinais",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c15",
+      "tipo": "basico",
+      "frente": "Que manobra é esta?",
+      "verso": "**Sinal do obturador:** rotação **interna** da coxa fletida. Dor = apendicite pélvica.",
+      "tags": [
+        "apendicite",
+        "imagem"
+      ],
+      "imagem": "img/semio/dig-obturador-psoas.jpg"
+    }
+  ]
+}

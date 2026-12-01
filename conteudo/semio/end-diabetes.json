@@ -1,0 +1,534 @@
+{
+  "id": "semio-end-diabetes",
+  "materia": "Semiologia clínica",
+  "grupo": "Sistema endócrino",
+  "tema": "Diabetes e pé diabético",
+  "modulo": "M4",
+  "fonte": "Aula de semiologia do sistema endócrino, provas de semiologia e banco de endócrino",
+  "criadoEm": "2026-12-01",
+  "roteiro": "| | **DM 1** | **DM 2** |\n|---|---|---|\n| Início | Criança/adolescente | > 40 anos |\n| Peso | Baixo | ~80% com excesso |\n| Sintomas | **Sempre presentes** | **~50% assintomáticos** |\n| Autoanticorpos (GAD, IA2), HLA | Presentes | Ausentes |\n| Peptídeo C | Baixo | Normal ou alto |\n| Concordância em gêmeos | ~50% | ~90% |\n| Complicação aguda | **Cetoacidose** | **Coma hiperosmolar** |\n| Rastreio de complicações | **5 a 10 anos** | **Ao diagnóstico** |\n\n- 4 P: poliúria, polidipsia, polifagia, perda de peso. **Kussmaul** = por **acidose**.\n- Neuropatia: polineuropatia **distal, simétrica, sensitivomotora**; a **vibratória** (128 Hz) é das primeiras a cair. **Monofilamento (estesiômetro) 10 g** = sensibilidade protetora → **risco de úlcera**.\n\n| Pé **neuropático** | Pé **isquêmico** |\n|---|---|\n| **Quente**, pulsos **amplos**, veias dilatadas | **Frio**, pulsos **diminuídos/ausentes** |\n| Anidrose, fissuras, **calosidades** | Pele fina, brilhante, **sem pelos**, unhas atrofiadas |\n| Arco elevado, metatarsos proeminentes, **dedos em garra**, Charcot | Cianose, **rubor postural**, palidez à elevação |\n\n**Charcot:** articulação destruída por neuropatia somática + autonômica; unilateral em 80%; arco médio.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "DM1 há 25 anos, com formigamento e sensação de pé frio alternando com calor, pior à noite. Assinale a correta:",
+      "alternativas": [
+        {
+          "texto": "O estesiômetro (monofilamento) avalia o risco de úlceras de pressão no pé",
+          "correta": true
+        },
+        {
+          "texto": "O diapasão avalia a sensibilidade dolorosa",
+          "correta": false,
+          "comentario": "Avalia a **vibratória**."
+        },
+        {
+          "texto": "As queixas se devem a doença vascular periférica",
+          "correta": false,
+          "comentario": "São **neuropáticas**."
+        },
+        {
+          "texto": "Arco elevado, metatarsos proeminentes e dedos em garra são do pé com vasculopatia",
+          "correta": false,
+          "comentario": "São do **neuropático**."
+        },
+        {
+          "texto": "Espera-se palidez e pé frio",
+          "correta": false,
+          "comentario": "No neuropático o pé é **quente**."
+        }
+      ],
+      "explicacao": "Parestesia noturna = neuropatia; **sentir** o pé frio não é **ter** o pé frio.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "pé diabético",
+        "palavra trocada"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial)"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "São manifestações comuns do DM1: I. Emagrecimento; II. Tendência à cetose; III. Idades mais precoces.",
+      "alternativas": [
+        {
+          "texto": "I e II",
+          "correta": false
+        },
+        {
+          "texto": "I e III",
+          "correta": false
+        },
+        {
+          "texto": "II e III",
+          "correta": false
+        },
+        {
+          "texto": "I, II e III",
+          "correta": true
+        }
+      ],
+      "explicacao": "Deficiência absoluta de insulina.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "DM1"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "A respiração de Kussmaul na cetoacidose é causada por:",
+      "alternativas": [
+        {
+          "texto": "Hiperglicemia",
+          "correta": false
+        },
+        {
+          "texto": "Hiperosmolalidade",
+          "correta": false
+        },
+        {
+          "texto": "Acidose",
+          "correta": true
+        },
+        {
+          "texto": "Hipoxemia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Compensação respiratória.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "cetoacidose"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "No DM2 a hiperglicemia ocorre mais comumente por:",
+      "alternativas": [
+        {
+          "texto": "Mais ingestão de açúcar",
+          "correta": false
+        },
+        {
+          "texto": "Resistência insulínica",
+          "correta": true
+        },
+        {
+          "texto": "Deficiência completa de insulina",
+          "correta": false
+        },
+        {
+          "texto": "Excesso de glucagon",
+          "correta": false
+        }
+      ],
+      "explicacao": "Com falência progressiva da célula β.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "DM2"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Assinale a correta:",
+      "alternativas": [
+        {
+          "texto": "No DM1 a deficiência é parcial e as manifestações são insidiosas",
+          "correta": false
+        },
+        {
+          "texto": "O DM2 costuma se apresentar com cetoacidose",
+          "correta": false
+        },
+        {
+          "texto": "No DM2, lesões de órgão-alvo podem estar presentes já no diagnóstico",
+          "correta": true
+        },
+        {
+          "texto": "O DM1 surge em idades provectas",
+          "correta": false
+        }
+      ],
+      "explicacao": "Por isso o rastreio no DM2 é **ao diagnóstico**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "DM2"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Um dos primeiros sinais da neuropatia diabética é a perda da sensibilidade:",
+      "alternativas": [
+        {
+          "texto": "Térmica",
+          "correta": false
+        },
+        {
+          "texto": "Tátil",
+          "correta": false
+        },
+        {
+          "texto": "Dolorosa",
+          "correta": false
+        },
+        {
+          "texto": "Vibratória",
+          "correta": true
+        }
+      ],
+      "explicacao": "Gabarito do banco. (Fibras finas podem falhar cedo, mas no exame cobra-se a **vibratória**.)",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "neuropatia"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida (2 versões)"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "Diabético que perde o chinelo ao caminhar sem perceber:",
+      "alternativas": [
+        {
+          "texto": "Neuropatia periférica",
+          "correta": true
+        },
+        {
+          "texto": "Neuropatia visceral",
+          "correta": false
+        },
+        {
+          "texto": "Macrovasculopatia",
+          "correta": false
+        },
+        {
+          "texto": "Microvasculopatia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Perda sensitiva/proprioceptiva.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "neuropatia"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+    },
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "enunciado": "DM1: I. Mais suscetível a cetoacidose; II. Já tem oftalmopatia na apresentação; III. Início em idade mais nova.",
+      "alternativas": [
+        {
+          "texto": "I e II",
+          "correta": false
+        },
+        {
+          "texto": "I e III",
+          "correta": true
+        },
+        {
+          "texto": "II e III",
+          "correta": false
+        },
+        {
+          "texto": "I, II e III",
+          "correta": false
+        }
+      ],
+      "explicacao": "Retinopatia no diagnóstico é do **DM2**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "DM1"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b09",
+      "tipo": "multipla",
+      "enunciado": "Na cetoacidose observa-se:",
+      "alternativas": [
+        {
+          "texto": "Insulina ↓, glucagon ↑, GH ↑, catecolaminas e cortisol ↑",
+          "correta": true
+        },
+        {
+          "texto": "Insulina ↓, glucagon ↓",
+          "correta": false
+        },
+        {
+          "texto": "Insulina ↓, catecolaminas e cortisol ↓",
+          "correta": false
+        },
+        {
+          "texto": "Insulina mantida, glucagon ↓",
+          "correta": false
+        },
+        {
+          "texto": "Insulina ↓, carnitina palmitoiltransferase ↓",
+          "correta": false
+        }
+      ],
+      "explicacao": "Contrarreguladores altos → lipólise e cetogênese.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "cetoacidose"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+    },
+    {
+      "id": "b10",
+      "tipo": "multipla",
+      "enunciado": "Sobre complicações crônicas, é INCORRETO:",
+      "alternativas": [
+        {
+          "texto": "DM2 desenvolve retinopatia proliferativa na mesma frequência que o DM1",
+          "correta": true
+        },
+        {
+          "texto": "Na fase II da nefropatia a albuminúria permanece normal",
+          "correta": false
+        },
+        {
+          "texto": "A neuropatia mais frequente é a polineuropatia sensitivomotora simétrica distal",
+          "correta": false
+        },
+        {
+          "texto": "A maioria das amputações não traumáticas de MMII ocorre em diabéticos",
+          "correta": false
+        },
+        {
+          "texto": "A doença macrovascular é a principal causa de morte",
+          "correta": false
+        }
+      ],
+      "explicacao": "A proliferativa é mais frequente no **DM1**.",
+      "dificuldade": "dificil",
+      "tags": [
+        "banco de questões",
+        "complicações"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+    },
+    {
+      "id": "b11",
+      "tipo": "multipla",
+      "enunciado": "A complicação aguda HIPERGLICÊMICA característica do DM1 é (questão adaptada):",
+      "alternativas": [
+        {
+          "texto": "Cetoacidose diabética",
+          "correta": true
+        },
+        {
+          "texto": "Coma hiperosmolar",
+          "correta": false,
+          "comentario": "DM2."
+        },
+        {
+          "texto": "Hipernatremia",
+          "correta": false
+        },
+        {
+          "texto": "Hipofosfatemia",
+          "correta": false
+        }
+      ],
+      "explicacao": "O original pergunta a \"complicação mais frequente\" e oferece cetoacidose e **hipoglicemia**; o arquivo marca cetoacidose (e a aula associa DM1 a ela), mas, em quem usa insulina, a complicação aguda **mais frequente é a hipoglicemia**. Se vier igual na prova, siga a aula: cetoacidose.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "DM1"
+      ],
+      "referencia": "Banco de endócrino; gabarito revisado (questão adaptada)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Pé quente, com pulsos amplos, calosidades e dedos em garra:",
+      "alternativas": [
+        {
+          "texto": "Isquêmico",
+          "correta": false
+        },
+        {
+          "texto": "Neuropático",
+          "correta": true
+        },
+        {
+          "texto": "Neuroisquêmico",
+          "correta": false
+        },
+        {
+          "texto": "Normal",
+          "correta": false
+        }
+      ],
+      "explicacao": "A neuropatia autonômica abre shunts: quente e seco.",
+      "dificuldade": "facil",
+      "tags": [
+        "pé diabético"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Diabético com deformidade indolor do arco médio, como na figura:",
+      "alternativas": [
+        {
+          "texto": "Gota",
+          "correta": false
+        },
+        {
+          "texto": "Osteoartropatia de Charcot",
+          "correta": true
+        },
+        {
+          "texto": "Artrite séptica",
+          "correta": false
+        },
+        {
+          "texto": "Fascite plantar",
+          "correta": false
+        }
+      ],
+      "explicacao": "Grau máximo do dano neuropático; unilateral em 80%.",
+      "dificuldade": "facil",
+      "tags": [
+        "pé diabético",
+        "imagem"
+      ],
+      "referencia": "Figura da aula de endócrino",
+      "imagem": "img/semio/end-charcot.jpg"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Pé neuropático × isquêmico",
+      "verso": "**Neuropático:** quente, pulsos amplos, seco, calos, garra, Charcot.\n**Isquêmico:** frio, sem pulso, pele brilhante sem pelos, rubor postural.",
+      "tags": [
+        "pé diabético"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "V ou F — Dedos em garra e metatarsos proeminentes indicam vasculopatia.",
+      "verso": "**FALSO.** Indicam **neuropatia**.",
+      "tags": [
+        "pé diabético",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Para que serve o monofilamento de 10 g",
+      "verso": "Sensibilidade protetora → **risco de úlcera**.\n\n**Não confunda:** Diapasão 128 Hz = vibratória.",
+      "tags": [
+        "pé diabético",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — O rastreio de complicações no DM2 começa 5 anos após o diagnóstico.",
+      "verso": "**FALSO.** No DM2 é **ao diagnóstico**; 5–10 anos (aula) é no DM1.",
+      "tags": [
+        "rastreio",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Causa da respiração de Kussmaul",
+      "verso": "**Acidose.**\n\n**Não confunda:** Não é a hiperglicemia.",
+      "tags": [
+        "cetoacidose",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Complicação aguda: DM1 × DM2",
+      "verso": "**Cetoacidose** × **estado hiperosmolar**.",
+      "tags": [
+        "agudas",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — O peptídeo C é baixo no DM1.",
+      "verso": "**VERDADEIRO.** Não há produção de insulina.",
+      "tags": [
+        "DM1",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Sensibilidade que cai cedo na neuropatia diabética",
+      "verso": "**Vibratória.**",
+      "tags": [
+        "neuropatia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — Metade dos pacientes com DM1 é assintomática ao diagnóstico.",
+      "verso": "**FALSO.** Isso é no **DM2**; no DM1 os sintomas são a regra.",
+      "tags": [
+        "DM1",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Que complicação é esta?",
+      "verso": "**Pé de Charcot:** neuropatia somática + autonômica, unilateral (80%).",
+      "tags": [
+        "pé diabético",
+        "imagem"
+      ],
+      "imagem": "img/semio/end-charcot.jpg"
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "V ou F — A concordância em gêmeos é maior no DM1.",
+      "verso": "**FALSO.** É maior no **DM2** (~90% × ~50%).",
+      "tags": [
+        "genética",
+        "V ou F"
+      ]
+    }
+  ]
+}

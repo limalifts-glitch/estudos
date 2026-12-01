@@ -1,0 +1,471 @@
+{
+  "id": "semio-renal",
+  "materia": "Semiologia clínica",
+  "grupo": "Rins e edema",
+  "tema": "Semiologia renal",
+  "modulo": "M4",
+  "fonte": "Aula de semiologia renal (2026)",
+  "criadoEm": "2026-12-01",
+  "roteiro": "| Termo | Definição (aula) |\n|---|---|\n| Diurese normal | **800–2500 mL/dia**; capacidade vesical 400–600 mL |\n| **Oligúria** | **< 400 mL/dia** |\n| **Anúria** | **< 100 mL/dia** |\n| **Poliúria** | **> 2500 mL/dia** |\n| **Disúria** | Dor/queimor ao urinar |\n| **Polaciúria** | Muitas vezes, **pouco volume** |\n| **Nictúria** | Inversão do ritmo: mais diurese à **noite** |\n| **Urgência / tenesmo vesical** | Necessidade súbita / emissão lenta e dolorosa |\n| **Incontinência paradoxal** | Transbordamento da bexiga retida |\n\n| Dor | Característica |\n|---|---|\n| **Lombar (capsular)** | Contínua, distensão da cápsula: obstrução, cisto, pielonefrite, infarto |\n| **Cólica nefrética** | Intensa, ângulo costovertebral → **FI e região inguinal**; litíase |\n| Vesical | Suprapúbica (trígono/colo) |\n| Perineal | Referida ao sacro/reto: **prostatite** |\n\n| Urina | Causa |\n|---|---|\n| Vermelha | Hematúria, hemoglobinúria, mioglobinúria, **beterraba** |\n| Turva/leitosa | **Quilúria (filariose)**, infecção |\n| Alaranjada | **Rifampicina, fenazopiridina** |\n| Azul/verde | Pseudomonas, metenamina |\n\n**Hematúria:** 1 mL de sangue em 1,5 L já é macroscópica. **Total** = rim, ureter, bexiga · **inicial/terminal** = próstata ou uretra (aula).\n\n| Síndrome | Tríade |\n|---|---|\n| **Nefrítica** | **Hematúria + HAS + edema** (proteinúria < 3–3,5 g) |\n| **Nefrótica** | **Proteinúria > 3–3,5 g + hipoalbuminemia + edema** |\n\n**Exame:** palpação bimanual de **Guyon** (dorsal; mão **do mesmo lado** do rim à frente), **Israel** (decúbito lateral oposto), **choque lombo-abdominal**, **Giordano** (punho-percussão dolorosa), sopros. Rim normal raramente se palpa (polo inferior do **direito**, em magros).",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Paciente urina 15 vezes por dia, 50 mL por vez. O termo é:",
+      "alternativas": [
+        {
+          "texto": "Poliúria",
+          "correta": false
+        },
+        {
+          "texto": "Polaciúria",
+          "correta": true
+        },
+        {
+          "texto": "Nictúria",
+          "correta": false
+        },
+        {
+          "texto": "Anúria",
+          "correta": false
+        }
+      ],
+      "explicacao": "750 mL/dia: frequência alta com **volume pequeno**.",
+      "dificuldade": "facil",
+      "tags": [
+        "micção"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Diurese de 80 mL em 24 h:",
+      "alternativas": [
+        {
+          "texto": "Oligúria",
+          "correta": false
+        },
+        {
+          "texto": "Anúria",
+          "correta": true
+        },
+        {
+          "texto": "Retenção urinária",
+          "correta": false
+        },
+        {
+          "texto": "Disúria",
+          "correta": false
+        }
+      ],
+      "explicacao": "< 100 = anúria. Retenção é bexiga **cheia** que não esvazia.",
+      "dificuldade": "facil",
+      "tags": [
+        "volume"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "A dor da cólica nefrética tipicamente:",
+      "alternativas": [
+        {
+          "texto": "Irradia para a escápula direita",
+          "correta": false
+        },
+        {
+          "texto": "Começa no ângulo costovertebral e irradia para a fossa ilíaca e a região inguinal",
+          "correta": true
+        },
+        {
+          "texto": "É em faixa, para o dorso",
+          "correta": false
+        },
+        {
+          "texto": "É suprapúbica",
+          "correta": false
+        }
+      ],
+      "explicacao": "Dilatação da pelve e do ureter; causa comum: litíase.",
+      "dificuldade": "facil",
+      "tags": [
+        "dor"
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Criança com edema periorbitário, urina escura e hipertensão após faringite:",
+      "alternativas": [
+        {
+          "texto": "Síndrome nefrótica",
+          "correta": false
+        },
+        {
+          "texto": "Síndrome nefrítica (GN pós-estreptocócica)",
+          "correta": true
+        },
+        {
+          "texto": "Doença renal crônica",
+          "correta": false
+        },
+        {
+          "texto": "Cistite",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Hematúria + HAS + edema.**",
+      "dificuldade": "facil",
+      "tags": [
+        "síndromes"
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Anasarca, urina espumosa, proteinúria de 6 g/dia, albumina 1,9 g/dL e PA normal:",
+      "alternativas": [
+        {
+          "texto": "Nefrítica",
+          "correta": false
+        },
+        {
+          "texto": "Nefrótica",
+          "correta": true
+        },
+        {
+          "texto": "Lesão renal aguda",
+          "correta": false
+        },
+        {
+          "texto": "Cirrose",
+          "correta": false
+        }
+      ],
+      "explicacao": "Proteinúria maciça + hipoalbuminemia; sem HAS nem hematúria, em regra.",
+      "dificuldade": "facil",
+      "tags": [
+        "síndromes"
+      ]
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "Homem de 70 anos com gotejamento contínuo e massa suprapúbica palpável e maciça:",
+      "alternativas": [
+        {
+          "texto": "Incontinência de esforço",
+          "correta": false
+        },
+        {
+          "texto": "Incontinência paradoxal (transbordamento)",
+          "correta": true
+        },
+        {
+          "texto": "Polaciúria por cistite",
+          "correta": false
+        },
+        {
+          "texto": "Poliúria",
+          "correta": false
+        }
+      ],
+      "explicacao": "Retenção por próstata: a pressão vesical iguala a uretral e a urina transborda.",
+      "dificuldade": "medio",
+      "tags": [
+        "micção"
+      ]
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "O sinal de Giordano é pesquisado por:",
+      "alternativas": [
+        {
+          "texto": "Palpação bimanual",
+          "correta": false
+        },
+        {
+          "texto": "Punho-percussão lombar",
+          "correta": true
+        },
+        {
+          "texto": "Compressão do ponto cístico",
+          "correta": false
+        },
+        {
+          "texto": "Ausculta do flanco",
+          "correta": false
+        }
+      ],
+      "explicacao": "Dor → pielonefrite, litíase.",
+      "dificuldade": "facil",
+      "tags": [
+        "exame"
+      ]
+    },
+    {
+      "id": "q08",
+      "tipo": "multipla",
+      "enunciado": "Na manobra de Guyon para o rim direito:",
+      "alternativas": [
+        {
+          "texto": "Paciente em decúbito lateral",
+          "correta": false
+        },
+        {
+          "texto": "Mão esquerda na região lombar e mão direita à frente, sob o rebordo",
+          "correta": true
+        },
+        {
+          "texto": "As duas mãos nas costas",
+          "correta": false
+        },
+        {
+          "texto": "Paciente de pé",
+          "correta": false
+        }
+      ],
+      "explicacao": "A mão que palpa é a do **mesmo lado** do rim. Decúbito lateral oposto = **Israel**.",
+      "dificuldade": "medio",
+      "tags": [
+        "exame"
+      ]
+    },
+    {
+      "id": "q09",
+      "tipo": "multipla",
+      "enunciado": "Paciente em tratamento de tuberculose com urina alaranjada:",
+      "alternativas": [
+        {
+          "texto": "Hematúria",
+          "correta": false
+        },
+        {
+          "texto": "Efeito da rifampicina",
+          "correta": true
+        },
+        {
+          "texto": "Mioglobinúria",
+          "correta": false
+        },
+        {
+          "texto": "Infecção por Pseudomonas",
+          "correta": false
+        }
+      ],
+      "explicacao": "Fenazopiridina também.",
+      "dificuldade": "facil",
+      "tags": [
+        "urina"
+      ]
+    },
+    {
+      "id": "q10",
+      "tipo": "multipla",
+      "enunciado": "Urina leitosa em morador de área endêmica de filariose:",
+      "alternativas": [
+        {
+          "texto": "Piúria",
+          "correta": false
+        },
+        {
+          "texto": "Quilúria",
+          "correta": true
+        },
+        {
+          "texto": "Proteinúria",
+          "correta": false
+        },
+        {
+          "texto": "Cristalúria",
+          "correta": false
+        }
+      ],
+      "explicacao": "Obstrução linfática por *W. bancrofti* com fístula para a via urinária.",
+      "dificuldade": "facil",
+      "tags": [
+        "urina"
+      ]
+    },
+    {
+      "id": "q11",
+      "tipo": "caso_clinico",
+      "titulo": "Semiologia renal",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Nictúria pode ser sinal precoce da perda de concentração na doença renal crônica.",
+          "resposta": true,
+          "explicacao": "Também IC, HPB, diabetes, hepatopatia."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A lesão renal aguda é redução abrupta da função, potencialmente reversível.",
+          "resposta": true,
+          "explicacao": "Em até 48 h."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Jato fraco em menino pode indicar válvula de uretra posterior ou fimose.",
+          "resposta": true,
+          "explicacao": "No idoso: próstata."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Oligúria é diurese menor que 100 mL/dia.",
+          "resposta": false,
+          "explicacao": "**< 400**; < 100 é anúria."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A escopolamina (anticolinérgico) pode causar retenção urinária no idoso.",
+          "resposta": true,
+          "explicacao": "Inibe o detrusor."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "As glomerulopatias mínimas podem não ter sinais clínicos.",
+          "resposta": true,
+          "explicacao": "Só alterações na urina."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "síndromes"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Oligúria, anúria, poliúria",
+      "verso": "**< 400** · **< 100** · **> 2500** mL/dia.",
+      "tags": [
+        "volume"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "V ou F — Polaciúria é o aumento do volume urinário.",
+      "verso": "**FALSO.** É da **frequência**, com pequenos volumes; volume = **poliúria**.",
+      "tags": [
+        "micção",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Nefrítica × nefrótica",
+      "verso": "**Nefrítica:** hematúria + HAS + edema.\n**Nefrótica:** proteinúria > 3,5 g + hipoalbuminemia + edema.\n(A aula renal usa 3 g e albumina < 3,5; a de edemas, 3,5 g e albumina < 3.)",
+      "tags": [
+        "síndromes"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — Na síndrome nefrótica são típicas a hematúria e a hipertensão.",
+      "verso": "**FALSO.** São da **nefrítica**.",
+      "tags": [
+        "síndromes",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Giordano positivo",
+      "verso": "Punho-percussão lombar dolorosa → **pielonefrite/litíase**.\n\n**Não confunda:** Murphy = vesícula.",
+      "tags": [
+        "exame",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — O método de Israel é feito em decúbito dorsal.",
+      "verso": "**FALSO.** Em decúbito **lateral** oposto; dorsal bimanual = **Guyon**.",
+      "tags": [
+        "exame",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Urina alaranjada",
+      "verso": "**Rifampicina** ou fenazopiridina.",
+      "tags": [
+        "urina",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Urina leitosa",
+      "verso": "**Quilúria** (filariose).",
+      "tags": [
+        "urina",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Irradiação da cólica nefrética",
+      "verso": "Ângulo costovertebral → **FI, virilha**, genitais.",
+      "tags": [
+        "dor",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "V ou F — Hematúria inicial sugere origem renal.",
+      "verso": "**FALSO.** Inicial = uretra/próstata; **total** = rim, ureter ou bexiga.",
+      "tags": [
+        "urina",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Idoso com gotejamento e bexiga palpável",
+      "verso": "**Incontinência paradoxal** por retenção.",
+      "tags": [
+        "micção",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "HAS com sopro em flanco",
+      "verso": "**Estenose da artéria renal** (renovascular).",
+      "tags": [
+        "exame",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "V ou F — O polo inferior do rim esquerdo é o mais palpável em magros.",
+      "verso": "**FALSO.** É o do **direito** (mais baixo).",
+      "tags": [
+        "exame",
+        "V ou F"
+      ]
+    }
+  ]
+}

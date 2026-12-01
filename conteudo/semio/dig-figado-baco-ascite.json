@@ -1,0 +1,945 @@
+{
+  "id": "semio-dig-figado",
+  "materia": "Semiologia clínica",
+  "grupo": "Sistema digestivo",
+  "tema": "Fígado, vias biliares, baço e ascite",
+  "modulo": "M4",
+  "fonte": "Aula de semiologia do fígado, vias biliares e baço, provas de semiologia e banco de gastro",
+  "criadoEm": "2026-12-01",
+  "roteiro": "| Fígado | Detalhe |\n|---|---|\n| Manobras | **Lemos Torres** (mão esquerda na loja renal, direita espalmada), **Mathieu** (mãos em garra, examinador voltado para os pés), **Rechaço** (ascite tensa) |\n| Posição | **Decúbito dorsal**, braços relaxados, palpar **na inspiração** |\n| Descrever | Dimensões, **borda** (fina × romba), **superfície**, sensibilidade, consistência; hepatimetria (**10–12 cm**) |\n| Nódulos grandes e pétreos | **Neoplasia** |\n\n| Baço | Detalhe |\n|---|---|\n| Sempre | Percutir o **espaço de Traube** (maciço = esplenomegalia) |\n| Posição de **Schuster** | Decúbito lateral **DIREITO**, perna esquerda fletida |\n| Baço palpável | Em geral é baço **aumentado** |\n\n| Ascite | Quando usar |\n|---|---|\n| **Piparote** | **Grande** volume (falso +: obeso, cisto; falso −: pequeno/médio) |\n| **Macicez móvel** | **Médio** volume — a que se faz se o piparote vier negativo |\n| **Semicírculos de Skoda** | **Ascite × cisto volumoso** |\n| **Rechaço** | Palpar vísceras na ascite tensa |\n\nNa ascite o **epigástrio é timpânico** (alças boiam) e os flancos são maciços.\n\n| Icterícia | Bilirrubina direta | Indireta |\n|---|---|---|\n| Solubilidade | **Hidrossolúvel → colúria** | Lipossolúvel → **sem** colúria |\n| Causa | Excreção/obstrução (± acolia, **prurido**) | Hemólise, captação, conjugação |\n\n- **Courvoisier-Terrier:** vesícula **palpável e indolor** + icterícia = obstrução **neoplásica** (cabeça do pâncreas/colédoco terminal).\n- **Charcot:** dor em HD + icterícia + febre com calafrios = **colangite**.\n- **Estigmas:** aranhas (território da **cava superior**), eritema palmar, ginecomastia, perda de pelos (hiperestrogenismo); **leuconíquia** (hipoalbuminemia); asterixis e hálito hepático (encefalopatia); cabeça de medusa, esplenomegalia, varizes, ascite (hipertensão portal).",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Sobre a palpação do fígado, é INCORRETO afirmar:",
+      "alternativas": [
+        {
+          "texto": "Quando a parede está tensa, a melhor técnica é o decúbito lateral esquerdo com o examinador por trás, usando a mão em garra",
+          "correta": true
+        },
+        {
+          "texto": "A palpação da borda deve ser coordenada com a respiração, pedindo inspirações profundas",
+          "correta": false
+        },
+        {
+          "texto": "Decúbito dorsal com membros estendidos e relaxados facilita a palpação",
+          "correta": false
+        },
+        {
+          "texto": "Na ascite tensa, o rechaço é a melhor opção para pesquisar a borda inferior",
+          "correta": false
+        }
+      ],
+      "explicacao": "O fígado se palpa em **decúbito dorsal**. Mesma ideia numa versão mais nova: \"qual medida **não** ajuda?\" → **decúbito lateral esquerdo**. Em outra versão as corretas eram: braços relaxados, coordenar com a inspiração, percutir antes e aquecer as mãos.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "fígado"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial)"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Qual achado NÃO sugere insuficiência hepática crônica?",
+      "alternativas": [
+        {
+          "texto": "Asterixis",
+          "correta": false
+        },
+        {
+          "texto": "Cianose",
+          "correta": true
+        },
+        {
+          "texto": "Ascite",
+          "correta": false
+        },
+        {
+          "texto": "Eritema palmar",
+          "correta": false
+        },
+        {
+          "texto": "Ginecomastia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Cianose é de causa cardiopulmonar (a síndrome hepatopulmonar é exceção rara). Os demais são estigmas.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "hepatopatia"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial)"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Em que local é mais provável encontrar a lesão da figura num paciente cirrótico?",
+      "alternativas": [
+        {
+          "texto": "Região periumbilical",
+          "correta": false
+        },
+        {
+          "texto": "Região lombar",
+          "correta": false
+        },
+        {
+          "texto": "Ombro",
+          "correta": true
+        },
+        {
+          "texto": "Coxa",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Aranha vascular:** território da **veia cava superior** (face, pescoço, ombros, tórax alto, braços). Sinal de hiperestrogenismo.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "hepatopatia",
+        "imagem"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial)",
+      "imagem": "img/semio/q-aranha.jpg"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Quanto à semiologia da ascite, é correto afirmar:",
+      "alternativas": [
+        {
+          "texto": "O rechaço deve ser usado em ascite de pequeno volume",
+          "correta": false,
+          "comentario": "É para ascite **tensa**."
+        },
+        {
+          "texto": "Os ruídos estarão reduzidos pela transmissão abafada",
+          "correta": false
+        },
+        {
+          "texto": "A percussão do epigástrio costuma ser maciça na ascite volumosa",
+          "correta": false,
+          "comentario": "É **timpânica**: as alças boiam."
+        },
+        {
+          "texto": "A macicez móvel é pouco sensível para ascite pequena a média",
+          "correta": false,
+          "comentario": "É a indicada para **média**."
+        },
+        {
+          "texto": "Os semicírculos de Skoda são especialmente úteis para diferenciar ascite de cistos volumosos",
+          "correta": true
+        }
+      ],
+      "explicacao": "Skoda = ascite × cisto.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "ascite"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial) — turma 147"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Paciente de 25 anos com grande aumento do volume abdominal e dispneia. Que manobra diferencia ascite de um cisto de ovário gigante?",
+      "alternativas": [
+        {
+          "texto": "Semicírculos de Skoda",
+          "correta": true
+        },
+        {
+          "texto": "Rechaço",
+          "correta": false
+        },
+        {
+          "texto": "Macicez móvel",
+          "correta": false
+        },
+        {
+          "texto": "Blumberg",
+          "correta": false
+        },
+        {
+          "texto": "Piparote",
+          "correta": false,
+          "comentario": "Falso-positivo em cistos."
+        }
+      ],
+      "explicacao": "No cisto a macicez é **central**; na ascite, nos **flancos**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "ascite"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial)"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Diante de um piparote provavelmente falso-negativo, que manobra fazer?",
+      "alternativas": [
+        {
+          "texto": "Semicírculos de Skoda",
+          "correta": false
+        },
+        {
+          "texto": "Macicez móvel",
+          "correta": true
+        },
+        {
+          "texto": "Rechaço",
+          "correta": false
+        },
+        {
+          "texto": "Encerrar o exame: não há ascite",
+          "correta": false
+        }
+      ],
+      "explicacao": "O piparote falha em volume pequeno/médio: use a **macicez móvel**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "ascite"
+      ],
+      "referencia": "Questão de prova (compilado)"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "Assinale a INCORRETA sobre o exame do baço:",
+      "alternativas": [
+        {
+          "texto": "As manobras são mais superficiais que as do rim",
+          "correta": false
+        },
+        {
+          "texto": "Pode ser palpado pelo lado esquerdo do paciente",
+          "correta": false
+        },
+        {
+          "texto": "Submacicez no Traube indica esplenomegalia",
+          "correta": false
+        },
+        {
+          "texto": "O baço pode passar despercebido se a palpação começar muito alta",
+          "correta": false
+        },
+        {
+          "texto": "Um baço normal pode ser palpado até 5 cm abaixo do rebordo",
+          "correta": true
+        }
+      ],
+      "explicacao": "Baço normal **não** costuma ser palpável.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "baço"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "enunciado": "Na manobra de Schuster o paciente fica em:",
+      "alternativas": [
+        {
+          "texto": "Decúbito dorsal",
+          "correta": false
+        },
+        {
+          "texto": "Decúbito lateral esquerdo",
+          "correta": false
+        },
+        {
+          "texto": "Decúbito ventral",
+          "correta": false
+        },
+        {
+          "texto": "Decúbito lateral direito",
+          "correta": true
+        }
+      ],
+      "explicacao": "Decúbito lateral **direito** para palpar o **baço**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "baço"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado (3 versões no banco)"
+    },
+    {
+      "id": "b09",
+      "tipo": "multipla",
+      "enunciado": "Macicez no espaço de Traube indica provável:",
+      "alternativas": [
+        {
+          "texto": "Hepatomegalia",
+          "correta": false
+        },
+        {
+          "texto": "Ascite pequena",
+          "correta": false
+        },
+        {
+          "texto": "Esplenomegalia",
+          "correta": true
+        },
+        {
+          "texto": "Hipertrofia do VE",
+          "correta": false
+        },
+        {
+          "texto": "Retenção urinária",
+          "correta": false
+        }
+      ],
+      "explicacao": "O Traube é normalmente timpânico. Lembre outras causas de macicez: estômago cheio, derrame pleural esquerdo.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "baço"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b10",
+      "tipo": "multipla",
+      "enunciado": "A extensão do fígado normal na linha hemiclavicular está em torno de:",
+      "alternativas": [
+        {
+          "texto": "6 cm",
+          "correta": false
+        },
+        {
+          "texto": "15 cm",
+          "correta": false
+        },
+        {
+          "texto": "20 cm",
+          "correta": false
+        },
+        {
+          "texto": "22 cm",
+          "correta": false
+        },
+        {
+          "texto": "11 cm",
+          "correta": true
+        }
+      ],
+      "explicacao": "Aula: **10 a 12 cm**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "fígado"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b11",
+      "tipo": "multipla",
+      "enunciado": "Fígado aumentado com grandes nódulos pétreos e indolores sugere:",
+      "alternativas": [
+        {
+          "texto": "Cirrose macronodular",
+          "correta": false
+        },
+        {
+          "texto": "Cirrose de Laennec",
+          "correta": false
+        },
+        {
+          "texto": "Fígado neoplásico",
+          "correta": true
+        },
+        {
+          "texto": "Fígado congesto",
+          "correta": false,
+          "comentario": "Liso e doloroso."
+        }
+      ],
+      "explicacao": "Nódulos grandes e duros = metástases.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "fígado"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b12",
+      "tipo": "multipla",
+      "enunciado": "Icterícia intensa com vesícula palpável (Courvoisier-Terrier) associa-se a:",
+      "alternativas": [
+        {
+          "texto": "Coledocolitíase",
+          "correta": false,
+          "comentario": "Vesícula fibrosada, não distende."
+        },
+        {
+          "texto": "Obstrução neoplásica da via biliar (cabeça do pâncreas)",
+          "correta": true
+        },
+        {
+          "texto": "Litíase do cístico",
+          "correta": false
+        },
+        {
+          "texto": "Colecistite",
+          "correta": false
+        }
+      ],
+      "explicacao": "Vesícula **indolor** e distendida + icterícia progressiva, prurido e emagrecimento = **neoplasia**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "via biliar"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado (aparece 5 vezes)"
+    },
+    {
+      "id": "b13",
+      "tipo": "multipla",
+      "enunciado": "A tríade de Charcot é:",
+      "alternativas": [
+        {
+          "texto": "Dor em HD, cianose, febre; úlcera",
+          "correta": false
+        },
+        {
+          "texto": "Dor em HE, icterícia, febre; pancreatite",
+          "correta": false
+        },
+        {
+          "texto": "Dor em HD, icterícia, febre com calafrios; colecistite aguda",
+          "correta": false
+        },
+        {
+          "texto": "Dor epigástrica, icterícia, febre; pancreatite",
+          "correta": false
+        },
+        {
+          "texto": "Dor em HD, icterícia, febre com calafrios; colangite",
+          "correta": true
+        }
+      ],
+      "explicacao": "Com hipotensão e confusão vira a **pêntade de Reynolds**. Causa comum: **coledocolitíase** (alternativa esperada quando \"colangite\" não aparece).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "via biliar"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b14",
+      "tipo": "multipla",
+      "enunciado": "Mulher de 48 anos, obesa, com cólicas biliares de repetição, agora com dor em HD há 5 h, vômitos, febre e Murphy positivo:",
+      "alternativas": [
+        {
+          "texto": "Apendicite",
+          "correta": false
+        },
+        {
+          "texto": "Colangite",
+          "correta": false
+        },
+        {
+          "texto": "Pancreatite",
+          "correta": false
+        },
+        {
+          "texto": "Coledocolitíase",
+          "correta": false
+        },
+        {
+          "texto": "Colecistite aguda",
+          "correta": true
+        }
+      ],
+      "explicacao": "Sem icterícia; Murphy + febre. **Pseudocisto não é** complicação da colecistite (é da pancreatite).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "via biliar"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b15",
+      "tipo": "multipla",
+      "enunciado": "Paciente ictérico com prurido intenso. A melhor interpretação é:",
+      "alternativas": [
+        {
+          "texto": "Hemólise",
+          "correta": false
+        },
+        {
+          "texto": "Icterícia obstrutiva: retenção de sais biliares",
+          "correta": true
+        },
+        {
+          "texto": "Qualquer icterícia causa prurido pela bilirrubina",
+          "correta": false
+        },
+        {
+          "texto": "Carotenemia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Prurido = **colestase**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "icterícia"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b16",
+      "tipo": "multipla",
+      "enunciado": "Cirrótico descompensado pode apresentar todos, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Eritema palmar",
+          "correta": false
+        },
+        {
+          "texto": "Ginecomastia",
+          "correta": false
+        },
+        {
+          "texto": "Aranhas vasculares",
+          "correta": false
+        },
+        {
+          "texto": "Edema de MMII e ascite",
+          "correta": false
+        },
+        {
+          "texto": "Edema de MMSS, turgência jugular e circulação colateral descendente no tórax",
+          "correta": true
+        }
+      ],
+      "explicacao": "Isso é **síndrome da veia cava superior**.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "hepatopatia"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b17",
+      "tipo": "multipla",
+      "enunciado": "O aparecimento de \"cabeça de medusa\" significa:",
+      "alternativas": [
+        {
+          "texto": "Hipertensão porta",
+          "correta": false
+        },
+        {
+          "texto": "Pode vir com hemorroidas",
+          "correta": false
+        },
+        {
+          "texto": "Pode vir com varizes de esôfago",
+          "correta": false
+        },
+        {
+          "texto": "Todos acima",
+          "correta": true
+        },
+        {
+          "texto": "Nenhum",
+          "correta": false
+        }
+      ],
+      "explicacao": "São os sítios de anastomose porto-sistêmica.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "hepatopatia"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b18",
+      "tipo": "multipla",
+      "enunciado": "São sinais de doença hepática: I. Atrofia testicular, xantelasmas, perda de pelos pubianos; II. Disgrafia, flapping, tremor; III. Derrame pleural à direita, edema de parótidas, psicose de Korsakoff.",
+      "alternativas": [
+        {
+          "texto": "I e II",
+          "correta": false
+        },
+        {
+          "texto": "I e III",
+          "correta": false
+        },
+        {
+          "texto": "II e III",
+          "correta": false
+        },
+        {
+          "texto": "I, II e III",
+          "correta": true
+        }
+      ],
+      "explicacao": "O item III lembra o **alcoolista** (parótidas, Korsakoff) e o hidrotórax hepático, mais comum à **direita**.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "hepatopatia"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "fixarOrdem": true
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "A figura mostra o sentido do fluxo nas veias da parede abdominal. Como se diferencia a hipertensão portal da obstrução da veia cava inferior?",
+      "alternativas": [
+        {
+          "texto": "Na portal todo o fluxo é ascendente",
+          "correta": false
+        },
+        {
+          "texto": "Na portal o fluxo irradia do umbigo (sobe acima e desce abaixo dele); na cava inferior, sobe também abaixo do umbigo",
+          "correta": true
+        },
+        {
+          "texto": "Na cava inferior o fluxo é todo descendente",
+          "correta": false
+        },
+        {
+          "texto": "Não é possível pelo exame",
+          "correta": false
+        }
+      ],
+      "explicacao": "Abaixo do umbigo: **desce** na porta, **sobe** na cava inferior. Testa-se esvaziando o vaso com dois dedos e soltando um.",
+      "dificuldade": "medio",
+      "tags": [
+        "imagem",
+        "hepatopatia"
+      ],
+      "referencia": "Figura da aula de digestivo",
+      "imagem": "img/semio/dig-circulacao-colateral.jpg"
+    },
+    {
+      "id": "q02",
+      "tipo": "caso_clinico",
+      "titulo": "Cirrose descompensada",
+      "caso": "Homem de 60 anos, etilista, com hematêmese e evacuações enegrecidas, PA 80x60, sonolento e desorientado. Ictérico, com eritema palmar, telangiectasias, leuconíquia, ginecomastia e asterixis. Abdome em batráquio, circulação periumbilical, piparote positivo, baço 8 cm abaixo do rebordo.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "A leuconíquia e o edema se explicam por:",
+          "alternativas": [
+            {
+              "texto": "Hiperestrogenismo",
+              "correta": false
+            },
+            {
+              "texto": "Hipoalbuminemia",
+              "correta": true
+            },
+            {
+              "texto": "Encefalopatia",
+              "correta": false
+            },
+            {
+              "texto": "Plaquetopenia",
+              "correta": false
+            }
+          ],
+          "explicacao": "Leuconíquia também ocorre na síndrome nefrótica."
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "Ginecomastia, aranhas e eritema palmar:",
+          "alternativas": [
+            {
+              "texto": "Hiperestrogenismo",
+              "correta": true
+            },
+            {
+              "texto": "Hipoalbuminemia",
+              "correta": false
+            },
+            {
+              "texto": "Hipertensão portal",
+              "correta": false
+            },
+            {
+              "texto": "Colestase",
+              "correta": false
+            }
+          ],
+          "explicacao": "O fígado depura menos estrógenos."
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "Esplenomegalia, circulação colateral e ascite apontam para:",
+          "alternativas": [
+            {
+              "texto": "Insuficiência cardíaca",
+              "correta": false
+            },
+            {
+              "texto": "Hipertensão portal",
+              "correta": true
+            },
+            {
+              "texto": "Obstrução da cava superior",
+              "correta": false
+            },
+            {
+              "texto": "Síndrome nefrótica",
+              "correta": false
+            }
+          ],
+          "explicacao": "E a hematêmese, para **varizes esofágicas**."
+        }
+      ],
+      "dificuldade": "medio",
+      "tags": [
+        "hepatopatia"
+      ],
+      "referencia": "Caso da aula de digestivo"
+    },
+    {
+      "id": "q03",
+      "tipo": "caso_clinico",
+      "titulo": "Icterícia indolor",
+      "caso": "Mulher de 60 anos, diabética, com icterícia e colúria há um mês, depois prurido, fezes claras e perda de 5 kg, sem dor. Massa arredondada, indolor e elástica no HD. BT 13,4 (BD 10), TGO 80, TGP 90, FA 1280, GGT 820.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "O padrão laboratorial é:",
+          "alternativas": [
+            {
+              "texto": "Hepatocelular",
+              "correta": false
+            },
+            {
+              "texto": "Colestático",
+              "correta": true
+            },
+            {
+              "texto": "Hemolítico",
+              "correta": false
+            },
+            {
+              "texto": "Misto por cirrose",
+              "correta": false
+            }
+          ],
+          "explicacao": "FA e GGT muito altas, transaminases pouco alteradas, predomínio de **bilirrubina direta**."
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "Diagnóstico mais provável:",
+          "alternativas": [
+            {
+              "texto": "Colecistite aguda",
+              "correta": false
+            },
+            {
+              "texto": "Hepatite aguda",
+              "correta": false
+            },
+            {
+              "texto": "Tumor de cabeça de pâncreas",
+              "correta": true
+            },
+            {
+              "texto": "Colangiocarcinoma de ducto hepático",
+              "correta": false,
+              "comentario": "Obstrução alta: a vesícula não distende."
+            }
+          ],
+          "explicacao": "**Courvoisier-Terrier**; a vesícula palpável indica obstrução **abaixo** do ducto cístico."
+        }
+      ],
+      "dificuldade": "medio",
+      "tags": [
+        "via biliar"
+      ],
+      "referencia": "Caso da aula de digestivo"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "V ou F — O fígado é melhor palpado em decúbito lateral esquerdo.",
+      "verso": "**FALSO.** Em decúbito **dorsal**, na inspiração.",
+      "tags": [
+        "fígado",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Manobras de palpação do fígado",
+      "verso": "**Lemos Torres, Mathieu (garra), rechaço.**\n\n**Não confunda:** Rechaço = ascite tensa.",
+      "tags": [
+        "fígado",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Posição de Schuster",
+      "verso": "Decúbito lateral **direito** para o **baço**.",
+      "tags": [
+        "baço",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Traube maciço",
+      "verso": "**Esplenomegalia.**\n\n**Não confunda:** Falsos: estômago cheio, derrame pleural esquerdo.",
+      "tags": [
+        "baço",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Manobras de ascite por volume",
+      "verso": "**Grande:** piparote · **Médio:** macicez móvel · **Ascite × cisto:** Skoda · **Palpar vísceras:** rechaço.",
+      "tags": [
+        "ascite"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — Na ascite volumosa o epigástrio é maciço.",
+      "verso": "**FALSO.** É **timpânico**: as alças boiam.",
+      "tags": [
+        "ascite",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Macicez central ou lateral: qual é ascite?",
+      "verso": "À esquerda, macicez **central** = cisto/tumor. À direita, **lateral** (concavidade para cima) = **ascite**: é o Skoda.",
+      "tags": [
+        "ascite",
+        "imagem"
+      ],
+      "imagem": "img/semio/dig-skoda.jpg"
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — Colúria ocorre na hiperbilirrubinemia indireta.",
+      "verso": "**FALSO.** Na **direta** (hidrossolúvel).",
+      "tags": [
+        "icterícia",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Icterícia + vesícula palpável indolor",
+      "verso": "**Courvoisier-Terrier** → neoplasia de cabeça de pâncreas.\n\n**Não confunda:** Na litíase a vesícula é fibrosada e não distende.",
+      "tags": [
+        "via biliar",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Tríade de Charcot",
+      "verso": "Dor em HD + icterícia + febre com calafrios = **colangite**.\n\n**Não confunda:** Reynolds: + hipotensão + confusão.",
+      "tags": [
+        "via biliar",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "V ou F — Aranhas vasculares são mais comuns nas pernas.",
+      "verso": "**FALSO.** No território da **cava superior**.",
+      "tags": [
+        "hepatopatia",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Que sinal é este e o que indica?",
+      "verso": "**Eritema palmar:** hiperestrogenismo da hepatopatia crônica.",
+      "tags": [
+        "hepatopatia",
+        "imagem"
+      ],
+      "imagem": "img/semio/dig-palmas.jpg"
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "Unha com leito esbranquiçado: nome e causa",
+      "verso": "**Leuconíquia** → **hipoalbuminemia** (cirrose, síndrome nefrótica).",
+      "tags": [
+        "hepatopatia",
+        "imagem"
+      ],
+      "imagem": "img/semio/dig-unhas.jpg"
+    },
+    {
+      "id": "c14",
+      "tipo": "basico",
+      "frente": "Fluxo colateral abaixo do umbigo: porta × cava inferior",
+      "verso": "**Porta:** desce. **Cava inferior:** sobe.",
+      "tags": [
+        "hepatopatia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c15",
+      "tipo": "basico",
+      "frente": "Asterixis também aparece em",
+      "verso": "Encefalopatia **hepática** e outras metabólicas (**uremia**).",
+      "tags": [
+        "hepatopatia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c16",
+      "tipo": "basico",
+      "frente": "Hepatimetria normal",
+      "verso": "**10–12 cm** na linha hemiclavicular direita.",
+      "tags": [
+        "fígado",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

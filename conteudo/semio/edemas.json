@@ -1,0 +1,506 @@
+{
+  "id": "semio-edemas",
+  "materia": "Semiologia clínica",
+  "grupo": "Rins e edema",
+  "tema": "Edemas",
+  "modulo": "M4",
+  "fonte": "Aula de edemas (2026) e prova de semiologia",
+  "criadoEm": "2026-12-01",
+  "roteiro": "**Edema:** expansão **palpável** do líquido intersticial; aparece com **2,5 a 3 L** a mais. Filtração capilar > drenagem linfática.\n\n| Mecanismo | Exemplos |\n|---|---|\n| ↑ **Pressão hidrostática** | IC, obstrução venosa, hipervolemia |\n| ↓ **Pressão oncótica** | Nefrótica, cirrose, desnutrição |\n| ↑ **Permeabilidade** | Inflamação, sepse, queimadura, alergia |\n| **Obstrução linfática** | Filariose, neoplasia, pós-radioterapia |\n| Retenção renal de Na⁺ | SRAA, ADH, simpático (amplifica os outros) |\n\n**Godet:** 1+ = 2 mm (some rápido) · 2+ = 4 mm (10–15 s) · 3+ = 6 mm (> 1 min) · 4+ = 8 mm (2–5 min). No acamado procure no **sacro** e escroto.\n\n| Edema | Como é | Pista |\n|---|---|---|\n| **IC** | MMII, simétrico, depressível, gradual | Turgência jugular, ortopneia, B3, BNP ↑ |\n| **Nefrítica** | Periorbitário/face | HAS + hematúria; **retenção primária** de sódio |\n| **Nefrótica** | **Mole**, palpebral → anasarca | Urina espumosa, dislipidemia, hipercoagulabilidade (perde antitrombina) |\n| **Cirrose** | **Ascite primeiro**, depois MMII | Estigmas hepáticos |\n| **DRC / LRA** | MMII progressivo / instalação em horas a dias | Anemia e rins pequenos / oligúria |\n| **TVP** | **Unilateral, agudo, doloroso**, empastamento | — |\n| **Insuf. venosa** | **Vespertino**, melhora ao elevar | Varizes, hiperpigmentação |\n| **Linfedema** | **Duro, não depressível**, pele espessa | **Stemmer +** |\n| **Mixedema** | **Não depressível** (glicosaminoglicanos) | Hipotireoidismo |\n| **Angioedema** | Súbito, derme profunda/mucosas | Histamina (alergia) ou **bradicinina (IECA)** |\n| **Drogas** | MMII simétrico, sem outros sinais | **Anlodipino**, AINE, gabapentinoides, corticoide |\n\n**Stemmer:** não se consegue pinçar a prega na base do **2º artelho**.\n**Edema pulmonar:** cardiogênico (pressão capilar ↑) × não cardiogênico (SDRA, pressão normal). **Cerebral:** vasogênico (barreira rompida: trauma, tumor) × citotóxico (intracelular: hiponatremia aguda, encefalopatia hepática).\n**Tratamento:** tratar a causa, restrição de sal, elevação/compressão, **alça** (1ª escolha no significativo), tiazídico (leve), **espironolactona** na doença hepática.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "caso_clinico",
+      "titulo": "Edema e febre: V ou F da prova",
+      "caso": "Questão 7 de prova antiga de semiologia. Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O edema duro, inelástico e assimétrico de áreas endêmicas de filariose é o linfedema.",
+          "resposta": true,
+          "explicacao": "Oficial: verdadeiro."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Trombose do tronco braquiocefálico direito por cateter de hemodiálise: colaterais do tipo cefálica, com fluxo para a cava superior VIA CAVA INFERIOR.",
+          "resposta": false,
+          "explicacao": "Oficial: falso. No bloqueio do **braquiocefálico** o fluxo chega à própria cava superior por colaterais; passar pela cava inferior é da obstrução da **cava superior**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na insuficiência cardíaca pode haver edema bilateral simétrico, ascite e derrame pleural.",
+          "resposta": true,
+          "explicacao": "Oficial: verdadeiro."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "As viroses no idoso cursam mais com febre contínua e de longa duração.",
+          "resposta": false,
+          "explicacao": "Oficial: falso. O idoso pode ter febre **baixa ou ausente**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A febre RECORRENTE é muito frequente na malária, como a febre terçã em dias alternados.",
+          "resposta": false,
+          "explicacao": "Oficial: falso. A malária dá febre **intermitente**; recorrente (dias de apirexia) é de borreliose e Hodgkin."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "V ou F",
+        "palavra trocada"
+      ],
+      "referencia": "Prova de semiologia (gabarito do arquivo)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Edema unilateral, agudo, doloroso, com empastamento da panturrilha:",
+      "alternativas": [
+        {
+          "texto": "Linfedema",
+          "correta": false
+        },
+        {
+          "texto": "Trombose venosa profunda",
+          "correta": true
+        },
+        {
+          "texto": "Insuficiência cardíaca",
+          "correta": false
+        },
+        {
+          "texto": "Edema por anlodipino",
+          "correta": false
+        }
+      ],
+      "explicacao": "Unilateral + dor + agudo = TVP até prova em contrário.",
+      "dificuldade": "facil",
+      "tags": [
+        "localizado"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "O sinal de Stemmer positivo indica:",
+      "alternativas": [
+        {
+          "texto": "TVP",
+          "correta": false
+        },
+        {
+          "texto": "Linfedema",
+          "correta": true
+        },
+        {
+          "texto": "Insuficiência venosa",
+          "correta": false
+        },
+        {
+          "texto": "Edema nefrótico",
+          "correta": false
+        }
+      ],
+      "explicacao": "Pele espessa na base do 2º artelho que **não** se pinça.",
+      "dificuldade": "facil",
+      "tags": [
+        "localizado"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Na síndrome nefrótica, pela teoria do underfilling, a sequência é:",
+      "alternativas": [
+        {
+          "texto": "Retenção primária de sódio → hipervolemia",
+          "correta": false
+        },
+        {
+          "texto": "Hipoalbuminemia → ↓ oncótica → hipovolemia → SRAA/ADH → retenção de sal e água",
+          "correta": true
+        },
+        {
+          "texto": "Hipertensão portal → ascite",
+          "correta": false
+        },
+        {
+          "texto": "Obstrução linfática → proteína no interstício",
+          "correta": false
+        }
+      ],
+      "explicacao": "Na **nefrítica** é que a retenção de sódio é **primária** (overfilling).",
+      "dificuldade": "medio",
+      "tags": [
+        "fisiopatologia"
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Paciente em uso de anlodipino com edema de tornozelos, sem outros achados. O mecanismo é:",
+      "alternativas": [
+        {
+          "texto": "Retenção de sódio por aldosterona",
+          "correta": false
+        },
+        {
+          "texto": "Vasodilatação arteriolar pré-capilar desproporcional à venular",
+          "correta": true
+        },
+        {
+          "texto": "Hipoalbuminemia",
+          "correta": false
+        },
+        {
+          "texto": "Aumento de bradicinina",
+          "correta": false,
+          "comentario": "É do IECA (angioedema)."
+        }
+      ],
+      "explicacao": "**AINE:** inibe prostaglandina renal. **Corticoide:** efeito mineralocorticoide.",
+      "dificuldade": "medio",
+      "tags": [
+        "drogas"
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Manifestação mais precoce do edema na doença hepática crônica, segundo a aula:",
+      "alternativas": [
+        {
+          "texto": "Edema periorbitário",
+          "correta": false
+        },
+        {
+          "texto": "Ascite",
+          "correta": true
+        },
+        {
+          "texto": "Edema de MMSS",
+          "correta": false
+        },
+        {
+          "texto": "Anasarca",
+          "correta": false
+        }
+      ],
+      "explicacao": "Hipertensão portal + vasodilatação **esplâncnica**.",
+      "dificuldade": "facil",
+      "tags": [
+        "generalizado"
+      ]
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "Depressão de 6 mm que demora mais de 1 minuto para voltar (veja a escala):",
+      "alternativas": [
+        {
+          "texto": "1+",
+          "correta": false
+        },
+        {
+          "texto": "2+",
+          "correta": false
+        },
+        {
+          "texto": "3+",
+          "correta": true
+        },
+        {
+          "texto": "4+",
+          "correta": false
+        }
+      ],
+      "explicacao": "2, 4, 6 e 8 mm.",
+      "dificuldade": "facil",
+      "tags": [
+        "exame",
+        "imagem"
+      ],
+      "referencia": "Figura da aula de edemas",
+      "imagem": "img/semio/ede-godet.jpg",
+      "fixarOrdem": true
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "Edema agudo de lábios e língua em usuário de enalapril:",
+      "alternativas": [
+        {
+          "texto": "Histaminérgico",
+          "correta": false
+        },
+        {
+          "texto": "Bradicininérgico",
+          "correta": true
+        },
+        {
+          "texto": "Hipoalbuminemia",
+          "correta": false
+        },
+        {
+          "texto": "Linfático",
+          "correta": false
+        }
+      ],
+      "explicacao": "O IECA impede a degradação da **bradicinina**.",
+      "dificuldade": "facil",
+      "tags": [
+        "localizado"
+      ]
+    },
+    {
+      "id": "q08",
+      "tipo": "multipla",
+      "enunciado": "Onde procurar edema no paciente acamado?",
+      "alternativas": [
+        {
+          "texto": "Tornozelos",
+          "correta": false
+        },
+        {
+          "texto": "Região sacral",
+          "correta": true
+        },
+        {
+          "texto": "Mãos",
+          "correta": false
+        },
+        {
+          "texto": "Face",
+          "correta": false
+        }
+      ],
+      "explicacao": "Distribuição gravitacional.",
+      "dificuldade": "facil",
+      "tags": [
+        "exame"
+      ]
+    },
+    {
+      "id": "q09",
+      "tipo": "multipla",
+      "enunciado": "Edema cerebral da hiponatremia aguda é:",
+      "alternativas": [
+        {
+          "texto": "Vasogênico",
+          "correta": false
+        },
+        {
+          "texto": "Citotóxico",
+          "correta": true
+        },
+        {
+          "texto": "Intersticial hidrocefálico",
+          "correta": false
+        },
+        {
+          "texto": "Linfático",
+          "correta": false
+        }
+      ],
+      "explicacao": "A água entra nas **células** por osmose.",
+      "dificuldade": "medio",
+      "tags": [
+        "especiais"
+      ]
+    },
+    {
+      "id": "q10",
+      "tipo": "caso_clinico",
+      "titulo": "Diferenciando edemas",
+      "caso": "Três pacientes com edema bilateral. **A:** ortopneia, turgência jugular, B3. **B:** palpebral matinal, urina espumosa, albumina 1,8. **C:** ascite, aranhas vasculares, ginecomastia.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "A, B e C são, respectivamente:",
+          "alternativas": [
+            {
+              "texto": "Cardíaco, nefrótico, hepático",
+              "correta": true
+            },
+            {
+              "texto": "Nefrótico, cardíaco, hepático",
+              "correta": false
+            },
+            {
+              "texto": "Hepático, nefrítico, cardíaco",
+              "correta": false
+            },
+            {
+              "texto": "Cardíaco, nefrítico, mixedema",
+              "correta": false
+            }
+          ],
+          "explicacao": "Procure os sinais que **acompanham** o edema."
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "Diurético com papel especial em C:",
+          "alternativas": [
+            {
+              "texto": "Tiazídico",
+              "correta": false
+            },
+            {
+              "texto": "Espironolactona",
+              "correta": true
+            },
+            {
+              "texto": "Manitol",
+              "correta": false
+            },
+            {
+              "texto": "Acetazolamida",
+              "correta": false
+            }
+          ],
+          "explicacao": "Hiperaldosteronismo secundário."
+        }
+      ],
+      "dificuldade": "medio",
+      "tags": [
+        "generalizado"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Volume para o edema ser detectado",
+      "verso": "**2,5 a 3 L** de interstício.",
+      "tags": [
+        "fisiopatologia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Mecanismos do edema",
+      "verso": "↑ hidrostática · ↓ oncótica · ↑ permeabilidade · obstrução linfática · retenção de Na⁺.",
+      "tags": [
+        "fisiopatologia"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Escala de Godet",
+      "verso": "1+ 2 mm · 2+ 4 mm (10–15 s) · 3+ 6 mm (> 1 min) · 4+ 8 mm (2–5 min).",
+      "tags": [
+        "exame",
+        "imagem"
+      ],
+      "imagem": "img/semio/ede-godet.jpg"
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — Linfedema é mole e depressível.",
+      "verso": "**FALSO.** É **duro, não depressível**, Stemmer +.",
+      "tags": [
+        "localizado",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — Na síndrome nefrítica a retenção de sódio é secundária à hipoalbuminemia.",
+      "verso": "**FALSO.** É **primária** (inflamação glomerular).",
+      "tags": [
+        "fisiopatologia",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Edema vespertino que melhora ao elevar",
+      "verso": "**Insuficiência venosa crônica.**",
+      "tags": [
+        "localizado",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Edema + proteinúria × edema + hematúria",
+      "verso": "**Nefrótica** × **nefrítica**.",
+      "tags": [
+        "generalizado",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — A febre da malária é do tipo recorrente.",
+      "verso": "**FALSO.** **Intermitente** (terçã, quartã).",
+      "tags": [
+        "febre",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — Mixedema tem Godet positivo.",
+      "verso": "**FALSO.** Não é depressível.",
+      "tags": [
+        "especiais",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Drogas que causam edema",
+      "verso": "**Bloqueador de canal de cálcio**, AINE, gabapentinoide, corticoide, estrógeno.",
+      "tags": [
+        "drogas",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Por que o nefrótico trombosa?",
+      "verso": "Perda urinária de **antitrombina III**.",
+      "tags": [
+        "generalizado",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "V ou F — No edema pulmonar não cardiogênico a pressão capilar está elevada.",
+      "verso": "**FALSO.** Está **normal** (SDRA: permeabilidade).",
+      "tags": [
+        "especiais",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "O que o ANP/BNP fazem?",
+      "verso": "Natriurese e vasodilatação; **antagonizam o SRAA**.",
+      "tags": [
+        "fisiopatologia",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

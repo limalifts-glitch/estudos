@@ -1,0 +1,463 @@
+{
+  "id": "semio-reu-exame",
+  "materia": "Semiologia clínica",
+  "grupo": "Reumatologia",
+  "tema": "Exame musculoesquelético e manobras",
+  "modulo": "M4",
+  "fonte": "Aula de semiologia reumatológica (2026)",
+  "criadoEm": "2026-12-01",
+  "roteiro": "**Sequência:** inspeção (estática e dinâmica: **marcha**) → palpação (temperatura, dor, volume, crepitação) → mobilidade **ativa** e **passiva** → manobras.\n- **Ativa:** feita pelo paciente; testa inervação, músculo, tendão e articulação. **Passiva:** feita pelo examinador; testa **só a articulação**. Ativa limitada com passiva normal = problema **periarticular/neuromuscular**.\n\n| Achado | O que é | Doença |\n|---|---|---|\n| **Botoeira** | **Flexão da IFP + hiperextensão da IFD** | AR |\n| **Pescoço de cisne** | **Hiperextensão da IFP + flexão da IFD** | AR |\n| **Heberden** | Nódulo na **IFD** | Osteoartrite |\n| **Bouchard** | Nódulo na **IFP** | Osteoartrite |\n| Hálux vermelho e muito doloroso | Podagra | **Gota** |\n| Mono quente, vermelha, febre | — | **Artrite séptica** |\n| Placas + unhas alteradas + artrite | — | **Artrite psoriásica** |\n| Atrofia **tênar** | Nervo mediano | Túnel do carpo |\n| Joelho **varo / valgo** | Pernas para fora (arco) / em X | — |\n\n| Manobra | Como | Indica |\n|---|---|---|\n| **Neer** | Elevação passiva do braço com a escápula fixa | Impacto / supraespinal |\n| **Phalen** | Punhos em flexão por **1 min** | Túnel do carpo |\n| **Tinel** | Percutir o mediano no punho | Túnel do carpo |\n| **Finkelstein** | Polegar na palma + desvio **ulnar** | **De Quervain** |\n| **Cozen** | **Extensão** do punho resistida | Epicondilite **lateral** |\n| Flexão resistida do punho | — | Epicondilite **medial** |\n\n| Raiz | Sensibilidade | Motor | Reflexo |\n|---|---|---|---|\n| C5 | Face lateral do braço | Abdução do ombro | Bicipital |\n| C6 | Lateral do antebraço, 1º e 2º dedos | Extensão do punho | Braquiorradial (e bicipital) |\n| C7 | Dedo **médio** | Flexão do punho, extensão dos dedos | **Tricipital** |\n| C8 | Ulnar, 4º e 5º dedos | Aula: abdução dos dedos (classicamente **flexão**) | — |\n| T1 | Face medial do braço | Abdução dos dedos | — |\n| L4 | Medial da perna e pé | Dorsiflexão e inversão | **Patelar** |\n| L5 | Lateral da perna, **dorso do pé** | Extensão do **hálux**; não anda nos **calcanhares** | — |\n| S1 | **Lateral** do pé | Flexão plantar, eversão; não anda na **ponta** | **Aquileu** |",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Observe a deformidade dos dedos (hiperextensão da IFP com flexão da IFD):",
+      "alternativas": [
+        {
+          "texto": "Botoeira",
+          "correta": false
+        },
+        {
+          "texto": "Pescoço de cisne",
+          "correta": true
+        },
+        {
+          "texto": "Nódulo de Heberden",
+          "correta": false
+        },
+        {
+          "texto": "Dedo em martelo",
+          "correta": false
+        }
+      ],
+      "explicacao": "Botoeira é o **inverso**: flexão da IFP + hiperextensão da IFD. Ambas na AR.",
+      "dificuldade": "medio",
+      "tags": [
+        "deformidade",
+        "imagem"
+      ],
+      "referencia": "Figura da aula de reumatologia",
+      "imagem": "img/semio/reu-mao-b.jpg"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Nódulos duros nas articulações interfalângicas da figura são típicos de:",
+      "alternativas": [
+        {
+          "texto": "Artrite reumatoide",
+          "correta": false
+        },
+        {
+          "texto": "Osteoartrite",
+          "correta": true
+        },
+        {
+          "texto": "Gota tofácea",
+          "correta": false
+        },
+        {
+          "texto": "Artrite psoriásica",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Heberden** = IFD; **Bouchard** = IFP.",
+      "dificuldade": "facil",
+      "tags": [
+        "deformidade",
+        "imagem"
+      ],
+      "referencia": "Figura da aula de reumatologia",
+      "imagem": "img/semio/reu-mao-c.jpg"
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Dor súbita e intensa, com o aspecto da figura, após churrasco e cerveja:",
+      "alternativas": [
+        {
+          "texto": "Celulite",
+          "correta": false
+        },
+        {
+          "texto": "Gota (podagra)",
+          "correta": true
+        },
+        {
+          "texto": "Hálux valgo",
+          "correta": false
+        },
+        {
+          "texto": "Artrite psoriásica",
+          "correta": false
+        }
+      ],
+      "explicacao": "1ª metatarsofalângica: localização clássica.",
+      "dificuldade": "facil",
+      "tags": [
+        "monoartrite",
+        "imagem"
+      ],
+      "referencia": "Figura da aula de reumatologia",
+      "imagem": "img/semio/reu-halux-agudo.jpg"
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Monoartrite com febre e o aspecto da figura. A prioridade é:",
+      "alternativas": [
+        {
+          "texto": "Anti-inflamatório e retorno",
+          "correta": false
+        },
+        {
+          "texto": "Afastar artrite séptica (puncionar a articulação)",
+          "correta": true
+        },
+        {
+          "texto": "Fisioterapia",
+          "correta": false
+        },
+        {
+          "texto": "Radiografia em 30 dias",
+          "correta": false
+        }
+      ],
+      "explicacao": "Monoartrite aguda febril é **séptica até prova em contrário**.",
+      "dificuldade": "facil",
+      "tags": [
+        "monoartrite",
+        "imagem"
+      ],
+      "referencia": "Figura da aula de reumatologia",
+      "imagem": "img/semio/reu-joelhos.jpg"
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Placas descamativas e alteração das unhas, como na figura, em paciente com artrite:",
+      "alternativas": [
+        {
+          "texto": "AR",
+          "correta": false
+        },
+        {
+          "texto": "Artrite psoriásica",
+          "correta": true
+        },
+        {
+          "texto": "LES",
+          "correta": false
+        },
+        {
+          "texto": "Gota",
+          "correta": false
+        }
+      ],
+      "explicacao": "Sempre olhe pele e **unhas**.",
+      "dificuldade": "facil",
+      "tags": [
+        "pele",
+        "imagem"
+      ],
+      "referencia": "Figura da aula de reumatologia",
+      "imagem": "img/semio/reu-pe-placas.jpg"
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "A figura mostra atrofia da eminência tênar. A causa é:",
+      "alternativas": [
+        {
+          "texto": "Lesão do nervo ulnar",
+          "correta": false
+        },
+        {
+          "texto": "Síndrome do túnel do carpo (mediano)",
+          "correta": true
+        },
+        {
+          "texto": "Lesão do radial",
+          "correta": false
+        },
+        {
+          "texto": "De Quervain",
+          "correta": false
+        }
+      ],
+      "explicacao": "Confirme com **Phalen** e **Tinel**.",
+      "dificuldade": "facil",
+      "tags": [
+        "mão",
+        "imagem"
+      ],
+      "referencia": "Figura da aula de reumatologia",
+      "imagem": "img/semio/reu-palmas.jpg"
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "O teste de Finkelstein positivo indica:",
+      "alternativas": [
+        {
+          "texto": "Túnel do carpo",
+          "correta": false
+        },
+        {
+          "texto": "Tenossinovite de De Quervain",
+          "correta": true
+        },
+        {
+          "texto": "Epicondilite lateral",
+          "correta": false
+        },
+        {
+          "texto": "Impacto do ombro",
+          "correta": false
+        }
+      ],
+      "explicacao": "Abdutor longo e extensor curto do polegar.",
+      "dificuldade": "facil",
+      "tags": [
+        "manobras"
+      ]
+    },
+    {
+      "id": "q08",
+      "tipo": "multipla",
+      "enunciado": "O teste de Cozen (extensão resistida do punho) avalia:",
+      "alternativas": [
+        {
+          "texto": "Epicondilite medial",
+          "correta": false
+        },
+        {
+          "texto": "Epicondilite lateral",
+          "correta": true
+        },
+        {
+          "texto": "Túnel do carpo",
+          "correta": false
+        },
+        {
+          "texto": "Síndrome do impacto",
+          "correta": false
+        }
+      ],
+      "explicacao": "Os **extensores** nascem no epicôndilo **lateral**. Medial = flexão resistida.",
+      "dificuldade": "facil",
+      "tags": [
+        "manobras"
+      ]
+    },
+    {
+      "id": "q09",
+      "tipo": "multipla",
+      "enunciado": "Amplitude ativa reduzida com passiva normal indica problema:",
+      "alternativas": [
+        {
+          "texto": "Da própria articulação",
+          "correta": false
+        },
+        {
+          "texto": "Do músculo, tendão ou nervo",
+          "correta": true
+        },
+        {
+          "texto": "Ósseo",
+          "correta": false
+        },
+        {
+          "texto": "Da pele",
+          "correta": false
+        }
+      ],
+      "explicacao": "A passiva testa **só** a articulação.",
+      "dificuldade": "medio",
+      "tags": [
+        "mobilidade"
+      ]
+    },
+    {
+      "id": "q10",
+      "tipo": "multipla",
+      "enunciado": "Dor lombar com dificuldade de andar nos calcanhares e hipoestesia no dorso do pé, reflexos normais:",
+      "alternativas": [
+        {
+          "texto": "L4",
+          "correta": false
+        },
+        {
+          "texto": "L5",
+          "correta": true
+        },
+        {
+          "texto": "S1",
+          "correta": false
+        },
+        {
+          "texto": "L2",
+          "correta": false
+        }
+      ],
+      "explicacao": "L5 **não tem reflexo** próprio. S1 = aquileu e ponta dos pés.",
+      "dificuldade": "medio",
+      "tags": [
+        "radicular"
+      ]
+    },
+    {
+      "id": "q11",
+      "tipo": "multipla",
+      "enunciado": "Reflexo tricipital abolido e hipoestesia do dedo médio:",
+      "alternativas": [
+        {
+          "texto": "C5",
+          "correta": false
+        },
+        {
+          "texto": "C6",
+          "correta": false
+        },
+        {
+          "texto": "C7",
+          "correta": true
+        },
+        {
+          "texto": "C8",
+          "correta": false
+        }
+      ],
+      "explicacao": "C7.",
+      "dificuldade": "facil",
+      "tags": [
+        "radicular"
+      ],
+      "fixarOrdem": true
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Botoeira × pescoço de cisne",
+      "verso": "**Botoeira:** IFP fletida, IFD hiperestendida.\n**Cisne:** IFP hiperestendida, IFD fletida.",
+      "tags": [
+        "deformidade"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "V ou F — Nódulos de Heberden ficam na IFP.",
+      "verso": "**FALSO.** Na **IFD**; Bouchard = IFP.",
+      "tags": [
+        "deformidade",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Qual a deformidade?",
+      "verso": "**Pescoço de cisne** (AR).",
+      "tags": [
+        "deformidade",
+        "imagem"
+      ],
+      "imagem": "img/semio/reu-mao-b.jpg"
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Qual a doença?",
+      "verso": "**Osteoartrite:** Heberden (IFD) e Bouchard (IFP).",
+      "tags": [
+        "deformidade",
+        "imagem"
+      ],
+      "imagem": "img/semio/reu-mao-c.jpg"
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Qual o diagnóstico provável?",
+      "verso": "**Gota:** podagra.",
+      "tags": [
+        "monoartrite",
+        "imagem"
+      ],
+      "imagem": "img/semio/reu-halux-agudo.jpg"
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Phalen e Tinel",
+      "verso": "**Túnel do carpo** (flexão 1 min; percussão).\n\n**Não confunda:** Finkelstein = De Quervain.",
+      "tags": [
+        "manobras",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — Cozen testa a epicondilite medial.",
+      "verso": "**FALSO.** A **lateral** (extensão resistida).",
+      "tags": [
+        "manobras",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Neer",
+      "verso": "Elevação passiva do braço → **impacto/supraespinal**.",
+      "tags": [
+        "manobras",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — A mobilidade passiva testa músculo, tendão e nervo.",
+      "verso": "**FALSO.** Testa **só a articulação**; a **ativa** testa o conjunto.",
+      "tags": [
+        "mobilidade",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Não anda nos calcanhares × na ponta dos pés",
+      "verso": "**L5** × **S1**.",
+      "tags": [
+        "radicular",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Reflexos: C6, C7, L4, S1",
+      "verso": "Braquiorradial · tricipital · patelar · aquileu.\n\n**Não confunda:** L5 não tem.",
+      "tags": [
+        "radicular",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Monoartrite aguda com febre",
+      "verso": "**Artrite séptica** até prova em contrário → punção.",
+      "tags": [
+        "monoartrite",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

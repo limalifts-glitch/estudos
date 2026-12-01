@@ -1,0 +1,492 @@
+{
+  "id": "topo-relacoes-clinicas",
+  "materia": "ICTC",
+  "grupo": "Anatomia: compartimentos, trígonos e clínica",
+  "tema": "Relações clínicas: nervos, vasos e articulações",
+  "modulo": "M4",
+  "fonte": "Aprofundamento em anatomia topográfica (nível de anatomia clínica), a partir dos temas das provas e das aulas",
+  "criadoEm": "2026-12-01",
+  "roteiro": "| Nervo | Onde lesa | Déficit motor | Sensibilidade / sinal |\n|---|---|---|---|\n| **Axilar** | Colo cirúrgico, luxação anterior | Abdução (deltoide), redondo menor | Mancha sobre o deltoide |\n| **Radial** (axila) | Muleta | **Tríceps** + mão caída | Dorso do antebraço e mão |\n| **Radial** (diáfise) | Sulco do radial | **Mão caída**, tríceps em geral **poupado** | Dorso do 1º espaço |\n| **Interósseo posterior** | Supinador | Dedos não estendem, **punho estende com desvio radial** | **Sem** déficit sensitivo |\n| **Mediano** (cotovelo) | Supracondilar | **Mão da bênção**, pronação | 3½ laterais |\n| **Mediano** (punho) | Túnel do carpo | Tênar | 3½ (palma **poupada**) |\n| **Ulnar** | Epicôndilo medial, Guyon | **Garra**, Froment | 1½ medial |\n| **Torácico longo** | Esvaziamento axilar | **Escápula alada** | — |\n| **Musculocutâneo** | Raro | Flexão do cotovelo, supinação | Lateral do antebraço |\n| **Femoral** | Pelve, virilha | Extensão do joelho, patelar | Ant. da coxa, medial da perna |\n| **Obturatório** | Pelve | Adução | Medial da coxa |\n| **Glúteo superior** | Injeção | **Trendelenburg** | — |\n| **Glúteo inferior** | Cirurgia | Levantar da cadeira | — |\n| **Isquiático** | Injeção, luxação posterior | Isquiotibiais e tudo abaixo do joelho | Perna e pé (menos medial) |\n| **Fibular comum** | Colo da fíbula | **Pé caído** | Dorso do pé |\n| **Tibial** | Fossa poplítea, túnel do tarso | Flexão plantar (calcâneo) | **Planta** |\n| **Safeno** | Safenectomia, canal adutor | — | Medial da perna e pé |\n| **Sural** | Biópsia, safena parva | — | Lateral do pé |\n\n**Vasos:** luxação do joelho → **poplítea** · fratura do escafoide → necrose do **polo proximal** · colo do fêmur → **circunflexa femoral medial** · ligadura da axilar deve ser **entre o tronco tireocervical e a subescapular** (rede da escápula).\n**Luxações:** ombro **anterior** (axilar) · quadril **posterior** (isquiático; membro encurtado, aduzido e rodado **medialmente**); já na **fratura do colo do fêmur** o membro fica encurtado e rodado **lateralmente**.\n**Joelho:** tríade infeliz = LCA + colateral tibial + menisco **medial** (fixo ao colateral tibial). Gaveta **anterior** = LCA; **posterior** = LCP.\n**Tornozelo:** entorse em **inversão** → **talofibular anterior**.",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Após fratura da diáfise do úmero, paciente não estende o punho, mas estende o cotovelo. A lesão é do radial:",
+      "alternativas": [
+        {
+          "texto": "Na axila",
+          "correta": false,
+          "comentario": "Perderia o tríceps."
+        },
+        {
+          "texto": "No sulco do nervo radial",
+          "correta": true
+        },
+        {
+          "texto": "No supinador",
+          "correta": false,
+          "comentario": "O punho ainda estenderia."
+        },
+        {
+          "texto": "No punho",
+          "correta": false
+        }
+      ],
+      "explicacao": "Os ramos do tríceps saem **antes** do sulco.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "nervos"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Paciente não estende os dedos, estende o punho com desvio RADIAL e tem sensibilidade normal:",
+      "alternativas": [
+        {
+          "texto": "Radial na axila",
+          "correta": false
+        },
+        {
+          "texto": "Mediano",
+          "correta": false
+        },
+        {
+          "texto": "Interósseo posterior",
+          "correta": true
+        },
+        {
+          "texto": "Ulnar",
+          "correta": false
+        }
+      ],
+      "explicacao": "Ramo **motor**; o ERLC (radial) é poupado.",
+      "dificuldade": "dificil",
+      "tags": [
+        "aprofundamento",
+        "nervos"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Na tentativa de fechar a mão, os dedos 2 e 3 ficam estendidos (\"mão da bênção\"). Lesão:",
+      "alternativas": [
+        {
+          "texto": "Ulnar no punho",
+          "correta": false,
+          "comentario": "Dá garra do 4º e 5º em **repouso**."
+        },
+        {
+          "texto": "Mediano alto (cotovelo)",
+          "correta": true
+        },
+        {
+          "texto": "Radial",
+          "correta": false
+        },
+        {
+          "texto": "Axilar",
+          "correta": false
+        }
+      ],
+      "explicacao": "Perde flexores dos dedos laterais. Atenção: garra ulnar aparece ao **abrir** a mão; a bênção, ao **fechar**.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "nervos"
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "No túnel do carpo a sensibilidade da PALMA é poupada porque:",
+      "alternativas": [
+        {
+          "texto": "A palma é do ulnar",
+          "correta": false
+        },
+        {
+          "texto": "O ramo palmar do mediano passa superficial ao retináculo",
+          "correta": true
+        },
+        {
+          "texto": "O radial inerva a palma",
+          "correta": false
+        },
+        {
+          "texto": "O túnel não comprime fibras sensitivas",
+          "correta": false
+        }
+      ],
+      "explicacao": "Ramo cutâneo palmar sai antes do túnel.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "nervos"
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Acidente com o joelho contra o painel; membro encurtado, aduzido e rodado MEDIALMENTE:",
+      "alternativas": [
+        {
+          "texto": "Fratura do colo do fêmur",
+          "correta": false,
+          "comentario": "Rotação **lateral**."
+        },
+        {
+          "texto": "Luxação posterior do quadril (risco ao isquiático)",
+          "correta": true
+        },
+        {
+          "texto": "Luxação anterior",
+          "correta": false
+        },
+        {
+          "texto": "Fratura da diáfise",
+          "correta": false
+        }
+      ],
+      "explicacao": "Troca clássica: rotação medial × lateral.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "quadril",
+        "palavra trocada"
+      ]
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "O menisco mais lesado e o motivo:",
+      "alternativas": [
+        {
+          "texto": "Lateral, por ser fixo",
+          "correta": false
+        },
+        {
+          "texto": "Medial, por ser fixo ao colateral tibial",
+          "correta": true
+        },
+        {
+          "texto": "Medial, por ser mais móvel",
+          "correta": false
+        },
+        {
+          "texto": "Lateral, pelo poplíteo",
+          "correta": false
+        }
+      ],
+      "explicacao": "O **lateral** é mais móvel. Tríade infeliz: LCA, colateral tibial, menisco medial.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "joelho"
+      ]
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "Luxação do joelho obriga a avaliar a artéria:",
+      "alternativas": [
+        {
+          "texto": "Femoral",
+          "correta": false
+        },
+        {
+          "texto": "Poplítea",
+          "correta": true
+        },
+        {
+          "texto": "Tibial anterior apenas",
+          "correta": false
+        },
+        {
+          "texto": "Fibular",
+          "correta": false
+        }
+      ],
+      "explicacao": "Está presa entre o hiato dos adutores e o arco do sóleo, junto à cápsula.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "joelho"
+      ]
+    },
+    {
+      "id": "q08",
+      "tipo": "multipla",
+      "enunciado": "Para manter o fluxo colateral do braço, a axilar deve ser ligada entre:",
+      "alternativas": [
+        {
+          "texto": "O tronco tireocervical e a artéria subescapular",
+          "correta": true
+        },
+        {
+          "texto": "A subescapular e a braquial profunda",
+          "correta": false
+        },
+        {
+          "texto": "As circunflexas e a braquial",
+          "correta": false
+        },
+        {
+          "texto": "Qualquer ponto",
+          "correta": false
+        }
+      ],
+      "explicacao": "A rede da escápula liga **supraescapular/dorsal da escápula** (subclávia) à **circunflexa da escápula** (subescapular), com inversão do fluxo. Distal à subescapular o braço fica isquêmico.",
+      "dificuldade": "dificil",
+      "tags": [
+        "aprofundamento",
+        "vasos"
+      ]
+    },
+    {
+      "id": "q09",
+      "tipo": "multipla",
+      "enunciado": "Após injeção glútea, a pelve cai do lado oposto ao apoio:",
+      "alternativas": [
+        {
+          "texto": "Glúteo superior",
+          "correta": true
+        },
+        {
+          "texto": "Glúteo inferior",
+          "correta": false
+        },
+        {
+          "texto": "Isquiático",
+          "correta": false
+        },
+        {
+          "texto": "Pudendo",
+          "correta": false
+        }
+      ],
+      "explicacao": "Trendelenburg. **Inferior** = dificuldade para levantar e subir escada.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "glútea"
+      ]
+    },
+    {
+      "id": "q10",
+      "tipo": "multipla",
+      "enunciado": "Na entorse em inversão, o ligamento mais lesado é:",
+      "alternativas": [
+        {
+          "texto": "Deltóideo",
+          "correta": false
+        },
+        {
+          "texto": "Talofibular anterior",
+          "correta": true
+        },
+        {
+          "texto": "Calcaneofibular isolado",
+          "correta": false
+        },
+        {
+          "texto": "Mola",
+          "correta": false
+        }
+      ],
+      "explicacao": "Deltóideo = **eversão**.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "tornozelo"
+      ]
+    },
+    {
+      "id": "q11",
+      "tipo": "multipla",
+      "enunciado": "Durante safenectomia, parestesia na face MEDIAL da perna indica lesão do:",
+      "alternativas": [
+        {
+          "texto": "Sural",
+          "correta": false
+        },
+        {
+          "texto": "Safeno",
+          "correta": true
+        },
+        {
+          "texto": "Fibular superficial",
+          "correta": false
+        },
+        {
+          "texto": "Tibial",
+          "correta": false
+        }
+      ],
+      "explicacao": "Safeno acompanha a **magna**; sural, a **parva**.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "nervos"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Mão caída com tríceps normal",
+      "verso": "Radial no **sulco** (diáfise).\n\n**Não confunda:** Na axila perde também o **tríceps**.",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Mão da bênção × garra ulnar",
+      "verso": "**Bênção:** ao **fechar** a mão (mediano alto).\n**Garra:** ao **abrir**/repouso (ulnar).",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — Na luxação posterior do quadril o membro fica rodado lateralmente.",
+      "verso": "**FALSO.** **Medialmente** e aduzido; lateral é a **fratura do colo**.",
+      "tags": [
+        "aprofundamento",
+        "quadril",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Tríade infeliz",
+      "verso": "**LCA + colateral tibial + menisco medial.**",
+      "tags": [
+        "aprofundamento",
+        "joelho",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — O menisco lateral é o mais lesado por ser fixo.",
+      "verso": "**FALSO.** O **medial** (fixo ao colateral tibial).",
+      "tags": [
+        "aprofundamento",
+        "joelho",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Gaveta anterior × posterior",
+      "verso": "**LCA** × **LCP**.",
+      "tags": [
+        "aprofundamento",
+        "joelho",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Nervo na luxação anterior do ombro",
+      "verso": "**Axilar.**",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Artéria na luxação do joelho",
+      "verso": "**Poplítea.**",
+      "tags": [
+        "aprofundamento",
+        "vasos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — A lesão do interósseo posterior causa anestesia no dorso da mão.",
+      "verso": "**FALSO.** É **motor** puro.",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Por que o túnel do carpo poupa a palma?",
+      "verso": "Ramo palmar passa **superficial** ao retináculo.",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Safeno × sural",
+      "verso": "**Safeno:** medial, com a magna. **Sural:** lateral, com a parva.",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Escafoide: polo que necrosa",
+      "verso": "**Proximal** (irrigação retrógrada).",
+      "tags": [
+        "aprofundamento",
+        "ossos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "Sinal de Froment",
+      "verso": "Flexão da IF do polegar ao segurar papel: **adutor** fraco (**ulnar**).",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c14",
+      "tipo": "basico",
+      "frente": "V ou F — A lesão do glúteo inferior causa Trendelenburg.",
+      "verso": "**FALSO.** É o **superior**.",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "V ou F"
+      ]
+    }
+  ]
+}

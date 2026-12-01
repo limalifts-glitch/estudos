@@ -1,0 +1,872 @@
+{
+  "id": "semio-dig-queixas",
+  "materia": "Semiologia clínica",
+  "grupo": "Sistema digestivo",
+  "tema": "Queixas digestivas",
+  "modulo": "M4",
+  "fonte": "Aula de queixas digestivas, provas de semiologia e banco de gastro",
+  "criadoEm": "2026-12-01",
+  "roteiro": "**Destrinchar um sintoma:** início e duração · localização e irradiação · qualidade · intensidade · o que desencadeia e alivia · relação com outros sintomas · relação com funções orgânicas · evolução.\n\n| Queixa | Definição | Pista |\n|---|---|---|\n| **Pirose** | Queimação retroesternal (azia) | Sintoma principal da **DRGE** |\n| **Globo faríngeo** | \"Bolo na garganta\" que **não** atrapalha engolir | ≠ disfagia |\n| **Regurgitação** | Conteúdo volta **sem** náusea nem esforço; pós-prandial | Risco de broncoaspiração à noite; **pode ser ácida** |\n| **Odinofagia** | **Dor** ao deglutir | Ulceração ou espasmo esofágico |\n| **Disfagia orofaríngea (alta)** | Alimento retido na boca, engasgo, regurgitação **nasal** | Doença neurológica, miopatia |\n| **Disfagia esofágica (baixa)** | Parada mal definida | Só sólidos, progressiva = **obstrução**; sólidos + líquidos = **dismotilidade** |\n\n| Vômito | Sugere |\n|---|---|\n| Alimentar, de comida ingerida há muitas horas | Estase gástrica / **obstrução pilórica** |\n| Bilioso | Obstrução abaixo da papila |\n| **Fecaloide** | Obstrução intestinal baixa/prolongada |\n\n| Diarreia | Alta (delgado) | Baixa (cólon) |\n|---|---|---|\n| Volume / número | **Grande** volume, poucas vezes | **Pequeno** volume, muitas vezes |\n| Achados | Restos alimentares, **esteatorreia** | Muco, sangue, pus, **tenesmo** |\n\n- **Aguda** até 2 semanas · **crônica** acima de 4 semanas. **Disenteria** = muco + sangue + tenesmo. **Esteatorreia** = brilhante, pegajosa, boia.\n- **Hematêmese** (vômito com sangue) e **melena** (fezes pretas, fétidas) = **alta** (acima do ângulo de Treitz). **Hematoquezia** = sangue vivo pelo reto, em geral **baixa**. **Enterorragia** = sangue vivo em volume.\n- Dor: **cólica** = víscera oca; **queimor** = péptica (ritmo e período); irradiação ao **dorso** = pâncreas/úlcera penetrante; ponta da **escápula direita** = vesícula.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Um paciente queixa-se de diarreia há 6 meses, com fezes brilhantes e pegajosas, que boiam no vaso. Que termo descreve o quadro?",
+      "alternativas": [
+        {
+          "texto": "Disenteria",
+          "correta": false,
+          "comentario": "Muco, sangue e tenesmo."
+        },
+        {
+          "texto": "Esteatorreia",
+          "correta": true
+        },
+        {
+          "texto": "Diarreia por má absorção de carboidratos",
+          "correta": false,
+          "comentario": "Fezes ácidas, explosivas, com gases."
+        },
+        {
+          "texto": "Diarreia invasiva",
+          "correta": false
+        }
+      ],
+      "explicacao": "Gordura nas fezes: **brilhantes, pegajosas, fétidas e boiam** → má absorção (delgado) ou insuficiência pancreática.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "diarreia"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial)"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Paciente com diarreia há seis meses: 6 a 8 evacuações em 24 h, de pequeno volume, pastosas, com muco e raios de sangue, tenesmo e despertar noturno. Como classificar?",
+      "alternativas": [
+        {
+          "texto": "Diarreia alta inflamatória",
+          "correta": false,
+          "comentario": "A alta tem grande volume e não dá tenesmo."
+        },
+        {
+          "texto": "Diarreia baixa inflamatória",
+          "correta": true
+        },
+        {
+          "texto": "Diarreia malabsortiva",
+          "correta": false
+        },
+        {
+          "texto": "Diarreia funcional",
+          "correta": false,
+          "comentario": "A funcional não acorda o paciente nem tem sangue."
+        }
+      ],
+      "explicacao": "**Pequeno volume + muitas vezes + tenesmo** = baixa (cólon/reto). **Muco, sangue e despertar noturno** = inflamatória (orgânica).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "diarreia"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial) — turma 146"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "\"Doutor, eu sinto um bolo na garganta o tempo todo, como se tivesse uma coisa enganchada. Não me atrapalha pra engolir, mas incomoda muito.\" Que termo descreve a queixa?",
+      "alternativas": [
+        {
+          "texto": "Regurgitação",
+          "correta": false
+        },
+        {
+          "texto": "Odinofagia",
+          "correta": false,
+          "comentario": "Dor ao engolir."
+        },
+        {
+          "texto": "Globo faríngeo",
+          "correta": true
+        },
+        {
+          "texto": "Disfagia",
+          "correta": false,
+          "comentario": "Dificuldade de engolir."
+        }
+      ],
+      "explicacao": "A frase-chave é \"**não me atrapalha pra engolir**\": globo faríngeo.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "esôfago"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial)"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Sobre a diferença entre regurgitação e vômito, é INCORRETO afirmar:",
+      "alternativas": [
+        {
+          "texto": "Na regurgitação o material refluído não tem conteúdo ácido",
+          "correta": true
+        },
+        {
+          "texto": "As regurgitações predominam logo após a refeição",
+          "correta": false
+        },
+        {
+          "texto": "O vômito de material ingerido há muitas horas pode indicar obstrução pilórica",
+          "correta": false
+        },
+        {
+          "texto": "Na regurgitação o conteúdo volta ao esôfago e à boca sem esforço ou contrações gástricas",
+          "correta": false
+        },
+        {
+          "texto": "As regurgitações noturnas oferecem maior risco de broncoaspiração",
+          "correta": false
+        }
+      ],
+      "explicacao": "O material pode vir do **estômago** (ácido) ou do esôfago. O que define a regurgitação é voltar **sem náusea nem esforço**.",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "esôfago"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial) — turma 147"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Na dor irradiada, o ponto doloroso não corresponde ao órgão acometido. Assinale a associação correta:",
+      "alternativas": [
+        {
+          "texto": "Pâncreas — região umbilical",
+          "correta": false,
+          "comentario": "Irradia para o **dorso**, em faixa."
+        },
+        {
+          "texto": "Vesícula biliar — ponta da omoplata direita",
+          "correta": true
+        },
+        {
+          "texto": "Diafragma — rebordo costal",
+          "correta": false,
+          "comentario": "Irradia para o **ombro**."
+        },
+        {
+          "texto": "Duodeno — apêndice xifoide",
+          "correta": false
+        },
+        {
+          "texto": "Ureter — região lombar",
+          "correta": false,
+          "comentario": "Da lombar para **virilha e genitais**."
+        }
+      ],
+      "explicacao": "Cólica biliar: epigástrio/hipocôndrio direito → **ponta da escápula direita**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "dor"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial) — repetida com o enunciado invertido (\"dor alta que irradia para a omoplata direita: qual órgão?\")"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "O sintoma preponderante da doença do refluxo é:",
+      "alternativas": [
+        {
+          "texto": "Hemorragia digestiva",
+          "correta": false
+        },
+        {
+          "texto": "Disfagia",
+          "correta": false,
+          "comentario": "Sinal de alarme (estenose, neoplasia)."
+        },
+        {
+          "texto": "Odinofagia",
+          "correta": false
+        },
+        {
+          "texto": "Pirose",
+          "correta": true
+        }
+      ],
+      "explicacao": "Pirose = azia. Disfagia, odinofagia, perda de peso e sangramento são **sinais de alarme**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "esôfago"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "Relacione: 1. Hematoquezia; 2. Melena; 3. Pirose — a. Doença diverticular do cólon; b. Varizes de esôfago; c. Doença esofágica de refluxo.",
+      "alternativas": [
+        {
+          "texto": "1a 2b 3c",
+          "correta": true
+        },
+        {
+          "texto": "1c 2a 3b",
+          "correta": false
+        },
+        {
+          "texto": "1b 2c 3a",
+          "correta": false
+        },
+        {
+          "texto": "1d 2c 3b",
+          "correta": false
+        }
+      ],
+      "explicacao": "Sangue vivo baixo = divertículo; fezes pretas = sangramento alto (varizes); azia = refluxo.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "sangramento"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "enunciado": "Na hemorragia que se manifesta por hematêmese, o sangramento está entre a boca e:",
+      "alternativas": [
+        {
+          "texto": "Estômago",
+          "correta": false
+        },
+        {
+          "texto": "Bulbo duodenal",
+          "correta": false
+        },
+        {
+          "texto": "Íleo",
+          "correta": false
+        },
+        {
+          "texto": "Jejuno distal",
+          "correta": false
+        },
+        {
+          "texto": "Ângulo duodenojejunal (Treitz)",
+          "correta": true
+        }
+      ],
+      "explicacao": "O **ângulo de Treitz** separa hemorragia alta de baixa.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "sangramento"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b09",
+      "tipo": "multipla",
+      "enunciado": "Causa mais comum de hemorragia digestiva alta na população geral:",
+      "alternativas": [
+        {
+          "texto": "Gastrite hemorrágica",
+          "correta": false
+        },
+        {
+          "texto": "Varizes de esôfago",
+          "correta": false,
+          "comentario": "É a 2ª causa."
+        },
+        {
+          "texto": "Síndrome de Mallory-Weiss",
+          "correta": false
+        },
+        {
+          "texto": "Úlcera péptica",
+          "correta": true
+        }
+      ],
+      "explicacao": "**1ª úlcera péptica; 2ª varizes** (no cirrótico, as varizes passam à frente). Homem hígido com hematêmese e melena: pense em úlcera.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "sangramento"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado (aparece 4 vezes no banco)"
+    },
+    {
+      "id": "b10",
+      "tipo": "caso_clinico",
+      "titulo": "Sangramento digestivo",
+      "caso": "Itens reunidos das várias questões do banco sobre sangramento. Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Hematêmese e melena são manifestações de hemorragia digestiva alta.",
+          "resposta": true,
+          "explicacao": "Acima do Treitz."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Hemoptise é manifestação de hemorragia digestiva alta.",
+          "resposta": false,
+          "explicacao": "Hemoptise vem da via **respiratória**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Doença diverticular, angiodisplasia e hemorroidas são causas de hematoquezia.",
+          "resposta": true,
+          "explicacao": "As três."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O risco de sangramento por AINE não aumenta no idoso.",
+          "resposta": false,
+          "explicacao": "Aumenta; idade, H. pylori e uso contínuo são fatores de risco."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "sangramento"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b11",
+      "tipo": "multipla",
+      "enunciado": "São causas importantes de úlcera péptica: I. AINEs; II. Predisposição genética; III. *Helicobacter pylori*.",
+      "alternativas": [
+        {
+          "texto": "I e II",
+          "correta": false
+        },
+        {
+          "texto": "I e III",
+          "correta": false
+        },
+        {
+          "texto": "II e III",
+          "correta": false
+        },
+        {
+          "texto": "I, II e III",
+          "correta": true
+        }
+      ],
+      "explicacao": "As duas principais são *H. pylori* e AINE; a predisposição genética também contribui.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "dor"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b12",
+      "tipo": "multipla",
+      "enunciado": "Diarreia com fezes muco-pio-sanguinolentas ocorre em: I. Amebíase; II. Síndrome do cólon irritável; III. Retocolite ulcerativa.",
+      "alternativas": [
+        {
+          "texto": "I e II",
+          "correta": false
+        },
+        {
+          "texto": "I e III",
+          "correta": true
+        },
+        {
+          "texto": "II e III",
+          "correta": false
+        },
+        {
+          "texto": "I, II e III",
+          "correta": false
+        }
+      ],
+      "explicacao": "O intestino irritável é funcional: pode ter muco, mas **não** tem pus nem sangue.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "diarreia"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b13",
+      "tipo": "multipla",
+      "enunciado": "A diarreia secretora é característica de:",
+      "alternativas": [
+        {
+          "texto": "Shigelose",
+          "correta": false,
+          "comentario": "Invasiva/inflamatória."
+        },
+        {
+          "texto": "Intolerância à lactose",
+          "correta": false,
+          "comentario": "Osmótica: melhora com jejum."
+        },
+        {
+          "texto": "Cólera",
+          "correta": true
+        },
+        {
+          "texto": "Amebíase",
+          "correta": false
+        },
+        {
+          "texto": "Síndrome do cólon irritável",
+          "correta": false
+        }
+      ],
+      "explicacao": "A toxina colérica aumenta a secreção: fezes em **água de arroz** que **não melhoram com jejum**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "diarreia"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b14",
+      "tipo": "multipla",
+      "enunciado": "Causa mais frequente de diarreia crônica no adulto, segundo o banco:",
+      "alternativas": [
+        {
+          "texto": "Doença intestinal inflamatória",
+          "correta": false
+        },
+        {
+          "texto": "Colite colagenosa",
+          "correta": false
+        },
+        {
+          "texto": "Doença celíaca",
+          "correta": false
+        },
+        {
+          "texto": "Síndrome do intestino irritável",
+          "correta": true
+        },
+        {
+          "texto": "Pancreatite crônica",
+          "correta": false
+        }
+      ],
+      "explicacao": "A funcional é a mais comum; sangue, perda de peso, febre ou despertar noturno apontam para causa orgânica.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "diarreia"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b15",
+      "tipo": "multipla",
+      "enunciado": "Que sintoma implica obrigatoriamente toque retal?",
+      "alternativas": [
+        {
+          "texto": "Cólica",
+          "correta": false
+        },
+        {
+          "texto": "Diarreia",
+          "correta": false
+        },
+        {
+          "texto": "Tenesmo",
+          "correta": true
+        },
+        {
+          "texto": "Melena",
+          "correta": false
+        },
+        {
+          "texto": "Sinal de Blumberg",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Tenesmo** localiza a doença no **reto**. (Na prática, o toque também é útil para confirmar melena; a melhor resposta é tenesmo.)",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "exame"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "b16",
+      "tipo": "multipla",
+      "enunciado": "Na doença do refluxo gastroesofágico pode ocorrer:",
+      "alternativas": [
+        {
+          "texto": "Dor torácica simulando angina",
+          "correta": true
+        },
+        {
+          "texto": "Obrigatoriamente hérnia hiatal",
+          "correta": false
+        },
+        {
+          "texto": "Dor periumbilical",
+          "correta": false
+        },
+        {
+          "texto": "Colecistite",
+          "correta": false
+        },
+        {
+          "texto": "Alterações no ECG",
+          "correta": false
+        }
+      ],
+      "explicacao": "A dor torácica de origem esofágica imita a anginosa; a hérnia hiatal é frequente, mas **não obrigatória**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "esôfago"
+      ],
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+    },
+    {
+      "id": "q01",
+      "tipo": "caso_clinico",
+      "titulo": "Disfagia progressiva",
+      "caso": "Homem de 55 anos, tabagista, com pirose e regurgitação há 20 anos tratadas com antiácido. Há um ano tem odinofagia para sólidos secos e, há seis meses, dificuldade para engolir sólidos; hoje só tolera líquidos e pastosos.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "Como classificar a disfagia?",
+          "alternativas": [
+            {
+              "texto": "Orofaríngea",
+              "correta": false,
+              "comentario": "Daria engasgo e regurgitação nasal."
+            },
+            {
+              "texto": "Esofágica, de padrão obstrutivo progressivo",
+              "correta": true
+            },
+            {
+              "texto": "Globo faríngeo",
+              "correta": false
+            },
+            {
+              "texto": "Dismotilidade",
+              "correta": false,
+              "comentario": "Daria sólidos e líquidos desde o início."
+            }
+          ],
+          "explicacao": "Sólidos → pastosos → líquidos = **obstrução progressiva**."
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "Qual hipótese precisa ser afastada?",
+          "alternativas": [
+            {
+              "texto": "Espasmo esofágico",
+              "correta": false
+            },
+            {
+              "texto": "Neoplasia de esôfago (ou estenose péptica)",
+              "correta": true
+            },
+            {
+              "texto": "Esofagite leve sem complicação",
+              "correta": false
+            },
+            {
+              "texto": "Miastenia",
+              "correta": false
+            }
+          ],
+          "explicacao": "Refluxo crônico → Barrett → **adenocarcinoma**; tabagismo soma risco. Endoscopia."
+        }
+      ],
+      "dificuldade": "medio",
+      "tags": [
+        "esôfago"
+      ],
+      "referencia": "Caso da aula de digestivo"
+    },
+    {
+      "id": "q02",
+      "tipo": "caso_clinico",
+      "titulo": "Ritmo e período",
+      "caso": "Paciente de 40 anos com dor epigástrica em queimor há 2 anos, em períodos. Melhora logo após comer e volta horas depois; às vezes acorda de madrugada. Há semanas a dor irradia para o dorso e surgiram vômitos alimentares, eructações e empachamento.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "O padrão inicial é típico de:",
+          "alternativas": [
+            {
+              "texto": "Úlcera duodenal",
+              "correta": true
+            },
+            {
+              "texto": "Úlcera gástrica",
+              "correta": false,
+              "comentario": "Costuma piorar ao comer."
+            },
+            {
+              "texto": "Pancreatite crônica",
+              "correta": false
+            },
+            {
+              "texto": "Cólica biliar",
+              "correta": false
+            }
+          ],
+          "explicacao": "Dói com o estômago vazio, melhora ao comer e acorda à noite (*clocking*), com **ritmo e período**."
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "A mudança recente sugere:",
+          "alternativas": [
+            {
+              "texto": "Só piora funcional",
+              "correta": false
+            },
+            {
+              "texto": "Penetração posterior e obstrução pilórica",
+              "correta": true
+            },
+            {
+              "texto": "Colecistite",
+              "correta": false
+            },
+            {
+              "texto": "Apendicite",
+              "correta": false
+            }
+          ],
+          "explicacao": "**Dorso** = penetração para o pâncreas; **vômitos alimentares + empachamento** = estase por estenose pilórica."
+        }
+      ],
+      "dificuldade": "medio",
+      "tags": [
+        "dor"
+      ],
+      "referencia": "Caso da aula de digestivo"
+    },
+    {
+      "id": "q03",
+      "tipo": "caso_clinico",
+      "titulo": "Diarreia e vômito fétido",
+      "caso": "Paciente de 36 anos: há 10 anos alterna ritmo intestinal; na maioria do tempo até 5 evacuações/dia, líquido-pastosas, de **grande volume**, com gases e restos alimentares, sem muco ou sangue, com despertar noturno e perda de peso. No último mês, cólicas periumbilicais intensas e vômitos escuros e muito fétidos.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "Classifique a diarreia:",
+          "alternativas": [
+            {
+              "texto": "Aguda e baixa",
+              "correta": false
+            },
+            {
+              "texto": "Crônica e baixa",
+              "correta": false
+            },
+            {
+              "texto": "Crônica e alta",
+              "correta": true
+            },
+            {
+              "texto": "Aguda e alta",
+              "correta": false
+            }
+          ],
+          "explicacao": "Anos de duração; **grande volume e restos alimentares** = alta."
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "Os vômitos e as cólicas recentes sugerem:",
+          "alternativas": [
+            {
+              "texto": "Gastrite",
+              "correta": false
+            },
+            {
+              "texto": "Semioclusão intestinal (vômitos fecaloides)",
+              "correta": true
+            },
+            {
+              "texto": "Refluxo",
+              "correta": false
+            },
+            {
+              "texto": "Colecistite",
+              "correta": false
+            }
+          ],
+          "explicacao": "Cólica + **vômito fecaloide** = obstrução; procure **ondas peristálticas visíveis** e ruídos \"de luta\"."
+        }
+      ],
+      "dificuldade": "medio",
+      "tags": [
+        "diarreia"
+      ],
+      "referencia": "Caso da aula de digestivo"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Paciente com \"bolo na garganta\" que não atrapalha engolir",
+      "verso": "**Globo faríngeo.**\n\n**Não confunda:** Disfagia = dificuldade; odinofagia = **dor** ao engolir.",
+      "tags": [
+        "esôfago",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "V ou F — Na regurgitação o material refluído não tem conteúdo ácido.",
+      "verso": "**FALSO.** Pode ter; o que a define é voltar **sem náusea nem esforço**.",
+      "tags": [
+        "esôfago",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Disfagia com engasgo e regurgitação nasal",
+      "verso": "**Orofaríngea (alta)**: doença neurológica ou miopatia.\n\n**Não confunda:** Na esofágica o ponto de parada é mal definido.",
+      "tags": [
+        "esôfago",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Disfagia só para sólidos, progressiva",
+      "verso": "**Obstrução** (neoplasia, estenose).\n\n**Não confunda:** Sólidos e líquidos desde o início = **dismotilidade**.",
+      "tags": [
+        "esôfago",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — Diarreia alta tem pequeno volume, muitas evacuações e tenesmo.",
+      "verso": "**FALSO.** Isso é a **baixa**. Alta = **grande volume**, restos alimentares, esteatorreia.",
+      "tags": [
+        "diarreia",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Fezes brilhantes, pegajosas, que boiam",
+      "verso": "**Esteatorreia.**\n\n**Não confunda:** Disenteria = muco, sangue e tenesmo.",
+      "tags": [
+        "diarreia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — A diarreia funcional costuma acordar o paciente à noite.",
+      "verso": "**FALSO.** Despertar **noturno** sugere causa **orgânica**.",
+      "tags": [
+        "diarreia",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Limite entre hemorragia alta e baixa",
+      "verso": "**Ângulo de Treitz** (duodenojejunal).",
+      "tags": [
+        "sangramento",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Hematêmese × melena × hematoquezia",
+      "verso": "**Hematêmese:** vômito com sangue (alta).\n**Melena:** fezes pretas e fétidas (em geral alta).\n**Hematoquezia:** sangue vivo pelo reto (em geral baixa).",
+      "tags": [
+        "sangramento"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "V ou F — A causa mais comum de hemorragia digestiva alta é a ruptura de varizes.",
+      "verso": "**FALSO.** É a **úlcera péptica**; varizes vêm em 2º (1º no cirrótico).",
+      "tags": [
+        "sangramento",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Dor que irradia para a ponta da escápula direita",
+      "verso": "**Vesícula biliar.**\n\n**Não confunda:** Pâncreas → **dorso em faixa**; diafragma → **ombro**; ureter → **virilha/genitais**.",
+      "tags": [
+        "dor",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Dor epigástrica que melhora ao comer e acorda de madrugada",
+      "verso": "**Úlcera duodenal.**\n\n**Não confunda:** A gástrica tende a piorar ao comer.",
+      "tags": [
+        "dor",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "Vômito de alimento ingerido há muitas horas",
+      "verso": "**Obstrução pilórica** (estase).\n\n**Não confunda:** Fecaloide = obstrução intestinal.",
+      "tags": [
+        "vômitos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c14",
+      "tipo": "basico",
+      "frente": "Odinofagia sugere",
+      "verso": "**Ulceração** ou **espasmo** do esôfago.",
+      "tags": [
+        "esôfago",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

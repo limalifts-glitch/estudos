@@ -1,0 +1,368 @@
+{
+  "id": "topo-trigonos-mmss",
+  "materia": "ICTC",
+  "grupo": "Anatomia: compartimentos, trígonos e clínica",
+  "tema": "Trígonos, túneis e espaços do membro superior",
+  "modulo": "M4",
+  "fonte": "Aprofundamento em anatomia topográfica (nível de anatomia clínica), a partir dos temas das provas e das aulas",
+  "criadoEm": "2026-12-01",
+  "roteiro": "| Região | Limites | Conteúdo / clínica |\n|---|---|---|\n| **Trígono clavipeitoral (deltopeitoral)** | Clavícula, deltoide, peitoral maior | **V. cefálica**, ramo deltóideo da toracoacromial; dissecção da cefálica (marca-passo) |\n| **Fáscia clavipeitoral** | Da clavícula (subclávio) ao peitoral menor e à fáscia axilar (**ligamento suspensor**) | Perfurada por: **v. cefálica, a. toracoacromial, n. peitoral lateral**, linfáticos |\n| **Canal cervicoaxilar** (ápice) | 1ª costela, clavícula, borda superior da escápula | Passagem pescoço ↔ axila; desfiladeiro torácico |\n| **Trígono da ausculta** | Latíssimo, trapézio, borda medial da escápula | Pouco músculo: ausculta pulmonar posterior |\n| **Incisura da escápula** | Ligamento transverso superior | **Nervo por baixo, artéria por cima** (\"*army over, navy under*\") |\n| **Quadrangular** | Redondos menor (sup.) e maior (inf.), tríceps longo, úmero | N. axilar + a. circunflexa posterior |\n| **Triangular** | Redondos, tríceps longo (lateral) | A. circunflexa da escápula |\n| **Intervalo triangular** | Redondo maior, tríceps longo, úmero | N. radial + a. braquial profunda |\n| **Fossa cubital** | Epicôndilos, pronador redondo, braquiorradial | TAN + radial |\n| **Túnel cubital** | Epicôndilo medial, olécrano, arco do FUC | **N. ulnar** |\n| **Túnel do carpo** | Carpo + retináculo | Mediano + 9 tendões |\n| **Canal de Guyon** | Pisiforme, hâmulo do hamato; retináculo é o **assoalho** | **A. e n. ulnares** |\n| **Tabaqueira** | Abdutor longo/extensor curto × extensor longo | A. radial; escafoide e trapézio no assoalho |\n\n**Espaços da mão:** **tenar** e **mediopalmar** (separados pelo septo do 3º metacarpo). **Bolsa ulnar** = bainha comum + 5º dedo; **bolsa radial** = FLP. **Espaço de Parona:** antebraço distal, entre FPD e pronador quadrado; para onde sobe a infecção (abscesso \"em ferradura\").",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "A estrutura que NÃO perfura a fáscia clavipeitoral é:",
+      "alternativas": [
+        {
+          "texto": "Veia cefálica",
+          "correta": false
+        },
+        {
+          "texto": "Artéria toracoacromial",
+          "correta": false
+        },
+        {
+          "texto": "Nervo peitoral lateral",
+          "correta": false
+        },
+        {
+          "texto": "Nervo torácico longo",
+          "correta": true
+        }
+      ],
+      "explicacao": "Torácico longo desce sobre o **serrátil**, na parede medial.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "ombro"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "No ligamento transverso superior da escápula:",
+      "alternativas": [
+        {
+          "texto": "O nervo supraescapular passa por baixo e a artéria por cima",
+          "correta": true
+        },
+        {
+          "texto": "A artéria passa por baixo e o nervo por cima",
+          "correta": false
+        },
+        {
+          "texto": "Ambos por baixo",
+          "correta": false
+        },
+        {
+          "texto": "Ambos por cima",
+          "correta": false
+        }
+      ],
+      "explicacao": "Compressão: fraqueza do **supra e infraespinal**.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "ombro"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Ciclista com fraqueza dos interósseos e parestesia no 5º dedo, com o DORSO da mão normal. A compressão é:",
+      "alternativas": [
+        {
+          "texto": "Túnel cubital",
+          "correta": false,
+          "comentario": "O ramo dorsal sai antes do punho e estaria afetado."
+        },
+        {
+          "texto": "Canal de Guyon",
+          "correta": true
+        },
+        {
+          "texto": "Túnel do carpo",
+          "correta": false
+        },
+        {
+          "texto": "Arcada do supinador",
+          "correta": false
+        }
+      ],
+      "explicacao": "O **ramo dorsal do ulnar** sai no antebraço: dorso poupado = lesão **no punho**.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "nervos"
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Em relação ao retináculo dos flexores, o canal de Guyon é:",
+      "alternativas": [
+        {
+          "texto": "Profundo",
+          "correta": false
+        },
+        {
+          "texto": "Superficial",
+          "correta": true
+        },
+        {
+          "texto": "Lateral ao escafoide",
+          "correta": false
+        },
+        {
+          "texto": "O mesmo que o túnel do carpo",
+          "correta": false
+        }
+      ],
+      "explicacao": "O retináculo é o **assoalho** do Guyon e o **teto** do túnel do carpo.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "punho",
+        "palavra trocada"
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Infecção da bainha do 5º dedo que passa para o polegar usa como comunicação:",
+      "alternativas": [
+        {
+          "texto": "O espaço tenar",
+          "correta": false
+        },
+        {
+          "texto": "O espaço de Parona (bolsas ulnar e radial)",
+          "correta": true
+        },
+        {
+          "texto": "A tabaqueira",
+          "correta": false
+        },
+        {
+          "texto": "O canal de Guyon",
+          "correta": false
+        }
+      ],
+      "explicacao": "Abscesso **em ferradura**.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "mão"
+      ]
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "O trígono da ausculta é limitado por:",
+      "alternativas": [
+        {
+          "texto": "Deltoide, peitoral maior e clavícula",
+          "correta": false
+        },
+        {
+          "texto": "Latíssimo do dorso, trapézio e borda medial da escápula",
+          "correta": true
+        },
+        {
+          "texto": "Redondos e tríceps",
+          "correta": false
+        },
+        {
+          "texto": "Esternocleidomastóideo, trapézio e clavícula",
+          "correta": false
+        }
+      ],
+      "explicacao": "Com os braços cruzados à frente ele aumenta.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "dorso"
+      ]
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "Agarrar-se a um galho durante a queda (braço tracionado para cima) lesa tipicamente:",
+      "alternativas": [
+        {
+          "texto": "Raízes C5–C6 (Erb)",
+          "correta": false
+        },
+        {
+          "texto": "Raízes C8–T1 (Klumpke)",
+          "correta": true
+        },
+        {
+          "texto": "Nervo axilar",
+          "correta": false
+        },
+        {
+          "texto": "Fascículo lateral",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Klumpke** = tração para cima, **mão em garra**. **Erb** = ombro para baixo e cabeça para o lado oposto, \"gorjeta de garçom\".",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "plexo"
+      ]
+    },
+    {
+      "id": "q08",
+      "tipo": "multipla",
+      "enunciado": "Na punção da veia subclávia infraclavicular, a estrutura logo profunda e vulnerável é:",
+      "alternativas": [
+        {
+          "texto": "Nervo axilar",
+          "correta": false
+        },
+        {
+          "texto": "Cúpula da pleura",
+          "correta": true
+        },
+        {
+          "texto": "Artéria braquial",
+          "correta": false
+        },
+        {
+          "texto": "Nervo torácico longo",
+          "correta": false
+        }
+      ],
+      "explicacao": "Daí o **pneumotórax** (o mesmo da questão de nutrição parenteral).",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "clínica"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "O que perfura a fáscia clavipeitoral",
+      "verso": "**V. cefálica, a. toracoacromial, n. peitoral lateral**, linfáticos.\n\n**Não confunda:** O peitoral **medial** perfura o peitoral menor.",
+      "tags": [
+        "aprofundamento",
+        "ombro",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Trígono deltopeitoral: limites e conteúdo",
+      "verso": "Clavícula, deltoide, peitoral maior; **v. cefálica**.",
+      "tags": [
+        "aprofundamento",
+        "ombro",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — A artéria supraescapular passa sob o ligamento transverso superior.",
+      "verso": "**FALSO.** Artéria **por cima**, nervo **por baixo**.",
+      "tags": [
+        "aprofundamento",
+        "ombro",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Guyon × túnel do carpo",
+      "verso": "**Guyon:** a. e n. ulnares, **superficial** ao retináculo.\n**Carpo:** mediano + 9 tendões, **profundo**.",
+      "tags": [
+        "aprofundamento",
+        "punho",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Lesão do ulnar no punho × no cotovelo",
+      "verso": "**Punho:** dorso da mão **poupado**, garra maior.\n**Cotovelo:** dorso acometido, garra menor (paradoxo ulnar).",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Erb × Klumpke",
+      "verso": "**Erb (C5–C6):** braço aduzido e rodado medialmente, \"gorjeta de garçom\".\n**Klumpke (C8–T1):** mão em garra; pode ter Horner.",
+      "tags": [
+        "aprofundamento",
+        "plexo"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Espaço de Parona",
+      "verso": "Entre **FPD e pronador quadrado**.",
+      "tags": [
+        "aprofundamento",
+        "mão",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — A bolsa radial envolve os tendões do 5º dedo.",
+      "verso": "**FALSO.** **Ulnar** = 5º dedo e bainha comum; **radial** = FLP.",
+      "tags": [
+        "aprofundamento",
+        "mão",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Trígono da ausculta",
+      "verso": "Latíssimo, trapézio, borda medial da escápula.",
+      "tags": [
+        "aprofundamento",
+        "dorso",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Nervo do túnel cubital",
+      "verso": "**Ulnar.**",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Espaços palmares profundos",
+      "verso": "**Tenar** e **mediopalmar** (septo do 3º metacarpo).",
+      "tags": [
+        "aprofundamento",
+        "mão",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

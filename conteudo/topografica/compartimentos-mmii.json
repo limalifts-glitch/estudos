@@ -1,0 +1,376 @@
+{
+  "id": "topo-compartimentos-mmii",
+  "materia": "ICTC",
+  "grupo": "Anatomia: compartimentos, trígonos e clínica",
+  "tema": "Compartimentos do membro inferior",
+  "modulo": "M4",
+  "fonte": "Aprofundamento em anatomia topográfica (nível de anatomia clínica), a partir dos temas das provas e das aulas",
+  "criadoEm": "2026-12-01",
+  "roteiro": "| Coxa | Músculos | Nervo | Artéria |\n|---|---|---|---|\n| **Anterior** (extensor do joelho) | Quadríceps, sartório (iliopsoas, pectíneo) | **Femoral** | Femoral |\n| **Medial** (adutor) | Adutores longo, curto e magno, grácil, obturador externo | **Obturatório** (parte isquiotibial do adutor magno = tibial; pectíneo = femoral) | **Femoral profunda** e obturatória |\n| **Posterior** (flexor do joelho) | Semitendíneo, semimembranáceo, bíceps femoral | **Tibial** (cabeça **curta** do bíceps = **fibular comum**) | **Perfurantes** da femoral profunda |\n\n| Perna | Músculos | Nervo | Artéria | Se lesado |\n|---|---|---|---|---|\n| **Anterior** | Tibial anterior, ELH, ELD, fibular terceiro | **Fibular profundo** | **Tibial anterior** | Pé caído; perde o **1º espaço interdigital** |\n| **Lateral** | Fibulares longo e curto | **Fibular superficial** | Ramos da **fibular** (não tem artéria própria) | Perde eversão e sensibilidade do **dorso** |\n| **Posterior superficial** | Gastrocnêmio, sóleo, plantar | Tibial | Tibial posterior/sural | Perde flexão plantar |\n| **Posterior profundo** | Poplíteo, FLD, FLH, tibial posterior | **Tibial** | **Tibial posterior** e fibular | Planta insensível |\n\n**Separações da perna:** membrana interóssea, septos anterior e posterior, septo **transverso** (separa posterior superficial do profundo). O compartimento **anterior** é o mais afetado na síndrome compartimental; a cirurgia libera os **quatro**.\n**Glúteo:** superficial (glúteos, TFL) e profundo (rotadores laterais: piriforme, gêmeos, obturador interno, quadrado femoral).\n| Pé (planta) | Conteúdo principal |\n|---|---|\n| Medial | Abdutor e flexor curto do hálux — **plantar medial** |\n| Central | FCD, quadrado plantar, lumbricais, adutor do hálux, tendões longos |\n| Lateral | Abdutor e flexor curto do 5º — **plantar lateral** |\n| Interósseo | Interósseos, vasos profundos |\n\n**Camadas:** 1ª abdutor do hálux, FCD, abdutor do 5º · 2ª **quadrado plantar, lumbricais** (+ tendões longos) · 3ª flexor curto do hálux, adutor do hálux, flexor curto do 5º · 4ª interósseos (+ tendões do fibular longo e tibial posterior).",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Corredor com dor anterior na perna, dificuldade de dorsiflexão e perda de sensibilidade no 1º espaço interdigital. O compartimento e o nervo são:",
+      "alternativas": [
+        {
+          "texto": "Lateral; fibular superficial",
+          "correta": false
+        },
+        {
+          "texto": "Anterior; fibular profundo",
+          "correta": true
+        },
+        {
+          "texto": "Posterior profundo; tibial",
+          "correta": false
+        },
+        {
+          "texto": "Posterior superficial; sural",
+          "correta": false
+        }
+      ],
+      "explicacao": "Compartimento **anterior**; o **fibular profundo** inerva a pele do 1º espaço.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "clínica"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Cabeça do bíceps femoral inervada pelo FIBULAR COMUM:",
+      "alternativas": [
+        {
+          "texto": "Longa",
+          "correta": false
+        },
+        {
+          "texto": "Curta",
+          "correta": true
+        },
+        {
+          "texto": "Ambas",
+          "correta": false
+        },
+        {
+          "texto": "Nenhuma",
+          "correta": false
+        }
+      ],
+      "explicacao": "Curta = fibular comum; os demais isquiotibiais = tibial.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "coxa"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "A irrigação do compartimento posterior da coxa vem principalmente de:",
+      "alternativas": [
+        {
+          "texto": "Artéria poplítea",
+          "correta": false
+        },
+        {
+          "texto": "Perfurantes da femoral profunda",
+          "correta": true
+        },
+        {
+          "texto": "Obturatória",
+          "correta": false
+        },
+        {
+          "texto": "Glútea superior",
+          "correta": false
+        }
+      ],
+      "explicacao": "A femoral não manda ramo direto importante ao compartimento posterior.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "coxa"
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Trauma na cabeça/colo da fíbula com pé caído e perda da eversão lesou o:",
+      "alternativas": [
+        {
+          "texto": "Tibial",
+          "correta": false
+        },
+        {
+          "texto": "Fibular comum",
+          "correta": true
+        },
+        {
+          "texto": "Fibular profundo isolado",
+          "correta": false,
+          "comentario": "Pouparia a eversão."
+        },
+        {
+          "texto": "Sural",
+          "correta": false
+        }
+      ],
+      "explicacao": "Superficial no colo da fíbula: o nervo mais lesado do membro inferior.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "nervos"
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "O compartimento da perna sem artéria própria de mesmo nome é o:",
+      "alternativas": [
+        {
+          "texto": "Anterior",
+          "correta": false
+        },
+        {
+          "texto": "Lateral",
+          "correta": true
+        },
+        {
+          "texto": "Posterior superficial",
+          "correta": false
+        },
+        {
+          "texto": "Posterior profundo",
+          "correta": false
+        }
+      ],
+      "explicacao": "Recebe ramos perfurantes da **tibial anterior** e da **fibular**.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "perna"
+      ]
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "A parte isquiotibial do adutor magno é inervada pelo:",
+      "alternativas": [
+        {
+          "texto": "Obturatório",
+          "correta": false
+        },
+        {
+          "texto": "Femoral",
+          "correta": false
+        },
+        {
+          "texto": "Tibial (isquiático)",
+          "correta": true
+        },
+        {
+          "texto": "Glúteo inferior",
+          "correta": false
+        }
+      ],
+      "explicacao": "Músculo de **dupla inervação**: a parte adutora é do obturatório. Compare com a frase de prova \"o isquiático inerva isquiotibiais e adutor magno\".",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "coxa"
+      ]
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "O músculo quadrado plantar está em que camada da planta?",
+      "alternativas": [
+        {
+          "texto": "Primeira",
+          "correta": false
+        },
+        {
+          "texto": "Segunda",
+          "correta": true
+        },
+        {
+          "texto": "Terceira",
+          "correta": false
+        },
+        {
+          "texto": "Quarta",
+          "correta": false
+        }
+      ],
+      "explicacao": "Com os lumbricais e os tendões do FLD e FLH.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "pé"
+      ],
+      "fixarOrdem": true
+    },
+    {
+      "id": "q08",
+      "tipo": "caso_clinico",
+      "titulo": "Palavra trocada nos compartimentos",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O fibular superficial inerva o compartimento anterior da perna.",
+          "resposta": false,
+          "explicacao": "**Lateral**; o anterior é do **profundo**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O septo intermuscular transverso separa os compartimentos posteriores superficial e profundo.",
+          "resposta": true,
+          "explicacao": "Como na figura clássica do corte da perna."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O poplíteo pertence ao compartimento posterior superficial.",
+          "resposta": false,
+          "explicacao": "Ao **profundo**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O nervo obturatório inerva o compartimento medial da coxa.",
+          "resposta": true,
+          "explicacao": "Com as exceções: pectíneo (femoral) e parte do adutor magno (tibial)."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "palavra trocada"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Compartimentos da coxa",
+      "verso": "**Anterior:** femoral · **Medial:** obturatório · **Posterior:** isquiático (tibial; cabeça curta = fibular comum).",
+      "tags": [
+        "aprofundamento",
+        "coxa"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Compartimentos da perna: nervo e artéria",
+      "verso": "**Anterior:** fibular profundo + tibial anterior.\n**Lateral:** fibular superficial (ramos da fibular/tibial anterior).\n**Posterior profundo:** tibial + tibial posterior e fibular.\n**Posterior superficial:** tibial.",
+      "tags": [
+        "aprofundamento",
+        "perna"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — O fibular profundo inerva a pele do dorso do pé, exceto o 1º espaço.",
+      "verso": "**FALSO.** É o **contrário**: profundo = **só o 1º espaço**; superficial = dorso.",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Compartimento mais afetado na síndrome compartimental",
+      "verso": "**Anterior da perna.**",
+      "tags": [
+        "aprofundamento",
+        "clínica",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Nervo lesado na fratura do colo da fíbula",
+      "verso": "**Fibular comum.**",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — O pectíneo é sempre inervado pelo obturatório.",
+      "verso": "**FALSO.** Em geral pelo **femoral** (às vezes recebe do obturatório).",
+      "tags": [
+        "aprofundamento",
+        "coxa",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "O que separa os compartimentos da perna",
+      "verso": "Membrana interóssea + septos **anterior, posterior e transverso**.",
+      "tags": [
+        "aprofundamento",
+        "perna",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "2ª camada plantar",
+      "verso": "**Quadrado plantar e lumbricais.**",
+      "tags": [
+        "aprofundamento",
+        "pé",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — O tibial posterior fica no compartimento posterior superficial.",
+      "verso": "**FALSO.** **Profundo.**",
+      "tags": [
+        "aprofundamento",
+        "perna",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Irrigação do compartimento posterior da coxa",
+      "verso": "**Perfurantes** da femoral profunda.",
+      "tags": [
+        "aprofundamento",
+        "coxa",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Músculos de dupla inervação na coxa",
+      "verso": "**Adutor magno** (obturatório + tibial), **bíceps femoral** (tibial + fibular comum), pectíneo (femoral ± obturatório).",
+      "tags": [
+        "aprofundamento",
+        "coxa",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

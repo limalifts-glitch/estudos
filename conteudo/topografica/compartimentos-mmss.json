@@ -1,0 +1,395 @@
+{
+  "id": "topo-compartimentos-mmss",
+  "materia": "ICTC",
+  "grupo": "Anatomia: compartimentos, trígonos e clínica",
+  "tema": "Compartimentos do membro superior",
+  "modulo": "M4",
+  "fonte": "Aprofundamento em anatomia topográfica (nível de anatomia clínica), a partir dos temas das provas e das aulas",
+  "criadoEm": "2026-12-01",
+  "roteiro": "| Compartimento | Músculos | Nervo | Artéria |\n|---|---|---|---|\n| **Braço anterior** (flexor) | Bíceps, braquial, coracobraquial | **Musculocutâneo** | Braquial |\n| **Braço posterior** (extensor) | Tríceps (ancôneo) | **Radial** | **Braquial profunda** |\n| **Antebraço anterior superficial** | Pronador redondo, flexor radial do carpo, palmar longo, flexor ulnar do carpo | **Mediano** (menos o FUC = ulnar) | Radial e ulnar |\n| **Anterior intermédio** | Flexor superficial dos dedos | Mediano | Ulnar/radial |\n| **Anterior profundo** | Flexor profundo dos dedos, flexor longo do polegar, pronador quadrado | **Interósseo anterior** (metade medial do FPD = ulnar) | **Interóssea anterior** |\n| **Antebraço posterior** | Extensores superficiais e profundos, supinador | **Radial** (ramo profundo/interósseo posterior) | **Interóssea posterior** |\n| **Lateral (*mobile wad*)** | Braquiorradial, extensores radiais longo e curto do carpo | Radial | Radial/recorrente radial |\n\n**Septos do braço:** medial e lateral, da fáscia do braço ao úmero. Antebraço: membrana interóssea + septos.\n**Nervos de passagem no braço:** o **mediano** e o **ulnar** não inervam nada no braço. O **ulnar** perfura o septo **medial** e passa atrás do epicôndilo medial; o **radial** perfura o septo **lateral** e passa à frente do epicôndilo lateral.\n| Mão | Conteúdo |\n|---|---|\n| Tenar | Abdutor curto, flexor curto, oponente → **ramo recorrente do mediano** |\n| Adutor | Adutor do polegar → **ulnar** |\n| Hipotenar | Abdutor, flexor curto e oponente do 5º → ulnar |\n| Central | Tendões flexores, **lumbricais**, arco superficial, nervos digitais |\n| Interósseos | Dorsais **abduzem**, palmares **aduzem** → ulnar |\n\n**Síndrome compartimental:** dor **desproporcional**, piora ao **estiramento passivo**, tensão, parestesia; **pulso presente não exclui** (a ausência é tardia). Tratamento: **fasciotomia**. Sequela no antebraço: **contratura isquêmica de Volkmann** (fratura supracondilar na criança → a. braquial).",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Criança com fratura supracondilar do úmero evolui com dor intensa no antebraço que piora ao estender passivamente os dedos. A sequela temida é:",
+      "alternativas": [
+        {
+          "texto": "Mão caída",
+          "correta": false
+        },
+        {
+          "texto": "Contratura isquêmica de Volkmann",
+          "correta": true
+        },
+        {
+          "texto": "Dedo em gatilho",
+          "correta": false
+        },
+        {
+          "texto": "Contratura de Dupuytren",
+          "correta": false
+        }
+      ],
+      "explicacao": "Síndrome compartimental **anterior** (flexora) por lesão/espasmo da **braquial**. Flexores isquêmicos são substituídos por fibrose.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "clínica"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Um pulso radial palpável na suspeita de síndrome compartimental do antebraço:",
+      "alternativas": [
+        {
+          "texto": "Exclui o diagnóstico",
+          "correta": false
+        },
+        {
+          "texto": "Não exclui: a perda de pulso é tardia",
+          "correta": true
+        },
+        {
+          "texto": "Indica lesão venosa",
+          "correta": false
+        },
+        {
+          "texto": "Contraindica fasciotomia",
+          "correta": false
+        }
+      ],
+      "explicacao": "A pressão que colapsa capilares é menor que a sistólica.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "clínica"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Qual músculo do compartimento anterior do antebraço é inervado pelo ULNAR?",
+      "alternativas": [
+        {
+          "texto": "Flexor radial do carpo",
+          "correta": false
+        },
+        {
+          "texto": "Pronador redondo",
+          "correta": false
+        },
+        {
+          "texto": "Flexor ulnar do carpo",
+          "correta": true
+        },
+        {
+          "texto": "Flexor superficial dos dedos",
+          "correta": false
+        }
+      ],
+      "explicacao": "\"Um músculo e meio\": **FUC + metade medial do FPD**.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "antebraço"
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Paciente não consegue fazer o sinal de \"OK\" (não flete a falange distal do polegar e do indicador), sem perda sensitiva:",
+      "alternativas": [
+        {
+          "texto": "Ulnar no punho",
+          "correta": false
+        },
+        {
+          "texto": "Interósseo anterior (ramo do mediano)",
+          "correta": true
+        },
+        {
+          "texto": "Radial profundo",
+          "correta": false
+        },
+        {
+          "texto": "Mediano no túnel do carpo",
+          "correta": false
+        }
+      ],
+      "explicacao": "FLP + metade lateral do FPD + pronador quadrado; ramo **puramente motor**.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "nervos"
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Qual nervo inerva o compartimento anterior do braço?",
+      "alternativas": [
+        {
+          "texto": "Mediano",
+          "correta": false,
+          "comentario": "Só atravessa."
+        },
+        {
+          "texto": "Musculocutâneo",
+          "correta": true
+        },
+        {
+          "texto": "Radial",
+          "correta": false
+        },
+        {
+          "texto": "Ulnar",
+          "correta": false,
+          "comentario": "Só atravessa."
+        }
+      ],
+      "explicacao": "Perfura o coracobraquial e termina como **cutâneo lateral do antebraço**.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "braço"
+      ]
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "O músculo braquiorradial é flexor do cotovelo, mas é inervado pelo:",
+      "alternativas": [
+        {
+          "texto": "Musculocutâneo",
+          "correta": false
+        },
+        {
+          "texto": "Mediano",
+          "correta": false
+        },
+        {
+          "texto": "Radial",
+          "correta": true
+        },
+        {
+          "texto": "Ulnar",
+          "correta": false
+        }
+      ],
+      "explicacao": "Pertence ao grupo **lateral** do antebraço (extensores): exceção clássica.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "antebraço"
+      ]
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "O ramo recorrente do mediano lesado por um corte superficial na base do tênar causa perda de:",
+      "alternativas": [
+        {
+          "texto": "Adução do polegar",
+          "correta": false,
+          "comentario": "Ulnar."
+        },
+        {
+          "texto": "Oposição do polegar",
+          "correta": true
+        },
+        {
+          "texto": "Extensão do polegar",
+          "correta": false
+        },
+        {
+          "texto": "Sensibilidade do indicador",
+          "correta": false
+        }
+      ],
+      "explicacao": "Ramo **motor** tênar, superficial e vulnerável.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "mão"
+      ]
+    },
+    {
+      "id": "q08",
+      "tipo": "caso_clinico",
+      "titulo": "Palavra trocada nos compartimentos",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O nervo ulnar perfura o septo intermuscular LATERAL do braço.",
+          "resposta": false,
+          "explicacao": "O ulnar perfura o **medial**; o radial, o **lateral**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A artéria braquial profunda acompanha o nervo radial no compartimento posterior.",
+          "resposta": true,
+          "explicacao": "No sulco do radial."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Os interósseos DORSAIS aduzem os dedos.",
+          "resposta": false,
+          "explicacao": "Dorsais **ab**duzem; **p**almares **ad**uzem (PAD/DAB)."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O adutor do polegar é inervado pelo mediano.",
+          "resposta": false,
+          "explicacao": "**Ulnar** (sinal de Froment)."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A artéria interóssea comum é ramo da ulnar.",
+          "resposta": true,
+          "explicacao": "Divide-se em anterior e posterior."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "palavra trocada"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Compartimentos do braço",
+      "verso": "**Anterior:** bíceps, braquial, coracobraquial — musculocutâneo — a. braquial.\n**Posterior:** tríceps — radial — a. braquial profunda.",
+      "tags": [
+        "aprofundamento",
+        "braço"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "V ou F — O mediano inerva o compartimento anterior do braço.",
+      "verso": "**FALSO.** Só atravessa; quem inerva é o **musculocutâneo**.",
+      "tags": [
+        "aprofundamento",
+        "braço",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Camada profunda anterior do antebraço",
+      "verso": "FPD, FLP, pronador quadrado — **interósseo anterior** (+ ulnar no FPD medial).",
+      "tags": [
+        "aprofundamento",
+        "antebraço",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Músculos do *mobile wad*",
+      "verso": "**Braquiorradial, ERLC, ERCC** (radial).",
+      "tags": [
+        "aprofundamento",
+        "antebraço",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — O nervo radial passa atrás do epicôndilo lateral.",
+      "verso": "**FALSO.** À **frente**; atrás do **medial** passa o **ulnar**.",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Sinal mais precoce da síndrome compartimental",
+      "verso": "**Dor desproporcional**, pior ao estiramento passivo.\n\n**Não confunda:** Ausência de pulso é **tardia**.",
+      "tags": [
+        "aprofundamento",
+        "clínica",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Contratura de Volkmann: causa clássica",
+      "verso": "Fratura **supracondilar** na criança → isquemia flexora.",
+      "tags": [
+        "aprofundamento",
+        "clínica",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Não faz \"OK\", sem perda sensitiva",
+      "verso": "**Interósseo anterior.**",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — Interósseos palmares abduzem os dedos.",
+      "verso": "**FALSO.** Palmares **aduzem** (PAD); dorsais **abduzem** (DAB).",
+      "tags": [
+        "aprofundamento",
+        "mão",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Exceções do ulnar no antebraço",
+      "verso": "**FUC + metade medial do FPD.**",
+      "tags": [
+        "aprofundamento",
+        "antebraço",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Inervação dos lumbricais",
+      "verso": "**1–2 mediano; 3–4 ulnar.**",
+      "tags": [
+        "aprofundamento",
+        "mão",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Nervo do compartimento posterior do antebraço",
+      "verso": "**Radial** (ramo profundo → interósseo posterior).",
+      "tags": [
+        "aprofundamento",
+        "antebraço",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

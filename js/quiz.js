@@ -74,6 +74,7 @@ export function iniciarQuestoes(itens, { titulo = 'Questões', limite = 0, aleat
 // Filtros de origem (tags dos pacotes) oferecidos na tela de configurar questões.
 const TAGS_ORIGEM = [
   ['banco de questões', 'Questões de provas'],
+  ['prova semiologia', 'Provas de semiologia (oficiais)'],
   ['prova ICTC', 'Anatomia da prova de ICTC'],
   ['palavra trocada', 'Pegadinhas de palavra trocada'],
   ['imagem', 'Com imagem'],

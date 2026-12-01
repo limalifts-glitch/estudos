@@ -1,0 +1,354 @@
+{
+  "id": "semio-reu-anamnese",
+  "materia": "Semiologia clínica",
+  "grupo": "Reumatologia",
+  "tema": "Anamnese reumatológica",
+  "modulo": "M4",
+  "fonte": "Aula de semiologia reumatológica (2026)",
+  "criadoEm": "2026-12-01",
+  "roteiro": "**Dor articular:** localização (**articular × periarticular**), intensidade, irradiação (compressão de raiz), **ritmo** (inflamatório, mecânico, misto), periodicidade, sintomas associados, fatores de piora/melhora, **ordem de acometimento**.\n\n| | **Inflamatória** | **Mecânica** |\n|---|---|---|\n| Rigidez matinal | **> 60 min** | **< 30 min** |\n| Com repouso | **Piora** | Melhora |\n| Com exercício | **Melhora** | Piora |\n| Exemplo | AR, espondiloartrite | Osteoartrite |\n\n| Padrão | |\n|---|---|\n| Mono / oligo / poliarticular | **1** / **2 a 4** / **5 ou mais** |\n| **Aditivo** | Soma novas sem largar as antigas (AR) |\n| **Migratório** | Larga uma e passa a outra (febre reumática) |\n| **Artralgia × artrite** | Dor × dor **com inflamação** |\n\n**Lombalgia inflamatória** — ASAS **4/5**: início **< 40 anos**, insidioso, melhora com exercício, **não** melhora com repouso, dor noturna (melhora ao levantar). Rudwaleit **2/4**: rigidez > 30 min, melhora com exercício e não com repouso, acorda na **2ª metade da noite**, **nádega alternante**. Calin **4/5**: < 40 anos, > 3 meses, insidioso, rigidez matinal, melhora com exercício.\n\n**Epidemiologia:** febre reumática = criança; espondilite = adulto jovem; osteoartrite = idoso; osteoporose = brancos; LES = mais grave em negros; Behçet = turcos; Kawasaki = asiáticos; **tabagismo → AR**.\n**GALS** (triagem): *Gait, Arms, Legs, Spine*, com 3 perguntas: dor/rigidez? veste-se sozinho? sobe e desce escada?\n**Fibromialgia:** dor generalizada + fadiga + sono ruim; **11 de 18** tender points com **4 kg/cm²** (critério da aula).\n**Sempre pergunte:** o problema está mesmo no sistema musculoesquelético? (infecção, malignidade, endócrino, **dor referida**).",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Rigidez matinal de 2 horas, que melhora com o movimento, sugere dor:",
+      "alternativas": [
+        {
+          "texto": "Mecânica",
+          "correta": false
+        },
+        {
+          "texto": "Inflamatória",
+          "correta": true
+        },
+        {
+          "texto": "Neuropática",
+          "correta": false
+        },
+        {
+          "texto": "Referida",
+          "correta": false
+        }
+      ],
+      "explicacao": "**> 60 min** = inflamatória; < 30 = não inflamatória.",
+      "dificuldade": "facil",
+      "tags": [
+        "dor"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Paciente com artrite em 3 articulações tem padrão:",
+      "alternativas": [
+        {
+          "texto": "Monoarticular",
+          "correta": false
+        },
+        {
+          "texto": "Oligoarticular",
+          "correta": true
+        },
+        {
+          "texto": "Poliarticular",
+          "correta": false
+        },
+        {
+          "texto": "Axial",
+          "correta": false
+        }
+      ],
+      "explicacao": "2 a 4.",
+      "dificuldade": "facil",
+      "tags": [
+        "padrão"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "A artrite deixa o joelho e passa ao tornozelo, depois ao punho, sem ficar nas anteriores. O padrão é:",
+      "alternativas": [
+        {
+          "texto": "Aditivo",
+          "correta": false
+        },
+        {
+          "texto": "Migratório",
+          "correta": true
+        },
+        {
+          "texto": "Intermitente",
+          "correta": false
+        },
+        {
+          "texto": "Simétrico",
+          "correta": false
+        }
+      ],
+      "explicacao": "Febre reumática. **Aditivo** = AR.",
+      "dificuldade": "facil",
+      "tags": [
+        "padrão"
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Homem de 26 anos com lombalgia insidiosa há 8 meses, que o acorda de madrugada, melhora com exercício e não com repouso, com dor em nádega alternante:",
+      "alternativas": [
+        {
+          "texto": "Lombalgia mecânica",
+          "correta": false
+        },
+        {
+          "texto": "Lombalgia inflamatória (espondiloartrite axial)",
+          "correta": true
+        },
+        {
+          "texto": "Hérnia de disco",
+          "correta": false
+        },
+        {
+          "texto": "Fibromialgia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Preenche ASAS e Rudwaleit.",
+      "dificuldade": "facil",
+      "tags": [
+        "lombalgia"
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Pelo critério ASAS, a lombalgia é inflamatória com:",
+      "alternativas": [
+        {
+          "texto": "2 de 4",
+          "correta": false
+        },
+        {
+          "texto": "3 de 5",
+          "correta": false
+        },
+        {
+          "texto": "4 de 5",
+          "correta": true
+        },
+        {
+          "texto": "5 de 5",
+          "correta": false
+        }
+      ],
+      "explicacao": "Calin também 4/5; **Rudwaleit 2/4**.",
+      "dificuldade": "medio",
+      "tags": [
+        "lombalgia"
+      ],
+      "fixarOrdem": true
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "Segundo o critério da aula, a fibromialgia tem:",
+      "alternativas": [
+        {
+          "texto": "11 de 18 tender points com 4 kg/cm²",
+          "correta": true
+        },
+        {
+          "texto": "8 de 18 com 4 kg/cm²",
+          "correta": false
+        },
+        {
+          "texto": "11 de 18 com 2 kg/cm²",
+          "correta": false
+        },
+        {
+          "texto": "18 de 18",
+          "correta": false
+        }
+      ],
+      "explicacao": "Critério clássico (ACR 1990). Os mais novos usam índice de dor generalizada e gravidade dos sintomas.",
+      "dificuldade": "facil",
+      "tags": [
+        "fibromialgia"
+      ]
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "GALS é uma triagem de:",
+      "alternativas": [
+        {
+          "texto": "Marcha, braços, pernas e coluna",
+          "correta": true
+        },
+        {
+          "texto": "Glândulas, artérias, linfonodos e sangue",
+          "correta": false
+        },
+        {
+          "texto": "Marcha, ausculta, linfonodos e sensibilidade",
+          "correta": false
+        },
+        {
+          "texto": "Gota, artrose, lúpus e sarcoidose",
+          "correta": false
+        }
+      ],
+      "explicacao": "*Gait, Arms, Legs, Spine.*",
+      "dificuldade": "facil",
+      "tags": [
+        "exame"
+      ]
+    },
+    {
+      "id": "q08",
+      "tipo": "caso_clinico",
+      "titulo": "Anamnese reumatológica",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Artralgia é dor articular com sinais inflamatórios.",
+          "resposta": false,
+          "explicacao": "Isso é **artrite**; artralgia é só dor."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O tabagismo está associado à artrite reumatoide.",
+          "resposta": true,
+          "explicacao": "Também a pior evolução."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Baixa condição social é fator de pior prognóstico nas doenças reumáticas.",
+          "resposta": true,
+          "explicacao": "Está na aula."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A dor da osteoartrite piora com o repouso e melhora com o uso.",
+          "resposta": false,
+          "explicacao": "É **mecânica**: piora com o uso."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Epicondilite medial é a do golfista e a lateral, a do tenista.",
+          "resposta": true,
+          "explicacao": "Rizartrose e tenossinovite: artesãos."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "anamnese",
+        "palavra trocada"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Dor inflamatória × mecânica",
+      "verso": "**Inflamatória:** rigidez > 60 min, piora no repouso, melhora com exercício.\n**Mecânica:** < 30 min, piora com uso.",
+      "tags": [
+        "dor"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "V ou F — Oligoartrite acomete 5 ou mais articulações.",
+      "verso": "**FALSO.** **2 a 4**; 5 ou mais = poli.",
+      "tags": [
+        "padrão",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — O padrão da artrite reumatoide é migratório.",
+      "verso": "**FALSO.** **Aditivo**; migratório = febre reumática.",
+      "tags": [
+        "padrão",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Critérios de lombalgia inflamatória: quantos?",
+      "verso": "Calin **4/5** · Rudwaleit **2/4** · ASAS **4/5**.",
+      "tags": [
+        "lombalgia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "ASAS: os 5 itens",
+      "verso": "< 40 anos · insidioso · melhora com exercício · não melhora com repouso · dor noturna.",
+      "tags": [
+        "lombalgia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Artralgia × artrite",
+      "verso": "Dor × dor **com inflamação** (edema, calor, rubor).",
+      "tags": [
+        "dor",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Fibromialgia (critério da aula)",
+      "verso": "**11/18** pontos, **4 kg/cm²**.",
+      "tags": [
+        "fibromialgia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "GALS",
+      "verso": "**Gait, Arms, Legs, Spine.**",
+      "tags": [
+        "exame",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — A espondilite anquilosante é típica do idoso.",
+      "verso": "**FALSO.** Do **adulto jovem**; no idoso, osteoartrite.",
+      "tags": [
+        "epidemiologia",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Behçet e Kawasaki: populações",
+      "verso": "Behçet: **turcos**. Kawasaki: **asiáticos**.",
+      "tags": [
+        "epidemiologia",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,672 @@
+{
+  "id": "semio-end-tireoide",
+  "materia": "Semiologia clínica",
+  "grupo": "Sistema endócrino",
+  "tema": "Tireoide e paratireoide",
+  "modulo": "M4",
+  "fonte": "Aula de semiologia do sistema endócrino, provas de semiologia e banco de endócrino",
+  "criadoEm": "2026-12-01",
+  "roteiro": "**Palpação da tireoide:** paciente sentado, examinador **por trás**, **duas mãos**, pedindo para **deglutir**. Descrever volume, consistência, superfície, mobilidade à deglutição, dor; palpar **linfonodos cervicais**; **auscultar** (sopro = Graves).\n\n| | **Hipertireoidismo** | **Hipotireoidismo** |\n|---|---|---|\n| Geral | Calor, sudorese, perde peso **com apetite aumentado** | Frio, cansaço, ganha peso, lentidão |\n| Pele | Quente, fina, úmida | Fria, seca; cabelo e unhas quebradiços |\n| Coração | Taquicardia, FA, miocardiopatia | **Bradicardia**, derrame pericárdico |\n| Intestino | Motilidade ↑ | **Constipação**, íleo |\n| Sinais | **Tremor fino, unhas de Plummer, lid-lag** | **Mixedema** (não depressível), **macroglossia**, voz **grave e lenta**, **madarose**, túnel do carpo |\n\n- **Graves (Basedow):** bócio **difuso** tóxico + **oftalmopatia** + **mixedema pré-tibial**; sopro. **Plummer:** bócio **nodular** tóxico, **sem** exoftalmia.\n- **Unhas de Plummer** (onicólise) ≠ **doença de Plummer** (nódulo).\n- **Pemberton:** elevar os braços → **pletora facial** = bócio mergulhante (obstrui a circulação).\n- **Hipocalcemia** (pós-tireoidectomia): parestesias, câimbras, laringoespasmo. **Chvostek:** percutir o **facial** → contração da face. **Trousseau:** manguito acima da sistólica (~3 min) → **espasmo carpopedal**.\n- **Hiperparatireoidismo:** dores ósseas, fraturas, anorexia, arritmia, alterações psíquicas (lembre ossos, rins, abdome e psique).\n- A aula lista raquitismo (rosário, genu varum/valgo) em **hipo**paratireoidismo; a causa clássica é a **falta de vitamina D**. Na prova, \"hiperparatireoidismo com rosário raquítico\" foi dado como **errado**.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Paciente com formigamento nas mãos e pés e câimbras na mão direita, 10 dias após tireoidectomia. Que teste identifica a causa?",
+      "alternativas": [
+        {
+          "texto": "Tinel",
+          "correta": false,
+          "comentario": "Túnel do carpo."
+        },
+        {
+          "texto": "Trousseau",
+          "correta": true
+        },
+        {
+          "texto": "Percussão do nervo radial",
+          "correta": false
+        },
+        {
+          "texto": "Sinal da reza invertida",
+          "correta": false,
+          "comentario": "Phalen."
+        }
+      ],
+      "explicacao": "Retirada das paratireoides → **hipocalcemia**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "hipocalcemia"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial)"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Mulher de 24 anos após tireoidectomia total por carcinoma papilífero; o histopatológico mostrou as paratireoides na peça. Tem formigamento nas mãos e na língua. Marque a correta:",
+      "alternativas": [
+        {
+          "texto": "Os sintomas podem ser por hipocalcemia, com manobra de Chvostek positiva",
+          "correta": true
+        },
+        {
+          "texto": "Trousseau é a percussão do nervo facial",
+          "correta": false,
+          "comentario": "Isso é Chvostek."
+        },
+        {
+          "texto": "Espera-se perda de peso e intolerância ao calor pelo hipotireoidismo",
+          "correta": false,
+          "comentario": "Isso é hiper."
+        },
+        {
+          "texto": "A palpação de linfonodos cervicais não tem valor",
+          "correta": false
+        },
+        {
+          "texto": "Chvostek positivo indica hipercalcemia",
+          "correta": false
+        }
+      ],
+      "explicacao": "As erradas trocam Chvostek/Trousseau, hipo/hiper.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "hipocalcemia",
+        "palavra trocada"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial)"
+    },
+    {
+      "id": "b03",
+      "tipo": "caso_clinico",
+      "titulo": "Sistema endócrino: V ou F da prova",
+      "caso": "Cada item valia 0,20. Julgue como a banca:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "No DM tipo 1, 100% dos pacientes são sintomáticos.",
+          "resposta": true,
+          "explicacao": "A aula diz \"sintomas clássicos sempre presentes\"."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Bradicardia, psicose e tremor são sintomas característicos do hipotireoidismo primário.",
+          "resposta": true,
+          "explicacao": "Gabarito oficial: **verdadeiro**. Atenção: bradicardia e psicose (\"loucura mixedematosa\") sim; **tremor** é bem mais típico do **hiper**. Marque como a banca."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A pesquisa de retinopatia deve começar logo após o diagnóstico de DM tipo 2.",
+          "resposta": true,
+          "explicacao": "No DM1, após ~5 anos."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O sinal de Trousseau corresponde ao hipoparatireoidismo.",
+          "resposta": true,
+          "explicacao": "Hipocalcemia."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Nas lesões hipofisárias volumosas pode haver hemianopsia bitemporal.",
+          "resposta": true,
+          "explicacao": "Compressão do quiasma."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "V ou F"
+      ],
+      "referencia": "Prova de semiologia (gabarito oficial)"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Unhas de Plummer, tremor fino e lid-lag são mais comuns em:",
+      "alternativas": [
+        {
+          "texto": "Hipotireoidismo",
+          "correta": false
+        },
+        {
+          "texto": "Hipertireoidismo",
+          "correta": true
+        }
+      ],
+      "explicacao": "Sinais de tireotoxicose.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "prova semiologia",
+        "tireoide"
+      ],
+      "referencia": "Questão de prova (formulário corrigido)",
+      "imagem": "img/semio/end-unha.jpg"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "A doença de Basedow-Graves associa-se a:",
+      "alternativas": [
+        {
+          "texto": "Bócio nodular tóxico",
+          "correta": false,
+          "comentario": "Plummer."
+        },
+        {
+          "texto": "Adenoma",
+          "correta": false
+        },
+        {
+          "texto": "Adenocarcinoma",
+          "correta": false
+        },
+        {
+          "texto": "Bócio difuso",
+          "correta": true
+        }
+      ],
+      "explicacao": "Tríade: **bócio difuso tóxico, oftalmopatia, mixedema pré-tibial**. O bócio é a manifestação mais comum.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "Graves"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Qual NÃO é sinal clássico de Graves?",
+      "alternativas": [
+        {
+          "texto": "Sopro sobre a tireoide",
+          "correta": false
+        },
+        {
+          "texto": "Exoftalmia",
+          "correta": false
+        },
+        {
+          "texto": "Unhas de Plummer",
+          "correta": false
+        },
+        {
+          "texto": "Mixedema pré-tibial",
+          "correta": false
+        },
+        {
+          "texto": "Fenômeno de Raynaud",
+          "correta": true
+        }
+      ],
+      "explicacao": "Raynaud é de colagenose (esclerodermia).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "Graves"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "Qual característica NÃO é encontrada na DOENÇA de Plummer?",
+      "alternativas": [
+        {
+          "texto": "Bócio",
+          "correta": false
+        },
+        {
+          "texto": "Taquicardia",
+          "correta": false
+        },
+        {
+          "texto": "Hipermetabolismo",
+          "correta": false
+        },
+        {
+          "texto": "Exoftalmia",
+          "correta": true
+        },
+        {
+          "texto": "Agitação",
+          "correta": false
+        }
+      ],
+      "explicacao": "Exoftalmia é de **Graves** (autoimune).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "Plummer"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+    },
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "enunciado": "A palpação da tireoide, segundo o banco, deve ser feita:",
+      "alternativas": [
+        {
+          "texto": "De frente, com uma mão, deglutindo",
+          "correta": false
+        },
+        {
+          "texto": "De frente, com duas mãos, sem deglutir",
+          "correta": false
+        },
+        {
+          "texto": "De costas, com uma mão, sem deglutir",
+          "correta": false
+        },
+        {
+          "texto": "Paciente sentado de costas para nós, duas mãos, deglutindo",
+          "correta": true
+        },
+        {
+          "texto": "Todas",
+          "correta": false
+        }
+      ],
+      "explicacao": "A abordagem posterior é a esperada (a anterior também existe).",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "exame"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida (3 versões)",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b09",
+      "tipo": "multipla",
+      "enunciado": "A voz do paciente com mixedema é:",
+      "alternativas": [
+        {
+          "texto": "Aguda",
+          "correta": false
+        },
+        {
+          "texto": "Rápida e aguda",
+          "correta": false
+        },
+        {
+          "texto": "Grave, com fala lenta",
+          "correta": true
+        },
+        {
+          "texto": "Grave, com fala rápida",
+          "correta": false
+        }
+      ],
+      "explicacao": "Infiltração das pregas vocais + lentidão.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "hipotireoidismo"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+    },
+    {
+      "id": "b10",
+      "tipo": "multipla",
+      "enunciado": "Madarose significa:",
+      "alternativas": [
+        {
+          "texto": "Cegueira bilateral",
+          "correta": false
+        },
+        {
+          "texto": "Cegueira unilateral",
+          "correta": false
+        },
+        {
+          "texto": "Sinal de hipertireoidismo",
+          "correta": false
+        },
+        {
+          "texto": "Perda de pelos das sobrancelhas (no hipotireoidismo, do terço lateral)",
+          "correta": true
+        },
+        {
+          "texto": "Hipertricose auricular",
+          "correta": false
+        }
+      ],
+      "explicacao": "A rigor, madarose é perda de **cílios e/ou sobrancelhas**; o banco usa sobrancelhas. Também ocorre na **hanseníase**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "hipotireoidismo"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida; duas versões unificadas"
+    },
+    {
+      "id": "b11",
+      "tipo": "multipla",
+      "enunciado": "Macroglossia deve lembrar:",
+      "alternativas": [
+        {
+          "texto": "Ausência de reflexo aquileu",
+          "correta": false
+        },
+        {
+          "texto": "Mixedema",
+          "correta": true
+        },
+        {
+          "texto": "Bradicardia",
+          "correta": false
+        },
+        {
+          "texto": "Diarreia",
+          "correta": false
+        },
+        {
+          "texto": "Ausência do bicipital",
+          "correta": false
+        }
+      ],
+      "explicacao": "Também acromegalia e amiloidose.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "hipotireoidismo"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+    },
+    {
+      "id": "b12",
+      "tipo": "multipla",
+      "enunciado": "São manifestações do hipotireoidismo, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Letargia",
+          "correta": false
+        },
+        {
+          "texto": "Inapetência",
+          "correta": false
+        },
+        {
+          "texto": "Pele seca",
+          "correta": false
+        },
+        {
+          "texto": "Ganho ponderal",
+          "correta": false
+        },
+        {
+          "texto": "Intolerância ao calor",
+          "correta": true
+        }
+      ],
+      "explicacao": "É intolerância ao **frio**.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "hipotireoidismo",
+        "palavra trocada"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+    },
+    {
+      "id": "b13",
+      "tipo": "multipla",
+      "enunciado": "Após tireoidectomia subtotal: parestesias nos lábios, câimbras e laringoespasmo. Diagnóstico:",
+      "alternativas": [
+        {
+          "texto": "Hipocalcemia",
+          "correta": true
+        },
+        {
+          "texto": "Hipopotassemia",
+          "correta": false
+        },
+        {
+          "texto": "Hiperpotassemia",
+          "correta": false
+        },
+        {
+          "texto": "Hiponatremia",
+          "correta": false
+        },
+        {
+          "texto": "Acidose respiratória",
+          "correta": false
+        }
+      ],
+      "explicacao": "Lesão/retirada das paratireoides.",
+      "dificuldade": "facil",
+      "tags": [
+        "banco de questões",
+        "hipocalcemia"
+      ],
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Ao elevar os braços, o paciente com bócio fica com a face pletórica. O sinal e o significado são:",
+      "alternativas": [
+        {
+          "texto": "Chvostek; hipocalcemia",
+          "correta": false
+        },
+        {
+          "texto": "Pemberton; bócio mergulhante obstruindo a circulação",
+          "correta": true
+        },
+        {
+          "texto": "Trousseau; hipocalcemia",
+          "correta": false
+        },
+        {
+          "texto": "Plummer; hipertireoidismo",
+          "correta": false
+        }
+      ],
+      "explicacao": "O bócio \"tampona\" a abertura superior do tórax.",
+      "dificuldade": "facil",
+      "tags": [
+        "bócio"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "caso_clinico",
+      "titulo": "Dois pacientes",
+      "caso": "**A:** mulher de 37 anos, calor, sudorese, perdeu 7 kg em 2 meses com mais apetite; pele quente e tremor. **B:** homem de 28 anos, lentidão, ganho de peso, pele fria, edema periorbitário e palidez.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "A e B têm, respectivamente:",
+          "alternativas": [
+            {
+              "texto": "Hipo e hiper",
+              "correta": false
+            },
+            {
+              "texto": "Hiper e hipotireoidismo",
+              "correta": true
+            },
+            {
+              "texto": "Ambos hiper",
+              "correta": false
+            },
+            {
+              "texto": "Diabetes e Cushing",
+              "correta": false
+            }
+          ],
+          "explicacao": "Peso ↓ com apetite ↑ = hiper."
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "O edema do paciente B é:",
+          "alternativas": [
+            {
+              "texto": "Mole e depressível",
+              "correta": false
+            },
+            {
+              "texto": "Mixedematoso, não depressível",
+              "correta": true
+            },
+            {
+              "texto": "Inflamatório",
+              "correta": false
+            },
+            {
+              "texto": "Linfedema por filariose",
+              "correta": false
+            }
+          ],
+          "explicacao": "Acúmulo de **glicosaminoglicanos**."
+        }
+      ],
+      "dificuldade": "medio",
+      "tags": [
+        "tireoide"
+      ],
+      "referencia": "Casos da aula de endócrino"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Como palpar a tireoide",
+      "verso": "Examinador **por trás**, duas mãos, paciente **deglutindo**.",
+      "tags": [
+        "exame",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Graves × Plummer (doença)",
+      "verso": "**Graves:** difuso, oftalmopatia, mixedema pré-tibial, sopro.\n**Plummer:** nodular, **sem** exoftalmia.",
+      "tags": [
+        "tireoide"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — Unhas de Plummer são sinal de hipotireoidismo.",
+      "verso": "**FALSO.** De **hiper**tireoidismo (onicólise).",
+      "tags": [
+        "tireoide",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — Chvostek é pesquisado com o manguito do esfigmomanômetro.",
+      "verso": "**FALSO.** Com manguito é **Trousseau**; Chvostek = percutir o **facial**.",
+      "tags": [
+        "hipocalcemia",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Chvostek e Trousseau indicam",
+      "verso": "**Hipocalcemia** (hipoparatireoidismo pós-cirúrgico).",
+      "tags": [
+        "hipocalcemia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — O mixedema é depressível (Godet positivo).",
+      "verso": "**FALSO.** É **não depressível**.",
+      "tags": [
+        "hipotireoidismo",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Perda de peso com apetite aumentado",
+      "verso": "**Hipertireoidismo** ou **diabetes**.",
+      "tags": [
+        "tireoide",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Pemberton",
+      "verso": "Elevar os braços → **pletora facial** = bócio mergulhante.",
+      "tags": [
+        "bócio",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — No hipotireoidismo há intolerância ao calor.",
+      "verso": "**FALSO.** Ao **frio**.",
+      "tags": [
+        "hipotireoidismo",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Perda do terço lateral das sobrancelhas",
+      "verso": "**Madarose** → hipotireoidismo, hanseníase.",
+      "tags": [
+        "hipotireoidismo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "A maioria dos nódulos tireoidianos à cintilografia é",
+      "verso": "**Fria** (hipofuncionante).",
+      "tags": [
+        "bócio",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "V ou F — A exoftalmia ocorre no bócio nodular tóxico.",
+      "verso": "**FALSO.** Só em **Graves**.",
+      "tags": [
+        "tireoide",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "Dores ósseas, fraturas, letargia e arritmia",
+      "verso": "**Hiperparatireoidismo** (hipercalcemia).",
+      "tags": [
+        "paratireoide",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

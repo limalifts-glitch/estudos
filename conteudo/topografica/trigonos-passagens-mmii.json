@@ -1,0 +1,369 @@
+{
+  "id": "topo-trigonos-mmii",
+  "materia": "ICTC",
+  "grupo": "Anatomia: compartimentos, trígonos e clínica",
+  "tema": "Trígonos, canais e forames do membro inferior",
+  "modulo": "M4",
+  "fonte": "Aprofundamento em anatomia topográfica (nível de anatomia clínica), a partir dos temas das provas e das aulas",
+  "criadoEm": "2026-12-01",
+  "roteiro": "| Região | Limites | Conteúdo / clínica |\n|---|---|---|\n| **Trígono femoral** | Lig. inguinal, sartório, adutor longo | NAVL |\n| **Bainha femoral** | Compartimentos: lateral **artéria**, intermédio **veia**, medial **canal femoral** | O **nervo fica fora** |\n| **Anel femoral** | Ant.: lig. inguinal · Post.: **pectíneo** · Medial: **lacunar** · Lateral: **veia femoral** | **Hérnia femoral** (estrangula fácil); linfonodo de Cloquet |\n| **Lacuna muscular × vascular** | Sob o ligamento inguinal, separadas pelo arco iliopectíneo | Muscular: **iliopsoas + n. femoral** · Vascular: vasos |\n| **Canal dos adutores** | Ant.lateral: **vasto medial** · Post.: adutores longo/magno · Teto: **sartório** | Vasos femorais, **n. safeno**, n. do vasto medial |\n| **Hiato dos adutores** | Adutor magno | Femorais → **poplíteos**; o **safeno não passa** |\n| **Forame isquiático maior** | Incisura + lig. **sacroespinal** | Suprapiriforme: glúteos superiores. Infra: isquiático, pudendo... |\n| **Forame isquiático menor** | Sacroespinal + sacrotuberal | **Pudendo** e pudendos internos **entram** no períneo; tendão do obturador interno |\n| **Canal obturatório** | Membrana obturadora | N. e vasos obturatórios (dor na face medial da coxa/joelho) |\n| **Fossa poplítea** | Bíceps, semis, gastrocnêmios | Tibial, veia, artéria |\n| **Túnel do tarso** | Maléolo medial, calcâneo, retináculo dos flexores | **T**ibial posterior, FL**D**, **A**rtéria, **N**ervo tibial, FL**H** (anterior → posterior) |\n| **Trígono lombar (Petit)** | Crista ilíaca, latíssimo, oblíquo externo | Hérnia lombar |\n| **Hesselbach** | Reto, lig. inguinal, epigástricos inferiores | Hérnia direta |\n| **Fossa isquioanal** | Obturador interno, levantador do ânus, pele | Gordura; **canal pudendo (Alcock)** na parede lateral; abscessos |\n\n**Triângulos cirúrgicos da virilha (visão interna):** \"triângulo da **desgraça**\" (entre ducto deferente e vasos gonadais) = vasos ilíacos externos; \"triângulo da **dor**\" (lateral aos vasos gonadais) = nervos.",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Mulher idosa com tumoração dolorosa ABAIXO e LATERAL ao tubérculo púbico, irredutível. O limite lateral do anel por onde sai a hérnia é:",
+      "alternativas": [
+        {
+          "texto": "Ligamento lacunar",
+          "correta": false,
+          "comentario": "Medial."
+        },
+        {
+          "texto": "Veia femoral",
+          "correta": true
+        },
+        {
+          "texto": "Artéria femoral",
+          "correta": false
+        },
+        {
+          "texto": "Nervo femoral",
+          "correta": false
+        }
+      ],
+      "explicacao": "Hérnia **femoral**: 3 limites rígidos (inguinal, pectíneo, lacunar) e a veia lateralmente → **estrangula**.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "hérnias"
+      ]
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "A bainha femoral, de lateral para medial, contém:",
+      "alternativas": [
+        {
+          "texto": "Nervo, artéria, veia",
+          "correta": false
+        },
+        {
+          "texto": "Artéria, veia, canal femoral",
+          "correta": true
+        },
+        {
+          "texto": "Veia, artéria, canal",
+          "correta": false
+        },
+        {
+          "texto": "Canal, veia, artéria",
+          "correta": false
+        }
+      ],
+      "explicacao": "O nervo está **fora** (lacuna muscular).",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "trígono femoral",
+        "palavra trocada"
+      ]
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "NÃO atravessa o hiato dos adutores:",
+      "alternativas": [
+        {
+          "texto": "Artéria femoral",
+          "correta": false
+        },
+        {
+          "texto": "Veia femoral",
+          "correta": false
+        },
+        {
+          "texto": "Nervo safeno",
+          "correta": true
+        },
+        {
+          "texto": "Nenhum: todos passam",
+          "correta": false
+        }
+      ],
+      "explicacao": "O safeno sai do canal perfurando a fáscia e segue com a **safena magna**.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "canal dos adutores"
+      ]
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "A estrutura que sai pelo forame isquiático MAIOR e entra pelo MENOR é:",
+      "alternativas": [
+        {
+          "texto": "Isquiático",
+          "correta": false
+        },
+        {
+          "texto": "Glúteo superior",
+          "correta": false
+        },
+        {
+          "texto": "Nervo pudendo",
+          "correta": true
+        },
+        {
+          "texto": "Cutâneo femoral posterior",
+          "correta": false
+        }
+      ],
+      "explicacao": "Contorna a **espinha isquiática** (local do bloqueio) e entra no canal de Alcock.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "glútea"
+      ]
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Ordem no túnel do tarso, de anterior para posterior:",
+      "alternativas": [
+        {
+          "texto": "Tibial posterior, FLD, artéria, nervo, FLH",
+          "correta": true
+        },
+        {
+          "texto": "FLH, nervo, artéria, FLD, tibial posterior",
+          "correta": false
+        },
+        {
+          "texto": "FLD, tibial posterior, nervo, artéria, FLH",
+          "correta": false
+        },
+        {
+          "texto": "Artéria, nervo, tibial posterior, FLD, FLH",
+          "correta": false
+        }
+      ],
+      "explicacao": "\"**T**om, **D**ick **an**d **H**arry\".",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "tornozelo"
+      ],
+      "fixarOrdem": true
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "O teto do canal dos adutores é formado pelo:",
+      "alternativas": [
+        {
+          "texto": "Vasto medial",
+          "correta": false
+        },
+        {
+          "texto": "Adutor longo",
+          "correta": false
+        },
+        {
+          "texto": "Sartório",
+          "correta": true
+        },
+        {
+          "texto": "Grácil",
+          "correta": false
+        }
+      ],
+      "explicacao": "Por isso \"canal **subsartorial**\"; local do bloqueio do safeno.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "canal dos adutores"
+      ]
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "Abscesso na fossa isquioanal fica próximo do nervo:",
+      "alternativas": [
+        {
+          "texto": "Obturatório",
+          "correta": false
+        },
+        {
+          "texto": "Pudendo (canal de Alcock, na parede lateral)",
+          "correta": true
+        },
+        {
+          "texto": "Femoral",
+          "correta": false
+        },
+        {
+          "texto": "Ilioinguinal",
+          "correta": false
+        }
+      ],
+      "explicacao": "Parede lateral = fáscia do obturador interno.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "períneo"
+      ]
+    },
+    {
+      "id": "q08",
+      "tipo": "multipla",
+      "enunciado": "Dor na face medial da coxa que piora com extensão e abdução, em idosa magra com obstrução intestinal (Howship-Romberg), sugere hérnia:",
+      "alternativas": [
+        {
+          "texto": "Femoral",
+          "correta": false
+        },
+        {
+          "texto": "Obturatória",
+          "correta": true
+        },
+        {
+          "texto": "Inguinal direta",
+          "correta": false
+        },
+        {
+          "texto": "De Spiegel",
+          "correta": false
+        }
+      ],
+      "explicacao": "Compressão do **n. obturatório** no canal obturatório.",
+      "dificuldade": "dificil",
+      "tags": [
+        "aprofundamento",
+        "hérnias"
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Anel femoral: limites",
+      "verso": "**Ant.:** inguinal · **Post.:** pectíneo · **Medial:** lacunar · **Lateral:** veia femoral.",
+      "tags": [
+        "aprofundamento",
+        "hérnias"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "V ou F — O limite lateral do anel femoral é o ligamento lacunar.",
+      "verso": "**FALSO.** Lateral = **veia femoral**; lacunar = **medial**.",
+      "tags": [
+        "aprofundamento",
+        "hérnias",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Lacuna muscular × vascular",
+      "verso": "**Muscular:** iliopsoas + n. femoral. **Vascular:** vasos femorais.",
+      "tags": [
+        "aprofundamento",
+        "trígono femoral",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Túnel do tarso: ordem",
+      "verso": "Tibial posterior → FLD → **artéria** → **nervo** → FLH.",
+      "tags": [
+        "aprofundamento",
+        "tornozelo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — O nervo safeno atravessa o hiato dos adutores.",
+      "verso": "**FALSO.** **Não**; só os vasos femorais.",
+      "tags": [
+        "aprofundamento",
+        "canal dos adutores",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Canal dos adutores: paredes",
+      "verso": "Vasto medial, adutores longo/magno, teto **sartório**.",
+      "tags": [
+        "aprofundamento",
+        "canal dos adutores",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Nervo que sai pelo isquiático maior e entra pelo menor",
+      "verso": "**Pudendo.**",
+      "tags": [
+        "aprofundamento",
+        "glútea",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Canal de Alcock",
+      "verso": "Na parede **lateral** da fossa isquioanal: n. e vasos **pudendos**.",
+      "tags": [
+        "aprofundamento",
+        "períneo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Hérnia inguinal × femoral pelo tubérculo púbico",
+      "verso": "**Inguinal:** acima e medial. **Femoral:** abaixo e **lateral**.",
+      "tags": [
+        "aprofundamento",
+        "hérnias",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Trígono lombar de Petit",
+      "verso": "Crista ilíaca, latíssimo, oblíquo externo.",
+      "tags": [
+        "aprofundamento",
+        "parede",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "V ou F — O nervo femoral está dentro da bainha femoral.",
+      "verso": "**FALSO.** Fica **fora**, lateral.",
+      "tags": [
+        "aprofundamento",
+        "trígono femoral",
+        "V ou F"
+      ]
+    }
+  ]
+}
