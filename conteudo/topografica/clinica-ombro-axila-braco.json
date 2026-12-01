@@ -1,0 +1,538 @@
+{
+  "id": "topo-clinica-ombro-braco",
+  "materia": "ICTC",
+  "grupo": "Anatomia: compartimentos, trígonos e clínica",
+  "tema": "Clínica: ombro, axila e braço",
+  "modulo": "M4",
+  "fonte": "Texto próprio, conferido em Moore (Anatomia Orientada para a Clínica, 8ª ed.) e Gray (40ª ed.)",
+  "criadoEm": "2026-12-01",
+  "roteiro": "| Situação | O que lembrar |\n|---|---|\n| **Ligadura da axilar** | Tolerada **proximal** à subescapular (o fluxo **inverte** na subescapular). Perigosa entre a **subescapular e a braquial profunda** |\n| **Compressão** | 3ª parte da axilar contra o **úmero**; braquial: **medial**, no meio do braço |\n| **Ferida da veia axilar** | Risco de **embolia gasosa** |\n| **Clampe da braquial** | Melhor tolerado **distal** à braquial profunda (colaterais do cotovelo) |\n| **Linfonodos umerais** | Primeiros a aumentar na infecção do membro superior |\n\n| Lesão | Quadro |\n|---|---|\n| **Erb** (C5–C6) | Ângulo pescoço-ombro aberto; braço aduzido, rodado medialmente, cotovelo estendido, **gorjeta** |\n| **Klumpke** (C8–T1) | Tração do braço para **cima**; músculos curtos da mão; **garra** |\n| **Hiperabdução** | Compressão sob o **processo coracoide/peitoral menor** |\n| **Torácico longo** | Serrátil anterior → **escápula alada** |\n| **Dorsal da escápula** | Romboides → escápula **afastada** da linha mediana |\n| **Toracodorsal** | Latíssimo: não escala nem usa muleta; **sem** deformidade |\n| **Axilar** | Deltoide atrofia: ombro **achatado**; perde a sensibilidade da parte lateral superior do braço |\n| **Musculocutâneo** | Flexão e supinação **enfraquecidas, não abolidas** (braquiorradial e supinador, do radial) |\n| **Radial no sulco** | Tríceps **enfraquecido** (cabeça medial), não paralisado; **punho caído** |\n\n| Lesão mecânica | O que lembrar |\n|---|---|\n| **Manguito** | **Supraespinal** é o mais lesado: não **inicia** a abdução, mas a mantém depois de ~15° |\n| **Acromioclavicular** | Gravidade = ruptura do ligamento **coracoclavicular** |\n| **Luxação do ombro** | Sai por **baixo** (cápsula sem reforço), mas é classificada como **anterior** |\n| **Popeye** | Ruptura da cabeça **longa** do bíceps (tubérculo **supraglenoidal**) |\n| **Reflexo bicipital** | **C5–C6** (musculocutâneo) |\n| **Isquemia do antebraço** | Cerca de **6 h** → Volkmann |",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Homem não consegue INICIAR a abdução do ombro, mas a sustenta quando o examinador leva o braço até cerca de 15°. Estrutura lesada:",
+      "alternativas": [
+        {
+          "texto": "Deltoide",
+          "correta": false
+        },
+        {
+          "texto": "Supraespinal",
+          "correta": true
+        },
+        {
+          "texto": "Subescapular",
+          "correta": false
+        },
+        {
+          "texto": "Redondo menor",
+          "correta": false
+        }
+      ],
+      "explicacao": "O supraespinal inicia a abdução; o deltoide assume depois.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "ombro"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "A gravidade da luxação acromioclavicular (\"ombro separado\") depende principalmente da ruptura do ligamento:",
+      "alternativas": [
+        {
+          "texto": "Coracoacromial",
+          "correta": false
+        },
+        {
+          "texto": "Coracoumeral",
+          "correta": false
+        },
+        {
+          "texto": "Coracoclavicular",
+          "correta": true
+        },
+        {
+          "texto": "Esternoclavicular",
+          "correta": false
+        }
+      ],
+      "explicacao": "Sem ele, o peso do membro faz o ombro cair e o acrômio fica abaixo da clavícula.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "ombro"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "A luxação do ombro é descrita como ANTERIOR, mas a cabeça do úmero costuma sair pela parte mais fraca da cápsula, que é a:",
+      "alternativas": [
+        {
+          "texto": "Superior",
+          "correta": false
+        },
+        {
+          "texto": "Posterior",
+          "correta": false
+        },
+        {
+          "texto": "Inferior",
+          "correta": true
+        },
+        {
+          "texto": "Lateral",
+          "correta": false
+        }
+      ],
+      "explicacao": "Não há manguito embaixo; depois a cabeça é puxada para a frente.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "ombro"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Lesão isolada do nervo musculocutâneo. É esperado:",
+      "alternativas": [
+        {
+          "texto": "Flexão do cotovelo abolida",
+          "correta": false
+        },
+        {
+          "texto": "Flexão do cotovelo e supinação enfraquecidas, com perda sensitiva na face lateral do antebraço",
+          "correta": true
+        },
+        {
+          "texto": "Perda da pronação",
+          "correta": false
+        },
+        {
+          "texto": "Punho caído",
+          "correta": false
+        }
+      ],
+      "explicacao": "O **braquiorradial** ainda flete e o **supinador** ainda supina: os dois são do radial.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "nervos"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Na fratura da diáfise do úmero com lesão do radial no sulco, o tríceps:",
+      "alternativas": [
+        {
+          "texto": "Fica totalmente paralisado",
+          "correta": false,
+          "comentario": "Isso é lesão na axila."
+        },
+        {
+          "texto": "Fica apenas enfraquecido, por perda da cabeça medial",
+          "correta": true
+        },
+        {
+          "texto": "É sempre poupado por completo",
+          "correta": false
+        },
+        {
+          "texto": "Passa a depender do ulnar",
+          "correta": false
+        }
+      ],
+      "explicacao": "Os ramos das cabeças longa e lateral saem antes. A marca é o **punho caído**. Muitas provas simplificam como \"tríceps poupado\".",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "nervos"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "Após esvaziamento axilar, a paciente perde força para fazer barra e para usar muleta, sem escápula alada. Nervo:",
+      "alternativas": [
+        {
+          "texto": "Torácico longo",
+          "correta": false,
+          "comentario": "Daria escápula alada."
+        },
+        {
+          "texto": "Toracodorsal",
+          "correta": true
+        },
+        {
+          "texto": "Axilar",
+          "correta": false
+        },
+        {
+          "texto": "Peitoral medial",
+          "correta": false
+        }
+      ],
+      "explicacao": "Latíssimo do dorso: extensão, adução e rotação medial.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "nervos"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "Ferida axilar em que o ar pode ser aspirado para a circulação (embolia gasosa):",
+      "alternativas": [
+        {
+          "texto": "Artéria axilar",
+          "correta": false
+        },
+        {
+          "texto": "Veia axilar",
+          "correta": true
+        },
+        {
+          "texto": "Artéria braquial",
+          "correta": false
+        },
+        {
+          "texto": "Nervo axilar",
+          "correta": false
+        }
+      ],
+      "explicacao": "É calibrosa, exposta e tem pressão baixa.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "vasos"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q08",
+      "tipo": "multipla",
+      "enunciado": "A escápula de um lado está mais AFASTADA da linha mediana, sem ficar alada. Nervo:",
+      "alternativas": [
+        {
+          "texto": "Torácico longo",
+          "correta": false
+        },
+        {
+          "texto": "Supraescapular",
+          "correta": false
+        },
+        {
+          "texto": "Dorsal da escápula",
+          "correta": true
+        },
+        {
+          "texto": "Axilar",
+          "correta": false
+        }
+      ],
+      "explicacao": "Romboides.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "nervos"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q09",
+      "tipo": "caso_clinico",
+      "titulo": "Palavra trocada no ombro e no braço",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A paralisia de Erb atinge C8–T1.",
+          "resposta": false,
+          "explicacao": "Erb = **C5–C6**; Klumpke = **C8–T1**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A cabeça CURTA do bíceps é a que rompe no sinal de Popeye.",
+          "resposta": false,
+          "explicacao": "A **longa**, no tubérculo supraglenoidal."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A compressão da artéria braquial no meio do braço é feita contra a face medial do úmero.",
+          "resposta": true,
+          "explicacao": "Ela é medial ao úmero e só fica anterior perto do cotovelo."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A ligadura da axilar é melhor tolerada DISTAL à subescapular.",
+          "resposta": false,
+          "explicacao": "**Proximal** à subescapular, para a rede da escápula funcionar."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na luxação do ombro, o nervo mais ameaçado é o axilar.",
+          "resposta": true,
+          "explicacao": "Está junto do colo cirúrgico; testa-se a pele sobre a parte inferior do deltoide."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "palavra trocada"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q10",
+      "tipo": "caso_clinico",
+      "titulo": "Queda de moto",
+      "caso": "Motociclista cai sobre o ombro, com a cabeça forçada para o lado oposto. O membro superior fica pendente, em adução e rotação medial, com o cotovelo estendido.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "Raízes lesadas:",
+          "alternativas": [
+            {
+              "texto": "C5–C6",
+              "correta": true
+            },
+            {
+              "texto": "C6–C7",
+              "correta": false
+            },
+            {
+              "texto": "C7–C8",
+              "correta": false
+            },
+            {
+              "texto": "C8–T1",
+              "correta": false
+            }
+          ],
+          "explicacao": "Aumento do ângulo entre pescoço e ombro = plexo **superior**.",
+          "fixarOrdem": true
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "Reflexo mais provavelmente ausente:",
+          "alternativas": [
+            {
+              "texto": "Bicipital",
+              "correta": true
+            },
+            {
+              "texto": "Tricipital",
+              "correta": false
+            },
+            {
+              "texto": "Patelar",
+              "correta": false
+            },
+            {
+              "texto": "Aquileu",
+              "correta": false
+            }
+          ],
+          "explicacao": "Bicipital = C5–C6 (tricipital = C6–C8, principalmente C7)."
+        }
+      ],
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "clínica"
+      ],
+      "referencia": "Moore, 8ª ed."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Não inicia a abdução, mas a sustenta",
+      "verso": "**Supraespinal.**\n\n**Não confunda:** o **deltoide** continua o movimento.",
+      "tags": [
+        "aprofundamento",
+        "ombro",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Ligamento que define a gravidade da luxação acromioclavicular",
+      "verso": "**Coracoclavicular.**\n\n**Não confunda:** o coracoacromial forma o arco sobre o úmero.",
+      "tags": [
+        "aprofundamento",
+        "ombro",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — A cabeça do úmero costuma sair pela parte SUPERIOR da cápsula.",
+      "verso": "**FALSO.** Pela **inferior**; em cima há o arco coracoacromial e o manguito.",
+      "tags": [
+        "aprofundamento",
+        "ombro",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Erb: raízes e postura",
+      "verso": "**C5–C6**; aduzido, rodado medialmente, cotovelo estendido (gorjeta).\n\n**Não confunda:** Klumpke = **C8–T1**, garra.",
+      "tags": [
+        "aprofundamento",
+        "plexo braquial",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Escápula alada × escápula afastada",
+      "verso": "Alada = **torácico longo**; afastada = **dorsal da escápula**.",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Não escala, não usa muleta",
+      "verso": "**Toracodorsal** (latíssimo).",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Ombro achatado",
+      "verso": "**Axilar** (atrofia do deltoide).",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — Na lesão do musculocutâneo a flexão do cotovelo fica abolida.",
+      "verso": "**FALSO.** Só **enfraquece**: o braquiorradial (radial) ainda flete.",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — A lesão do radial no sulco paralisa as três cabeças do tríceps.",
+      "verso": "**FALSO.** Só **enfraquece** (cabeça medial). A paralisia completa é na **axila**.",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Sinal de Popeye",
+      "verso": "Ruptura da cabeça **longa** do bíceps (tubérculo supraglenoidal).",
+      "tags": [
+        "aprofundamento",
+        "braço",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Trecho perigoso para ligar a axilar",
+      "verso": "Entre a **subescapular e a braquial profunda**.",
+      "tags": [
+        "aprofundamento",
+        "vasos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Em que artéria o fluxo inverte na ligadura da axilar?",
+      "verso": "**Subescapular** (pela circunflexa da escápula).",
+      "tags": [
+        "aprofundamento",
+        "vasos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "Onde comprimir a artéria braquial?",
+      "verso": "Face **medial** do úmero, no meio do braço.",
+      "tags": [
+        "aprofundamento",
+        "vasos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c14",
+      "tipo": "basico",
+      "frente": "Risco da ferida da veia axilar",
+      "verso": "**Embolia gasosa.**",
+      "tags": [
+        "aprofundamento",
+        "vasos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c15",
+      "tipo": "basico",
+      "frente": "V ou F — Ramos da axilar: 1ª parte = 1, 2ª = 2, 3ª = 3.",
+      "verso": "**VERDADEIRO.** 1ª: torácica superior; 2ª: toracoacromial e torácica lateral; 3ª: subescapular e as duas circunflexas do úmero.",
+      "tags": [
+        "aprofundamento",
+        "vasos",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c16",
+      "tipo": "basico",
+      "frente": "Reflexo bicipital",
+      "verso": "**C5–C6**, musculocutâneo.\n\n**Não confunda:** tricipital = principalmente **C7**, radial.",
+      "tags": [
+        "aprofundamento",
+        "reflexos",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

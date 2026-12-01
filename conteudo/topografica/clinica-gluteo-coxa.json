@@ -1,0 +1,464 @@
+{
+  "id": "topo-clinica-gluteo-coxa",
+  "materia": "ICTC",
+  "grupo": "Anatomia: compartimentos, trígonos e clínica",
+  "tema": "Clínica: região glútea e coxa",
+  "modulo": "M4",
+  "fonte": "Texto próprio, conferido em Moore (Anatomia Orientada para a Clínica, 8ª ed.) e Gray (40ª ed.)",
+  "criadoEm": "2026-12-01",
+  "roteiro": "| Ponto | Onde |\n|---|---|\n| **Pulso femoral** | Meio da linha **EIAS–sínfise púbica**, logo abaixo do ligamento inguinal |\n| **Veia femoral** | **Medial** à artéria (base do trígono) |\n| **Hiato safeno** | Cerca de **4 cm inferolateral** ao tubérculo púbico |\n| **Nervo isquiático** | Meio da linha **trocanter maior–túber isquiático** |\n| **Piriforme** (margem superior) | Linha EIPS–trocanter maior: chave da região |\n| **Injeção glútea** | Quadrante **superolateral** (acima da linha EIPS–trocanter) |\n| **Divisão do isquiático** | Perto do ângulo superior da fossa poplítea; Moore: entre os terços **médio e inferior** da coxa |\n\n| Situação | O que lembrar |\n|---|---|\n| **\"Veia femoral superficial\"** | Nome enganoso: é veia **profunda** (trombose = TVP) |\n| **Abscesso do psoas** | Desce até a virilha e simula **hérnia femoral** |\n| **Hérnia femoral** | **Inferolateral** ao tubérculo púbico; mulher; estrangula na borda do **lacunar** |\n| **Artéria obturatória acessória** | Cerca de **20%**; risco na hérnia femoral |\n| **Anastomose cruzada** | Circunflexas femorais **medial e lateral**, **glútea inferior** e **1ª perfurante** |\n| **Glúteo superior** | **Trendelenburg**: a pelve cai do lado **oposto** (do pé no ar) |\n| **Glúteo inferior** | Dificuldade para subir escada e levantar da cadeira |\n| **Variação** | Cerca de **12%**: a divisão **fibular** perfura o piriforme |\n| **Luxação posterior do quadril** | Flexão + adução + rotação medial; isquiático em risco |\n| **Reflexo patelar** | **L2–L4** (femoral) |\n\n**Canal dos adutores:** anterolateral = vasto medial; posterior = adutores longo e magno; teto (medial) = **sartório** e fáscia subsartorial.",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "O pulso femoral é palpado no ponto médio entre:",
+      "alternativas": [
+        {
+          "texto": "EIAS e tubérculo púbico",
+          "correta": false
+        },
+        {
+          "texto": "EIAS e sínfise púbica",
+          "correta": true
+        },
+        {
+          "texto": "EIPS e trocanter maior",
+          "correta": false
+        },
+        {
+          "texto": "Tubérculo púbico e trocanter maior",
+          "correta": false
+        }
+      ],
+      "explicacao": "É o ponto **médio-inguinal** (EIAS–sínfise). O meio do **ligamento** inguinal (EIAS–tubérculo) fica um pouco mais lateral.",
+      "dificuldade": "dificil",
+      "tags": [
+        "aprofundamento",
+        "trígono femoral"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "O laudo descreve trombose da \"veia femoral superficial\". Ela é uma veia:",
+      "alternativas": [
+        {
+          "texto": "Superficial, tributária da safena magna",
+          "correta": false
+        },
+        {
+          "texto": "Profunda",
+          "correta": true
+        },
+        {
+          "texto": "Perfurante",
+          "correta": false
+        },
+        {
+          "texto": "Superficial, igual à safena parva",
+          "correta": false
+        }
+      ],
+      "explicacao": "Termo enganoso: é a própria veia **femoral**, portanto TVP.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "vasos"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "NÃO participa da anastomose cruzada da coxa:",
+      "alternativas": [
+        {
+          "texto": "Circunflexa femoral medial",
+          "correta": false
+        },
+        {
+          "texto": "Glútea inferior",
+          "correta": false
+        },
+        {
+          "texto": "1ª perfurante",
+          "correta": false
+        },
+        {
+          "texto": "Pudenda externa",
+          "correta": true
+        }
+      ],
+      "explicacao": "Completa a cruz a circunflexa femoral **lateral**.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "vasos"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "A injeção intramuscular glútea deve ser aplicada no quadrante:",
+      "alternativas": [
+        {
+          "texto": "Inferomedial",
+          "correta": false
+        },
+        {
+          "texto": "Superomedial",
+          "correta": false
+        },
+        {
+          "texto": "Inferolateral",
+          "correta": false
+        },
+        {
+          "texto": "Superolateral",
+          "correta": true
+        }
+      ],
+      "explicacao": "Superolateral e acima da linha **EIPS–trocanter maior**: fica longe do isquiático.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "glúteo"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Com apoio na perna DIREITA, a pelve cai à ESQUERDA. O nervo lesado é:",
+      "alternativas": [
+        {
+          "texto": "Glúteo superior esquerdo",
+          "correta": false
+        },
+        {
+          "texto": "Glúteo superior direito",
+          "correta": true
+        },
+        {
+          "texto": "Glúteo inferior direito",
+          "correta": false
+        },
+        {
+          "texto": "Obturatório esquerdo",
+          "correta": false
+        }
+      ],
+      "explicacao": "Glúteos médio e mínimo do lado do **apoio** não seguram a pelve.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "glúteo"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "Na variação em que parte do isquiático atravessa o piriforme, a divisão que o perfura é a:",
+      "alternativas": [
+        {
+          "texto": "Tibial",
+          "correta": false
+        },
+        {
+          "texto": "Fibular comum",
+          "correta": true
+        },
+        {
+          "texto": "Do cutâneo femoral posterior",
+          "correta": false
+        },
+        {
+          "texto": "Do glúteo superior",
+          "correta": false
+        }
+      ],
+      "explicacao": "Cerca de 12% dos casos.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "glúteo"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "A hérnia femoral estrangula com facilidade por causa da borda cortante do ligamento:",
+      "alternativas": [
+        {
+          "texto": "Inguinal reflexo",
+          "correta": false
+        },
+        {
+          "texto": "Lacunar",
+          "correta": true
+        },
+        {
+          "texto": "Redondo",
+          "correta": false
+        },
+        {
+          "texto": "Iliofemoral",
+          "correta": false
+        }
+      ],
+      "explicacao": "O lacunar é o limite **medial** do anel femoral.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "hérnias"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q08",
+      "tipo": "multipla",
+      "enunciado": "Na base do trígono femoral, de lateral para medial:",
+      "alternativas": [
+        {
+          "texto": "Nervo, artéria, veia",
+          "correta": true
+        },
+        {
+          "texto": "Veia, artéria, nervo",
+          "correta": false
+        },
+        {
+          "texto": "Artéria, nervo, veia",
+          "correta": false
+        },
+        {
+          "texto": "Nervo, veia, artéria",
+          "correta": false
+        }
+      ],
+      "explicacao": "NAV, de fora para dentro; o nervo fica **fora** da bainha femoral.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "trígono femoral"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q09",
+      "tipo": "caso_clinico",
+      "titulo": "Palavra trocada no glúteo e na coxa",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O hiato safeno fica superomedial ao tubérculo púbico.",
+          "resposta": false,
+          "explicacao": "**Inferolateral**, cerca de 4 cm."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A veia femoral é MEDIAL à artéria na base do trígono.",
+          "resposta": true,
+          "explicacao": "Útil para punção: palpe a artéria e vá medial."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A artéria obturatória acessória pode ser lesada na cirurgia da hérnia femoral.",
+          "resposta": true,
+          "explicacao": "Presente em cerca de 20%."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A lesão do glúteo INFERIOR causa o sinal de Trendelenburg.",
+          "resposta": false,
+          "explicacao": "É o glúteo **superior**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na luxação posterior do quadril o membro fica em rotação medial.",
+          "resposta": true,
+          "explicacao": "Na fratura do colo, rotação **lateral**."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "palavra trocada"
+      ],
+      "referencia": "Moore, 8ª ed."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Onde palpar o pulso femoral?",
+      "verso": "Meio da linha **EIAS–sínfise púbica**.\n\n**Não confunda:** EIAS–**tubérculo** é o ligamento inguinal.",
+      "tags": [
+        "aprofundamento",
+        "trígono femoral",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "V ou F — A \"veia femoral superficial\" é uma veia superficial.",
+      "verso": "**FALSO.** É **profunda**; trombose nela é **TVP**.",
+      "tags": [
+        "aprofundamento",
+        "vasos",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Hiato safeno: localização",
+      "verso": "Cerca de **4 cm inferolateral** ao tubérculo púbico.",
+      "tags": [
+        "aprofundamento",
+        "trígono femoral",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Anastomose cruzada",
+      "verso": "Circunflexas femorais **medial e lateral** + **glútea inferior** + **1ª perfurante**.",
+      "tags": [
+        "aprofundamento",
+        "vasos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Coleção que desce do psoas para a virilha simula o quê?",
+      "verso": "**Hérnia femoral** (abscesso do psoas).",
+      "tags": [
+        "aprofundamento",
+        "clínica",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Artéria em risco na hérnia femoral",
+      "verso": "**Obturatória acessória** (cerca de 20%).",
+      "tags": [
+        "aprofundamento",
+        "hérnias",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Linha da margem superior do piriforme na superfície",
+      "verso": "**EIPS → trocanter maior.**",
+      "tags": [
+        "aprofundamento",
+        "glúteo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Onde projeta o isquiático no glúteo?",
+      "verso": "Meio da linha **trocanter maior–túber isquiático**.",
+      "tags": [
+        "aprofundamento",
+        "glúteo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Onde o isquiático se divide?",
+      "verso": "Na prova: **ângulo superior da fossa poplítea**. Moore: entre os terços médio e inferior da coxa.\n\n**Não confunda:** é praticamente o mesmo nível; a divisão pode ser **alta**.",
+      "tags": [
+        "aprofundamento",
+        "isquiático",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "V ou F — No Trendelenburg, a pelve cai do MESMO lado da lesão.",
+      "verso": "**FALSO.** Cai do lado **oposto** (o do pé no ar).",
+      "tags": [
+        "aprofundamento",
+        "glúteo",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Parte do isquiático que pode perfurar o piriforme",
+      "verso": "**Fibular comum** (~12%).",
+      "tags": [
+        "aprofundamento",
+        "glúteo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Teto do canal dos adutores",
+      "verso": "**Sartório** (e fáscia subsartorial).\n\n**Não confunda:** vasto medial = parede **anterolateral**.",
+      "tags": [
+        "aprofundamento",
+        "canal dos adutores",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "Reflexo patelar",
+      "verso": "**L2–L4**, femoral.\n\n**Não confunda:** aquileu = **S1–S2**, tibial.",
+      "tags": [
+        "aprofundamento",
+        "reflexos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c14",
+      "tipo": "basico",
+      "frente": "V ou F — A hérnia femoral é superomedial ao tubérculo púbico.",
+      "verso": "**FALSO.** **Inferolateral.** A inguinal é superomedial.",
+      "tags": [
+        "aprofundamento",
+        "hérnias",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c15",
+      "tipo": "basico",
+      "frente": "Não sobe escada nem levanta da cadeira",
+      "verso": "**Glúteo inferior** (glúteo máximo).",
+      "tags": [
+        "aprofundamento",
+        "glúteo",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

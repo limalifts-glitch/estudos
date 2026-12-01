@@ -1,5 +1,5 @@
 {
-  "versao": 4,
+  "versao": 5,
   "atualizadoEm": "2026-12-01",
   "pacotes": [
     { "arquivo": "anatomia/introducao.json", "materia": "Anatomia", "tema": "Introdução à anatomia" },
@@ -32,11 +32,17 @@
     { "arquivo": "topografica/pelve-assoalho.json", "materia": "ICTC", "grupo": "Anatomia: parede abdominal, pelve e períneo", "tema": "Pelve e assoalho pélvico" },
     { "arquivo": "topografica/perineo.json", "materia": "ICTC", "grupo": "Anatomia: parede abdominal, pelve e períneo", "tema": "Períneo" },
 
+    { "arquivo": "topografica/compartimentos-comparados.json", "materia": "ICTC", "grupo": "Anatomia: compartimentos, trígonos e clínica", "tema": "Compartimentos: quadro comparativo" },
     { "arquivo": "topografica/compartimentos-mmss.json", "materia": "ICTC", "grupo": "Anatomia: compartimentos, trígonos e clínica", "tema": "Compartimentos do membro superior" },
     { "arquivo": "topografica/compartimentos-mmii.json", "materia": "ICTC", "grupo": "Anatomia: compartimentos, trígonos e clínica", "tema": "Compartimentos do membro inferior" },
     { "arquivo": "topografica/trigonos-passagens-mmss.json", "materia": "ICTC", "grupo": "Anatomia: compartimentos, trígonos e clínica", "tema": "Trígonos, túneis e espaços do membro superior" },
     { "arquivo": "topografica/trigonos-passagens-mmii.json", "materia": "ICTC", "grupo": "Anatomia: compartimentos, trígonos e clínica", "tema": "Trígonos, canais e forames do membro inferior" },
     { "arquivo": "topografica/relacoes-clinicas.json", "materia": "ICTC", "grupo": "Anatomia: compartimentos, trígonos e clínica", "tema": "Relações clínicas: nervos, vasos e articulações" },
+    { "arquivo": "topografica/clinica-ombro-axila-braco.json", "materia": "ICTC", "grupo": "Anatomia: compartimentos, trígonos e clínica", "tema": "Clínica: ombro, axila e braço" },
+    { "arquivo": "topografica/clinica-antebraco-mao.json", "materia": "ICTC", "grupo": "Anatomia: compartimentos, trígonos e clínica", "tema": "Clínica: antebraço, punho e mão" },
+    { "arquivo": "topografica/clinica-gluteo-coxa.json", "materia": "ICTC", "grupo": "Anatomia: compartimentos, trígonos e clínica", "tema": "Clínica: região glútea e coxa" },
+    { "arquivo": "topografica/clinica-joelho-perna-pe.json", "materia": "ICTC", "grupo": "Anatomia: compartimentos, trígonos e clínica", "tema": "Clínica: joelho, perna e pé" },
+    { "arquivo": "topografica/clinica-inguinal-pelve.json", "materia": "ICTC", "grupo": "Anatomia: compartimentos, trígonos e clínica", "tema": "Clínica: região inguinal, pelve e períneo" },
 
     { "arquivo": "topografica/estacoes-imagem.json", "materia": "ICTC", "grupo": "Anatomia: prova prática", "tema": "Estações em imagem" },
     { "arquivo": "topografica/roteiro-estacoes.json", "materia": "ICTC", "grupo": "Anatomia: prova prática", "tema": "Roteiro de estação: limites, conteúdo e aplicação" },

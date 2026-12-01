@@ -1,0 +1,475 @@
+{
+  "id": "topo-clinica-antebraco-mao",
+  "materia": "ICTC",
+  "grupo": "Anatomia: compartimentos, trígonos e clínica",
+  "tema": "Clínica: antebraço, punho e mão",
+  "modulo": "M4",
+  "fonte": "Texto próprio, conferido em Moore (Anatomia Orientada para a Clínica, 8ª ed.) e Gray (40ª ed.)",
+  "criadoEm": "2026-12-01",
+  "roteiro": "| Nervo e local | Motor | Sensitivo | Marca |\n|---|---|---|---|\n| **Mediano no cotovelo** | Pronação, flexão do 2º e 3º dedos, tênar | 3½ laterais **+ palma** | **Mão da bênção** ao fechar |\n| **Interósseo anterior** | FLP, FPD lateral, pronador quadrado | **Nenhum** | Não faz pinça ponta com ponta |\n| **Síndrome do pronador** | Varia | Dedos **+ palma** | Dor no antebraço proximal |\n| **Túnel do carpo** | Tênar e 1º–2º lumbricais | Dedos, palma **poupada** | Parestesia dos dedos laterais |\n| **Ramo recorrente** | Tênar (menos adutor e cabeça profunda do flexor curto) | Nenhum | Perde a **oposição** (mão simiesca) |\n| **Ulnar no cotovelo** | FUC, FPD medial, intrínsecos | 1½ **palma e dorso** | Ao fletir, o punho desvia para o lado **radial** |\n| **Ulnar no Guyon** | Intrínsecos | 1½, **dorso normal** | Garra; **sem** desvio radial |\n| **Radial superficial** | Nenhum | Área pequena no dorso, no 1º espaço | — |\n| **Radial profundo** | Extensão do polegar e das MCF | **Nenhum** | Estende o punho com desvio radial |\n\n**Lesão do ulnar:** a mais comum é **atrás do epicôndilo medial**; as outras são túnel cubital, punho e mão.\n\n| Doença | Anatomia |\n|---|---|\n| **Dupuytren** | Fáscia **palmar**; 4º e 5º dedos |\n| **Dedo em gatilho** | Tendão **flexor** espessado preso na bainha fibrosa |\n| **Dedo em martelo** | Avulsão do **extensor** na falange **distal** |\n| **De Quervain** | 1º túnel: abdutor longo e extensor curto do polegar |\n| **Escafoide** | Necrose do polo **proximal** |\n| **Cirurgia do carpo** | Incisão voltada para o lado **medial**, para poupar o ramo recorrente |\n| **Infecção palmar** | Edema aparece no **dorso** (tela frouxa) |\n| **Espaço palmar médio** | Continua para o antebraço pelo túnel do carpo; separado do **tenar** pelo septo do **3º metacarpal** |",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Paciente com hipotrofia tênar e dormência nos dedos 1 a 3, com sensibilidade da PALMA também alterada. A lesão do mediano é:",
+      "alternativas": [
+        {
+          "texto": "No túnel do carpo",
+          "correta": false
+        },
+        {
+          "texto": "Proximal ao punho (por exemplo, no pronador)",
+          "correta": true
+        },
+        {
+          "texto": "No ramo recorrente",
+          "correta": false
+        },
+        {
+          "texto": "No interósseo anterior",
+          "correta": false
+        }
+      ],
+      "explicacao": "O ramo cutâneo palmar sai **antes** do túnel e passa por cima do retináculo.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "mediano"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Ulnar lesado com fraqueza dos intrínsecos e DORSO do 5º dedo normal. O local é:",
+      "alternativas": [
+        {
+          "texto": "Epicôndilo medial",
+          "correta": false
+        },
+        {
+          "texto": "Túnel cubital",
+          "correta": false
+        },
+        {
+          "texto": "Canal de Guyon",
+          "correta": true
+        },
+        {
+          "texto": "Axila",
+          "correta": false
+        }
+      ],
+      "explicacao": "O ramo **dorsal** sai alguns centímetros acima do punho.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "ulnar"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "A lesão ulnar deixa a garra mais evidente quando é:",
+      "alternativas": [
+        {
+          "texto": "No cotovelo",
+          "correta": false
+        },
+        {
+          "texto": "No punho",
+          "correta": true
+        },
+        {
+          "texto": "Na axila",
+          "correta": false
+        },
+        {
+          "texto": "No braço",
+          "correta": false
+        }
+      ],
+      "explicacao": "No punho o FPD medial ainda funciona e flete as interfalângicas (\"**paradoxo ulnar**\").",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "ulnar"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Lesão do ramo PROFUNDO do radial. O achado esperado é:",
+      "alternativas": [
+        {
+          "texto": "Anestesia do dorso da mão",
+          "correta": false
+        },
+        {
+          "texto": "Incapacidade de estender o cotovelo",
+          "correta": false
+        },
+        {
+          "texto": "Incapacidade de estender o polegar e as metacarpofalângicas, sem perda sensitiva cutânea",
+          "correta": true
+        },
+        {
+          "texto": "Perda da oposição do polegar",
+          "correta": false
+        }
+      ],
+      "explicacao": "O punho ainda estende, com desvio radial, pelo extensor radial longo do carpo.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "radial"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Músculo do polegar que continua funcionando após a secção do ramo recorrente do mediano:",
+      "alternativas": [
+        {
+          "texto": "Abdutor curto do polegar",
+          "correta": false
+        },
+        {
+          "texto": "Oponente do polegar",
+          "correta": false
+        },
+        {
+          "texto": "Adutor do polegar",
+          "correta": true
+        },
+        {
+          "texto": "Cabeça superficial do flexor curto",
+          "correta": false
+        }
+      ],
+      "explicacao": "O adutor e a cabeça **profunda** do flexor curto são do **ulnar**.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "mão"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "A contratura de Dupuytren acomete:",
+      "alternativas": [
+        {
+          "texto": "Bainha sinovial do 2º dedo",
+          "correta": false
+        },
+        {
+          "texto": "Fáscia/aponeurose palmar, sobretudo do 4º e 5º dedos",
+          "correta": true
+        },
+        {
+          "texto": "Tendões flexores do polegar",
+          "correta": false
+        },
+        {
+          "texto": "Retináculo dos extensores",
+          "correta": false
+        }
+      ],
+      "explicacao": "Doença da fáscia: os dedos ficam em flexão.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "mão"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "Dedo que perde a extensão da interfalângica DISTAL após trauma na ponta:",
+      "alternativas": [
+        {
+          "texto": "Em gatilho",
+          "correta": false
+        },
+        {
+          "texto": "Em martelo",
+          "correta": true
+        },
+        {
+          "texto": "Em garra",
+          "correta": false
+        },
+        {
+          "texto": "De Dupuytren",
+          "correta": false
+        }
+      ],
+      "explicacao": "Avulsão da inserção do tendão **extensor** na falange distal.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "mão"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q08",
+      "tipo": "multipla",
+      "enunciado": "Os espaços tenar e palmar médio são separados por um septo fixado no metacarpal:",
+      "alternativas": [
+        {
+          "texto": "I",
+          "correta": false
+        },
+        {
+          "texto": "II",
+          "correta": false
+        },
+        {
+          "texto": "III",
+          "correta": true
+        },
+        {
+          "texto": "V",
+          "correta": false
+        }
+      ],
+      "explicacao": "O palmar médio segue pelo túnel do carpo até o antebraço.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "mão"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q09",
+      "tipo": "caso_clinico",
+      "titulo": "Palavra trocada no antebraço e na mão",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O nervo interósseo anterior é ramo do ULNAR.",
+          "resposta": false,
+          "explicacao": "Do **mediano**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na cirurgia do túnel do carpo, a incisão é voltada para o lado medial.",
+          "resposta": true,
+          "explicacao": "Protege o ramo recorrente, que sai lateralmente."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na infecção da palma, o edema mais visível costuma ser no dorso.",
+          "resposta": true,
+          "explicacao": "A fáscia palmar é tensa; a tela do dorso é frouxa."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A fratura do escafoide ameaça o polo DISTAL.",
+          "resposta": false,
+          "explicacao": "O **proximal**: o sangue entra principalmente pela parte distal."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O ramo superficial do radial é motor.",
+          "resposta": false,
+          "explicacao": "É **sensitivo**; o profundo é o motor."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "palavra trocada"
+      ],
+      "referencia": "Moore, 8ª ed."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Mediano com PALMA dormente: onde é a lesão?",
+      "verso": "**Proximal** ao punho.\n\n**Não confunda:** o túnel do carpo **poupa** a palma.",
+      "tags": [
+        "aprofundamento",
+        "mediano",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Síndrome do pronador × túnel do carpo",
+      "verso": "Pronador: palma **alterada**. Carpo: palma **normal**.",
+      "tags": [
+        "aprofundamento",
+        "mediano",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Cirurgia do carpo: lado da incisão",
+      "verso": "Voltada para **medial**, para poupar o ramo recorrente.",
+      "tags": [
+        "aprofundamento",
+        "mediano",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — O adutor do polegar é paralisado na lesão do ramo recorrente.",
+      "verso": "**FALSO.** É do **ulnar** (ramo profundo).",
+      "tags": [
+        "aprofundamento",
+        "mão",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Dorso do 5º dedo normal com ulnar lesado",
+      "verso": "Lesão no **Guyon** (o ramo dorsal sai antes).",
+      "tags": [
+        "aprofundamento",
+        "ulnar",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Onde a garra ulnar é mais marcada?",
+      "verso": "Lesão **baixa** (punho).\n\n**Não confunda:** na alta o FPD medial também para: garra **menor**.",
+      "tags": [
+        "aprofundamento",
+        "ulnar",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Local mais comum de lesão do ulnar",
+      "verso": "**Atrás do epicôndilo medial.**",
+      "tags": [
+        "aprofundamento",
+        "ulnar",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Flexão do punho com desvio RADIAL",
+      "verso": "Lesão **alta** do ulnar (FUC fraco).",
+      "tags": [
+        "aprofundamento",
+        "ulnar",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — A lesão do ramo profundo do radial causa perda sensitiva no 1º espaço interdigital da mão.",
+      "verso": "**FALSO.** Isso é do **superficial**; o profundo não dá déficit cutâneo.",
+      "tags": [
+        "aprofundamento",
+        "radial",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Arcada de Frohse",
+      "verso": "Borda do **supinador** que comprime o ramo profundo do **radial**.",
+      "tags": [
+        "aprofundamento",
+        "radial",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Dedo em martelo × em gatilho",
+      "verso": "Martelo = avulsão do **extensor** distal. Gatilho = **flexor** preso na bainha.",
+      "tags": [
+        "aprofundamento",
+        "mão",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Dupuytren: estrutura e dedos",
+      "verso": "**Fáscia palmar**, 4º e 5º.",
+      "tags": [
+        "aprofundamento",
+        "mão",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "Septo que separa espaço tenar do palmar médio",
+      "verso": "Vai ao **3º metacarpal**.",
+      "tags": [
+        "aprofundamento",
+        "mão",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c14",
+      "tipo": "basico",
+      "frente": "V ou F — A infecção do espaço palmar médio pode chegar ao antebraço.",
+      "verso": "**VERDADEIRO.** Pelo túnel do carpo.",
+      "tags": [
+        "aprofundamento",
+        "mão",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c15",
+      "tipo": "basico",
+      "frente": "Mão da bênção × garra ulnar",
+      "verso": "Bênção: aparece ao **tentar fechar** (mediano). Garra: em **repouso/ao estender** (ulnar).",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c16",
+      "tipo": "basico",
+      "frente": "O que flete as interfalângicas distais do 4º e 5º dedos?",
+      "verso": "FPD **medial** — **ulnar**.",
+      "tags": [
+        "aprofundamento",
+        "antebraço",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,475 @@
+{
+  "id": "topo-clinica-joelho-pe",
+  "materia": "ICTC",
+  "grupo": "Anatomia: compartimentos, trígonos e clínica",
+  "tema": "Clínica: joelho, perna e pé",
+  "modulo": "M4",
+  "fonte": "Texto próprio, conferido em Moore (Anatomia Orientada para a Clínica, 8ª ed.) e Gray (40ª ed.)",
+  "criadoEm": "2026-12-01",
+  "roteiro": "| Pulso | Como achar |\n|---|---|\n| **Poplíteo** | Decúbito ventral, joelho **fletido**; profundo, na parte **inferior** da fossa |\n| **Tibial posterior** | Entre maléolo **medial** e calcâneo, com o pé **invertido** (retináculo frouxo) |\n| **Dorsal do pé** | **Lateral** ao tendão do **extensor longo do hálux** |\n\n| Nervo | Local | Quadro |\n|---|---|---|\n| **Fibular comum** | Colo da fíbula | **Pé caído**, marcha **escarvante**; perde dorsiflexão e eversão |\n| **Fibular profundo** | Dorso (bota apertada) | Dor no dorso e no **1º espaço** |\n| **Tibial** | Fossa poplítea, aneurisma | Perde flexão plantar; **planta** insensível |\n| **Tibial** | Túnel do tarso | Dor e parestesia no **calcanhar/planta** |\n| **Plantar medial** | \"Pé do corredor\" | Dor na face medial da planta |\n| **Sural** | Enxerto de nervo | Perde a face **lateral** do pé |\n\n| Lesão | Anatomia |\n|---|---|\n| **Aneurisma poplíteo** | Massa **pulsátil**, comprime o **tibial** |\n| **Fratura distal do fêmur / luxação do joelho** | Artéria **poplítea** |\n| **Tríade infeliz** | Colateral tibial + menisco **medial** + **LCA** |\n| **LCP** | Painel do carro (tíbia para trás), joelho fletido |\n| **Menisco (Moore)** | Dor à rotação **lateral** da tíbia = menisco lateral; à **medial** = medial. *No teste de McMurray, o ensino habitual é o inverso.* |\n| **Entorse em inversão** | **Talofibular anterior** |\n| **Pott** | **Eversão** forçada: maléolo medial e fíbula |\n| **Tendão do calcâneo roto** | Não fica na ponta do pé |\n| **Perna do tenista** | Ventre **medial** do gastrocnêmio |\n| **Fasciite plantar** | Dor no calcâneo, pior nos primeiros passos |\n| **Reflexo aquileu** | **S1–S2** |\n\n**Linfa:** face **medial** do pé → inguinais superficiais (com a safena **magna**). Face **lateral** → **poplíteos** (com a safena **parva**).",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Para palpar o pulso poplíteo, o joelho deve estar:",
+      "alternativas": [
+        {
+          "texto": "Estendido",
+          "correta": false
+        },
+        {
+          "texto": "Fletido",
+          "correta": true
+        },
+        {
+          "texto": "Em rotação lateral",
+          "correta": false
+        },
+        {
+          "texto": "Em qualquer posição",
+          "correta": false
+        }
+      ],
+      "explicacao": "Fletir **relaxa** a fáscia e os isquiotibiais; a artéria é a estrutura mais **profunda** da fossa.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "joelho"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "O pulso dorsal do pé é palpado imediatamente:",
+      "alternativas": [
+        {
+          "texto": "Medial ao tendão do tibial anterior",
+          "correta": false
+        },
+        {
+          "texto": "Medial ao extensor longo do hálux",
+          "correta": false
+        },
+        {
+          "texto": "Lateral ao extensor longo do hálux",
+          "correta": true
+        },
+        {
+          "texto": "Atrás do maléolo medial",
+          "correta": false
+        }
+      ],
+      "explicacao": "Atrás do maléolo medial fica o **tibial posterior**.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "pé"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Massa pulsátil na fossa poplítea, com dor na perna e fraqueza da flexão plantar. O nervo comprimido é o:",
+      "alternativas": [
+        {
+          "texto": "Fibular comum",
+          "correta": false
+        },
+        {
+          "texto": "Tibial",
+          "correta": true
+        },
+        {
+          "texto": "Safeno",
+          "correta": false
+        },
+        {
+          "texto": "Sural",
+          "correta": false
+        }
+      ],
+      "explicacao": "Aneurisma poplíteo: o tibial é superficial à artéria e está junto dela.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "joelho"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Lesão do fibular comum no colo da fíbula. NÃO é esperado:",
+      "alternativas": [
+        {
+          "texto": "Pé caído",
+          "correta": false
+        },
+        {
+          "texto": "Perda da eversão",
+          "correta": false
+        },
+        {
+          "texto": "Perda sensitiva no dorso do pé",
+          "correta": false
+        },
+        {
+          "texto": "Perda da flexão plantar",
+          "correta": true
+        }
+      ],
+      "explicacao": "Flexão plantar é do **tibial**.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "nervos"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Ferida infectada na face LATERAL do pé drena primeiro para linfonodos:",
+      "alternativas": [
+        {
+          "texto": "Inguinais superficiais",
+          "correta": false
+        },
+        {
+          "texto": "Poplíteos",
+          "correta": true
+        },
+        {
+          "texto": "Inguinais profundos",
+          "correta": false
+        },
+        {
+          "texto": "Ilíacos externos",
+          "correta": false
+        }
+      ],
+      "explicacao": "Acompanha a safena **parva**. A face **medial** vai aos inguinais superficiais.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "linfa"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "Na tríade infeliz clássica são lesados:",
+      "alternativas": [
+        {
+          "texto": "LCP, menisco lateral e colateral fibular",
+          "correta": false
+        },
+        {
+          "texto": "LCA, menisco medial e colateral tibial",
+          "correta": true
+        },
+        {
+          "texto": "LCA, menisco lateral e colateral fibular",
+          "correta": false
+        },
+        {
+          "texto": "LCP, menisco medial e ligamento da patela",
+          "correta": false
+        }
+      ],
+      "explicacao": "O menisco **medial** é preso ao colateral **tibial**.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "joelho"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "Joelho fletido que bate no painel, empurrando a tíbia para trás, lesa tipicamente:",
+      "alternativas": [
+        {
+          "texto": "LCA",
+          "correta": false
+        },
+        {
+          "texto": "LCP",
+          "correta": true
+        },
+        {
+          "texto": "Colateral tibial",
+          "correta": false
+        },
+        {
+          "texto": "Colateral fibular",
+          "correta": false
+        }
+      ],
+      "explicacao": "Gaveta **posterior**.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "joelho"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q08",
+      "tipo": "multipla",
+      "enunciado": "Para palpar a artéria tibial posterior, o pé é colocado em inversão porque isso:",
+      "alternativas": [
+        {
+          "texto": "Aproxima a artéria da fíbula",
+          "correta": false
+        },
+        {
+          "texto": "Afrouxa o retináculo dos flexores",
+          "correta": true
+        },
+        {
+          "texto": "Relaxa o tibial anterior",
+          "correta": false
+        },
+        {
+          "texto": "Tensiona a aponeurose plantar",
+          "correta": false
+        }
+      ],
+      "explicacao": "A artéria corre sob o retináculo, entre o maléolo medial e o calcâneo.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "tornozelo"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q09",
+      "tipo": "caso_clinico",
+      "titulo": "Palavra trocada no joelho, na perna e no pé",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O nervo sural dá sensibilidade à face MEDIAL do pé.",
+          "resposta": false,
+          "explicacao": "À **lateral**. A medial é do **safeno**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O reflexo aquileu testa principalmente S1–S2.",
+          "resposta": true,
+          "explicacao": "Nervo tibial; patelar = L2–L4."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na perna do tenista rompe o ventre LATERAL do gastrocnêmio.",
+          "resposta": false,
+          "explicacao": "O ventre **medial**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A entorse por inversão lesa o ligamento talofibular anterior.",
+          "resposta": true,
+          "explicacao": "A **eversão** forçada relaciona-se à fratura de Pott, pois o deltoide é forte."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O fibular PROFUNDO inerva a pele entre o hálux e o 2º dedo.",
+          "resposta": true,
+          "explicacao": "A maior parte do dorso é do fibular superficial."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "palavra trocada"
+      ],
+      "referencia": "Moore, 8ª ed."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Estrutura mais profunda da fossa poplítea",
+      "verso": "**Artéria poplítea.**\n\n**Não confunda:** entre os grandes elementos, o mais superficial é o nervo **tibial**.",
+      "tags": [
+        "aprofundamento",
+        "joelho",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Pulso poplíteo: posição",
+      "verso": "Joelho **fletido**, na parte inferior da fossa.",
+      "tags": [
+        "aprofundamento",
+        "joelho",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Pulso dorsal do pé",
+      "verso": "**Lateral** ao extensor longo do hálux.",
+      "tags": [
+        "aprofundamento",
+        "pé",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Pulso tibial posterior",
+      "verso": "Entre maléolo **medial** e calcâneo, pé **invertido**.",
+      "tags": [
+        "aprofundamento",
+        "tornozelo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — O pulso dorsal do pé fica medial ao tendão do extensor longo do hálux.",
+      "verso": "**FALSO.** **Lateral.**",
+      "tags": [
+        "aprofundamento",
+        "pé",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Marcha escarvante",
+      "verso": "Pé caído: **fibular comum** (colo da fíbula).",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Nervo comprimido pelo aneurisma poplíteo",
+      "verso": "**Tibial.**",
+      "tags": [
+        "aprofundamento",
+        "joelho",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Nervo do túnel do tarso",
+      "verso": "**Tibial** (sintomas na planta).",
+      "tags": [
+        "aprofundamento",
+        "tornozelo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Nervo usado como enxerto e sensibilidade perdida",
+      "verso": "**Sural** → face **lateral** do pé.",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Linfonodos da face lateral do pé",
+      "verso": "**Poplíteos** (safena parva).\n\n**Não confunda:** face medial → **inguinais superficiais** (safena magna).",
+      "tags": [
+        "aprofundamento",
+        "linfa",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Joelho no painel do carro",
+      "verso": "**LCP**; gaveta **posterior**.",
+      "tags": [
+        "aprofundamento",
+        "joelho",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Dor à rotação da tíbia: qual menisco? (Moore)",
+      "verso": "Rotação **lateral** → menisco **lateral**; **medial** → **medial**.\n\n**Não confunda:** no teste de **McMurray** o ensino habitual é o inverso: se cair, veja qual fonte a questão usa.",
+      "tags": [
+        "aprofundamento",
+        "joelho",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "Fratura de Pott: mecanismo",
+      "verso": "**Eversão** forçada.\n\n**Não confunda:** inversão → talofibular anterior.",
+      "tags": [
+        "aprofundamento",
+        "tornozelo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c14",
+      "tipo": "basico",
+      "frente": "Perna do tenista",
+      "verso": "Ruptura do ventre **medial** do gastrocnêmio.",
+      "tags": [
+        "aprofundamento",
+        "perna",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c15",
+      "tipo": "basico",
+      "frente": "Reflexo aquileu",
+      "verso": "**S1–S2**, tibial.",
+      "tags": [
+        "aprofundamento",
+        "reflexos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c16",
+      "tipo": "basico",
+      "frente": "Bota de esqui apertada",
+      "verso": "Fibular **profundo**: dorso e 1º espaço.",
+      "tags": [
+        "aprofundamento",
+        "nervos",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

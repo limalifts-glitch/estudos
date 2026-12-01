@@ -1,0 +1,466 @@
+{
+  "id": "topo-clinica-inguinal-pelve",
+  "materia": "ICTC",
+  "grupo": "Anatomia: compartimentos, trígonos e clínica",
+  "tema": "Clínica: região inguinal, pelve e períneo",
+  "modulo": "M4",
+  "fonte": "Texto próprio, conferido em Moore (Anatomia Orientada para a Clínica, 8ª ed.) e Gray (40ª ed.)",
+  "criadoEm": "2026-12-01",
+  "roteiro": "| Hérnia | Caminho | Quem |\n|---|---|---|\n| **Indireta** | Anel **profundo**, **lateral** aos vasos epigástricos inferiores; segue o processo vaginal | A mais comum (mais de 2/3 das inguinais); jovens; homens |\n| **Direta** | Trígono inguinal, **medial** aos epigástricos; fraqueza da parede | Em geral homens acima de 40 anos |\n| **Femoral** | Anel femoral, **abaixo** do ligamento inguinal | Mais em mulheres |\n\nUm impulso no anel **superficial** **não** diferencia direta de indireta: as duas podem sair por ele. O que diferencia é a relação com os **epigástricos inferiores**.\n\n**Reflexo cremastérico:** aferência pelo **ilioinguinal** (e ramo femoral do genitofemoral); eferência pelo **ramo genital do genitofemoral**. **Canal de Nuck:** processo vaginal persistente na mulher.\n\n| Pelve e períneo | O que lembrar |\n|---|---|\n| **Músculo mais lesado no parto** | **Pubococcígeo/puborretal** (levantador do ânus) |\n| **Puborretal** | Alça que mantém o ângulo anorretal; lesão = incontinência **fecal** |\n| **Episiotomia mediana** | Corta o corpo do períneo; pode estender-se ao **esfíncter** e ao reto |\n| **Episiotomia mediolateral** | Mais **segura** para o esfíncter |\n| **Uretra esponjosa rota** | Urina no espaço **superficial**: escroto, pênis e parede **abdominal**; **não** vai à coxa nem à região anal |\n| **Uretra membranácea rota** | Urina no espaço **profundo** (fratura de pelve) |\n| **Abscesso isquioanal** | Passa para o outro lado pelo espaço **pós-anal profundo** (ferradura) |\n| **Bloqueio do pudendo** | **Espinha isquiática**/ligamento **sacroespinal** |\n| **Bartholin** | Glândula vestibular **maior**; espaço **superficial** |\n\n| Linha pectinada | Acima | Abaixo |\n|---|---|---|\n| Artéria | Retal **superior** | Retal **inferior** |\n| Veia | **Porta** | **Cava** |\n| Linfa | Ilíacos **internos** | Inguinais **superficiais** |\n| Nervo | **Visceral** (hemorroida interna em geral não dói) | **Somático** (dói) |",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Uma hérnia inguinal LATERAL aos vasos epigástricos inferiores é:",
+      "alternativas": [
+        {
+          "texto": "Direta",
+          "correta": false
+        },
+        {
+          "texto": "Indireta",
+          "correta": true
+        },
+        {
+          "texto": "Femoral",
+          "correta": false
+        },
+        {
+          "texto": "Obturatória",
+          "correta": false
+        }
+      ],
+      "explicacao": "Entra pelo anel inguinal **profundo**.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "hérnias"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Sobre o impulso herniário palpado no anel inguinal SUPERFICIAL:",
+      "alternativas": [
+        {
+          "texto": "Confirma hérnia direta",
+          "correta": false
+        },
+        {
+          "texto": "Confirma hérnia indireta",
+          "correta": false
+        },
+        {
+          "texto": "Não diferencia direta de indireta",
+          "correta": true
+        },
+        {
+          "texto": "Exclui hérnia inguinal",
+          "correta": false
+        }
+      ],
+      "explicacao": "As duas podem sair pelo anel superficial.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "hérnias"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "A eferência do reflexo cremastérico é conduzida pelo:",
+      "alternativas": [
+        {
+          "texto": "Ilioinguinal",
+          "correta": false,
+          "comentario": "Aferência."
+        },
+        {
+          "texto": "Ramo genital do genitofemoral",
+          "correta": true
+        },
+        {
+          "texto": "Pudendo",
+          "correta": false
+        },
+        {
+          "texto": "Ramo femoral do genitofemoral",
+          "correta": false,
+          "comentario": "Aferência."
+        }
+      ],
+      "explicacao": "Motor do cremaster (L1–L2).",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "canal inguinal"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Ruptura da uretra ESPONJOSA com extravasamento no espaço superficial: a urina NÃO alcança:",
+      "alternativas": [
+        {
+          "texto": "Escroto",
+          "correta": false
+        },
+        {
+          "texto": "Tecido ao redor do pênis",
+          "correta": false
+        },
+        {
+          "texto": "Parede abdominal anterior",
+          "correta": false
+        },
+        {
+          "texto": "Coxa",
+          "correta": true
+        }
+      ],
+      "explicacao": "A camada membranácea se fixa à fáscia lata (e à margem posterior da membrana do períneo, o que bloqueia a região anal).",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "períneo"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Fratura da pelve com ruptura da uretra MEMBRANÁCEA: o extravasamento ocorre no espaço:",
+      "alternativas": [
+        {
+          "texto": "Profundo do períneo",
+          "correta": true
+        },
+        {
+          "texto": "Superficial do períneo",
+          "correta": false
+        },
+        {
+          "texto": "Isquioanal",
+          "correta": false
+        },
+        {
+          "texto": "Subcutâneo da coxa",
+          "correta": false
+        }
+      ],
+      "explicacao": "A parte membranácea atravessa o espaço profundo.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "períneo"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "Parte do levantador do ânus mais lesada no parto vaginal:",
+      "alternativas": [
+        {
+          "texto": "Iliococcígeo",
+          "correta": false
+        },
+        {
+          "texto": "Pubococcígeo (com o puborretal)",
+          "correta": true
+        },
+        {
+          "texto": "Isquiococcígeo",
+          "correta": false
+        },
+        {
+          "texto": "Obturador interno",
+          "correta": false
+        }
+      ],
+      "explicacao": "Dá suporte à uretra, à vagina e ao canal anal.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "pelve"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "A hemorroida interna costuma ser indolor porque está:",
+      "alternativas": [
+        {
+          "texto": "Abaixo da linha pectinada",
+          "correta": false
+        },
+        {
+          "texto": "Acima da linha pectinada, com inervação visceral",
+          "correta": true
+        },
+        {
+          "texto": "Em área drenada pela veia cava",
+          "correta": false
+        },
+        {
+          "texto": "Em área do nervo retal inferior",
+          "correta": false
+        }
+      ],
+      "explicacao": "Abaixo da linha a inervação é **somática** (retal inferior, do pudendo).",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "canal anal"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q08",
+      "tipo": "multipla",
+      "enunciado": "O ponto de referência para o bloqueio transvaginal do nervo pudendo é:",
+      "alternativas": [
+        {
+          "texto": "Túber isquiático",
+          "correta": false
+        },
+        {
+          "texto": "Promontório",
+          "correta": false
+        },
+        {
+          "texto": "Espinha isquiática",
+          "correta": true
+        },
+        {
+          "texto": "Sínfise púbica",
+          "correta": false
+        }
+      ],
+      "explicacao": "Ali se fixa o ligamento **sacroespinal**, e o nervo passa junto.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "pelve"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q09",
+      "tipo": "caso_clinico",
+      "titulo": "Palavra trocada na virilha, pelve e períneo",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A hérnia direta passa LATERALMENTE aos vasos epigástricos inferiores.",
+          "resposta": false,
+          "explicacao": "**Medialmente** (trígono inguinal)."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A hérnia inguinal indireta usa o trajeto do processo vaginal.",
+          "resposta": true,
+          "explicacao": "Por isso é a hérnia congênita típica."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A episiotomia MEDIOLATERAL é a que mais ameaça o esfíncter externo do ânus.",
+          "resposta": false,
+          "explicacao": "É a **mediana**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O abscesso isquioanal pode passar para o outro lado por trás do canal anal.",
+          "resposta": true,
+          "explicacao": "Forma o abscesso \"em ferradura\"."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Abaixo da linha pectinada, a linfa vai aos inguinais superficiais.",
+          "resposta": true,
+          "explicacao": "Acima: ilíacos internos."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "palavra trocada"
+      ],
+      "referencia": "Moore, 8ª ed."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "O que diferencia hérnia direta de indireta?",
+      "verso": "Relação com os **epigástricos inferiores**: direta **medial**, indireta **lateral**.",
+      "tags": [
+        "aprofundamento",
+        "hérnias",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "V ou F — O impulso no anel superficial confirma hérnia indireta.",
+      "verso": "**FALSO.** Não diferencia: a direta também pode sair por ele.",
+      "tags": [
+        "aprofundamento",
+        "hérnias",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Reflexo cremastérico: aferente e eferente",
+      "verso": "Aferente: **ilioinguinal** (e ramo femoral do genitofemoral). Eferente: ramo **genital** do genitofemoral.",
+      "tags": [
+        "aprofundamento",
+        "canal inguinal",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Canal de Nuck",
+      "verso": "Processo vaginal persistente na **mulher**.",
+      "tags": [
+        "aprofundamento",
+        "canal inguinal",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Por que a urina da uretra esponjosa não desce à coxa?",
+      "verso": "A camada membranácea se fixa à **fáscia lata**.",
+      "tags": [
+        "aprofundamento",
+        "períneo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Uretra membranácea × esponjosa: onde extravasa",
+      "verso": "Membranácea → espaço **profundo**. Esponjosa → espaço **superficial**.",
+      "tags": [
+        "aprofundamento",
+        "períneo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Músculo mais lesado no parto",
+      "verso": "**Pubococcígeo/puborretal.**",
+      "tags": [
+        "aprofundamento",
+        "pelve",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — A episiotomia mediana corta o corpo do períneo.",
+      "verso": "**VERDADEIRO.** Pode estender-se ao esfíncter; a mediolateral o poupa melhor.",
+      "tags": [
+        "aprofundamento",
+        "períneo",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Músculo da alça anorretal",
+      "verso": "**Puborretal**; lesão = incontinência fecal.",
+      "tags": [
+        "aprofundamento",
+        "pelve",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Bloqueio do pudendo",
+      "verso": "**Espinha isquiática** (ligamento sacroespinal).\n\n**Não confunda:** o **sacrotuberal** vai ao túber.",
+      "tags": [
+        "aprofundamento",
+        "pelve",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Veia acima × abaixo da linha pectinada",
+      "verso": "Acima = **porta**; abaixo = **cava**.",
+      "tags": [
+        "aprofundamento",
+        "canal anal",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Linfa acima × abaixo da linha pectinada",
+      "verso": "Acima = **ilíacos internos**; abaixo = **inguinais superficiais**.",
+      "tags": [
+        "aprofundamento",
+        "canal anal",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "V ou F — A hemorroida externa costuma ser indolor.",
+      "verso": "**FALSO.** **Dói**: inervação **somática**. A interna é que costuma ser indolor.",
+      "tags": [
+        "aprofundamento",
+        "canal anal",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c14",
+      "tipo": "basico",
+      "frente": "Como o abscesso isquioanal vira \"ferradura\"?",
+      "verso": "Pelo espaço **pós-anal profundo**, atrás do canal anal.",
+      "tags": [
+        "aprofundamento",
+        "períneo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c15",
+      "tipo": "basico",
+      "frente": "Glândula de Bartholin: espaço",
+      "verso": "Vestibular **maior**, espaço **superficial**.\n\n**Não confunda:** a bulbouretral (Cowper, homem) fica no **profundo**.",
+      "tags": [
+        "aprofundamento",
+        "períneo",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

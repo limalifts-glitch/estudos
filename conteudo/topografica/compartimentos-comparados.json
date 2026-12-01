@@ -1,0 +1,491 @@
+{
+  "id": "topo-compartimentos-comparados",
+  "materia": "ICTC",
+  "grupo": "Anatomia: compartimentos, trígonos e clínica",
+  "tema": "Compartimentos: quadro comparativo",
+  "modulo": "M4",
+  "fonte": "Texto próprio, conferido em Moore (Anatomia Orientada para a Clínica, 8ª ed.) e Gray (40ª ed.)",
+  "criadoEm": "2026-12-01",
+  "roteiro": "**Anterior, médio e posterior?** O **braço** tem só **2** compartimentos (anterior e posterior). \"Anterior, **medial** e posterior\" são os da **coxa**. \"Anterior, **lateral** e posterior\" são os da **perna** e, no Gray, também os do **antebraço**. No lado medial do braço correm a a. braquial e os nn. mediano e ulnar (\"compartimento neurovascular\" em alguns atlas), mas isso não é um terceiro compartimento muscular.\n\n| Segmento | Quantos | Quais | Nervo de cada um |\n|---|---|---|---|\n| **Braço** | **2** | Anterior (flexor) · posterior (extensor) | Musculocutâneo · radial |\n| **Antebraço** | **2** (Moore) ou **3** (Gray) | Anterior (flexor-pronador) · posterior (extensor-supinador) · *lateral: braquiorradial, ERLC, ERCC (no Moore, entram no posterior)* | Mediano (+ ulnar) · radial · radial |\n| **Mão** | **5** | Tenar · hipotenar · central · adutor · interósseos | Mediano (ramo recorrente) · ulnar · misto · ulnar · ulnar |\n| **Coxa** | **3** | Anterior (extensor do joelho) · **medial** (adutor) · posterior (flexor do joelho) | **Femoral · obturatório · isquiático** |\n| **Perna** | **3** (posterior dividido em 2 = **4** na fasciotomia) | Anterior · **lateral** · posterior superficial e profundo | **Fibular profundo · fibular superficial · tibial** |\n| **Pé** | **5** (Moore) | Medial · central · lateral (planta) · interósseo · dorsal | Plantar medial · plantares medial e lateral · plantar lateral · plantar lateral · fibular profundo |\n\n| Segmento | O que separa |\n|---|---|\n| Braço | Úmero + septos **medial** (perfurado pelo **ulnar**) e **lateral** (perfurado pelo **radial**) |\n| Antebraço | Rádio, ulna, membrana interóssea e septos |\n| Coxa | Três septos até a linha áspera; o **lateral** é o **forte**; os outros dois são fracos |\n| Perna | Tíbia, fíbula, membrana interóssea, septos anterior e posterior; o **transverso** divide o posterior |\n\n**Síndrome compartimental:** o **anterior da perna** é o menos expansível. A infecção do **posterior** da perna pode subir até a **fossa poplítea**. O lateral da perna não tem artéria própria, e o posterior da coxa é nutrido pelas **perfurantes**.\n\n| Túnel extensor do punho | Tendões |\n|---|---|\n| **1** | Abdutor longo e extensor **curto** do polegar (De Quervain) |\n| **2** | Extensores radiais longo e curto do carpo |\n| **3** | Extensor **longo** do polegar (medial ao tubérculo dorsal do rádio) |\n| **4** | Extensor dos dedos e extensor do indicador |\n| **5** | Extensor do dedo **mínimo** |\n| **6** | Extensor **ulnar** do carpo |",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "O braço é dividido em compartimentos:",
+      "alternativas": [
+        {
+          "texto": "Anterior, médio e posterior",
+          "correta": false
+        },
+        {
+          "texto": "Anterior e posterior",
+          "correta": true
+        },
+        {
+          "texto": "Anterior, medial e posterior",
+          "correta": false,
+          "comentario": "Essa é a coxa."
+        },
+        {
+          "texto": "Anterior, lateral e posterior",
+          "correta": false,
+          "comentario": "Essa é a perna (e o antebraço, no Gray)."
+        }
+      ],
+      "explicacao": "Só **dois**, separados pelo úmero e pelos septos intermusculares medial e lateral.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "braço"
+      ],
+      "referencia": "Moore, 8ª ed.; Gray, 40ª ed."
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Segmento que tem compartimentos anterior, MEDIAL e posterior:",
+      "alternativas": [
+        {
+          "texto": "Braço",
+          "correta": false
+        },
+        {
+          "texto": "Antebraço",
+          "correta": false
+        },
+        {
+          "texto": "Coxa",
+          "correta": true
+        },
+        {
+          "texto": "Perna",
+          "correta": false
+        }
+      ],
+      "explicacao": "Femoral, obturatório e isquiático, nessa ordem. Na perna, o terceiro é o **lateral**.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "coxa"
+      ],
+      "referencia": "Moore, 8ª ed.; Gray, 40ª ed."
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Na classificação de três compartimentos do antebraço, o compartimento LATERAL contém:",
+      "alternativas": [
+        {
+          "texto": "Flexor radial do carpo, palmar longo e pronador redondo",
+          "correta": false
+        },
+        {
+          "texto": "Braquiorradial e extensores radiais longo e curto do carpo",
+          "correta": true
+        },
+        {
+          "texto": "Supinador, abdutor longo e extensor curto do polegar",
+          "correta": false
+        },
+        {
+          "texto": "Flexor ulnar do carpo e extensor ulnar do carpo",
+          "correta": false
+        }
+      ],
+      "explicacao": "É o *mobile wad*, inervado pelo **radial**. No Moore, esses músculos ficam no compartimento posterior.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "antebraço"
+      ],
+      "referencia": "Moore, 8ª ed.; Gray, 40ª ed."
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "O septo intermuscular mais forte da coxa é o:",
+      "alternativas": [
+        {
+          "texto": "Medial",
+          "correta": false
+        },
+        {
+          "texto": "Lateral",
+          "correta": true
+        },
+        {
+          "texto": "Posterior",
+          "correta": false
+        },
+        {
+          "texto": "Os três têm a mesma resistência",
+          "correta": false
+        }
+      ],
+      "explicacao": "O lateral vai do trato iliotibial à linha áspera. Os outros dois são fracos.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "coxa"
+      ],
+      "referencia": "Moore, 8ª ed.; Gray, 40ª ed."
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Compartimento da perna mais confinado, com menor capacidade de expansão:",
+      "alternativas": [
+        {
+          "texto": "Posterior superficial",
+          "correta": false
+        },
+        {
+          "texto": "Lateral",
+          "correta": false
+        },
+        {
+          "texto": "Anterior",
+          "correta": true
+        },
+        {
+          "texto": "Posterior profundo",
+          "correta": false
+        }
+      ],
+      "explicacao": "Limitado por tíbia, fíbula, membrana interóssea, septo anterior e fáscia da perna, que é rígida.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "perna"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "O septo intermuscular transverso da perna separa:",
+      "alternativas": [
+        {
+          "texto": "Anterior de lateral",
+          "correta": false
+        },
+        {
+          "texto": "Lateral de posterior",
+          "correta": false
+        },
+        {
+          "texto": "Posterior superficial de posterior profundo",
+          "correta": true
+        },
+        {
+          "texto": "Anterior de posterior",
+          "correta": false
+        }
+      ],
+      "explicacao": "Anterior e posterior são separados pelo esqueleto e pela membrana interóssea.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "perna"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "Na tenossinovite de De Quervain, o túnel acometido contém os tendões:",
+      "alternativas": [
+        {
+          "texto": "Extensor longo do polegar",
+          "correta": false
+        },
+        {
+          "texto": "Extensores radiais longo e curto do carpo",
+          "correta": false
+        },
+        {
+          "texto": "Abdutor longo e extensor curto do polegar",
+          "correta": true
+        },
+        {
+          "texto": "Extensor dos dedos e extensor do indicador",
+          "correta": false
+        }
+      ],
+      "explicacao": "**1º túnel.** O extensor **longo** do polegar corre sozinho no 3º.",
+      "dificuldade": "facil",
+      "tags": [
+        "aprofundamento",
+        "punho"
+      ],
+      "referencia": "Moore, 8ª ed.; Gray, 40ª ed."
+    },
+    {
+      "id": "q08",
+      "tipo": "multipla",
+      "enunciado": "O compartimento central da PLANTA do pé contém:",
+      "alternativas": [
+        {
+          "texto": "Abdutor do hálux e vasos plantares mediais",
+          "correta": false,
+          "comentario": "Medial."
+        },
+        {
+          "texto": "Flexor curto dos dedos, quadrado plantar, lumbricais e adutor do hálux",
+          "correta": true
+        },
+        {
+          "texto": "Abdutor e flexor curto do dedo mínimo",
+          "correta": false,
+          "comentario": "Lateral."
+        },
+        {
+          "texto": "Extensores curtos dos dedos e do hálux",
+          "correta": false,
+          "comentario": "Dorsal."
+        }
+      ],
+      "explicacao": "Também passam por ele os tendões longos (FLD e FLH) e o nervo e os vasos plantares **laterais**.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "pé"
+      ],
+      "referencia": "Moore, 8ª ed."
+    },
+    {
+      "id": "q09",
+      "tipo": "caso_clinico",
+      "titulo": "Palavra trocada nos compartimentos",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O compartimento medial da coxa é inervado principalmente pelo nervo obturatório.",
+          "resposta": true,
+          "explicacao": "Exceções: pectíneo (femoral) e parte isquiotibial do adutor magno (tibial)."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O compartimento lateral da perna é inervado pelo fibular PROFUNDO.",
+          "resposta": false,
+          "explicacao": "Pelo fibular **superficial**. O profundo é do anterior."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O septo intermuscular medial do braço é perfurado pelo nervo ulnar.",
+          "resposta": true,
+          "explicacao": "O radial perfura o **lateral**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O compartimento posterior da coxa tem uma grande artéria própria.",
+          "resposta": false,
+          "explicacao": "Quem irriga são as **perfurantes** da femoral profunda."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O adutor do polegar pertence ao compartimento TENAR.",
+          "resposta": false,
+          "explicacao": "Tem compartimento próprio (**adutor**) e é inervado pelo **ulnar**."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "palavra trocada"
+      ],
+      "referencia": "Moore, 8ª ed.; Gray, 40ª ed."
+    },
+    {
+      "id": "q10",
+      "tipo": "discursiva",
+      "enunciado": "Compare os compartimentos da coxa e da perna: número, nome e nervo de cada um.",
+      "gabarito": "**Coxa (3):** anterior = femoral; medial = obturatório; posterior = isquiático (divisão tibial, exceto cabeça curta do bíceps = fibular comum).\n**Perna (3):** anterior = fibular profundo; lateral = fibular superficial; posterior (superficial e profundo) = tibial.",
+      "dificuldade": "medio",
+      "tags": [
+        "aprofundamento",
+        "coxa",
+        "perna"
+      ],
+      "referencia": "Moore, 8ª ed.; Gray, 40ª ed."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Quantos e quais são os compartimentos do braço?",
+      "verso": "**2:** anterior (musculocutâneo) e posterior (radial).\n\n**Não confunda:** \"anterior, medial e posterior\" = **coxa**.",
+      "tags": [
+        "aprofundamento",
+        "braço",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "V ou F — O braço tem compartimentos anterior, médio e posterior.",
+      "verso": "**FALSO.** Só **anterior e posterior**. Quem tem três é a **coxa** (anterior, medial, posterior).",
+      "tags": [
+        "aprofundamento",
+        "braço",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Compartimentos da coxa e seus nervos",
+      "verso": "Anterior = **femoral** · medial = **obturatório** · posterior = **isquiático**.\n\n**Não confunda:** na **perna** o terceiro é o **lateral**.",
+      "tags": [
+        "aprofundamento",
+        "coxa",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Compartimentos da perna e seus nervos",
+      "verso": "Anterior = **fibular profundo** · lateral = **fibular superficial** · posterior = **tibial**.",
+      "tags": [
+        "aprofundamento",
+        "perna",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Antebraço: 2 ou 3 compartimentos?",
+      "verso": "**2** no Moore (anterior e posterior); **3** no Gray (+ lateral: braquiorradial, ERLC, ERCC).",
+      "tags": [
+        "aprofundamento",
+        "antebraço",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — A perna tem compartimentos anterior, medial e posterior.",
+      "verso": "**FALSO.** Anterior, **lateral** e posterior. O **medial** é da coxa.",
+      "tags": [
+        "aprofundamento",
+        "perna",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "O septo mais forte da coxa",
+      "verso": "**Lateral** (do trato iliotibial à linha áspera).",
+      "tags": [
+        "aprofundamento",
+        "coxa",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Os 5 compartimentos da mão",
+      "verso": "Tenar, hipotenar, central, **adutor** e **interósseos**.\n\n**Não confunda:** o adutor do polegar **não** é tenar.",
+      "tags": [
+        "aprofundamento",
+        "mão",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Os 5 compartimentos do pé (Moore)",
+      "verso": "Planta: medial, central, lateral; mais o **interósseo** e o **dorsal**.",
+      "tags": [
+        "aprofundamento",
+        "pé",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "V ou F — O nervo e os vasos plantares LATERAIS ficam no compartimento central da planta.",
+      "verso": "**VERDADEIRO.** Os **mediais** ficam no compartimento medial.",
+      "tags": [
+        "aprofundamento",
+        "pé",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "O que o septo transverso da perna separa?",
+      "verso": "Posterior **superficial** de posterior **profundo**.",
+      "tags": [
+        "aprofundamento",
+        "perna",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "1º túnel extensor do punho",
+      "verso": "**Abdutor longo + extensor curto do polegar** (De Quervain).\n\n**Não confunda:** 3º = extensor **longo** do polegar.",
+      "tags": [
+        "aprofundamento",
+        "punho",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "3º túnel extensor do punho",
+      "verso": "**Extensor longo do polegar**, medial ao tubérculo dorsal do rádio.",
+      "tags": [
+        "aprofundamento",
+        "punho",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c14",
+      "tipo": "cloze",
+      "texto": "Túneis extensores: 1 = {{c1::abdutor longo + extensor curto do polegar}}; 2 = {{c2::extensores radiais longo e curto do carpo}}; 3 = {{c3::extensor longo do polegar}}; 4 = {{c4::extensor dos dedos + do indicador}}; 5 = {{c5::extensor do dedo mínimo}}; 6 = {{c6::extensor ulnar do carpo}}.",
+      "tags": [
+        "aprofundamento",
+        "punho"
+      ]
+    },
+    {
+      "id": "c15",
+      "tipo": "basico",
+      "frente": "V ou F — A infecção do compartimento posterior da perna pode subir até a fossa poplítea.",
+      "verso": "**VERDADEIRO.** É aberto em cima, por onde passam os vasos e o nervo tibial.",
+      "tags": [
+        "aprofundamento",
+        "perna",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c16",
+      "tipo": "basico",
+      "frente": "Compartimentos sem grande artéria própria",
+      "verso": "**Lateral da perna** (ramos perfurantes da tibial anterior e da fibular) e **posterior da coxa** (perfurantes da femoral profunda).",
+      "tags": [
+        "aprofundamento",
+        "vasos",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}
