@@ -4,6 +4,7 @@ import { S, salvar, remover, registrar, desregistrar, getMeta } from './db.js';
 import { C, noEscopo, todosCards } from './content.js';
 import { agendar, previsoes, estadoNovo } from './srs.js';
 import { capPara, prioridade } from './calendar.js';
+import { linkDuvida } from './duvidas.js';
 import { esc, md, MIN, fimDoDia, inicioDoDia, fmtIntervalo, ir, toast, pct, plural } from './util.js';
 
 const APRENDER_ADIANTADO = 20 * MIN; // cards em aprendizado que vencem em até 20 min entram na sessão
@@ -120,7 +121,7 @@ export function renderCards(root) {
     </div>
     <div class="linha" style="justify-content:space-between;margin-top:10px">
       <span class="dica-teclas" style="margin:0">Espaço vira · 1–4 avaliam · Z desfaz · Esc sai</span>
-      ${sessao.desfazer ? '<button class="btn peq" data-a="desfazer">↶ Desfazer</button>' : '<span></span>'}
+      <span class="linha">${sessao.desfazer ? '<button class="btn peq" data-a="desfazer">↶ Desfazer</button>' : ''}${v ? linkDuvida(k) : ''}</span>
     </div>`;
 
   root.onclick = e => {
@@ -171,7 +172,7 @@ function acaoCard(a, v, root) {
 }
 
 export function teclaCards(e, root) {
-  if (!sessao || e.target.matches('input, textarea, select')) return false;
+  if (!sessao || e.target.matches('input, textarea, select, a[target]')) return false;
   if (e.ctrlKey || e.metaKey || e.altKey) return false;
   const k = e.key.toLowerCase();
   if (k === 'escape') { acaoCard('sair', null, root); return true; }

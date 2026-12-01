@@ -193,6 +193,7 @@ hr { border: 0; border-top: 1px solid var(--border); margin: 14px 0; }
 .btn.prim:hover { filter: brightness(1.08); }
 .btn.perigo { color: var(--bad); border-color: color-mix(in srgb, var(--bad) 40%, var(--border)); }
 .btn.bloco { width: 100%; }
+.duvida { margin-top: 10px; }
 .btn.peq { min-height: 36px; padding: 0 12px; font-size: .9rem; border-radius: 10px; }
 .botoes { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px; }
 

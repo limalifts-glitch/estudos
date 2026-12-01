@@ -2,6 +2,7 @@
 
 import { S, salvar, registrar, getMeta } from './db.js';
 import { C, materias, gruposDe, chaveTema, noEscopo, todasQuestoes, NOME_TIPO, NOME_DIF } from './content.js';
+import { linkDuvida } from './duvidas.js';
 import { esc, md, embaralhar, chaveDia, toast, ir, pct, plural, resumo, parametros } from './util.js';
 
 const LETRAS = 'ABCDEF';
@@ -227,6 +228,7 @@ export function renderQuiz(root) {
         ${msgCaderno ? `<span class="peq"> · ${msgCaderno}</span>` : ''}</div>
       ${q.explicacao ? `<div class="explicacao"><div class="rot">Explicação</div>${md(q.explicacao)}</div>` : ''}
       ${q.referencia ? `<div class="ref">📖 ${esc(q.referencia)}</div>` : ''}
+      <div class="duvida">${linkDuvida(q)}</div>
       <div class="botoes fixo-baixo"><button class="btn prim bloco" data-a="proxima">${sessao.i + 1 < total ? 'Próxima' : 'Ver resultado'}</button></div>`;
   } else if (q.tipo === 'discursiva') {
     rodape = sessao.mostrouGabarito
@@ -300,7 +302,7 @@ function responder(ok, parcial) {
 
 // Teclado (registrado uma vez pelo app)
 export function teclaQuiz(e, root) {
-  if (!sessao || e.target.matches('input, textarea, select')) return false;
+  if (!sessao || e.target.matches('input, textarea, select, a[target]')) return false;
   if (e.ctrlKey || e.metaKey || e.altKey) return false;
   const k = e.key.toLowerCase();
   if (sessao.i >= sessao.itens.length) return false;
@@ -375,6 +377,7 @@ export function revisaoItem(q, r) {
   }
   if (q.explicacao) corpo += `<div class="explicacao"><div class="rot">Explicação</div>${md(q.explicacao)}</div>`;
   if (q.referencia) corpo += `<div class="ref">📖 ${esc(q.referencia)}</div>`;
+  corpo += `<div class="duvida">${linkDuvida(q)}</div>`;
   return corpo;
 }
 

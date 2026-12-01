@@ -4,6 +4,7 @@ import { S, salvar } from './db.js';
 import { C, modulos, chaveTema, reconstruir, gruposDe, NOME_TIPO } from './content.js';
 import { contarDevidos, iniciarCards, frenteVerso } from './cards.js';
 import { iniciarQuestoes, revisaoItem } from './quiz.js';
+import { linkDuvidaTema } from './duvidas.js';
 import { esc, md, normalizar, resumo, pct, plural, rota, parametros, toast, fmtData } from './util.js';
 
 function acertoDe(qs) {
@@ -112,6 +113,7 @@ export function renderTema(root) {
         <button class="btn" data-a="cards-tudo">Rever todos os cards (${n.k.length})</button>` : ''}
         ${n.q.length ? `<a class="btn ${n.k.length ? '' : 'prim'}" href="${rota('/questoes', { m, t })}">Configurar questões</a>
         <button class="btn" data-a="q-rapido">Questões rápidas (10)</button>` : ''}
+        ${linkDuvidaTema(m, t, n.packs.every(pk => pk.origem === 'local'))}
       </div>
       ${n.q.length ? `<p class="peq mudo" style="margin-top:10px">${Object.entries(tipos).map(([k, v]) => `${v} ${NOME_TIPO[k].toLowerCase()}`).join(' · ')}</p>` : ''}
     </div>
