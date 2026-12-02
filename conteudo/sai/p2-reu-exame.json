@@ -1,0 +1,176 @@
+{
+  "id": "sai-p2-reu-exame",
+  "materia": "Semiologia clínica",
+  "grupo": "Reumatologia",
+  "tema": "Exame musculoesquelético e manobras",
+  "modulo": "M4",
+  "fonte": "Provas P2 de SAI (turmas 145–157): compilado, provas e relatos dos alunos",
+  "criadoEm": "2026-12-02",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Digitadora de 28 anos com dor e parestesia do 1º ao 3º dedo e metade do 4º, há 4 meses, melhor nos fins de semana. Sobre o exame físico, é correto:",
+      "alternativas": [
+        {
+          "texto": "Extensão do punho contra resistência causará dor no cotovelo medial",
+          "correta": false
+        },
+        {
+          "texto": "De Quervain é a principal hipótese, por ser digitadora",
+          "correta": false
+        },
+        {
+          "texto": "É preciso avaliar parestesia na flexão dos punhos a 90° com os dorsos das mãos em contato",
+          "correta": true
+        },
+        {
+          "texto": "O martelo de reflexos não é necessário",
+          "correta": false
+        },
+        {
+          "texto": "O diagnóstico se associa a dor no cotovelo lateral à flexão do punho",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Túnel do carpo** (mediano) → manobra de **Phalen**.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 145"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Coluna normal na inspeção lateral: curvaturas cervical, torácica e lombar, nessa ordem:",
+      "alternativas": [
+        {
+          "texto": "Cifose, lordose e lordose",
+          "correta": false
+        },
+        {
+          "texto": "Lordose, lordose e cifose",
+          "correta": false
+        },
+        {
+          "texto": "Cifose, lordose e cifose",
+          "correta": false
+        },
+        {
+          "texto": "Lordose, cifose e lordose",
+          "correta": true
+        },
+        {
+          "texto": "Cifose, cifose e lordose",
+          "correta": false
+        }
+      ],
+      "explicacao": "Em 2022 perguntaram na ordem **lombar, torácica, cervical**: lordose, cifose, lordose. Leia a ordem!",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões",
+        "palavra trocada"
+      ],
+      "referencia": "Provas P2 de SAI 147 e 2022"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Dor na base/face lateral do polegar, com teste de Finkelstein positivo. A tenossinovite de De Quervain acomete os tendões do:",
+      "alternativas": [
+        {
+          "texto": "Abdutor curto e extensor longo do polegar",
+          "correta": false
+        },
+        {
+          "texto": "Abdutor longo e extensor curto do polegar",
+          "correta": true
+        },
+        {
+          "texto": "Extensor longo do polegar apenas",
+          "correta": false
+        },
+        {
+          "texto": "Flexor longo do polegar",
+          "correta": false
+        }
+      ],
+      "explicacao": "Na P2 156, a alternativa seguinte **trocava longo e curto**. 1º compartimento extensor: ALP + ECP.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões",
+        "palavra trocada"
+      ],
+      "referencia": "Prova P2 de SAI 156"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Na inspeção dinâmica do ombro doloroso examinam-se:",
+      "alternativas": [
+        {
+          "texto": "Abdução e adução",
+          "correta": false
+        },
+        {
+          "texto": "Abdução, adução, rotação interna e externa",
+          "correta": false
+        },
+        {
+          "texto": "Abdução, adução, rotação interna e externa, flexão e extensão",
+          "correta": true
+        },
+        {
+          "texto": "Abdução, adução, rotações, desvio ulnar e radial",
+          "correta": false
+        },
+        {
+          "texto": "Abdução, adução, rotações, pronação e supinação",
+          "correta": false
+        }
+      ],
+      "explicacao": "O ombro tem os 6 movimentos (+ circundução). Desvios = punho; prono-supinação = antebraço.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 155"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Movimentos corretamente atribuídos à articulação:",
+      "alternativas": [
+        {
+          "texto": "Joelho: flexão, extensão, abdução e adução",
+          "correta": false
+        },
+        {
+          "texto": "Cotovelo: flexão, extensão, abdução e adução",
+          "correta": false
+        },
+        {
+          "texto": "Coluna lombar: circundução, flexão e extensão",
+          "correta": false
+        },
+        {
+          "texto": "Punho: flexão, extensão, desvio ulnar e radial",
+          "correta": true
+        }
+      ],
+      "explicacao": "O joelho só roda quando fletido; o cotovelo não aduz. Na P2 157, o gabarito foi a **cervical** (flexão, extensão, inclinação = lateralização, rotação).",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Provas P2 de SAI 151 e 157"
+    }
+  ],
+  "flashcards": []
+}

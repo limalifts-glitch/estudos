@@ -1,6 +1,6 @@
 {
-  "versao": 5,
-  "atualizadoEm": "2026-12-01",
+  "versao": 6,
+  "atualizadoEm": "2026-12-02",
   "pacotes": [
     { "arquivo": "anatomia/introducao.json", "materia": "Anatomia", "tema": "Introdução à anatomia" },
     { "arquivo": "anatomia/osteologia.json", "materia": "Anatomia", "tema": "Osteologia (generalidades)" },
@@ -48,18 +48,34 @@
     { "arquivo": "topografica/roteiro-estacoes.json", "materia": "ICTC", "grupo": "Anatomia: prova prática", "tema": "Roteiro de estação: limites, conteúdo e aplicação" },
 
     { "arquivo": "semio/dig-queixas.json", "materia": "Semiologia clínica", "grupo": "Sistema digestivo", "tema": "Queixas digestivas" },
+    { "arquivo": "sai/p2-dig-queixas.json", "materia": "Semiologia clínica", "grupo": "Sistema digestivo", "tema": "Queixas digestivas" },
     { "arquivo": "semio/dig-abdome.json", "materia": "Semiologia clínica", "grupo": "Sistema digestivo", "tema": "Exame do abdome e abdome agudo" },
+    { "arquivo": "sai/p2-dig-abdome.json", "materia": "Semiologia clínica", "grupo": "Sistema digestivo", "tema": "Exame do abdome e abdome agudo" },
     { "arquivo": "semio/dig-figado-baco-ascite.json", "materia": "Semiologia clínica", "grupo": "Sistema digestivo", "tema": "Fígado, vias biliares, baço e ascite" },
+    { "arquivo": "sai/p2-dig-figado.json", "materia": "Semiologia clínica", "grupo": "Sistema digestivo", "tema": "Fígado, vias biliares, baço e ascite" },
+    { "arquivo": "sai/p2-dig-sindromes.json", "materia": "Semiologia clínica", "grupo": "Sistema digestivo", "tema": "Síndromes digestivas e pâncreas" },
 
     { "arquivo": "semio/end-hipofise-obesidade.json", "materia": "Semiologia clínica", "grupo": "Sistema endócrino", "tema": "Hipófise, crescimento, obesidade e Cushing" },
+    { "arquivo": "sai/p2-end-hipofise.json", "materia": "Semiologia clínica", "grupo": "Sistema endócrino", "tema": "Hipófise, crescimento, obesidade e Cushing" },
     { "arquivo": "semio/end-tireoide-paratireoide.json", "materia": "Semiologia clínica", "grupo": "Sistema endócrino", "tema": "Tireoide e paratireoide" },
+    { "arquivo": "sai/p2-end-tireoide.json", "materia": "Semiologia clínica", "grupo": "Sistema endócrino", "tema": "Tireoide e paratireoide" },
     { "arquivo": "semio/end-diabetes.json", "materia": "Semiologia clínica", "grupo": "Sistema endócrino", "tema": "Diabetes e pé diabético" },
+    { "arquivo": "sai/p2-end-diabetes.json", "materia": "Semiologia clínica", "grupo": "Sistema endócrino", "tema": "Diabetes e pé diabético" },
 
     { "arquivo": "semio/renal.json", "materia": "Semiologia clínica", "grupo": "Rins e edema", "tema": "Semiologia renal" },
+    { "arquivo": "sai/p2-renal.json", "materia": "Semiologia clínica", "grupo": "Rins e edema", "tema": "Semiologia renal" },
     { "arquivo": "semio/edemas.json", "materia": "Semiologia clínica", "grupo": "Rins e edema", "tema": "Edemas" },
+    { "arquivo": "sai/p2-edemas.json", "materia": "Semiologia clínica", "grupo": "Rins e edema", "tema": "Edemas" },
 
     { "arquivo": "semio/reu-anamnese.json", "materia": "Semiologia clínica", "grupo": "Reumatologia", "tema": "Anamnese reumatológica" },
+    { "arquivo": "sai/p2-reu-anamnese.json", "materia": "Semiologia clínica", "grupo": "Reumatologia", "tema": "Anamnese reumatológica" },
     { "arquivo": "semio/reu-exame.json", "materia": "Semiologia clínica", "grupo": "Reumatologia", "tema": "Exame musculoesquelético e manobras" },
+    { "arquivo": "sai/p2-reu-exame.json", "materia": "Semiologia clínica", "grupo": "Reumatologia", "tema": "Exame musculoesquelético e manobras" },
+
+    { "arquivo": "semio/idoso.json", "materia": "Semiologia clínica", "grupo": "Idoso", "tema": "Semiologia do idoso" },
+
+    { "arquivo": "gineco/exame-ginecologico.json", "materia": "Semiologia ginecológica", "grupo": "Exame e investigação", "tema": "Anamnese e exame físico ginecológico" },
+    { "arquivo": "gineco/exames-complementares.json", "materia": "Semiologia ginecológica", "grupo": "Exame e investigação", "tema": "Investigação ginecológica complementar" },
 
     { "arquivo": "neuro/pratica-inspecao-marcha.json", "materia": "Semiologia neurológica", "grupo": "Exame neurológico na prática", "tema": "Inspeção, marcha e fala" },
     { "arquivo": "neuro/pratica-estado-mental.json", "materia": "Semiologia neurológica", "grupo": "Exame neurológico na prática", "tema": "Estado mental e linguagem" },
@@ -84,13 +100,20 @@
     { "arquivo": "neuro/nc-revisao-integrada.json", "materia": "Semiologia neurológica", "grupo": "Nervos cranianos", "tema": "Revisão integrada dos 12 pares" },
 
     { "arquivo": "neuro/motor-piramidal.json", "materia": "Semiologia neurológica", "grupo": "Sistema motor", "tema": "Síndrome piramidal: NMS × NMI" },
+    { "arquivo": "sai/p2-piramidal.json", "materia": "Semiologia neurológica", "grupo": "Sistema motor", "tema": "Síndrome piramidal: NMS × NMI" },
     { "arquivo": "neuro/motor-extrapiramidal.json", "materia": "Semiologia neurológica", "grupo": "Sistema motor", "tema": "Síndromes extrapiramidais" },
+    { "arquivo": "sai/p2-extrapiramidal.json", "materia": "Semiologia neurológica", "grupo": "Sistema motor", "tema": "Síndromes extrapiramidais" },
 
     { "arquivo": "neuro/coordenacao-cerebelo.json", "materia": "Semiologia neurológica", "grupo": "Coordenação e equilíbrio", "tema": "Cerebelo e semiologia da coordenação" },
+    { "arquivo": "sai/p2-coordenacao.json", "materia": "Semiologia neurológica", "grupo": "Coordenação e equilíbrio", "tema": "Cerebelo e semiologia da coordenação" },
 
     { "arquivo": "neuro/sensibilidade.json", "materia": "Semiologia neurológica", "grupo": "Sensibilidade e medula", "tema": "Sistema sensitivo e exame da sensibilidade" },
+    { "arquivo": "sai/p2-sensibilidade.json", "materia": "Semiologia neurológica", "grupo": "Sensibilidade e medula", "tema": "Sistema sensitivo e exame da sensibilidade" },
     { "arquivo": "neuro/sindromes-medulares.json", "materia": "Semiologia neurológica", "grupo": "Sensibilidade e medula", "tema": "Síndromes medulares" },
+    { "arquivo": "sai/p2-medulares.json", "materia": "Semiologia neurológica", "grupo": "Sensibilidade e medula", "tema": "Síndromes medulares" },
+    { "arquivo": "neuro/nervos-perifericos.json", "materia": "Semiologia neurológica", "grupo": "Sensibilidade e medula", "tema": "Nervos periféricos e padrões de lesão" },
 
-    { "arquivo": "neuro/funcoes-corticais.json", "materia": "Semiologia neurológica", "grupo": "Funções corticais superiores", "tema": "Cognição, linguagem, praxias, gnosias e demências" }
+    { "arquivo": "neuro/funcoes-corticais.json", "materia": "Semiologia neurológica", "grupo": "Funções corticais superiores", "tema": "Cognição, linguagem, praxias, gnosias e demências" },
+    { "arquivo": "sai/p2-corticais.json", "materia": "Semiologia neurológica", "grupo": "Funções corticais superiores", "tema": "Cognição, linguagem, praxias, gnosias e demências" }
   ]
 }

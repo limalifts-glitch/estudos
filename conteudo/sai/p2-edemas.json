@@ -1,0 +1,130 @@
+{
+  "id": "sai-p2-edemas",
+  "materia": "Semiologia clínica",
+  "grupo": "Rins e edema",
+  "tema": "Edemas",
+  "modulo": "M4",
+  "fonte": "Provas P2 de SAI (turmas 145–157): compilado, provas e relatos dos alunos",
+  "criadoEm": "2026-12-02",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "caso_clinico",
+      "titulo": "Edema, febre e circulação colateral (P2 146 e 147)",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O edema duro, inelástico, assimétrico, em área endêmica de filariose, é linfedema.",
+          "resposta": true,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na trombose do tronco braquiocefálico direito por cateter, a circulação colateral drena para a cava superior via cava inferior.",
+          "resposta": false,
+          "explicacao": "O fluxo vai do tórax para o **abdome** (rumo à cava **inferior**)."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na insuficiência cardíaca pode haver edema periférico bilateral e simétrico, ascite e derrame pleural.",
+          "resposta": true,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O edema nefrogênico é periorbitário e matinal.",
+          "resposta": true,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na ascite da cirrose podem coexistir ginecomastia, eritema palmar e telangiectasias.",
+          "resposta": true,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na obstrução do tronco braquiocefálico direito, há colaterais nos dois hemitórax com fluxo para o membro superior contralateral.",
+          "resposta": false,
+          "explicacao": "O fluxo vai para baixo (sistema da cava inferior)."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A febre recorrente é muito frequente na malária, e febre em dias alternados é a febre terçã.",
+          "resposta": false,
+          "explicacao": "O gabarito deu **F** nas duas provas: terçã é febre **intermitente** em dias alternados; \"recorrente\" é outro padrão (borrelioses)."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Provas P2 de SAI 146 e 147"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Marque a correta:",
+      "alternativas": [
+        {
+          "texto": "Trombose do braquiocefálico esquerdo há 4 anos sem recanalização terá fluxo abdome → tórax",
+          "correta": false
+        },
+        {
+          "texto": "Na recanalização da veia umbilical (Cruveilhier-Baumgarten) a veia fica endurecida",
+          "correta": false
+        },
+        {
+          "texto": "Na arteriosclerose, a parede arterial fica endurecida, irregular e tortuosa",
+          "correta": true
+        },
+        {
+          "texto": "A esclerose de Mönckeberg acomete mais as femorais e estreita a luz",
+          "correta": false,
+          "comentario": "Calcifica a média sem estreitar."
+        }
+      ],
+      "explicacao": "",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 2022"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Sobre febre e circulação colateral, a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "Na circulação colateral do tipo cava superior, o fluxo vai do tórax para o pescoço e os membros superiores",
+          "correta": true
+        },
+        {
+          "texto": "A intensidade da febre pode variar",
+          "correta": false
+        },
+        {
+          "texto": "Febre remitente varia mais de 1 °C sem chegar ao normal",
+          "correta": false
+        },
+        {
+          "texto": "Febre recorrente alterna períodos de dias ou semanas com febre e sem febre",
+          "correta": false
+        }
+      ],
+      "explicacao": "No tipo **cava superior** o fluxo é **descendente**, do pescoço/tórax para o abdome.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 151"
+    }
+  ],
+  "flashcards": []
+}

@@ -1,0 +1,197 @@
+{
+  "id": "sai-p2-dig-queixas",
+  "materia": "Semiologia clínica",
+  "grupo": "Sistema digestivo",
+  "tema": "Queixas digestivas",
+  "modulo": "M4",
+  "fonte": "Provas P2 de SAI (turmas 145–157): compilado, provas e relatos dos alunos",
+  "criadoEm": "2026-12-02",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Diarreia há 6 meses, fezes brilhantes, pegajosas, que boiam no vaso. Termo:",
+      "alternativas": [
+        {
+          "texto": "Disenteria",
+          "correta": false
+        },
+        {
+          "texto": "Esteatorreia",
+          "correta": true
+        },
+        {
+          "texto": "Diarreia por má absorção de carboidratos",
+          "correta": false
+        },
+        {
+          "texto": "Diarreia invasiva",
+          "correta": false
+        }
+      ],
+      "explicacao": "Gordura nas fezes: má absorção ou pancreatite crônica.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 145"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "\"Sinto um bolo na garganta o tempo todo, mas não atrapalha engolir.\"",
+      "alternativas": [
+        {
+          "texto": "Regurgitação",
+          "correta": false
+        },
+        {
+          "texto": "Odinofagia",
+          "correta": false
+        },
+        {
+          "texto": "Globo faríngeo",
+          "correta": true
+        },
+        {
+          "texto": "Disfagia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Sensação de corpo estranho **sem** dificuldade para engolir. Caiu em 2021 e na P2 157.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Provas P2 de SAI 146 e 157"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Diarreia há 6 meses: 6–8 evacuações por dia, pequeno volume, muco e raios de sangue, tenesmo e despertar noturno:",
+      "alternativas": [
+        {
+          "texto": "Diarreia alta inflamatória",
+          "correta": false
+        },
+        {
+          "texto": "Diarreia baixa inflamatória",
+          "correta": true
+        },
+        {
+          "texto": "Diarreia malabsortiva",
+          "correta": false
+        },
+        {
+          "texto": "Diarreia funcional",
+          "correta": false,
+          "comentario": "Não acorda à noite nem sangra."
+        }
+      ],
+      "explicacao": "Pequeno volume, muitas vezes, tenesmo = **cólon distal/reto**. Sangue e despertar noturno = **orgânica/inflamatória**.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 146"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Sobre regurgitação e vômito, é INCORRETO:",
+      "alternativas": [
+        {
+          "texto": "Na regurgitação o material refluído não tem conteúdo ácido",
+          "correta": true
+        },
+        {
+          "texto": "As regurgitações predominam logo após as refeições",
+          "correta": false
+        },
+        {
+          "texto": "Vômito de alimento ingerido há muitas horas sugere obstrução pilórica",
+          "correta": false
+        },
+        {
+          "texto": "Na regurgitação o conteúdo volta sem esforço nem contrações gástricas",
+          "correta": false
+        },
+        {
+          "texto": "Regurgitações noturnas têm maior risco de broncoaspiração",
+          "correta": false
+        }
+      ],
+      "explicacao": "O refluxo gastroesofágico é **ácido**.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 147"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Diferença básica entre vômito e regurgitação:",
+      "alternativas": [
+        {
+          "texto": "Cor do conteúdo",
+          "correta": false
+        },
+        {
+          "texto": "Presença de ácido gástrico no vômito",
+          "correta": false
+        },
+        {
+          "texto": "Ausência de náusea e de esforço abdominal na regurgitação",
+          "correta": true
+        },
+        {
+          "texto": "Horário (madrugada)",
+          "correta": false
+        }
+      ],
+      "explicacao": "Caiu nas P2 154 e 155.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Provas P2 de SAI 154 e 155"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Sobre sangramentos digestivos, assinale a correta:",
+      "alternativas": [
+        {
+          "texto": "Hematoquezia geralmente decorre de sangramento do cólon direito",
+          "correta": false
+        },
+        {
+          "texto": "A coexistência de hematêmese e enterorragia é sinal de mau prognóstico",
+          "correta": true
+        },
+        {
+          "texto": "Melena ocorre apenas em sangramentos acima do ângulo de Treitz",
+          "correta": false
+        },
+        {
+          "texto": "Na melena as fezes são vermelhas, com odor normal",
+          "correta": false
+        }
+      ],
+      "explicacao": "HDA tão volumosa que sai como sangue vivo por baixo = **instabilidade**. Melena pode vir do cólon direito com trânsito lento, e o odor é **fétido**. Caiu nas P2 154, 155 e 156.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Provas P2 de SAI 154, 155, 156"
+    }
+  ],
+  "flashcards": []
+}

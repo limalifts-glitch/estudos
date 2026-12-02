@@ -1,0 +1,286 @@
+{
+  "id": "sai-p2-reu-anamnese",
+  "materia": "Semiologia clínica",
+  "grupo": "Reumatologia",
+  "tema": "Anamnese reumatológica",
+  "modulo": "M4",
+  "fonte": "Provas P2 de SAI (turmas 145–157): compilado, provas e relatos dos alunos",
+  "criadoEm": "2026-12-02",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Homem de 45 anos, hipertenso e dislipidêmico, com dor intensa, edema e rubor na 1ª MTF direita há 2 dias. No último ano teve 3 episódios iguais, de 3–4 dias, com resolução espontânea. Diz ter gota. O quadro é:",
+      "alternativas": [
+        {
+          "texto": "Hálux valgo",
+          "correta": false
+        },
+        {
+          "texto": "Artrite psoriásica",
+          "correta": false
+        },
+        {
+          "texto": "Oligoarticular remitente",
+          "correta": false
+        },
+        {
+          "texto": "Artralgia migratória",
+          "correta": false
+        },
+        {
+          "texto": "Monoartrite intermitente",
+          "correta": true
+        }
+      ],
+      "explicacao": "Uma articulação (**mono**), crises com intervalos livres (**intermitente**): gota clássica (podagra).",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 145"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Mulher de 50 anos com quadro articular inflamatório há 1 ano e ácido úrico de 10 mg/dL, relacionado ao quadro. É correto:",
+      "alternativas": [
+        {
+          "texto": "A manifestação articular é intermitente",
+          "correta": true
+        },
+        {
+          "texto": "O quadro é caracteristicamente oligoarticular",
+          "correta": false
+        },
+        {
+          "texto": "Relaciona-se a dedo em pescoço de cisne",
+          "correta": false,
+          "comentario": "AR."
+        },
+        {
+          "texto": "É mais comum em mulheres",
+          "correta": false,
+          "comentario": "Gota é mais comum em homens."
+        },
+        {
+          "texto": "A rigidez matinal provavelmente é de 20 minutos",
+          "correta": false
+        }
+      ],
+      "explicacao": "Gota: crises **intermitentes**, em geral monoarticulares no início.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 2022"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Doença inflamatória em punhos e metacarpofalângicas, simétrica, pior ao acordar (rigidez matinal longa) e melhor com o movimento. Diagnóstico e padrão de evolução:",
+      "alternativas": [
+        {
+          "texto": "Gota, migratória",
+          "correta": false
+        },
+        {
+          "texto": "Osteoartrite, aditiva",
+          "correta": false
+        },
+        {
+          "texto": "Artrite reumatoide, aditiva",
+          "correta": true
+        },
+        {
+          "texto": "Artrite reumatoide, migratória",
+          "correta": false
+        },
+        {
+          "texto": "Febre reumática, aditiva",
+          "correta": false
+        }
+      ],
+      "explicacao": "AR: **poliarticular, simétrica, pequenas articulações**, padrão **aditivo** (novas articulações somam-se às antigas). Caiu nas P2 154 e 156.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Provas P2 de SAI 154 e 156"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Paciente com osteoartrite. Característica esperada:",
+      "alternativas": [
+        {
+          "texto": "Dor aos movimentos (mecânica) e rigidez matinal de cerca de 10 minutos",
+          "correta": true
+        },
+        {
+          "texto": "Dor mecânica e rigidez matinal de cerca de 50 minutos",
+          "correta": false
+        },
+        {
+          "texto": "Dor que melhora com o uso",
+          "correta": false
+        },
+        {
+          "texto": "Poliartrite simétrica de mãos com rigidez prolongada",
+          "correta": false
+        }
+      ],
+      "explicacao": "A banca trocou só o tempo: **< 30 min = OA**; **> 1 h = AR**.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões",
+        "palavra trocada"
+      ],
+      "referencia": "Prova P2 de SAI 157"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Mulher de 55 anos com dor nos joelhos e deformidade em varo bilateral. Condição mais associada:",
+      "alternativas": [
+        {
+          "texto": "Artrite reumatoide",
+          "correta": false
+        },
+        {
+          "texto": "Gota",
+          "correta": false
+        },
+        {
+          "texto": "Espondilite anquilosante",
+          "correta": false
+        },
+        {
+          "texto": "Osteoartrite",
+          "correta": true
+        },
+        {
+          "texto": "Fibromialgia",
+          "correta": false
+        }
+      ],
+      "explicacao": "OA do compartimento medial leva a **geno varo**.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 155"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Paciente com crepitações e estalidos articulares. Que outro achado é provável?",
+      "alternativas": [
+        {
+          "texto": "Postura do esquiador",
+          "correta": false
+        },
+        {
+          "texto": "Dedo em pescoço de cisne",
+          "correta": false,
+          "comentario": "AR."
+        },
+        {
+          "texto": "Teste de Cozen positivo",
+          "correta": false,
+          "comentario": "Epicondilite lateral."
+        },
+        {
+          "texto": "Manchas psoriáticas",
+          "correta": false
+        },
+        {
+          "texto": "Nódulos de Heberden",
+          "correta": true
+        }
+      ],
+      "explicacao": "Crepitação sugere **osteoartrite** → Heberden (IFD) e Bouchard (IFP).",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 154"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "São monoartrites:",
+      "alternativas": [
+        {
+          "texto": "Artrite séptica e artrite reumatoide",
+          "correta": false
+        },
+        {
+          "texto": "Gota e artrite reumatoide",
+          "correta": false
+        },
+        {
+          "texto": "Artrite séptica e gota",
+          "correta": true
+        },
+        {
+          "texto": "AR e epicondilite medial",
+          "correta": false
+        },
+        {
+          "texto": "Epicondilite lateral e AR",
+          "correta": false
+        }
+      ],
+      "explicacao": "AR é poliarticular; epicondilite não é artrite.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 151"
+    },
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "enunciado": "Mulher de 58 anos com dor nos joelhos há 6 anos, inicialmente aos grandes esforços e hoje aos pequenos; rigidez matinal de 20 min; \"inchaços\" eventuais. Na abordagem semiológica, é CORRETO:",
+      "alternativas": [
+        {
+          "texto": "A artrite migratória sugere gota, mais comum em mulheres",
+          "correta": false
+        },
+        {
+          "texto": "Crepitações ao exame sugerem doença inflamatória",
+          "correta": false,
+          "comentario": "Sugerem osteoartrite."
+        },
+        {
+          "texto": "Edema com rigidez matinal sugere artropatia inflamatória sistêmica",
+          "correta": false
+        },
+        {
+          "texto": "O exame dos joelhos pode ser feito em pé e deitada e sempre inclui inspeção estática",
+          "correta": true
+        },
+        {
+          "texto": "Flexão, extensão e rotações do joelho devem ser feitas ativa e passivamente",
+          "correta": false
+        }
+      ],
+      "explicacao": "Quadro de **osteoartrite**. Foi o gabarito oficial; a última alternativa também é defensável, e muitos erraram.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 146"
+    }
+  ],
+  "flashcards": []
+}

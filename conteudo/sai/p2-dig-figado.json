@@ -1,0 +1,264 @@
+{
+  "id": "sai-p2-dig-figado",
+  "materia": "Semiologia clínica",
+  "grupo": "Sistema digestivo",
+  "tema": "Fígado, vias biliares, baço e ascite",
+  "modulo": "M4",
+  "fonte": "Provas P2 de SAI (turmas 145–157): compilado, provas e relatos dos alunos",
+  "criadoEm": "2026-12-02",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Sobre a palpação do fígado, é INCORRETO:",
+      "alternativas": [
+        {
+          "texto": "Com parede tensa, o melhor é deitar o paciente em decúbito lateral esquerdo e usar a mão em garra por trás",
+          "correta": true
+        },
+        {
+          "texto": "A palpação da borda deve acompanhar a respiração profunda",
+          "correta": false
+        },
+        {
+          "texto": "Decúbito dorsal com membros estendidos e relaxados facilita",
+          "correta": false
+        },
+        {
+          "texto": "Na ascite tensa, o rechaço é a melhor opção para achar a borda",
+          "correta": false
+        }
+      ],
+      "explicacao": "A mão em garra (Mathieu) é feita com o paciente em **decúbito dorsal**, examinador à direita voltado para os pés. Em 2022 a pergunta foi a mesma (\"decúbito lateral esquerdo **não** ajuda\").",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Provas P2 de SAI 145 e 2022"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Cirrótico com aranha vascular. Onde ela é mais provável?",
+      "alternativas": [
+        {
+          "texto": "Região lombar",
+          "correta": false
+        },
+        {
+          "texto": "Ombro",
+          "correta": true
+        },
+        {
+          "texto": "Região periumbilical",
+          "correta": false
+        },
+        {
+          "texto": "Coxa",
+          "correta": false
+        }
+      ],
+      "explicacao": "Aranhas vasculares aparecem no território da **veia cava superior**: face, pescoço, tórax, ombros, braços.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 146"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "NÃO é sinal de insuficiência hepática crônica:",
+      "alternativas": [
+        {
+          "texto": "Asterixis",
+          "correta": false
+        },
+        {
+          "texto": "Cianose",
+          "correta": true
+        },
+        {
+          "texto": "Ascite",
+          "correta": false
+        },
+        {
+          "texto": "Eritema palmar",
+          "correta": false
+        },
+        {
+          "texto": "Ginecomastia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Cianose é **cardiopulmonar**. Os outros são estigmas de hepatopatia: asterixis (encefalopatia), ascite (hipertensão portal), eritema palmar e ginecomastia (hiperestrogenismo).",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 145"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Na hepatopatia crônica, o hiperestrogenismo explica:",
+      "alternativas": [
+        {
+          "texto": "Ascite",
+          "correta": false
+        },
+        {
+          "texto": "Aranhas vasculares",
+          "correta": true
+        },
+        {
+          "texto": "Leuconíquia",
+          "correta": false
+        },
+        {
+          "texto": "Asterixis",
+          "correta": false
+        }
+      ],
+      "explicacao": "Também eritema palmar, ginecomastia e atrofia testicular. Caiu nas P2 154 e 155.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Provas P2 de SAI 154 e 155"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Manobra especialmente útil na ascite de pequeno volume:",
+      "alternativas": [
+        {
+          "texto": "Piparote",
+          "correta": false,
+          "comentario": "Só grandes volumes."
+        },
+        {
+          "texto": "Semicírculos de Skoda",
+          "correta": false,
+          "comentario": "Ascite × cisto."
+        },
+        {
+          "texto": "Rechaço",
+          "correta": false,
+          "comentario": "Víscera em ascite volumosa."
+        },
+        {
+          "texto": "Macicez móvel",
+          "correta": true
+        }
+      ],
+      "explicacao": "Caiu nas P2 154 e 155.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Provas P2 de SAI 154 e 155"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Sobre a semiologia da ascite, é correto:",
+      "alternativas": [
+        {
+          "texto": "O rechaço é usado na ascite pequena",
+          "correta": false
+        },
+        {
+          "texto": "Os ruídos hidroaéreos ficam abafados pela ascite",
+          "correta": false
+        },
+        {
+          "texto": "O epigástrio fica maciço na ascite volumosa",
+          "correta": false,
+          "comentario": "Alças flutuam: timpânico."
+        },
+        {
+          "texto": "A macicez móvel é pouco sensível na ascite pequena a média",
+          "correta": false
+        },
+        {
+          "texto": "Os semicírculos de Skoda ajudam a diferenciar ascite de cisto volumoso",
+          "correta": true
+        }
+      ],
+      "explicacao": "Na ascite, a concavidade dos semicírculos fica voltada para **cima** (macicez nos flancos); no cisto, para **baixo**. Em 2022 caiu a mesma ideia (\"diferenciar ascite de cisto de ovário gigante\").",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Provas P2 de SAI 147 e 2022"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "Paciente com enfisema pulmonar (fígado rebaixado). Como saber se há hepatomegalia?",
+      "alternativas": [
+        {
+          "texto": "Palpar a borda: se passar do rebordo, é hepatomegalia",
+          "correta": false
+        },
+        {
+          "texto": "Fazer a hepatimetria (percussão do limite superior + borda inferior)",
+          "correta": true
+        },
+        {
+          "texto": "Pedir USG obrigatoriamente",
+          "correta": false
+        },
+        {
+          "texto": "Fazer o rechaço",
+          "correta": false
+        }
+      ],
+      "explicacao": "Fígado **rebaixado** pode ser palpável sem estar aumentado: o que define é a **altura** (normal ≈ 6–12 cm na hemiclavicular). Caiu na P2 157.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 157"
+    },
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "enunciado": "Piparote positivo, mas os flancos são TIMPÂNICOS e o centro maciço. Hipótese:",
+      "alternativas": [
+        {
+          "texto": "Ascite volumosa",
+          "correta": false
+        },
+        {
+          "texto": "Cisto ovariano gigante",
+          "correta": true
+        },
+        {
+          "texto": "Obesidade",
+          "correta": false
+        },
+        {
+          "texto": "Meteorismo",
+          "correta": false
+        }
+      ],
+      "explicacao": "No cisto, as alças são empurradas para os **flancos**. Na P2 157 o enunciado vinha com flancos e centro descritos; o gabarito era **cisto de ovário**.",
+      "dificuldade": "dificil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 157 (adaptada)"
+    }
+  ],
+  "flashcards": []
+}

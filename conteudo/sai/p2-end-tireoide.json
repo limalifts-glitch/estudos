@@ -1,0 +1,123 @@
+{
+  "id": "sai-p2-end-tireoide",
+  "materia": "Semiologia clínica",
+  "grupo": "Sistema endócrino",
+  "tema": "Tireoide e paratireoide",
+  "modulo": "M4",
+  "fonte": "Provas P2 de SAI (turmas 145–157): compilado, provas e relatos dos alunos",
+  "criadoEm": "2026-12-02",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Formigamento em mãos e pés e cãibras 10 dias após tireoidectomia. Teste provável:",
+      "alternativas": [
+        {
+          "texto": "Tinel",
+          "correta": false
+        },
+        {
+          "texto": "Trousseau",
+          "correta": true
+        },
+        {
+          "texto": "Percussão do nervo radial",
+          "correta": false
+        },
+        {
+          "texto": "Sinal da reza invertida",
+          "correta": false
+        }
+      ],
+      "explicacao": "Hipocalcemia por lesão das paratireoides: **Trousseau** (manguito) e **Chvostek** (percussão do facial).",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 145"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Tireoidectomia total por carcinoma papilífero; o histopatológico mostrou paratireoides. Agora tem formigamento em mãos e língua. Correto:",
+      "alternativas": [
+        {
+          "texto": "O formigamento pode ser por hipocalcemia, com Chvostek positivo",
+          "correta": true
+        },
+        {
+          "texto": "Trousseau é a percussão do nervo facial",
+          "correta": false,
+          "comentario": "Esse é o Chvostek."
+        },
+        {
+          "texto": "Espera-se perda de peso e intolerância ao calor",
+          "correta": false,
+          "comentario": "Isso é hipertireoidismo."
+        },
+        {
+          "texto": "A palpação de linfonodos cervicais não tem valor",
+          "correta": false
+        },
+        {
+          "texto": "Chvostek positivo indica hipercalcemia",
+          "correta": false
+        }
+      ],
+      "explicacao": "",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 2021"
+    },
+    {
+      "id": "b03",
+      "tipo": "caso_clinico",
+      "titulo": "Hipertireoidismo (P2 155)",
+      "caso": "Mulher de 45 anos perdeu 10 kg em 3 meses com apetite preservado, irritabilidade, sudorese e palpitações; pescoço aumentado. Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O tremor fino do hipertireoidismo é perceptível com os braços estendidos.",
+          "resposta": true,
+          "explicacao": "Gabarito da questão."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A retração palpebral é caracterizada pelo retardo da pálpebra em acompanhar o movimento ocular.",
+          "resposta": false,
+          "explicacao": "Mistura dois sinais: **retração** = pálpebra alta, olhar \"assustado\"; **retardo** ao olhar para baixo = **lid-lag (Graefe)**. Era a alternativa errada."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Onicólise (unha de Plummer) é o afastamento da unha do leito.",
+          "resposta": true,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Sopro no leito tireoidiano reflete o aumento da vascularização (Graves).",
+          "resposta": true,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O sinal de Pemberton surge ao elevar os membros superiores, com pletora facial por compressão.",
+          "resposta": true,
+          "explicacao": "Bócio mergulhante comprimindo a entrada do tórax."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 155 (questão com mais de uma certa, transformada em julgue)"
+    }
+  ],
+  "flashcards": []
+}

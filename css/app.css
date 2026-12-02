@@ -178,6 +178,22 @@ main {
 .peq { font-size: .85rem; }
 .cabecalho { margin-bottom: 16px; }
 .cabecalho p { color: var(--text-2); margin: .2rem 0 0; }
+details.progresso-prova, details.relatorio { border-top: 1px solid var(--border); margin-top: 12px; padding-top: 8px; }
+details.progresso-prova > summary, details.relatorio > summary { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; color: var(--primary); }
+details.progresso-prova > summary > b { font-variant-numeric: tabular-nums; }
+details.pm { margin: 2px 0; }
+details.pm > summary { display: grid; grid-template-columns: minmax(0, 1fr) minmax(60px, 34%) 3.2em; align-items: center; gap: 10px; font-weight: 500; padding: 6px 0; }
+details.pm > summary .nome { min-width: 0; overflow-wrap: anywhere; }
+details.pm > summary b { text-align: right; font-variant-numeric: tabular-nums; }
+.pm-temas { list-style: none; margin: 0 0 8px; padding: 0 0 0 12px; border-left: 2px solid var(--surface-2); }
+.pm-temas li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 5px 0; font-size: .9rem; }
+.pm-temas a { color: inherit; text-decoration: none; min-width: 0; display: flex; flex-direction: column; }
+.pm-temas a .nome { overflow-wrap: anywhere; }
+.pm-temas a .mudo { font-size: .8rem; }
+.pm-temas .pct { font-variant-numeric: tabular-nums; font-weight: 600; }
+.pm-temas .pct.ok { color: var(--ok); }
+.pm-temas .pct.zero { color: var(--bad); }
+details.relatorio .aviso { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 hr { border: 0; border-top: 1px solid var(--border); margin: 14px 0; }
 
 .btn {

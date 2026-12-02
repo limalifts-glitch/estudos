@@ -1,0 +1,204 @@
+{
+  "id": "sai-p2-dig-abdome",
+  "materia": "Semiologia clínica",
+  "grupo": "Sistema digestivo",
+  "tema": "Exame do abdome e abdome agudo",
+  "modulo": "M4",
+  "fonte": "Provas P2 de SAI (turmas 145–157): compilado, provas e relatos dos alunos",
+  "criadoEm": "2026-12-02",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Dor epigástrica irradiada para o hipocôndrio direito e a ponta da escápula direita há 12 h. Manobra mais útil:",
+      "alternativas": [
+        {
+          "texto": "Blumberg",
+          "correta": false
+        },
+        {
+          "texto": "Mathieu",
+          "correta": false
+        },
+        {
+          "texto": "Hepatimetria",
+          "correta": false
+        },
+        {
+          "texto": "Murphy: compressão do ponto cístico durante a inspiração profunda",
+          "correta": true
+        }
+      ],
+      "explicacao": "Irradiação para a escápula direita = **vesícula**.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 145"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Qual paciente terá irritação peritoneal mais acentuada?",
+      "alternativas": [
+        {
+          "texto": "Mulher de 22 anos com ectópica rota",
+          "correta": false
+        },
+        {
+          "texto": "Homem de 56 anos com perfuração de úlcera duodenal",
+          "correta": true
+        },
+        {
+          "texto": "Mulher de 80 anos com trombose mesentérica",
+          "correta": false
+        },
+        {
+          "texto": "Homem de 18 anos com apendicite perfurada",
+          "correta": false
+        }
+      ],
+      "explicacao": "Suco gástrico (químico) dá o **abdome em tábua**. Idoso e sangue irritam menos.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 146"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Mulher de 30 anos com dor epigástrica súbita e intensa; 2 h depois, abdome em tábua e **timpanismo à percussão do hipocôndrio direito**. Hipótese:",
+      "alternativas": [
+        {
+          "texto": "Ectópica rota",
+          "correta": false
+        },
+        {
+          "texto": "Colecistite aguda",
+          "correta": false
+        },
+        {
+          "texto": "Apendicite aguda",
+          "correta": false
+        },
+        {
+          "texto": "Pancreatite aguda",
+          "correta": false
+        },
+        {
+          "texto": "Úlcera péptica perfurada",
+          "correta": true
+        }
+      ],
+      "explicacao": "Perda da macicez hepática (**sinal de Joubert**) = pneumoperitônio.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 147"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Dor irradiada: associação correta:",
+      "alternativas": [
+        {
+          "texto": "Pâncreas — região umbilical",
+          "correta": false
+        },
+        {
+          "texto": "Vesícula biliar — ponta da omoplata direita",
+          "correta": true
+        },
+        {
+          "texto": "Diafragma — rebordo costal",
+          "correta": false
+        },
+        {
+          "texto": "Duodeno — apêndice xifoide",
+          "correta": false
+        },
+        {
+          "texto": "Ureter — região lombar",
+          "correta": false
+        }
+      ],
+      "explicacao": "Diafragma irradia para o **ombro**; pâncreas para o **dorso (em faixa)**; ureter para a **virilha/genitais**. Caiu em 2021 e 2022.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Provas P2 de SAI 147 e 2022"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "No exame físico do abdome:",
+      "alternativas": [
+        {
+          "texto": "O examinador fica à esquerda e o paciente com as pernas fletidas",
+          "correta": false
+        },
+        {
+          "texto": "O examinador fica à direita e o paciente com braços e pernas estendidos e relaxados",
+          "correta": true
+        },
+        {
+          "texto": "O paciente fica em decúbito lateral esquerdo",
+          "correta": false
+        },
+        {
+          "texto": "O examinador fica atrás do paciente sentado",
+          "correta": false
+        }
+      ],
+      "explicacao": "Gabarito da P2 156. (Para relaxar a parede, alguns livros fletem os joelhos; a aula pede membros estendidos.)",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 156"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Descompressão brusca da fossa ilíaca direita dolorosa. É correto:",
+      "alternativas": [
+        {
+          "texto": "O sinal de Blumberg é específico de apendicite",
+          "correta": false
+        },
+        {
+          "texto": "Rovsing é mais específico e deveria substituir Blumberg",
+          "correta": false
+        },
+        {
+          "texto": "As manobras do psoas e do obturador ajudam no diagnóstico de apendicite",
+          "correta": true
+        },
+        {
+          "texto": "Indica sinal de Murphy positivo",
+          "correta": false
+        },
+        {
+          "texto": "Indica compressão do espaço de Traube",
+          "correta": false
+        }
+      ],
+      "explicacao": "Blumberg = irritação peritoneal (não é específico).",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 151"
+    }
+  ],
+  "flashcards": []
+}

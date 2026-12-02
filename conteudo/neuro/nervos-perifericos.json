@@ -1,0 +1,299 @@
+{
+  "id": "neuro-nervos-perifericos",
+  "materia": "Semiologia neurológica",
+  "grupo": "Sensibilidade e medula",
+  "tema": "Nervos periféricos e padrões de lesão",
+  "modulo": "M4",
+  "fonte": "Questões das provas P2 de SAI e conteúdo padrão de neurologia (texto próprio)",
+  "criadoEm": "2026-12-02",
+  "roteiro": "| Padrão | Como se apresenta | Exemplos |\n|---|---|---|\n| **Mononeuropatia** | Território de **um** nervo | Túnel do carpo (mediano) |\n| **Mononeurite múltipla** | Vários nervos **salteados e assimétricos** | Vasculites, diabetes, hanseníase |\n| **Polineuropatia** | **Distal, simétrica**, em **bota e luva**; reflexos aquileus caem primeiro | Diabetes, álcool, deficiência de B12 |\n| **Radiculopatia** | Território de um **dermátomo/miótomo**, com dor irradiada | Hérnia de disco |\n| **Plexopatia** | Vários nervos de um plexo, num membro | Trauma de plexo braquial |\n| **Polirradiculoneuropatia aguda** | Fraqueza **ascendente**, **arreflexia**, flacidez, Babinski ausente, dias a semanas após infecção | Guillain-Barré |\n\n| Fibras | Levam | Lesão causa |\n|---|---|---|\n| **Finas** (pouco mielinizadas/amielínicas: Aδ e C) | Dor, temperatura, autonômicas | Dor em queimação, alodinia; **reflexos e propriocepção preservados** |\n| **Grossas** (mielinizadas: Aα, Aβ) | Vibração, propriocepção, tato discriminativo, fuso muscular e órgão tendinoso | **Ataxia sensitiva**, **Romberg positivo**, marcha **talonante**, **arreflexia** |\n\n**Periférico × central:** SNP = fraqueza **flácida**, **hipo/arreflexia**, **atrofia**, fasciculações, sensibilidade no território do nervo ou em bota e luva. SNC = espasticidade, hiper-reflexia, Babinski, nível sensitivo (medula).\n**Palestesia** (vibração): diapasão de 128 Hz sobre **proeminências ósseas**. É das **primeiras** a cair na neuropatia diabética.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Mulher de 30 anos, quatro semanas após um quadro gripal, com fraqueza progressiva que começou nas pernas e subiu para os braços, dormência em mãos e pés, força grau 3 nos 4 membros, arreflexia global, hipotonia e cutâneo-plantar em flexão. Melhor alternativa:",
+      "alternativas": [
+        {
+          "texto": "Síndrome parkinsoniana",
+          "correta": false
+        },
+        {
+          "texto": "Síndrome piramidal por lesão do giro pré-central esquerdo",
+          "correta": false
+        },
+        {
+          "texto": "Síndrome piramidal por lesão medular",
+          "correta": false
+        },
+        {
+          "texto": "Acometimento do sistema nervoso periférico",
+          "correta": true
+        },
+        {
+          "texto": "Acometimento cerebelar agudo",
+          "correta": false
+        }
+      ],
+      "explicacao": "Ascendente, pós-infecciosa, **arreflexia e flacidez sem Babinski** = **Guillain-Barré** (polirradiculoneuropatia).",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Compilado de provas P2 de SAI (2021)"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Paciente com parestesia na região hipotenar direita, punho caído à esquerda e pé caído à direita. Que quadro causa lesões tão salteadas?",
+      "alternativas": [
+        {
+          "texto": "Mielopatia",
+          "correta": false
+        },
+        {
+          "texto": "Lesão cortical parietal",
+          "correta": false
+        },
+        {
+          "texto": "Mononeurite múltipla",
+          "correta": true
+        },
+        {
+          "texto": "Polineuropatia periférica",
+          "correta": false,
+          "comentario": "Seria simétrica e distal."
+        },
+        {
+          "texto": "Plexopatia lombossacra",
+          "correta": false
+        }
+      ],
+      "explicacao": "Ulnar D + radial E + fibular D: nervos **diferentes, assimétricos**. Pensar em vasculite.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Compilado de provas P2 de SAI (2021)"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Sobre lesões de nervo periférico, assinale a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "Lesão de fibras finas compromete a sensibilidade vibratória",
+          "correta": false
+        },
+        {
+          "texto": "Lesão de fibras finas causa marcha talonante e Romberg",
+          "correta": false
+        },
+        {
+          "texto": "Ataxia sensitiva pode ocorrer nas lesões de fibras grossas",
+          "correta": true
+        },
+        {
+          "texto": "Lesão de fibras grossas tira a sensibilidade superficial e preserva os reflexos profundos",
+          "correta": false
+        },
+        {
+          "texto": "Fibras amielínicas levam a informação do fuso muscular e do órgão tendinoso",
+          "correta": false
+        }
+      ],
+      "explicacao": "Grossas = vibração, propriocepção, fuso → ataxia, Romberg, arreflexia. Finas = dor e temperatura.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Compilado de provas P2 de SAI (146)"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Na pesquisa da palestesia, o estímulo é colocado sobre:",
+      "alternativas": [
+        {
+          "texto": "Fâneros",
+          "correta": false
+        },
+        {
+          "texto": "Proeminências ósseas",
+          "correta": true
+        },
+        {
+          "texto": "Adiposidades",
+          "correta": false
+        },
+        {
+          "texto": "Cartilagens",
+          "correta": false
+        },
+        {
+          "texto": "Músculos distais",
+          "correta": false
+        }
+      ],
+      "explicacao": "Diapasão de 128 Hz sobre maléolos, tuberosidades, processos estiloides.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 2022"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Polineuropatia periférica típica tem:",
+      "alternativas": [
+        {
+          "texto": "Distribuição assimétrica e proximal",
+          "correta": false
+        },
+        {
+          "texto": "Distribuição distal e simétrica, em bota e luva",
+          "correta": true
+        },
+        {
+          "texto": "Nível sensitivo no tronco",
+          "correta": false
+        },
+        {
+          "texto": "Hiper-reflexia e Babinski",
+          "correta": false
+        }
+      ],
+      "explicacao": "Os reflexos **aquileus** são os primeiros a cair.",
+      "dificuldade": "facil",
+      "tags": [
+        "padrões"
+      ],
+      "referencia": "Conteúdo padrão de neurologia"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Paciente diabético com dor em queimação nos pés, perda de dor e temperatura, mas reflexos e propriocepção normais. Fibras mais afetadas:",
+      "alternativas": [
+        {
+          "texto": "Finas (Aδ e C)",
+          "correta": true
+        },
+        {
+          "texto": "Grossas (Aα e Aβ)",
+          "correta": false
+        },
+        {
+          "texto": "Motoras alfa",
+          "correta": false
+        },
+        {
+          "texto": "Fusos musculares",
+          "correta": false
+        }
+      ],
+      "explicacao": "Fibras finas preservam reflexos e propriocepção.",
+      "dificuldade": "medio",
+      "tags": [
+        "fibras"
+      ],
+      "referencia": "Conteúdo padrão de neurologia"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Mononeurite múltipla",
+      "verso": "Vários nervos **salteados e assimétricos** (ex.: ulnar D + radial E + fibular D).\n\n**Não confunda:** polineuropatia = **simétrica e distal**.",
+      "tags": [
+        "nervos periféricos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Polineuropatia: padrão",
+      "verso": "**Distal, simétrica**, em bota e luva; aquileu cai primeiro.",
+      "tags": [
+        "nervos periféricos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Guillain-Barré: quadro",
+      "verso": "Fraqueza **ascendente**, **arreflexia**, flacidez, sem Babinski, após infecção.",
+      "tags": [
+        "nervos periféricos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Fibras finas levam",
+      "verso": "**Dor, temperatura** e autonômicas.\n\n**Não confunda:** vibração e propriocepção = **grossas**.",
+      "tags": [
+        "nervos periféricos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — Lesão de fibras finas causa ataxia sensitiva e Romberg positivo.",
+      "verso": "**FALSO.** Isso é lesão de fibras **grossas**.",
+      "tags": [
+        "nervos periféricos",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — Na lesão de fibras grossas, os reflexos profundos ficam preservados.",
+      "verso": "**FALSO.** Há **arreflexia** (o arco reflexo usa fibras grossas).",
+      "tags": [
+        "nervos periféricos",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Onde pôr o diapasão na palestesia",
+      "verso": "Sobre **proeminências ósseas**.",
+      "tags": [
+        "nervos periféricos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Lesão do SNP × SNC",
+      "verso": "SNP: flácida, **arreflexia**, atrofia, fasciculação. SNC: espasticidade, **hiper-reflexia**, Babinski.",
+      "tags": [
+        "nervos periféricos",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Primeira sensibilidade a cair na neuropatia diabética",
+      "verso": "**Vibratória** (palestesia).",
+      "tags": [
+        "nervos periféricos",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

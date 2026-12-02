@@ -1,0 +1,383 @@
+{
+  "id": "sai-p2-renal",
+  "materia": "Semiologia clínica",
+  "grupo": "Rins e edema",
+  "tema": "Semiologia renal",
+  "modulo": "M4",
+  "fonte": "Provas P2 de SAI (turmas 145–157): compilado, provas e relatos dos alunos",
+  "criadoEm": "2026-12-02",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "\"Minha urina sai fininha, fraquinha, às vezes pingando... parece que a barriga vai explodir... às vezes molho a roupa.\" Descrição correta:",
+      "alternativas": [
+        {
+          "texto": "Diminuição da força e do calibre do jato / retenção urinária / incontinência paradoxal",
+          "correta": true
+        },
+        {
+          "texto": "Jato fraco / oligúria / urgência",
+          "correta": false
+        },
+        {
+          "texto": "Jato fraco / polaciúria / incontinência de transbordamento",
+          "correta": false
+        },
+        {
+          "texto": "Jato fraco / disúria / cistouretrocele",
+          "correta": false
+        },
+        {
+          "texto": "Jato fraco / anúria / tenesmo vesical",
+          "correta": false
+        }
+      ],
+      "explicacao": "Bexiga cheia que \"transborda\" = **incontinência paradoxal** (por transbordamento). Típico de HPB.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 145"
+    },
+    {
+      "id": "b02",
+      "tipo": "caso_clinico",
+      "titulo": "Disfunção renal (P2 146)",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A doença renal crônica é a principal causa de hipertensão arterial secundária.",
+          "resposta": true,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A incontinência urinária em homens é causada por cistouretroceles.",
+          "resposta": false,
+          "explicacao": "Cistouretrocele é da **mulher**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A ativação do sistema renina-angiotensina-aldosterona normaliza a pressão na DRC.",
+          "resposta": false,
+          "explicacao": "Ela **eleva** a pressão."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Polaciúria pode ocorrer na hiperplasia prostática.",
+          "resposta": true,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A dor lombar renal decorre da distensão da cápsula renal.",
+          "resposta": true,
+          "explicacao": ""
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 146"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Sinais e sintomas na doença renal. Correto:",
+      "alternativas": [
+        {
+          "texto": "HAS isolada não é manifestação de doença renal",
+          "correta": false
+        },
+        {
+          "texto": "A lesão renal aguda é a queda da função renal em até 48 h",
+          "correta": true
+        },
+        {
+          "texto": "O edema da síndrome nefrítica é por queda da pressão oncótica",
+          "correta": false,
+          "comentario": "Isso é da nefrótica."
+        },
+        {
+          "texto": "A síndrome nefrótica tem hiperalbuminemia > 3,5 g/dL",
+          "correta": false
+        },
+        {
+          "texto": "A síndrome nefrítica tem proteinúria > 3 g/dia",
+          "correta": false
+        }
+      ],
+      "explicacao": "",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 146"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Correlacione: Polaciúria (I), Poliúria (II), Urina avermelhada (III), Edema generalizado (IV), Hipertensão secundária (V), Anúria (VI) com tumor vesical, hiperglicemia, proteinúria nefrótica, rabdomiólise, trombose arterial renal e DRC, nessa ordem:",
+      "alternativas": [
+        {
+          "texto": "V, II, I, III, IV, VI",
+          "correta": false
+        },
+        {
+          "texto": "I, II, IV, III, VI, V",
+          "correta": true
+        },
+        {
+          "texto": "IV, IV, V, II, III, I",
+          "correta": false
+        },
+        {
+          "texto": "VI, II, IV, I, V, III",
+          "correta": false
+        },
+        {
+          "texto": "II, I, III, VI, IV, V",
+          "correta": false
+        }
+      ],
+      "explicacao": "Tumor vesical → polaciúria; hiperglicemia → poliúria; nefrótica → edema; rabdomiólise → urina escura; trombose bilateral → anúria; DRC → HAS.",
+      "dificuldade": "dificil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 147",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Síndromes nefrológicas. Assinale a ERRADA:",
+      "alternativas": [
+        {
+          "texto": "LRA = queda abrupta da função renal em até 48 h",
+          "correta": false
+        },
+        {
+          "texto": "Síndrome nefrítica = edema, HAS e hematúria",
+          "correta": false
+        },
+        {
+          "texto": "HAS pode ser considerada uma síndrome nefrológica",
+          "correta": false
+        },
+        {
+          "texto": "Síndrome de alterações glomerulares mínimas = proteinúria > 150 mg/24 h e/ou hematúria microscópica",
+          "correta": true
+        },
+        {
+          "texto": "Síndrome nefrótica = edema, proteinúria > 3–3,5 g/24 h, hipoalbuminemia e hiperlipidemia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Gabarito oficial. As anormalidades urinárias assintomáticas são definidas por proteinúria **< 3 g/dia** (não nefrótica) e/ou hematúria. Questão confusa: memorize o gabarito.",
+      "dificuldade": "dificil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 2022"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Propedêutica renal (V ou F, em ordem): I – rins não são palpáveis no exame de rotina; II – perguntar HAS, DM e AINE; III – punho-percussão dolorosa = sinal de Guyon; IV – ausculta abdominal não tem valor; V – tumores renais não são palpáveis por serem retroperitoneais:",
+      "alternativas": [
+        {
+          "texto": "F/F/V/V/F",
+          "correta": false
+        },
+        {
+          "texto": "F/F/V/F/V",
+          "correta": false
+        },
+        {
+          "texto": "V/V/V/F/V",
+          "correta": false
+        },
+        {
+          "texto": "V/F/V/V/F",
+          "correta": false
+        },
+        {
+          "texto": "V/V/F/F/F",
+          "correta": true
+        }
+      ],
+      "explicacao": "Punho-percussão = **Giordano**; Guyon é manobra de palpação renal. Ausculta acha **sopro de estenose**.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 2022",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "Sinais e sintomas renais. Assinale a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "HAS pode ser considerada síndrome nefrológica",
+          "correta": false
+        },
+        {
+          "texto": "A válvula de uretra posterior altera o jato urinário",
+          "correta": false
+        },
+        {
+          "texto": "A microalbuminúria pode ser classificada como síndrome de alterações glomerulares mínimas",
+          "correta": false
+        },
+        {
+          "texto": "Oligúria é volume urinário < 400 mL/24 h",
+          "correta": false
+        },
+        {
+          "texto": "A cólica nefrítica é dor de origem vesical, por distensão de sua cápsula, ligada a obstrução da uretra",
+          "correta": true
+        }
+      ],
+      "explicacao": "Cólica nefrética é **ureteral/renal** (obstrução e distensão a montante).",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 155"
+    },
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "enunciado": "Doenças renais. Assinale a correta:",
+      "alternativas": [
+        {
+          "texto": "Síndrome nefrótica = proteinúria < 3 g e/ou hematúria",
+          "correta": false,
+          "comentario": "> 3–3,5 g."
+        },
+        {
+          "texto": "A retenção urinária pode começar em idosos por válvula de uretra posterior",
+          "correta": false,
+          "comentario": "A válvula é congênita (meninos)."
+        },
+        {
+          "texto": "DRC é causa rara de HAS secundária",
+          "correta": false,
+          "comentario": "É a principal."
+        },
+        {
+          "texto": "O diabetes insipidus central é causa de poliúria",
+          "correta": true
+        },
+        {
+          "texto": "LRA é perda progressiva e irreversível da função",
+          "correta": false,
+          "comentario": "Isso é DRC."
+        }
+      ],
+      "explicacao": "Falta de ADH → urina diluída em grande volume.",
+      "dificuldade": "dificil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 155"
+    },
+    {
+      "id": "b09",
+      "tipo": "multipla",
+      "enunciado": "Hipertenso com sopro abdominal. O sopro sugere:",
+      "alternativas": [
+        {
+          "texto": "Aneurisma de aorta sempre",
+          "correta": false
+        },
+        {
+          "texto": "Estenose de artéria renal (HAS renovascular)",
+          "correta": true
+        },
+        {
+          "texto": "Síndrome nefrótica",
+          "correta": false
+        },
+        {
+          "texto": "Pielonefrite",
+          "correta": false
+        }
+      ],
+      "explicacao": "Caiu nas P2 154, 156 e 157: a ausculta do abdome **tem** valor na semiologia renal.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Provas P2 de SAI 154, 156 e 157"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Sopro abdominal em hipertenso",
+      "verso": "**Estenose de artéria renal.**",
+      "tags": [
+        "renal",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Incontinência paradoxal",
+      "verso": "Bexiga **distendida** que transborda (retenção crônica, HPB).",
+      "tags": [
+        "renal",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "V ou F — A punho-percussão lombar dolorosa é o sinal de Guyon.",
+      "verso": "**FALSO.** É o sinal de **Giordano**. Guyon é palpação renal.",
+      "tags": [
+        "renal",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "LRA: definição da banca",
+      "verso": "Queda abrupta da função renal em **até 48 h**.",
+      "tags": [
+        "renal",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — O edema da síndrome nefrítica se deve à queda da pressão oncótica.",
+      "verso": "**FALSO.** Nefrítica = **retenção de sódio**. Queda da oncótica = **nefrótica**.",
+      "tags": [
+        "renal",
+        "V ou F"
+      ]
+    }
+  ]
+}

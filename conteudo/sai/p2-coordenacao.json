@@ -1,0 +1,114 @@
+{
+  "id": "sai-p2-coordenacao",
+  "materia": "Semiologia neurológica",
+  "grupo": "Coordenação e equilíbrio",
+  "tema": "Cerebelo e semiologia da coordenação",
+  "modulo": "M4",
+  "fonte": "Provas P2 de SAI (turmas 145–157): compilado, provas e relatos dos alunos",
+  "criadoEm": "2026-12-02",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Vertigem posicional, náuseas, zumbido e hipoacusia à esquerda. NÃO se encontra:",
+      "alternativas": [
+        {
+          "texto": "Nistagmo",
+          "correta": false
+        },
+        {
+          "texto": "Dismetria no índice-nariz",
+          "correta": true
+        },
+        {
+          "texto": "Romberg com queda que muda com a posição da cabeça",
+          "correta": false
+        },
+        {
+          "texto": "Desvio da marcha para a esquerda",
+          "correta": false
+        },
+        {
+          "texto": "Desvio no índice de Bárány para a esquerda",
+          "correta": false
+        }
+      ],
+      "explicacao": "Síndrome **vestibular periférica**: desvios para o lado lesado, sem dismetria (que é cerebelar).",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 2022"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Sobre o exame da marcha, é verdadeiro:",
+      "alternativas": [
+        {
+          "texto": "Na síndrome vestibular a marcha desvia para o lado são",
+          "correta": false
+        },
+        {
+          "texto": "A marcha talonante aparece nas ataxias vestibulares",
+          "correta": false
+        },
+        {
+          "texto": "Na ataxia sensitiva a instabilidade piora ao andar de olhos fechados",
+          "correta": true
+        },
+        {
+          "texto": "Na lesão de hemisfério cerebelar a marcha ebriosa cai para todos os lados e piora de olhos fechados",
+          "correta": false
+        },
+        {
+          "texto": "A marcha em tesoura ocorre nas ataxias sensitivas",
+          "correta": false
+        }
+      ],
+      "explicacao": "O gabarito oficial deu \"tesoura nas ataxias sensitivas\", mas a marcha em tesoura é **espástica** (piramidal bilateral). A certa é a da ataxia sensitiva. **Gabarito revisado.**",
+      "dificuldade": "dificil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 2022 (gabarito revisado)"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Sequela de AVC no vérmis e no hemisfério cerebelar esquerdo. Achado NÃO compatível:",
+      "alternativas": [
+        {
+          "texto": "Marcha ebriosa",
+          "correta": false
+        },
+        {
+          "texto": "Fala escandida",
+          "correta": false
+        },
+        {
+          "texto": "Romberg positivo com queda para a esquerda",
+          "correta": true
+        },
+        {
+          "texto": "Decomposição dos movimentos no índice-nariz",
+          "correta": false
+        },
+        {
+          "texto": "Disdiadococinesia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Na ataxia cerebelar o desequilíbrio existe **de olhos abertos** e não piora ao fechá-los: o Romberg **não** é positivo.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 155"
+    }
+  ],
+  "flashcards": []
+}

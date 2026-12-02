@@ -1,0 +1,440 @@
+{
+  "id": "semio-idoso",
+  "materia": "Semiologia clínica",
+  "grupo": "Idoso",
+  "tema": "Semiologia do idoso",
+  "modulo": "M4",
+  "fonte": "Questões das provas P2 de SAI e conteúdo padrão de geriatria (texto próprio)",
+  "criadoEm": "2026-12-02",
+  "roteiro": "| Conceito | O que a banca cobra |\n|---|---|\n| **Senescência** | Envelhecimento **fisiológico**, sem perda funcional importante |\n| **Senilidade** | Alterações por **doença** (patológico) |\n| **Idoso bem-sucedido** | Mais **senescência**, menos **senilidade** |\n| **Idoso no Brasil** | **60 anos ou mais** |\n| **Faixa que mais cresce** | **Acima de 80 anos** (os \"muito idosos\") |\n| **Melhor fator prognóstico** | **Capacidade funcional prévia** (não a idade cronológica) |\n\n**Os \"Is\" (gigantes) da geriatria:** **I**atrogenia · **I**mobilidade · **I**nstabilidade postural (quedas) · **I**ncontinência urinária · **I**nsuficiência cognitiva (demência, delirium, depressão). Algumas aulas acrescentam a **i**ncapacidade comunicativa e a **i**nsuficiência familiar.\n\n| Apresentação atípica | No idoso |\n|---|---|\n| **Infecção** | Muitas vezes **sem febre**. Aparece como confusão, sonolência, anorexia, queda, astenia, taquicardia, hipotensão, taquipneia |\n| **Febre** | Resposta **atenuada**: a ausência **não** afasta infecção |\n| **Angina/IAM** | **Atípica**: dispneia, fadiga, confusão, sem dor típica |\n| **Depressão** | **Comum** e atípica: queixas somáticas, déficit cognitivo, apatia |\n| **Abdome agudo** | Pouca dor e pouca defesa para a gravidade |\n\n| Mudanças do envelhecimento | Consequência |\n|---|---|\n| ↓ **água corporal total** (sobretudo intracelular), ↑ gordura | Mais toxicidade de fármacos, desidratação fácil |\n| ↓ função renal | Ajuste de doses |\n| Rigidez arterial | **HAS sistólica isolada** é frequente |\n| Calcificação das válvulas | **Estenose aórtica** degenerativa |\n\n**Polifarmácia e automedicação** devem ser **evitadas**: geram iatrogenia e quedas. Benzodiazepínicos, anti-hipertensivos/diuréticos e hipoglicemiantes favorecem a queda.\n**Avaliação geriátrica ampla:** funcionalidade (AVD de Katz, AIVD de Lawton), cognição (MEEM), humor (GDS), mobilidade e quedas (*Timed Up and Go*), nutrição, medicamentos, suporte social. **Solidão e depressão** são sinais de alerta.",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "caso_clinico",
+      "titulo": "Idoso confuso, sem febre",
+      "caso": "Idosa de 82 anos com anorexia, astenia, sonolência e confusão há 2 dias. Sem febre e sem dor localizada. FC 112 bpm, PA 90/60 mmHg, FR 26 irpm. Murmúrio vesicular sem ruídos adventícios.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "Causa mais provável:",
+          "alternativas": [
+            {
+              "texto": "Processo infeccioso",
+              "correta": true
+            },
+            {
+              "texto": "Depressão",
+              "correta": false
+            },
+            {
+              "texto": "Doença de Alzheimer",
+              "correta": false
+            },
+            {
+              "texto": "Insuficiência cardíaca descompensada",
+              "correta": false
+            }
+          ],
+          "explicacao": "No idoso, infecção costuma vir **sem febre** e com quadro inespecífico (confusão, anorexia, queda). Taquicardia, hipotensão e taquipneia sugerem **sepse**. Caiu nas P2 154, 156 e 157."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A ausência de febre torna a infecção improvável nessa idade.",
+          "resposta": false,
+          "explicacao": "A resposta febril é **atenuada** no idoso."
+        }
+      ],
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "apresentação atípica"
+      ],
+      "referencia": "Provas P2 de SAI 154, 156, 157"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Idoso de 84 anos cai em casa. Tem esquecimentos, dificuldade para andar sem apoio e urgência urinária com perdas. Usa dois benzodiazepínicos, hipoglicemiante e diurético. Marcha instável com passos curtos. Pelos \"Is\" da geriatria, os fatores que mais contribuíram para a queda são:",
+      "alternativas": [
+        {
+          "texto": "Imobilidade, insuficiência cognitiva e iatrogenia",
+          "correta": false,
+          "comentario": "Ele anda: não há imobilidade."
+        },
+        {
+          "texto": "Insuficiência cognitiva, instabilidade postural e incontinência urinária",
+          "correta": false,
+          "comentario": "Deixa de fora o principal fator modificável: os remédios."
+        },
+        {
+          "texto": "Iatrogenia, instabilidade postural e insuficiência cognitiva",
+          "correta": true
+        },
+        {
+          "texto": "Incontinência, imobilidade e ausência de risco iatrogênico",
+          "correta": false
+        },
+        {
+          "texto": "Apenas instabilidade postural",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Benzodiazepínicos + diurético + hipoglicemiante = iatrogenia.** A queda é multifatorial: a urgência noturna também contribui. Gabarito não divulgado; resposta pela análise do caso.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "quedas"
+      ],
+      "referencia": "Prova P2 de SAI 155 (gabarito revisado)"
+    },
+    {
+      "id": "q03",
+      "tipo": "caso_clinico",
+      "titulo": "Semiologia do idoso (P2 145)",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A capacidade funcional prévia é o dado de maior relevância no prognóstico do idoso.",
+          "resposta": true,
+          "explicacao": "Vale mais que a idade cronológica."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A automedicação deve ser estimulada para diminuir idas ao hospital e o risco de quedas.",
+          "resposta": false,
+          "explicacao": "Automedicação gera **iatrogenia** e quedas."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Viroses no idoso cursam mais com febre contínua e de longa duração.",
+          "resposta": false,
+          "explicacao": "A febre é atenuada ou ausente."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A febre é um dos sinais mais importantes na investigação de infecção no idoso.",
+          "resposta": false,
+          "explicacao": "Muitas vezes falta; valorize confusão, anorexia, queda."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Solidão e depressão são sinais de alerta na avaliação geriátrica ampla.",
+          "resposta": true,
+          "explicacao": "Fazem parte da avaliação social e do humor."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "V ou F"
+      ],
+      "referencia": "Prova P2 de SAI 145"
+    },
+    {
+      "id": "q04",
+      "tipo": "caso_clinico",
+      "titulo": "Semiologia do idoso (P2 146)",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A polifarmácia deve ser estimulada para tratar as várias comorbidades.",
+          "resposta": false,
+          "explicacao": "Polifarmácia = iatrogenia."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A população idosa que mais cresce é a de mais de 80 anos.",
+          "resposta": true,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Idoso com febre por infecção urinária e calafrios: o término mais provável da febre é em lise.",
+          "resposta": false,
+          "explicacao": "Febre com calafrios (bacteriana) costuma terminar em **crise** (queda abrupta), não em lise (gradual)."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A angina no idoso costuma ter apresentação típica.",
+          "resposta": false,
+          "explicacao": "É **atípica** (dispneia, fadiga, confusão)."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Idoso bem-sucedido é o que tem menos sinais de senilidade.",
+          "resposta": true,
+          "explicacao": "Mais senescência, menos doença."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "V ou F"
+      ],
+      "referencia": "Prova P2 de SAI 146"
+    },
+    {
+      "id": "q05",
+      "tipo": "caso_clinico",
+      "titulo": "Semiologia do idoso (P2 147)",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Idoso saudável é aquele com mais características de senilidade e menos de senescência.",
+          "resposta": false,
+          "explicacao": "É o contrário."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A depressão é pouco comum no idoso e, quando presente, é típica.",
+          "resposta": false,
+          "explicacao": "É **comum** e muitas vezes **atípica**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Com o envelhecimento aumenta a água intracelular.",
+          "resposta": false,
+          "explicacao": "A água corporal total (sobretudo a intracelular) **diminui**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Quadros infecciosos no idoso geralmente cursam com febre.",
+          "resposta": false,
+          "explicacao": "Frequentemente sem febre."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A iatrogenia é um dos \"Is\" e um dos maiores problemas da geriatria.",
+          "resposta": true,
+          "explicacao": ""
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "V ou F"
+      ],
+      "referencia": "Prova P2 de SAI 147"
+    },
+    {
+      "id": "q06",
+      "tipo": "caso_clinico",
+      "titulo": "Semiologia do idoso (outras provas)",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "No Brasil, é idoso quem tem 60 anos ou mais.",
+          "resposta": true,
+          "explicacao": "Estatuto do Idoso."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "As características da senescência têm pior prognóstico que as da senilidade.",
+          "resposta": false,
+          "explicacao": "Senilidade (doença) é que piora o prognóstico."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A doença arterial coronária se apresenta de forma típica nessa faixa etária.",
+          "resposta": false,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Quanto maior a idade cronológica, pior o prognóstico.",
+          "resposta": false,
+          "explicacao": "O que pesa é a **funcionalidade**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "HAS sistólica isolada é frequente no idoso.",
+          "resposta": true,
+          "explicacao": "Rigidez arterial."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A calcificação das cúspides aórticas pode causar estenose aórtica no idoso.",
+          "resposta": true,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A faixa de idosos que mais cresce é a de 60 a 70 anos.",
+          "resposta": false,
+          "explicacao": "É a de **mais de 80**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Incontinência urinária é um dos \"Is\" da geriatria.",
+          "resposta": true,
+          "explicacao": ""
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "V ou F"
+      ],
+      "referencia": "Provas P2 de SAI 2021–2022 e 151"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Senescência × senilidade",
+      "verso": "Senescência = envelhecimento **fisiológico**. Senilidade = alterações por **doença**.\n\n**Não confunda:** idoso bem-sucedido = **mais senescência**.",
+      "tags": [
+        "idoso",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "V ou F — O idoso bem-sucedido tem mais características de senilidade.",
+      "verso": "**FALSO.** Tem mais **senescência** (fisiológico) e menos senilidade.",
+      "tags": [
+        "idoso",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Melhor fator prognóstico no idoso",
+      "verso": "**Capacidade funcional prévia.**\n\n**Não confunda:** idade cronológica **não** define prognóstico.",
+      "tags": [
+        "idoso",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "cloze",
+      "texto": "Os \"Is\" da geriatria: {{c1::iatrogenia}}, {{c2::imobilidade}}, {{c3::instabilidade postural}}, {{c4::incontinência urinária}} e {{c5::insuficiência cognitiva}}.",
+      "tags": [
+        "idoso"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Idoso confuso, hipotenso e taquicárdico, sem febre",
+      "verso": "Pense em **infecção/sepse**.\n\n**Não confunda:** ausência de febre **não** afasta infecção no idoso.",
+      "tags": [
+        "idoso",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — A febre é um sinal muito importante de infecção no idoso.",
+      "verso": "**FALSO.** A resposta febril é atenuada; frequentemente não há febre.",
+      "tags": [
+        "idoso",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — A faixa de idosos que mais cresce é a de 60 a 70 anos.",
+      "verso": "**FALSO.** É a de **mais de 80 anos**.",
+      "tags": [
+        "idoso",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — A depressão no idoso é rara e típica.",
+      "verso": "**FALSO.** É **comum** e **atípica**.",
+      "tags": [
+        "idoso",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — Com o envelhecimento, a água intracelular aumenta.",
+      "verso": "**FALSO.** **Diminui** a água corporal total (sobretudo intracelular).",
+      "tags": [
+        "idoso",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Polifarmácia e automedicação no idoso",
+      "verso": "**Evitar**: causam iatrogenia e quedas.",
+      "tags": [
+        "idoso",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Remédios que mais favorecem queda no idoso",
+      "verso": "**Benzodiazepínicos**, anti-hipertensivos/diuréticos, hipoglicemiantes.",
+      "tags": [
+        "idoso",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Alteração pressórica típica do idoso",
+      "verso": "**HAS sistólica isolada** (rigidez arterial).",
+      "tags": [
+        "idoso",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "V ou F — A angina do idoso costuma ser típica.",
+      "verso": "**FALSO.** É **atípica**: dispneia, fadiga, confusão.",
+      "tags": [
+        "idoso",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c14",
+      "tipo": "basico",
+      "frente": "Idade para ser considerado idoso no Brasil",
+      "verso": "**60 anos** ou mais.",
+      "tags": [
+        "idoso",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c15",
+      "tipo": "basico",
+      "frente": "Febre bacteriana com calafrios: término",
+      "verso": "Em **crise** (queda abrupta).\n\n**Não confunda:** lise = queda **gradual**.",
+      "tags": [
+        "idoso",
+        "febre",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

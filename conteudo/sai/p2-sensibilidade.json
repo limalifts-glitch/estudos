@@ -1,0 +1,107 @@
+{
+  "id": "sai-p2-sensibilidade",
+  "materia": "Semiologia neurológica",
+  "grupo": "Sensibilidade e medula",
+  "tema": "Sistema sensitivo e exame da sensibilidade",
+  "modulo": "M4",
+  "fonte": "Provas P2 de SAI (turmas 145–157): compilado, provas e relatos dos alunos",
+  "criadoEm": "2026-12-02",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Idoso com quedas, Romberg positivo para todas as direções e ataxia sensitiva. Via responsável:",
+      "alternativas": [
+        {
+          "texto": "Funículo anterior",
+          "correta": false
+        },
+        {
+          "texto": "Funículo lateral",
+          "correta": false
+        },
+        {
+          "texto": "Funículo posterior",
+          "correta": true
+        },
+        {
+          "texto": "Trato corticoespinal",
+          "correta": false
+        }
+      ],
+      "explicacao": "Propriocepção consciente = **coluna dorsal–lemnisco medial**.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 154"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Perda de sensibilidade profunda no membro SUPERIOR. A via lesada na medula cervical é o:",
+      "alternativas": [
+        {
+          "texto": "Espinotalâmico lateral",
+          "correta": false
+        },
+        {
+          "texto": "Espinotalâmico anterior",
+          "correta": false
+        },
+        {
+          "texto": "Fascículo cuneiforme",
+          "correta": true
+        },
+        {
+          "texto": "Fascículo grácil",
+          "correta": false
+        }
+      ],
+      "explicacao": "Grácil = membros **inferiores** (medial); cuneiforme = **superiores** (lateral, acima de T6). Caiu na P2 157 (gabarito lembrado: cuneiforme).",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões",
+        "palavra trocada"
+      ],
+      "referencia": "Prova P2 de SAI 157 (reconstruída)"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "No paciente com ataxia sensorial pode-se encontrar:",
+      "alternativas": [
+        {
+          "texto": "Assinergia tronco-membros",
+          "correta": false
+        },
+        {
+          "texto": "Reflexos profundos exaltados",
+          "correta": false
+        },
+        {
+          "texto": "Decomposição de movimentos no calcanhar-joelho",
+          "correta": false
+        },
+        {
+          "texto": "Marcha talonante",
+          "correta": true
+        },
+        {
+          "texto": "Rechaço positivo",
+          "correta": false
+        }
+      ],
+      "explicacao": "Assinergia, decomposição e rechaço são **cerebelares**. Na ataxia sensitiva os reflexos ficam **diminuídos**.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 155"
+    }
+  ],
+  "flashcards": []
+}

@@ -1,0 +1,115 @@
+{
+  "id": "sai-p2-extrapiramidal",
+  "materia": "Semiologia neurológica",
+  "grupo": "Sistema motor",
+  "tema": "Síndromes extrapiramidais",
+  "modulo": "M4",
+  "fonte": "Provas P2 de SAI (turmas 145–157): compilado, provas e relatos dos alunos",
+  "criadoEm": "2026-12-02",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Na síndrome parkinsoniana, NÃO costuma ocorrer:",
+      "alternativas": [
+        {
+          "texto": "Tremor de ação",
+          "correta": true
+        },
+        {
+          "texto": "Perda do balanço dos braços na marcha",
+          "correta": false
+        },
+        {
+          "texto": "Rigidez em roda denteada",
+          "correta": false
+        },
+        {
+          "texto": "Micrografia",
+          "correta": false
+        },
+        {
+          "texto": "Bradicinesia",
+          "correta": false
+        }
+      ],
+      "explicacao": "O tremor parkinsoniano é **de repouso**.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 145"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Paciente de UTI com uremia e abalos muito breves, erráticos, tipo choque, imprevisíveis:",
+      "alternativas": [
+        {
+          "texto": "Tremor",
+          "correta": false
+        },
+        {
+          "texto": "Balismo",
+          "correta": false
+        },
+        {
+          "texto": "Coreia",
+          "correta": false
+        },
+        {
+          "texto": "Tique",
+          "correta": false
+        },
+        {
+          "texto": "Mioclonia",
+          "correta": true
+        }
+      ],
+      "explicacao": "Mioclonia **metabólica**.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 145"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "São características das síndromes extrapiramidais, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Movimentos involuntários",
+          "correta": false
+        },
+        {
+          "texto": "Prejuízo dos movimentos voluntários",
+          "correta": false
+        },
+        {
+          "texto": "Alteração do tônus",
+          "correta": false
+        },
+        {
+          "texto": "Posturas e reflexos posturais anormais",
+          "correta": false
+        },
+        {
+          "texto": "Reflexos superficiais patológicos (Babinski)",
+          "correta": true
+        }
+      ],
+      "explicacao": "Babinski = **piramidal**.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 146",
+      "fixarOrdem": true
+    }
+  ],
+  "flashcards": []
+}

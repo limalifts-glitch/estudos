@@ -1,0 +1,412 @@
+{
+  "id": "sai-p2-medulares",
+  "materia": "Semiologia neurológica",
+  "grupo": "Sensibilidade e medula",
+  "tema": "Síndromes medulares",
+  "modulo": "M4",
+  "fonte": "Provas P2 de SAI (turmas 145–157): compilado, provas e relatos dos alunos",
+  "criadoEm": "2026-12-02",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Perda de tato, dor e temperatura no membro inferior ESQUERDO; perda de propriocepção e vibração e fraqueza no membro inferior DIREITO:",
+      "alternativas": [
+        {
+          "texto": "Lesão cortical",
+          "correta": false
+        },
+        {
+          "texto": "Lesão à direita na medula espinal",
+          "correta": true
+        },
+        {
+          "texto": "Mononeurite múltipla",
+          "correta": false
+        },
+        {
+          "texto": "Plexopatia lombossacra",
+          "correta": false
+        },
+        {
+          "texto": "Lesão à esquerda na medula",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Brown-Séquard**: o lado da fraqueza e da perda profunda é o **lado da lesão**.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 145"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Topografia das lesões sensitivas. Assinale a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "Nível sensitivo aponta para lesão medular",
+          "correta": false
+        },
+        {
+          "texto": "A perda da sensibilidade profunda ocorre nas lesões da região anterior da medula",
+          "correta": true
+        },
+        {
+          "texto": "Alteração em dermátomos favorece lesão da raiz dorsal",
+          "correta": false
+        },
+        {
+          "texto": "Lesões talâmicas dão déficit dimidiado contralateral",
+          "correta": false
+        },
+        {
+          "texto": "Lesões corticais comprometem estereognosia e grafestesia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Profunda = **cordões posteriores**. A síndrome **anterior** poupa vibração e propriocepção.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 145"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Tiro: perda de dor e temperatura abaixo do umbigo à DIREITA; perda de discriminação tátil e vibração à ESQUERDA, também com nível no umbigo:",
+      "alternativas": [
+        {
+          "texto": "Hemissecção à direita, T4",
+          "correta": false
+        },
+        {
+          "texto": "Síndrome do corno anterior",
+          "correta": false
+        },
+        {
+          "texto": "Hemissecção à esquerda, T10",
+          "correta": true
+        },
+        {
+          "texto": "Hemissecção à direita, T10",
+          "correta": false
+        },
+        {
+          "texto": "Hemissecção à esquerda, T4",
+          "correta": false
+        }
+      ],
+      "explicacao": "Profunda **ipsilateral** = lado da lesão (esquerdo). Umbigo = **T10**; mamilo = **T4**. A mesma questão volta com lados e níveis trocados.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões",
+        "palavra trocada"
+      ],
+      "referencia": "Provas P2 de SAI 146, 147 e 2022"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Assinale a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "Na síndrome do corno anterior predominam sintomas sensitivos",
+          "correta": false
+        },
+        {
+          "texto": "Espera-se hiper-reflexia em radiculopatias e arreflexia em lesões medulares",
+          "correta": false
+        },
+        {
+          "texto": "Nível sensitivo na raiz das coxas sugere lesão em L1",
+          "correta": true
+        },
+        {
+          "texto": "Nenhuma está correta",
+          "correta": false
+        },
+        {
+          "texto": "Dor e temperatura cruzam no tronco cerebral",
+          "correta": false
+        }
+      ],
+      "explicacao": "Dor/temperatura cruzam **na medula** (comissura branca anterior), 1–2 segmentos acima.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 146"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Sobre lesões medulares, assinale a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "Nível sensitivo e choque espinhal são sinais de alerta para síndrome medular",
+          "correta": true
+        },
+        {
+          "texto": "Lesões das colunas posteriores alteram dor e temperatura",
+          "correta": false
+        },
+        {
+          "texto": "Nenhuma está correta",
+          "correta": false
+        },
+        {
+          "texto": "Corno anterior + trato piramidal (ELA) dá mais sintomas sensitivos que fraqueza",
+          "correta": false
+        },
+        {
+          "texto": "Transecção na altura dos mamilos dá nível em C4",
+          "correta": false
+        }
+      ],
+      "explicacao": "Mamilo = **T4**. ELA é puramente **motora**.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 147"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Acidente de moto: paraplegia crural, disautonomia vesical, fecal e sexual, sensibilidade preservada só dos mamilos para cima. Nível:",
+      "alternativas": [
+        {
+          "texto": "T2",
+          "correta": false
+        },
+        {
+          "texto": "T4",
+          "correta": true
+        },
+        {
+          "texto": "T6",
+          "correta": false
+        },
+        {
+          "texto": "T10",
+          "correta": false
+        },
+        {
+          "texto": "T12",
+          "correta": false
+        }
+      ],
+      "explicacao": "Mamilo = T4; xifoide = **T6**; umbigo = T10. Na P2 154/156 o enunciado dizia **apêndice xifoide → T6**.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões",
+        "palavra trocada"
+      ],
+      "referencia": "Provas P2 de SAI 155 (e 154, 156 com xifoide)"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "Sensibilidade preservada apenas do apêndice xifoide para cima. Nível da lesão:",
+      "alternativas": [
+        {
+          "texto": "T4",
+          "correta": false
+        },
+        {
+          "texto": "T6",
+          "correta": true
+        },
+        {
+          "texto": "T8",
+          "correta": false
+        },
+        {
+          "texto": "T10",
+          "correta": false
+        }
+      ],
+      "explicacao": "Caiu nas P2 154 e 156.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões",
+        "palavra trocada"
+      ],
+      "referencia": "Provas P2 de SAI 154 e 156"
+    },
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "enunciado": "Mulher de 55 anos com fraqueza dos membros inferiores e perda bilateral de dor e temperatura abaixo da cintura, com vibração e propriocepção preservadas:",
+      "alternativas": [
+        {
+          "texto": "Síndrome medular anterior",
+          "correta": true
+        },
+        {
+          "texto": "Síndrome cordonal posterior",
+          "correta": false
+        },
+        {
+          "texto": "Brown-Séquard",
+          "correta": false
+        },
+        {
+          "texto": "Síndrome do canal central",
+          "correta": false
+        },
+        {
+          "texto": "Transecção medular",
+          "correta": false
+        }
+      ],
+      "explicacao": "Artéria espinal anterior: poupa os cordões posteriores. Caiu nas P2 155 e 156.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Provas P2 de SAI 155 e 156"
+    },
+    {
+      "id": "b09",
+      "tipo": "multipla",
+      "enunciado": "Perde dor e temperatura sem perder propriocepção nem vibração, em faixa (\"em xale\"):",
+      "alternativas": [
+        {
+          "texto": "Cordonal posterior",
+          "correta": false
+        },
+        {
+          "texto": "Siringomielia (síndrome centromedular)",
+          "correta": true
+        },
+        {
+          "texto": "Cauda equina",
+          "correta": false
+        },
+        {
+          "texto": "Hemissecção",
+          "correta": false
+        },
+        {
+          "texto": "Epicone",
+          "correta": false
+        }
+      ],
+      "explicacao": "Dissociação **siringomiélica**: lesão da comissura anterior.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 151"
+    },
+    {
+      "id": "b10",
+      "tipo": "multipla",
+      "enunciado": "T10 corresponde a:",
+      "alternativas": [
+        {
+          "texto": "Mamilo",
+          "correta": false
+        },
+        {
+          "texto": "Umbigo",
+          "correta": true
+        },
+        {
+          "texto": "Ponta do pênis",
+          "correta": false
+        },
+        {
+          "texto": "Joelho",
+          "correta": false
+        }
+      ],
+      "explicacao": "Mamilo = T4, xifoide = T6, umbigo = T10, região inguinal = L1.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 151"
+    },
+    {
+      "id": "b11",
+      "tipo": "multipla",
+      "enunciado": "Lesão da região posterior da medula afeta:",
+      "alternativas": [
+        {
+          "texto": "Dor e temperatura",
+          "correta": false
+        },
+        {
+          "texto": "Dor e vibração",
+          "correta": false
+        },
+        {
+          "texto": "Temperatura e propriocepção",
+          "correta": false
+        },
+        {
+          "texto": "Vibração e propriocepção",
+          "correta": true
+        },
+        {
+          "texto": "Temperatura e vibração",
+          "correta": false
+        }
+      ],
+      "explicacao": "Cordões posteriores (grácil e cuneiforme).",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 151"
+    },
+    {
+      "id": "b12",
+      "tipo": "multipla",
+      "enunciado": "Hemissecção medular: o que se altera?",
+      "alternativas": [
+        {
+          "texto": "Dor e temperatura ipsilaterais e profunda contralateral",
+          "correta": false
+        },
+        {
+          "texto": "Dor e temperatura contralaterais e profunda ipsilateral, com fraqueza ipsilateral",
+          "correta": true
+        },
+        {
+          "texto": "Só a profunda, bilateral",
+          "correta": false
+        },
+        {
+          "texto": "Só dor, bilateral",
+          "correta": false
+        }
+      ],
+      "explicacao": "Caiu nas P2 154 e 156.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões",
+        "palavra trocada"
+      ],
+      "referencia": "Provas P2 de SAI 154 e 156"
+    }
+  ],
+  "flashcards": []
+}

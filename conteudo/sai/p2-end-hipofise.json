@@ -1,0 +1,201 @@
+{
+  "id": "sai-p2-end-hipofise",
+  "materia": "Semiologia clínica",
+  "grupo": "Sistema endócrino",
+  "tema": "Hipófise, crescimento, obesidade e Cushing",
+  "modulo": "M4",
+  "fonte": "Provas P2 de SAI (turmas 145–157): compilado, provas e relatos dos alunos",
+  "criadoEm": "2026-12-02",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Características da síndrome de Cushing. Assinale a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "Estrias violáceas no abdome",
+          "correta": false
+        },
+        {
+          "texto": "Fraqueza muscular proximal",
+          "correta": false
+        },
+        {
+          "texto": "Obesidade periférica",
+          "correta": true
+        },
+        {
+          "texto": "Fácies em lua cheia",
+          "correta": false
+        }
+      ],
+      "explicacao": "A obesidade é **centrípeta**.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 145"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Ganho de peso com pletora, face em lua cheia, rubor e obesidade centrípeta. Fácies:",
+      "alternativas": [
+        {
+          "texto": "Mixedematosa",
+          "correta": false
+        },
+        {
+          "texto": "Acromegálica",
+          "correta": false
+        },
+        {
+          "texto": "Cushingoide",
+          "correta": true
+        },
+        {
+          "texto": "Hipocrática",
+          "correta": false
+        }
+      ],
+      "explicacao": "Caiu na P2 154; na 156, o gabarito foi \"estrias violáceas com **mais de 1 cm** de largura\".",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Provas P2 de SAI 154 e 156"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Marque a correta:",
+      "alternativas": [
+        {
+          "texto": "A fácies acromegálica tem prognatismo, afastamento dos incisivos e fronte alargada",
+          "correta": true
+        },
+        {
+          "texto": "Chvostek usa o esfigmomanômetro para diagnosticar hipercalcemia",
+          "correta": false
+        },
+        {
+          "texto": "Pemberton é a retração palpebral do hipertireoidismo",
+          "correta": false
+        },
+        {
+          "texto": "Gordura visceral, estrias violáceas e pletora ocorrem na insuficiência adrenal",
+          "correta": false
+        },
+        {
+          "texto": "No hiperparatireoidismo há rosário raquítico e geno varo/valgo",
+          "correta": false,
+          "comentario": "Isso é raquitismo."
+        }
+      ],
+      "explicacao": "",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 146"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Mulher de 35 anos com cefaleia, dificuldade visual e amenorreia; adenoma hipofisário de 2,7 cm. Assinale a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "A amenorreia pode ser por deficiência de LH e FSH",
+          "correta": false
+        },
+        {
+          "texto": "A compressão do quiasma dá hemianopsia heterônima bitemporal",
+          "correta": false
+        },
+        {
+          "texto": "Diabetes insipidus, se houver, é por falta de ADH, com poliúria",
+          "correta": false
+        },
+        {
+          "texto": "Acometimento dos pares III, IV e VI pode causar diplopia",
+          "correta": false
+        },
+        {
+          "texto": "Cefaleia e dificuldade visual não podem ser atribuídas ao adenoma",
+          "correta": true
+        }
+      ],
+      "explicacao": "Macroadenoma (> 1 cm) com efeito de massa.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 147"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Adenoma hipofisário com prolactina elevada. Achado clínico a pesquisar:",
+      "alternativas": [
+        {
+          "texto": "Galactorreia",
+          "correta": true
+        },
+        {
+          "texto": "Taquicardia",
+          "correta": false
+        },
+        {
+          "texto": "Protrusão ocular",
+          "correta": false
+        },
+        {
+          "texto": "Mixedema pré-tibial",
+          "correta": false
+        },
+        {
+          "texto": "Hipotensão postural",
+          "correta": false
+        }
+      ],
+      "explicacao": "Prolactinoma: galactorreia, amenorreia e infertilidade (na mulher), queda da libido (no homem).",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 2022"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Marque a correta:",
+      "alternativas": [
+        {
+          "texto": "Pacientes com fácies acromegálica podem relatar macroglossia, fraqueza muscular e artralgia",
+          "correta": true
+        },
+        {
+          "texto": "Microadenomas hipofisários têm mais de 1 cm",
+          "correta": false
+        },
+        {
+          "texto": "Chvostek e Trousseau indicam hipercalcemia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Micro < 1 cm; macro ≥ 1 cm. Chvostek e Trousseau = **hipocalcemia**.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 151"
+    }
+  ],
+  "flashcards": []
+}

@@ -1,8 +1,8 @@
 // Calendário de provas: cadastro, contagem regressiva, prontidão e priorização das revisões.
 
 import { S, salvar } from './db.js';
-import { materias, gruposDe, chaveTema, noEscopo, todosCards, todasQuestoes } from './content.js';
-import { esc, diasAte, fmtData, rotuloDias, uid, pct, toast, ir } from './util.js';
+import { C, materias, gruposDe, chaveTema, noEscopo, todosCards, todasQuestoes } from './content.js';
+import { esc, md, diasAte, fmtData, rotuloDias, uid, pct, toast, ir, rota } from './util.js';
 
 export function provasAtivas() { return [...S.provas.values()].filter(p => !p.excluida); }
 export function provasFuturas() {
@@ -41,6 +41,44 @@ export function prontidao(p) {
   const distintas = new Set(resp.map(e => e.id)).size;
   const acertos = resp.filter(e => e.ok).length;
   return { cards: ks.length, estudados, questoes: qs.length, respondidas: distintas, acerto: resp.length ? pct(acertos, resp.length) : null, nResp: resp.length };
+}
+
+// Progresso por matéria e por tema dentro do escopo da prova.
+// Um item conta como estudado quando o card já foi visto (não é mais novo) ou a questão já foi respondida.
+export function progressoPorMateria(p) {
+  const respondidas = new Set(S.log.filter(e => e.kind === 'q').map(e => e.id));
+  const mapa = new Map();
+  const conta = (item, feito, tipo) => {
+    if (!mapa.has(item.materia)) mapa.set(item.materia, { materia: item.materia, total: 0, feitos: 0, temas: new Map() });
+    const m = mapa.get(item.materia);
+    if (!m.temas.has(item.tema)) m.temas.set(item.tema, { tema: item.tema, total: 0, feitos: 0, cards: 0, cv: 0, questoes: 0, qf: 0 });
+    const t = m.temas.get(item.tema);
+    m.total++; t.total++;
+    if (feito) { m.feitos++; t.feitos++; }
+    if (tipo === 'c') { t.cards++; if (feito) t.cv++; } else { t.questoes++; if (feito) t.qf++; }
+  };
+  for (const k of todosCards()) if (noEscopo(k, p)) { const s = S.cards.get(k.uid); conta(k, !!s && s.state !== 'new', 'c'); }
+  for (const q of todasQuestoes()) if (noEscopo(q, p)) conta(q, respondidas.has(q.uid), 'q');
+  // Ordem da biblioteca (matérias em ordem alfabética, temas na ordem didática).
+  const ordemT = new Map();
+  for (const [m, temas] of C.arvore) [...temas.keys()].forEach((t, i) => ordemT.set(chaveTema(m, t), i));
+  return [...mapa.values()].sort((a, b) => a.materia.localeCompare(b.materia, 'pt-BR')).map(m => ({
+    ...m, temas: [...m.temas.values()].sort((a, b) => (ordemT.get(chaveTema(m.materia, a.tema)) ?? 0) - (ordemT.get(chaveTema(m.materia, b.tema)) ?? 0)),
+  }));
+}
+
+// Relatórios (conteudo/relatorios.json) que valem para a prova: mesma matéria ou nome parecido.
+const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+function materiasDaProva(p) { return new Set([...(p.materias || []), ...(p.temas || []).map(t => t.split('|')[0])]); }
+export function relatoriosDaProva(p) {
+  const ms = materiasDaProva(p), nome = norm(p.nome);
+  const palavras = ` ${nome.replace(/[^a-z0-9]+/g, ' ')} `;
+  const temNome = n => { const k = norm(n).replace(/[^a-z0-9]+/g, ' ').trim(); return !!k && palavras.includes(` ${k} `); };
+  return (C.relatorios || []).filter(r => (r.materias || []).some(m => ms.has(m)) || (r.nomes || []).some(temNome));
+}
+function faltando(p, r) {
+  const ms = materiasDaProva(p), existentes = new Set(materias());
+  return (r.materias || []).filter(m => existentes.has(m) && !ms.has(m));
 }
 
 function contagemHtml(d) {
@@ -84,6 +122,15 @@ export function renderProvas(root) {
     } else if (a === 'cards') {
       import('./cards.js').then(m => m.iniciarCards({ escopo: S.provas.get(id), modo: 'tudo', titulo: S.provas.get(id).nome }));
     } else if (a === 'questoes') { ir('/questoes', { prova: id }); }
+    else if (a === 'incluir') {
+      const p = S.provas.get(id);
+      const novas = b.dataset.v.split('\u0002');
+      if (p) {
+        salvar('provas', { ...p, materias: [...new Set([...(p.materias || []), ...novas])], atualizado: Date.now() });
+        toast(novas.length === 1 ? `${novas[0]} incluída na prova` : 'Matérias incluídas na prova');
+        renderProvas(root);
+      }
+    }
     else if (a === 'chip-m') {
       const on = b.getAttribute('aria-pressed') !== 'true';
       b.setAttribute('aria-pressed', on);
@@ -158,12 +205,45 @@ function cartaoProva(p) {
       ${pr.cards ? `<div class="entre"><span>Flashcards vistos</span><span>${pr.estudados}/${pr.cards} (${pc}%)</span></div><div class="barra" style="margin:4px 0 10px"><i style="width:${pc}%"></i></div>` : ''}
       ${pr.questoes ? `<div class="entre"><span>Questões feitas</span><span>${pr.respondidas}/${pr.questoes}${pr.acerto != null ? ` · ${pr.acerto}% de acerto` : ''}</span></div><div class="barra" style="margin-top:4px"><i style="width:${pct(pr.respondidas, pr.questoes)}%"></i></div>` : ''}
     </div>` : '<p class="mudo peq">Não há conteúdo carregado para esse escopo ainda.</p>'}
+    ${pr.cards || pr.questoes ? progressoHtml(p) : ''}
+    ${d >= 0 ? relatoriosDaProva(p).map(r => relatorioHtml(p, r)).join('') : ''}
     <div class="botoes">
       ${d >= 0 && pr.cards ? `<button class="btn prim peq" data-a="cards" data-id="${esc(p.id)}">Revisar flashcards</button>` : ''}
       ${d >= 0 && pr.questoes ? `<button class="btn peq" data-a="questoes" data-id="${esc(p.id)}">Fazer questões</button>` : ''}
       <button class="btn peq" data-a="editar" data-id="${esc(p.id)}">Editar</button>
     </div>
   </div>`;
+}
+
+function progressoHtml(p) {
+  const ms = progressoPorMateria(p);
+  if (!ms.length) return '';
+  const total = ms.reduce((a, m) => a + m.total, 0), feitos = ms.reduce((a, m) => a + m.feitos, 0);
+  return `
+    <details class="progresso-prova" ${diasAte(p.data) >= 0 ? 'open' : ''}>
+      <summary><span>Quanto já estudei</span><b>${pct(feitos, total)}%</b></summary>
+      <p class="mudo peq" style="margin:2px 0 8px">Conta cada flashcard já visto e cada questão já respondida.</p>
+      ${ms.map(m => { const pm = pct(m.feitos, m.total); return `
+      <details class="pm">
+        <summary><span class="nome">${esc(m.materia)}</span><span class="barra" aria-hidden="true"><i style="width:${pm}%"></i></span><b>${pm}%</b></summary>
+        <ul class="pm-temas">${m.temas.map(t => { const pt = pct(t.feitos, t.total); return `
+          <li><a href="${rota('/tema', { m: m.materia, t: t.tema })}"><span class="nome">${esc(t.tema)}</span>
+            <span class="mudo">${[t.cards ? `${t.cv}/${t.cards} cards` : '', t.questoes ? `${t.qf}/${t.questoes} questões` : ''].filter(Boolean).join(' · ')}</span></a>
+            <span class="pct ${pt === 100 ? 'ok' : pt === 0 ? 'zero' : ''}">${pt}%</span></li>`; }).join('')}</ul>
+      </details>`; }).join('')}
+    </details>`;
+}
+
+function relatorioHtml(p, r) {
+  const falta = faltando(p, r);
+  return `
+    <details class="relatorio">
+      <summary><span>${esc(r.titulo)}</span>${r.atualizadoEm ? `<span class="mudo peq">${esc(fmtData(r.atualizadoEm, { day: '2-digit', month: 'short' }))}</span>` : ''}</summary>
+      ${falta.length ? `<div class="aviso warn peq"><span>Esta prova ainda não inclui <b>${esc(falta.join(', '))}</b></span>
+        <button class="btn peq" data-a="incluir" data-id="${esc(p.id)}" data-v="${esc(falta.join('\u0002'))}">Incluir na prova</button></div>` : ''}
+      <div class="roteiro-txt">${md(r.texto)}</div>
+      ${r.fonte ? `<p class="peq mudo">Fonte: ${esc(r.fonte)}</p>` : ''}
+    </details>`;
 }
 
 export function resetEdicaoProva() { editando = null; }

@@ -175,7 +175,7 @@ def main():
     for raiz, _, files in os.walk(CONT):
         for fn in files:
             full = os.path.normpath(os.path.join(raiz, fn))
-            if fn.endswith('.json') and fn != 'manifest.json' and full not in listados:
+            if fn.endswith('.json') and fn not in ('manifest.json', 'relatorios.json') and full not in listados and 'protegido' not in raiz:
                 print(f'[aviso] {os.path.relpath(full, CONT)}: não está no manifest.json (não será carregado)')
     print(f'\nTotal: {len(arqs)} pacotes, {nq} questões, {nc} flashcards, {erros_total} erro(s).')
     sys.exit(1 if erros_total else 0)

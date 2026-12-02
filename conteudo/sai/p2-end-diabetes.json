@@ -1,0 +1,149 @@
+{
+  "id": "sai-p2-end-diabetes",
+  "materia": "Semiologia clínica",
+  "grupo": "Sistema endócrino",
+  "tema": "Diabetes e pé diabético",
+  "modulo": "M4",
+  "fonte": "Provas P2 de SAI (turmas 145–157): compilado, provas e relatos dos alunos",
+  "criadoEm": "2026-12-02",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "DM1 há 25 anos com formigamento e pés alternando frio e calor, pior à noite. Correto:",
+      "alternativas": [
+        {
+          "texto": "O monofilamento avalia o risco de úlcera no pé",
+          "correta": true
+        },
+        {
+          "texto": "O diapasão avalia a sensibilidade dolorosa",
+          "correta": false
+        },
+        {
+          "texto": "As queixas são atribuíveis à doença vascular periférica",
+          "correta": false
+        },
+        {
+          "texto": "Arco elevado, metatarsos proeminentes e dedos em garra são típicos da vasculopatia",
+          "correta": false
+        },
+        {
+          "texto": "Espera-se palidez e pé frio",
+          "correta": false
+        }
+      ],
+      "explicacao": "Queixas **neuropáticas**. Monofilamento 10 g = sensibilidade **protetora**; diapasão = **vibratória**; deformidades = **neuropatia**.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 146"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "DM2 há 25 anos, tabagista. Alternativa que relaciona corretamente o achado ao acometimento:",
+      "alternativas": [
+        {
+          "texto": "Pele fria, alterações ungueais e pulso pedioso reduzido = neuropatia",
+          "correta": false
+        },
+        {
+          "texto": "Sinal de Trousseau positivo = acometimento vascular",
+          "correta": false
+        },
+        {
+          "texto": "Pés com menos pelos, tendões retraídos e sensibilidade dolorosa e vibratória reduzidas em bota = polineuropatia diabética",
+          "correta": true
+        },
+        {
+          "texto": "Chvostek positivo = acometimento neurológico do diabetes",
+          "correta": false
+        },
+        {
+          "texto": "Pé de Charcot = acometimento exclusivamente vascular",
+          "correta": false
+        }
+      ],
+      "explicacao": "Pele fria e pulso fraco = **vascular**. Trousseau/Chvostek = **hipocalcemia** (ele teve as paratireoides retiradas!). **Charcot = neuropático**.",
+      "dificuldade": "dificil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 155"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Paciente diabético perde o chinelo ao caminhar sem perceber. O sintoma se associa a:",
+      "alternativas": [
+        {
+          "texto": "Neuropatia periférica",
+          "correta": true
+        },
+        {
+          "texto": "Neuropatia visceral",
+          "correta": false
+        },
+        {
+          "texto": "Macrovasculopatia",
+          "correta": false
+        },
+        {
+          "texto": "Microvasculopatia retiniana",
+          "correta": false
+        }
+      ],
+      "explicacao": "Perda da sensibilidade protetora e da propriocepção dos pés.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Questões antigas (3ª prova, turma 144)"
+    },
+    {
+      "id": "b04",
+      "tipo": "caso_clinico",
+      "titulo": "Endócrino (P2 2022)",
+      "caso": "Julgue, conforme o gabarito da prova:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "No DM1, praticamente todos os pacientes são sintomáticos.",
+          "resposta": true,
+          "explicacao": "O gabarito deu V (\"100%\"); na prática, quase todos abrem com sintomas ou cetoacidose."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A pesquisa de retinopatia deve começar logo no diagnóstico do DM2.",
+          "resposta": true,
+          "explicacao": "O DM2 já pode ter lesões ao diagnóstico. No DM1, após 5 anos."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O sinal de Trousseau corresponde ao hipoparatireoidismo.",
+          "resposta": true,
+          "explicacao": "Hipocalcemia."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Lesões hipofisárias grandes podem dar hemianopsia bitemporal.",
+          "resposta": true,
+          "explicacao": "Compressão do quiasma."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 2022"
+    }
+  ],
+  "flashcards": []
+}

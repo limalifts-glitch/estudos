@@ -1,0 +1,556 @@
+{
+  "id": "sai-p2-dig-sindromes",
+  "materia": "Semiologia clínica",
+  "grupo": "Sistema digestivo",
+  "tema": "Síndromes digestivas e pâncreas",
+  "modulo": "M4",
+  "fonte": "Provas P2 de SAI (turmas 145–157): compilado, provas e relatos dos alunos",
+  "criadoEm": "2026-12-02",
+  "roteiro": "| Síndrome | Pistas |\n|---|---|\n| **HDA** (acima de Treitz) | Hematêmese e/ou **melena**; 1ª causa **úlcera péptica**, 2ª **varizes** |\n| **HDB** | **Hematoquezia/enterorragia**; divertículos, angiodisplasia, hemorroidas |\n| Hematêmese **+** enterorragia | HDA **maciça**: instabilidade, **mau prognóstico** |\n| **Diarreia alta** | Grande volume, poucas evacuações, restos alimentares, esteatorreia |\n| **Diarreia baixa** | Pequeno volume, muitas evacuações, **tenesmo**, muco/sangue |\n| Orgânica × funcional | Sangue, **despertar noturno**, emagrecimento = orgânica |\n| **Icterícia colestática** | **Colúria, acolia, prurido**; Courvoisier = neoplasia periampular |\n| **Colangite** | Charcot: dor em HCD + icterícia + febre (Reynolds: + choque + confusão) |\n| **Pancreatite aguda** | Dor epigástrica **em faixa**, posição antálgica, vômitos; Cullen e Grey Turner |\n| **Pancreatite crônica** | **Dor + esteatorreia + diabetes** (alcoolista) |\n| **Isquemia mesentérica** | Aguda: dor desproporcional ao exame (idoso, FA). Crônica: angina abdominal, sitiofobia, sopro |\n| **Abdome agudo perfurativo** | Abdome em **tábua**, **Joubert** (timpanismo hepático) |\n| **Obstrução** × **íleo** | Obstrução: RHA **metálicos**, peristaltismo visível. Íleo: RHA **ausentes** |",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Pancreatite com equimose periumbilical:",
+      "alternativas": [
+        {
+          "texto": "Homans",
+          "correta": false
+        },
+        {
+          "texto": "Janeway",
+          "correta": false
+        },
+        {
+          "texto": "Osler",
+          "correta": false
+        },
+        {
+          "texto": "Cullen",
+          "correta": true
+        }
+      ],
+      "explicacao": "Nos flancos = **Grey Turner**. Indicam pancreatite necro-hemorrágica.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Questões antigas (3ª prova, turma 144)"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Tríade de Charcot e sua doença:",
+      "alternativas": [
+        {
+          "texto": "Dor em HCD, cianose e febre; úlcera duodenal",
+          "correta": false
+        },
+        {
+          "texto": "Dor em HCE, icterícia e febre; pancreatite",
+          "correta": false
+        },
+        {
+          "texto": "Dor em HCD, icterícia e febre; colecistite",
+          "correta": false
+        },
+        {
+          "texto": "Dor em HCD, icterícia e febre com calafrios; colangite",
+          "correta": true
+        }
+      ],
+      "explicacao": "+ hipotensão e confusão = **pêntade de Reynolds**.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Questões antigas (3ª prova, turma 144)"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Icterícia, colúria, acolia, prurido, emagrecimento e vesícula palpável indolor:",
+      "alternativas": [
+        {
+          "texto": "Neoplasia gástrica",
+          "correta": false
+        },
+        {
+          "texto": "Neoplasia de cabeça de pâncreas ou de via biliar distal",
+          "correta": true
+        },
+        {
+          "texto": "Fígado metastático",
+          "correta": false
+        },
+        {
+          "texto": "Colecistite aguda",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Courvoisier-Terrier**: obstrução neoplásica abaixo do cístico.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Questões antigas (3ª prova, turma 144)"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Causa mais comum de hemorragia digestiva alta:",
+      "alternativas": [
+        {
+          "texto": "Varizes de esôfago",
+          "correta": false,
+          "comentario": "2ª causa."
+        },
+        {
+          "texto": "Doença ulcerosa péptica",
+          "correta": true
+        },
+        {
+          "texto": "Mallory-Weiss",
+          "correta": false
+        },
+        {
+          "texto": "Neoplasia gástrica",
+          "correta": false
+        }
+      ],
+      "explicacao": "",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Questões antigas (3ª prova, turma 144)"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Dor em faixa no andar superior, contínua e intensa, após farra alimentar e alcoólica; paciente em posição fetal, defesa sem contratura:",
+      "alternativas": [
+        {
+          "texto": "Colecistite",
+          "correta": false
+        },
+        {
+          "texto": "Gastroenterite",
+          "correta": false
+        },
+        {
+          "texto": "Pancreatite aguda",
+          "correta": true
+        },
+        {
+          "texto": "Cólica ureteral",
+          "correta": false
+        }
+      ],
+      "explicacao": "Dor **em faixa** após álcool e comida gordurosa, posição fetal. Defesa sem contratura: o pâncreas é retroperitoneal.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Questões antigas (3ª prova, turma 144)"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Cardiopata de 75 anos com dor mesogástrica 30 min após comer, medo de comer (sitiofobia), emagrecimento e sopro abdominal:",
+      "alternativas": [
+        {
+          "texto": "Colelitíase",
+          "correta": false
+        },
+        {
+          "texto": "Diverticulose",
+          "correta": false
+        },
+        {
+          "texto": "Isquemia mesentérica crônica (angina abdominal)",
+          "correta": true
+        },
+        {
+          "texto": "Pancreatite crônica",
+          "correta": false
+        }
+      ],
+      "explicacao": "Aterosclerose das mesentéricas: a dor vem com a digestão, e o paciente passa a ter medo de comer.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Questões antigas (3ª prova, turma 144)"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "Alcoolista com dor epigástrica episódica, emagrecimento, esteatorreia e diabetes:",
+      "alternativas": [
+        {
+          "texto": "Úlcera perfurada",
+          "correta": false
+        },
+        {
+          "texto": "Pancreatite crônica",
+          "correta": true
+        },
+        {
+          "texto": "Isquemia mesentérica",
+          "correta": false
+        },
+        {
+          "texto": "Colelitíase",
+          "correta": false
+        }
+      ],
+      "explicacao": "Tríade: **dor, esteatorreia, diabetes** (insuficiência exócrina e endócrina).",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Questões antigas (3ª prova, turma 144)"
+    },
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "enunciado": "Ruídos hidroaéreos metálicos à ausculta indicam:",
+      "alternativas": [
+        {
+          "texto": "Diarreia",
+          "correta": false
+        },
+        {
+          "texto": "Apendicite com íleo",
+          "correta": false
+        },
+        {
+          "texto": "Irritação peritoneal",
+          "correta": false
+        },
+        {
+          "texto": "Obstrução intestinal (mecânica)",
+          "correta": true
+        }
+      ],
+      "explicacao": "Íleo paralítico = RHA **ausentes**.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Questões antigas (3ª prova, turma 144)"
+    },
+    {
+      "id": "b09",
+      "tipo": "multipla",
+      "enunciado": "Diarreia secretora clássica:",
+      "alternativas": [
+        {
+          "texto": "Shigelose",
+          "correta": false
+        },
+        {
+          "texto": "Intolerância à lactose",
+          "correta": false,
+          "comentario": "Osmótica."
+        },
+        {
+          "texto": "Cólera",
+          "correta": true
+        },
+        {
+          "texto": "Amebíase",
+          "correta": false,
+          "comentario": "Invasiva."
+        }
+      ],
+      "explicacao": "Secretora persiste em **jejum**; osmótica melhora com jejum.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Questões antigas (3ª prova, turma 144)"
+    },
+    {
+      "id": "b10",
+      "tipo": "multipla",
+      "enunciado": "Causa mais frequente de diarreia crônica no adulto:",
+      "alternativas": [
+        {
+          "texto": "Doença inflamatória intestinal",
+          "correta": false
+        },
+        {
+          "texto": "Colite colagenosa",
+          "correta": false
+        },
+        {
+          "texto": "Doença celíaca",
+          "correta": false
+        },
+        {
+          "texto": "Síndrome do intestino irritável",
+          "correta": true
+        }
+      ],
+      "explicacao": "Diarreia funcional: sem sangue, sem despertar noturno, sem emagrecimento.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Questões antigas (3ª prova, turma 144)"
+    },
+    {
+      "id": "b11",
+      "tipo": "multipla",
+      "enunciado": "Icterícia com prurido intenso sugere:",
+      "alternativas": [
+        {
+          "texto": "Hemólise",
+          "correta": false
+        },
+        {
+          "texto": "Colestase (os sais biliares causam prurido)",
+          "correta": true
+        },
+        {
+          "texto": "Que toda bilirrubina causa prurido",
+          "correta": false
+        },
+        {
+          "texto": "Carotenemia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Na hemólise (bilirrubina indireta) não há prurido nem colúria.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Questões antigas (3ª prova, turma 144)"
+    },
+    {
+      "id": "b12",
+      "tipo": "multipla",
+      "enunciado": "Na hematêmese, o sangramento está entre a boca e:",
+      "alternativas": [
+        {
+          "texto": "O estômago",
+          "correta": false
+        },
+        {
+          "texto": "O bulbo duodenal",
+          "correta": false
+        },
+        {
+          "texto": "O íleo",
+          "correta": false
+        },
+        {
+          "texto": "O jejuno distal",
+          "correta": false
+        },
+        {
+          "texto": "O ângulo duodenojejunal (Treitz)",
+          "correta": true
+        }
+      ],
+      "explicacao": "Acima de Treitz = HDA.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Questões antigas (3ª prova, turma 144)"
+    },
+    {
+      "id": "b13",
+      "tipo": "caso_clinico",
+      "titulo": "Correlacione achado e diagnóstico",
+      "caso": "Julgue as associações:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Úlcera perfurada: rigidez, RHA diminuídos e timpanismo supra-hepático.",
+          "resposta": true,
+          "explicacao": "Pneumoperitônio."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Obstrução intestinal: distensão intensa, peristaltismo visível, dor difusa sem Blumberg.",
+          "resposta": true,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Íleo paralítico: distensão, RHA aumentados e dor localizada.",
+          "resposta": false,
+          "explicacao": "RHA **ausentes**, sem dor localizada."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Sangramento digestivo grave: choque, palidez e melena.",
+          "resposta": true,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Peritonite: RHA ausentes, dor à tosse, Blumberg, rigidez ou defesa.",
+          "resposta": true,
+          "explicacao": ""
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Questões antigas (3ª prova, turma 144)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Cullen × Grey Turner",
+      "verso": "Cullen = equimose **periumbilical**; Grey Turner = **flancos**. Pancreatite grave.",
+      "tags": [
+        "digestivo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Charcot × Reynolds",
+      "verso": "Charcot: dor em HCD + **icterícia** + **febre**. Reynolds: + hipotensão + confusão. **Colangite.**",
+      "tags": [
+        "digestivo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Courvoisier-Terrier",
+      "verso": "Icterícia + **vesícula palpável indolor**: neoplasia de cabeça de pâncreas/via biliar distal.\n\n**Não confunda:** na coledocolitíase a vesícula costuma ser **fibrosada** (não palpável).",
+      "tags": [
+        "digestivo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Tríade da pancreatite crônica",
+      "verso": "**Dor, esteatorreia e diabetes.**",
+      "tags": [
+        "digestivo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Angina abdominal",
+      "verso": "Dor pós-prandial, **sitiofobia**, emagrecimento, sopro: **isquemia mesentérica crônica**.",
+      "tags": [
+        "digestivo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "1ª e 2ª causas de HDA",
+      "verso": "**Úlcera péptica**; depois **varizes de esôfago**.",
+      "tags": [
+        "digestivo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — Melena só ocorre em sangramento acima do ângulo de Treitz.",
+      "verso": "**FALSO.** Pode vir de intestino delgado ou **cólon direito** com trânsito lento.",
+      "tags": [
+        "digestivo",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Hematêmese + enterorragia juntas",
+      "verso": "HDA **volumosa**: instabilidade, **mau prognóstico**.",
+      "tags": [
+        "digestivo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "Sinal de Joubert",
+      "verso": "Timpanismo na área hepática = **pneumoperitônio** (víscera perfurada).",
+      "tags": [
+        "digestivo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "RHA metálicos × ausentes",
+      "verso": "Metálicos = **obstrução mecânica**. Ausentes = **íleo paralítico**/peritonite.",
+      "tags": [
+        "digestivo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Diarreia alta × baixa",
+      "verso": "Alta: **grande volume**, poucas vezes, restos alimentares. Baixa: **pequeno volume**, muitas vezes, tenesmo, muco/sangue.",
+      "tags": [
+        "digestivo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Diarreia secretora × osmótica",
+      "verso": "Secretora persiste em **jejum** (cólera). Osmótica **melhora** com jejum (lactose).",
+      "tags": [
+        "digestivo",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "Prurido na icterícia",
+      "verso": "Sugere **colestase** (sais biliares).",
+      "tags": [
+        "digestivo",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

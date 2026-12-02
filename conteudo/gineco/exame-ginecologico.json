@@ -1,0 +1,772 @@
+{
+  "id": "gineco-exame",
+  "materia": "Semiologia ginecológica",
+  "grupo": "Exame e investigação",
+  "tema": "Anamnese e exame físico ginecológico",
+  "modulo": "M4",
+  "fonte": "Questões do compilado e das provas P2 de SAI (gineco) e conteúdo padrão de semiologia ginecológica (texto próprio)",
+  "criadoEm": "2026-12-02",
+  "roteiro": "| Termo | Significado |\n|---|---|\n| **SUA** | Sangramento uterino **anormal** |\n| **Dismenorreia** | Dor/cólica na menstruação |\n| **Dispareunia** | Dor na relação sexual |\n| **Sinusorragia** | Sangramento **durante/após o coito** |\n| **Disquezia** | Dor ao evacuar |\n| **Menarca** | **Primeira** menstruação |\n| **Menopausa** | **Última** menstruação; diagnóstico **retrospectivo**, após **12 meses** sem menstruar (fisiológica entre ~45 e 52 anos) |\n| **Climatério** | Transição com alterações menstruais e queda da função ovariana |\n| **Menacme** | Período entre a menarca e a menopausa |\n\n| Ciclo menstrual | Normal |\n|---|---|\n| Intervalo | **21–35 dias** (média 28) |\n| Duração do fluxo | **2–6 dias** (média 5) |\n| Volume | **20–60 mL** (média 35) |\n| Fases | Folicular/proliferativa **variável**; lútea/secretora **14 dias** |\n| Folículo dominante | Selecionado entre o **5º e o 7º dia** |\n| Corrimento fisiológico | Muco abundante no **fim da fase folicular / início da lútea** (periovulatório), sem prurido |\n\n**Anamnese:** queixa com as **palavras da paciente**; antecedentes ginecológicos (menarca, ciclos, dismenorreia, TPM, DUM, menopausa, doenças e preventivos). Antecedentes clínicos e medicações vão nos **antecedentes pessoais**, não no ISDA. Sexualidade **deve** ser abordada; o que constranger pode ficar para as consultas seguintes. Recomenda-se uma **terceira pessoa** (enfermeira ou acompanhante) no exame.\n\n| Exame das mamas (ordem) | Como |\n|---|---|\n| 1. **Inspeção estática** | Sentada, braços ao longo do corpo: simetria, pele, retrações, circulação |\n| 2. **Inspeção dinâmica** | Sentada, **elevando os braços** e com mãos na cintura **contraindo os peitorais** (projetar os ombros para a frente) |\n| 3. **Linfonodos** | Sentada; axila com o braço **relaxado, apoiado no antebraço do examinador**; supra e infraclaviculares |\n| 4. **Palpação** | **Deitada**, mão do lado examinado **sob a cabeça**; **Velpeau** (mão espalmada) e **Bloodgood** (polpas, \"dedilhar de piano\") podem ser usadas juntas |\n| 5. **Expressão** | Do complexo areolopapilar, à procura de descarga |\n\n**Sinais de malignidade:** nódulo endurecido e aderido, **retração** de pele ou mamilo, **pele em casca de laranja** (edema linfático), linfonodo axilar endurecido. **Galactorreia não** sugere câncer (pensar em hiperprolactinemia).\n\n| Exame ginecológico | Pontos de prova |\n|---|---|\n| **Inspeção estática** da vulva | Pilosidade, trofismo, dermatoses, corrimento, escoriações, tumores, úlceras, vesículas, cicatrizes |\n| **Inspeção dinâmica** | **Valsalva**: prolapsos e incontinência de esforço |\n| **Especular** | Separar os **pequenos lábios**, **evitar a uretra** e apoiar na **fúrcula**. Avalia paredes vaginais (pregueamento, cor), **conteúdo vaginal** e colo. **Não** avalia volume uterino. Sem lubrificante se for colher material |\n| **Toque bimanual (combinado)** | Útero: posição, **volume**, consistência; normal = **liso, móvel e indolor**. Anexos; ovários em geral **não** palpáveis (menos ainda após a menopausa) |\n| **Bartholin** | Inspeção **e palpação** (não pelo especular) |\n| **Exame a fresco** | **SF 0,9%**: tricomonas móveis e *clue cells*. **KOH 10%**: hifas/pseudo-hifas de *Candida* e teste das aminas |",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Em relação ao exame ginecológico e aos exames complementares, marque a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "Para preservar a privacidade, o exame deve ser feito sem terceira pessoa (enfermeira ou acompanhante)",
+          "correta": false,
+          "comentario": "A presença de uma terceira pessoa é recomendada."
+        },
+        {
+          "texto": "A sequência do exame das mamas é: inspeção estática, dinâmica, expressão, palpação das mamas e palpação de gânglios",
+          "correta": false,
+          "comentario": "A expressão não vem antes da palpação; os linfonodos são palpados com a paciente sentada."
+        },
+        {
+          "texto": "No exame a fresco, usa-se KOH 10% para tricomonas e SF 0,9% para hifas de cândida",
+          "correta": false,
+          "comentario": "Trocado: SF para tricomonas, KOH para cândida."
+        },
+        {
+          "texto": "Na inspeção estática observam-se pilosidade, trofismo, dermatopatias e alterações da vulva e do introito (corrimento, escoriações, tumores, úlceras, vesículas, cicatrizes)",
+          "correta": true
+        }
+      ],
+      "explicacao": "Ponto clássico: **SF 0,9% → tricomonas; KOH 10% → cândida**.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Compilado de provas P2 de SAI (145)"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Em relação à anamnese ginecológica, marque a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "A queixa e duração deve usar as palavras da paciente, ainda que não seja o problema principal",
+          "correta": false
+        },
+        {
+          "texto": "As queixas mais frequentes são dor, sangramento, SUA, leucorreia, tumor, infertilidade, sintomas mamários e urinários",
+          "correta": false
+        },
+        {
+          "texto": "No ISDA devem ser colocados os antecedentes clínicos e os medicamentos em uso",
+          "correta": true
+        },
+        {
+          "texto": "Nos antecedentes ginecológicos pergunta-se menarca, ciclos, dismenorreia, TPM, DUM, menopausa, ginecopatias e preventivos",
+          "correta": false
+        },
+        {
+          "texto": "Uma boa relação médico-paciente melhora a qualidade do relato",
+          "correta": false
+        }
+      ],
+      "explicacao": "Antecedentes clínicos e medicações vão nos **antecedentes pessoais**. O ISDA é o interrogatório dos outros aparelhos.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Compilado de provas P2 de SAI",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "O exame especular deve ser realizado:",
+      "alternativas": [
+        {
+          "texto": "Separando os grandes lábios, pressionando os pequenos lábios e apoiando o espéculo na fúrcula",
+          "correta": false
+        },
+        {
+          "texto": "Pressionando os pequenos lábios e a zona da uretra, apoiando na fúrcula",
+          "correta": false
+        },
+        {
+          "texto": "Separando os pequenos lábios, evitando a fúrcula e pressionando a parede vaginal anterior",
+          "correta": false
+        },
+        {
+          "texto": "Separando os pequenos lábios, evitando a zona da uretra e apoiando o espéculo na fúrcula",
+          "correta": true
+        }
+      ],
+      "explicacao": "A uretra é sensível: o apoio vai para a **fúrcula** (posterior).",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Compilado de provas P2 de SAI (146)"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Assinale a verdadeira:",
+      "alternativas": [
+        {
+          "texto": "O abscesso de Bartholin é identificado na inspeção e confirmado no exame especular",
+          "correta": false,
+          "comentario": "Confirmado pela palpação."
+        },
+        {
+          "texto": "Os ovários são facilmente palpáveis no toque, principalmente após a menopausa",
+          "correta": false,
+          "comentario": "Atrofiam: ainda menos palpáveis."
+        },
+        {
+          "texto": "Os ligamentos uterossacros são identificados no exame especular",
+          "correta": false,
+          "comentario": "Pelo toque."
+        },
+        {
+          "texto": "Pelo toque vaginal combinado é possível avaliar o volume uterino",
+          "correta": true
+        }
+      ],
+      "explicacao": "O toque **bimanual** avalia volume, posição, consistência e mobilidade do útero.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Compilado de provas P2 de SAI (147)"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Assinale a verdadeira:",
+      "alternativas": [
+        {
+          "texto": "As manobras de Velpeau e Bloodgood não devem ser usadas na mesma paciente no mesmo dia",
+          "correta": false
+        },
+        {
+          "texto": "No exame vaginal é possível observar prolapsos genitais, se existirem",
+          "correta": true
+        },
+        {
+          "texto": "A expressão do complexo areolopapilar, por ser dolorosa, só deve ser feita se houver queixa de descarga",
+          "correta": false
+        },
+        {
+          "texto": "No exame especular avaliam-se pregueamento, coloração e conteúdo vaginais, além do volume uterino",
+          "correta": false,
+          "comentario": "O volume uterino é avaliado no toque."
+        }
+      ],
+      "explicacao": "Os prolapsos aparecem na inspeção (com Valsalva) e no exame vaginal.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Compilado de provas P2 de SAI (2021)"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "Paciente de 35 anos, G4P4 (partos vaginais), IMC 38 kg/m², consulta de rotina. Assinale a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "O exame das mamas é feito sentada e depois deitada",
+          "correta": false
+        },
+        {
+          "texto": "O exame ginecológico pode ser complementado por ultrassonografia, porque o toque pode ser inconclusivo",
+          "correta": false
+        },
+        {
+          "texto": "A manobra de Valsalva indica se há incontinência ou prolapso",
+          "correta": false
+        },
+        {
+          "texto": "O exame especular fica impossibilitado pelo aumento da pressão intra-abdominal",
+          "correta": true
+        }
+      ],
+      "explicacao": "Obesidade dificulta o **toque**, mas **não** impede o especular. Caiu de novo na P2 155, com paciente de 50 anos, obesa e hipertensa.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Compilado de provas P2 de SAI; P2 155",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "enunciado": "O que é dispareunia?",
+      "alternativas": [
+        {
+          "texto": "Distúrbio menstrual",
+          "correta": false
+        },
+        {
+          "texto": "Dor durante a relação sexual",
+          "correta": true
+        },
+        {
+          "texto": "Hemorragia durante o coito",
+          "correta": false,
+          "comentario": "Sinusorragia."
+        },
+        {
+          "texto": "Dor no baixo ventre durante a menstruação",
+          "correta": false,
+          "comentario": "Dismenorreia."
+        }
+      ],
+      "explicacao": "Termos que a banca pede: dispareunia, sinusorragia, dismenorreia, disquezia, disúria.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Compilado de provas P2 de SAI"
+    },
+    {
+      "id": "b09",
+      "tipo": "multipla",
+      "enunciado": "Na sequência: SUA; dismenorreia; menopausa; menarca; IST:",
+      "alternativas": [
+        {
+          "texto": "Sangramento urinário anormal; dor na menstruação; última menstruação; aparecimento de pelos; infecção sistêmica",
+          "correta": false
+        },
+        {
+          "texto": "Sangramento uterino aumentado; dificuldade para menstruar; DUM; primeira menstruação; IST",
+          "correta": false
+        },
+        {
+          "texto": "Sangramento uterino anormal; dor na menstruação; primeira menstruação; última menstruação; IST",
+          "correta": false,
+          "comentario": "Menopausa e menarca invertidas."
+        },
+        {
+          "texto": "Sangramento uterino anormal; dor/cólica na menstruação; última menstruação (após 1 ano sem menstruar); primeira menstruação; infecção sexualmente transmissível",
+          "correta": true
+        }
+      ],
+      "explicacao": "Menopausa = **última** menstruação, diagnóstico retrospectivo após 12 meses.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Compilado de provas P2 de SAI (145)",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b10",
+      "tipo": "multipla",
+      "enunciado": "No exame ginecológico de rotina, assinale a correta:",
+      "alternativas": [
+        {
+          "texto": "O exame especular avalia a posição e o volume do útero",
+          "correta": false
+        },
+        {
+          "texto": "O toque bimanual avalia os órgãos reprodutores pélvicos",
+          "correta": true
+        },
+        {
+          "texto": "Os ovários sempre são palpáveis num exame bem feito",
+          "correta": false
+        },
+        {
+          "texto": "A inspeção estática do abdome diagnostica massas anexais",
+          "correta": false
+        }
+      ],
+      "explicacao": "Útero e anexos são avaliados no **toque bimanual**; o especular vê vagina e colo.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Compilado de provas P2 de SAI"
+    },
+    {
+      "id": "b11",
+      "tipo": "multipla",
+      "enunciado": "Adolescente de 17 anos com corrimento recorrente há 3 anos, de poucos dias, sem prurido; menarca aos 12, sexarca aos 14 com condom, ciclos regulares. O corrimento voltou há 1 dia. Você deve:",
+      "alternativas": [
+        {
+          "texto": "Perguntar se o condom é usado em todas as relações, pois há indício de IST",
+          "correta": false
+        },
+        {
+          "texto": "Perguntar sobre o ciclo, pois o corrimento é típico de gravidez",
+          "correta": false
+        },
+        {
+          "texto": "Perguntar sobre o ciclo, pois o corrimento é típico do fim da fase folicular ou início da lútea",
+          "correta": true
+        },
+        {
+          "texto": "Perguntar sobre o ciclo, pois o corrimento é típico do início da fase folicular ou fim da lútea",
+          "correta": false
+        }
+      ],
+      "explicacao": "Recorrente, curto, sem prurido, em ciclos regulares = **muco periovulatório** (estrogênio alto). Caiu em 2022 e no compilado.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões",
+        "palavra trocada"
+      ],
+      "referencia": "Compilado de provas P2 de SAI (2022)"
+    },
+    {
+      "id": "b12",
+      "tipo": "multipla",
+      "enunciado": "Exame clínico das mamas. Assinale a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "Para palpar as axilas, a mulher fica sentada, braço homolateral relaxado com o antebraço apoiado no do examinador",
+          "correta": false
+        },
+        {
+          "texto": "Na inspeção dinâmica, a mulher fica deitada com os braços ao longo do corpo, para ver assimetrias, cor da pele e circulação venosa",
+          "correta": true
+        },
+        {
+          "texto": "O ECM inclui inspeção estática e dinâmica e palpação das mamas e das cadeias axilares e supraclaviculares",
+          "correta": false
+        },
+        {
+          "texto": "A palpação das mamas é feita em decúbito dorsal, com a mão do lado examinado sob a cabeça",
+          "correta": false
+        }
+      ],
+      "explicacao": "Inspeção dinâmica é **sentada**, elevando os braços e contraindo os peitorais. Braços ao longo do corpo = inspeção **estática**.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Compilado de provas P2 de SAI (2022)"
+    },
+    {
+      "id": "b13",
+      "tipo": "multipla",
+      "enunciado": "Durante a anamnese da primeira consulta de uma mulher com vida sexual ativa:",
+      "alternativas": [
+        {
+          "texto": "A sexualidade só é abordada se houver queixa sexual ou suspeita de IST",
+          "correta": false
+        },
+        {
+          "texto": "A sexualidade deve ser abordada e, se a paciente ficar desconfortável, o médico explica que ela precisa responder a tudo",
+          "correta": false
+        },
+        {
+          "texto": "A sexualidade deve ser abordada, mas perguntas específicas podem ficar para as consultas seguintes se a paciente estiver desconfortável",
+          "correta": true
+        },
+        {
+          "texto": "A sexualidade não deve ser abordada na primeira consulta",
+          "correta": false
+        }
+      ],
+      "explicacao": "Abordar sempre, com respeito ao ritmo da paciente.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Compilado de provas P2 de SAI"
+    },
+    {
+      "id": "b14",
+      "tipo": "caso_clinico",
+      "titulo": "Conceitos do ciclo e da vida reprodutiva",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Menacme é o tempo entre a menarca e a menopausa.",
+          "resposta": true,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Menopausa é a última menstruação, com diagnóstico retrospectivo após 1 ano sem menstruar, em geral entre 45 e 52 anos.",
+          "resposta": true,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Climatério é a primeira menstruação.",
+          "resposta": false,
+          "explicacao": "É a **transição** com alterações menstruais e queda hormonal. Primeira menstruação = menarca."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O ciclo menstrual dura de 21 a 35 dias (média 28).",
+          "resposta": true,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O fluxo menstrual dura de 2 a 6 dias (média 5).",
+          "resposta": true,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A fase folicular é variável e a lútea dura cerca de 14 dias.",
+          "resposta": true,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O folículo dominante é selecionado entre o 10º e o 14º dia do ciclo.",
+          "resposta": false,
+          "explicacao": "Entre o **5º e o 7º** dia; a ovulação é que ocorre perto do 14º."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões",
+        "palavra trocada"
+      ],
+      "referencia": "Compilado de provas P2 de SAI"
+    },
+    {
+      "id": "b15",
+      "tipo": "multipla",
+      "enunciado": "São achados sugestivos de malignidade mamária, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Linfonodo axilar endurecido",
+          "correta": false
+        },
+        {
+          "texto": "Pele em casca de laranja",
+          "correta": false
+        },
+        {
+          "texto": "Retração mamária",
+          "correta": false
+        },
+        {
+          "texto": "Galactorreia",
+          "correta": true
+        }
+      ],
+      "explicacao": "Galactorreia sugere **hiperprolactinemia**, não câncer.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Compilado de provas P2 de SAI (146)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Na inspeção dinâmica das mamas, pede-se à paciente:",
+      "alternativas": [
+        {
+          "texto": "Deitar com a mão sob a cabeça",
+          "correta": false
+        },
+        {
+          "texto": "Sentada, elevar os braços e depois pôr as mãos na cintura, contraindo os peitorais (projetando os ombros para a frente)",
+          "correta": true
+        },
+        {
+          "texto": "Ficar em pé com os braços ao longo do corpo",
+          "correta": false
+        },
+        {
+          "texto": "Inclinar-se para trás com os braços cruzados",
+          "correta": false
+        }
+      ],
+      "explicacao": "A contração do peitoral evidencia retrações e abaulamentos. Caiu na P2 157.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "mamas"
+      ],
+      "referencia": "Prova P2 de SAI 157"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "No toque bimanual, o útero normal é:",
+      "alternativas": [
+        {
+          "texto": "Endurecido, fixo e doloroso",
+          "correta": false
+        },
+        {
+          "texto": "Liso, móvel e indolor",
+          "correta": true
+        },
+        {
+          "texto": "Irregular, móvel e doloroso",
+          "correta": false
+        },
+        {
+          "texto": "Amolecido, fixo e indolor",
+          "correta": false
+        }
+      ],
+      "explicacao": "Fixo e doloroso sugere endometriose ou doença inflamatória; irregular sugere miomas. Caiu na P2 157.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "toque"
+      ],
+      "referencia": "Prova P2 de SAI 157"
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Na palpação das mamas, \"pele em casca de laranja\" se deve a:",
+      "alternativas": [
+        {
+          "texto": "Processo alérgico",
+          "correta": false
+        },
+        {
+          "texto": "Edema por obstrução linfática (sugere câncer)",
+          "correta": true
+        },
+        {
+          "texto": "Mastite lactacional apenas",
+          "correta": false
+        },
+        {
+          "texto": "Lipoma subcutâneo",
+          "correta": false
+        }
+      ],
+      "explicacao": "A P2 151 pediu a incorreta: a alternativa ligava *peau d’orange* a alergia.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "mamas"
+      ],
+      "referencia": "Prova P2 de SAI 151"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Dispareunia",
+      "verso": "Dor na **relação sexual**.\n\n**Não confunda:** **sinusorragia** = sangramento no coito.",
+      "tags": [
+        "gineco",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Sinusorragia",
+      "verso": "Sangramento **durante/após o coito**.",
+      "tags": [
+        "gineco",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Disquezia",
+      "verso": "Dor ao **evacuar**.",
+      "tags": [
+        "gineco",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Menopausa: definição e diagnóstico",
+      "verso": "**Última** menstruação; diagnóstico **retrospectivo** após 12 meses sem menstruar.\n\n**Não confunda:** climatério = **transição**; menacme = menarca → menopausa.",
+      "tags": [
+        "gineco",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Menacme",
+      "verso": "Período entre a **menarca** e a **menopausa**.",
+      "tags": [
+        "gineco",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "cloze",
+      "texto": "Ciclo normal: intervalo de {{c1::21 a 35 dias}} (média 28); fluxo de {{c2::2 a 6 dias}} (média 5); volume de {{c3::20 a 60 mL}}.",
+      "tags": [
+        "gineco"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Qual fase do ciclo tem duração fixa?",
+      "verso": "**Lútea**, cerca de 14 dias.\n\n**Não confunda:** a **folicular** é a variável.",
+      "tags": [
+        "gineco",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "Corrimento recorrente, curto, sem prurido, em ciclos regulares",
+      "verso": "Muco **periovulatório**: fim da fase folicular/início da lútea.\n\n**Não confunda:** não é IST nem gravidez.",
+      "tags": [
+        "gineco",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — No exame a fresco, o KOH 10% serve para ver tricomonas.",
+      "verso": "**FALSO.** KOH → **cândida** (e teste das aminas). SF 0,9% → **tricomonas** e *clue cells*.",
+      "tags": [
+        "gineco",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Onde apoiar o espéculo?",
+      "verso": "Na **fúrcula**, evitando a uretra, após separar os pequenos lábios.",
+      "tags": [
+        "gineco",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "V ou F — O exame especular avalia o volume uterino.",
+      "verso": "**FALSO.** Volume uterino = **toque bimanual**.",
+      "tags": [
+        "gineco",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Útero normal ao toque",
+      "verso": "**Liso, móvel e indolor.**",
+      "tags": [
+        "gineco",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "V ou F — Os ovários são facilmente palpáveis após a menopausa.",
+      "verso": "**FALSO.** Atrofiam: em geral **não** são palpáveis.",
+      "tags": [
+        "gineco",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c14",
+      "tipo": "basico",
+      "frente": "Inspeção dinâmica das mamas",
+      "verso": "Sentada: **elevar os braços** e **mãos na cintura contraindo os peitorais**.\n\n**Não confunda:** braços ao longo do corpo = inspeção **estática**.",
+      "tags": [
+        "gineco",
+        "mamas",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c15",
+      "tipo": "basico",
+      "frente": "Posição para palpar linfonodos axilares",
+      "verso": "Sentada, braço **relaxado** apoiado no **antebraço do examinador**.",
+      "tags": [
+        "gineco",
+        "mamas",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c16",
+      "tipo": "basico",
+      "frente": "Velpeau × Bloodgood",
+      "verso": "Velpeau: mão **espalmada**. Bloodgood: **polpas digitais** (\"dedilhar de piano\"). Podem ser usadas juntas.",
+      "tags": [
+        "gineco",
+        "mamas",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c17",
+      "tipo": "basico",
+      "frente": "V ou F — Galactorreia é sinal sugestivo de câncer de mama.",
+      "verso": "**FALSO.** Sugere **hiperprolactinemia**.",
+      "tags": [
+        "gineco",
+        "mamas",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c18",
+      "tipo": "basico",
+      "frente": "Valsalva no exame ginecológico",
+      "verso": "Mostra **prolapsos** e **incontinência de esforço**.",
+      "tags": [
+        "gineco",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c19",
+      "tipo": "basico",
+      "frente": "V ou F — Antecedentes clínicos e medicações vão no ISDA.",
+      "verso": "**FALSO.** Vão nos **antecedentes pessoais**.",
+      "tags": [
+        "gineco",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c20",
+      "tipo": "basico",
+      "frente": "Seleção do folículo dominante",
+      "verso": "Entre o **5º e o 7º dia** do ciclo.",
+      "tags": [
+        "gineco",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

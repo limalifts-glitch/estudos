@@ -18,6 +18,7 @@ export const C = {
   avisos: [],         // mensagens de carregamento / validação
   erroCarga: null,    // 'file' | mensagem
   brutos: [],         // pacotes do site já baixados (para reconstruir sem rede)
+  relatorios: [],     // conteudo/relatorios.json: análises de provas (aba Provas)
 };
 
 const str = v => typeof v === 'string' && v.trim() !== '';
@@ -199,10 +200,20 @@ export function gruposDe(m) {
   return [...out.entries()];
 }
 
+async function carregarRelatorios() {
+  try {
+    const r = await fetch('conteudo/relatorios.json', { cache: 'no-cache' });
+    if (!r.ok) return [];
+    const lista = await r.json();
+    return Array.isArray(lista) ? lista.filter(x => x && str(x.id) && str(x.titulo) && str(x.texto)) : [];
+  } catch { return []; }
+}
+
 export async function carregarConteudo() {
   C.erroCarga = null;
   C.brutos = [];
   const extra = [];
+  const rels = carregarRelatorios();
   try {
     const r = await fetch('conteudo/manifest.json', { cache: 'no-cache' });
     if (!r.ok) throw new Error('HTTP ' + r.status);
@@ -222,6 +233,7 @@ export async function carregarConteudo() {
   } catch (e) {
     C.erroCarga = location.protocol === 'file:' ? 'file' : e.message;
   }
+  C.relatorios = await rels;
   reconstruir();
   C.avisos.unshift(...extra);
 }

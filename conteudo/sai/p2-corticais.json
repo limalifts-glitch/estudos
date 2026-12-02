@@ -1,0 +1,372 @@
+{
+  "id": "sai-p2-corticais",
+  "materia": "Semiologia neurológica",
+  "grupo": "Funções corticais superiores",
+  "tema": "Cognição, linguagem, praxias, gnosias e demências",
+  "modulo": "M4",
+  "fonte": "Provas P2 de SAI (turmas 145–157): compilado, provas e relatos dos alunos",
+  "criadoEm": "2026-12-02",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Teste cuja principal finalidade é avaliar a ATENÇÃO:",
+      "alternativas": [
+        {
+          "texto": "MEEM",
+          "correta": false
+        },
+        {
+          "texto": "Cópia de figuras",
+          "correta": false
+        },
+        {
+          "texto": "Teste do relógio",
+          "correta": false
+        },
+        {
+          "texto": "Interpretação de provérbios",
+          "correta": false,
+          "comentario": "Abstração."
+        },
+        {
+          "texto": "Extensão de dígitos na ordem direta (digit span)",
+          "correta": true
+        }
+      ],
+      "explicacao": "",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões",
+        "palavra trocada"
+      ],
+      "referencia": "Prova P2 de SAI 145"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Teste para avaliar a capacidade de ABSTRAÇÃO:",
+      "alternativas": [
+        {
+          "texto": "MEEM",
+          "correta": false
+        },
+        {
+          "texto": "Teste do relógio",
+          "correta": false
+        },
+        {
+          "texto": "Digit span",
+          "correta": false,
+          "comentario": "Atenção."
+        },
+        {
+          "texto": "Cópia de figuras",
+          "correta": false
+        },
+        {
+          "texto": "Interpretação de provérbios",
+          "correta": true
+        }
+      ],
+      "explicacao": "Mesma questão, com a palavra trocada.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões",
+        "palavra trocada"
+      ],
+      "referencia": "Prova P2 de SAI 146"
+    },
+    {
+      "id": "b03",
+      "tipo": "caso_clinico",
+      "titulo": "Distúrbios da linguagem (P2 145 e 146)",
+      "caso": "Julgue as alternativas que apareceram nas duas provas:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na maioria das pessoas, o hemisfério dominante para a linguagem é o direito.",
+          "resposta": false,
+          "explicacao": "É o **esquerdo**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A afasia de Wernicke localiza-se mais no lobo temporal não dominante.",
+          "resposta": false,
+          "explicacao": "Temporal **dominante** (esquerdo)."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na afasia de Broca a fluência verbal está diminuída.",
+          "resposta": true,
+          "explicacao": "Gabarito de 2021."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na afasia de Broca a fluência verbal está aumentada.",
+          "resposta": false,
+          "explicacao": "Palavra trocada."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na afasia de Wernicke há dificuldade de compreensão verbal.",
+          "resposta": true,
+          "explicacao": "Gabarito da outra versão."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A alexia é uma alteração da linguagem escrita.",
+          "resposta": true,
+          "explicacao": "Também verdadeira; a banca marcou outra alternativa como gabarito."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A disartria é uma alteração da linguagem.",
+          "resposta": false,
+          "explicacao": "É da **articulação** da fala."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões",
+        "palavra trocada"
+      ],
+      "referencia": "Provas P2 de SAI 145 e 146"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Homem de 65 anos com desinibição, comportamento inadequado, dificuldade de planejar e discurso cada vez mais pobre. Região mais acometida:",
+      "alternativas": [
+        {
+          "texto": "Occipital",
+          "correta": false
+        },
+        {
+          "texto": "Frontal",
+          "correta": true
+        },
+        {
+          "texto": "Parietal",
+          "correta": false
+        },
+        {
+          "texto": "Tronco",
+          "correta": false
+        },
+        {
+          "texto": "Temporal",
+          "correta": false
+        }
+      ],
+      "explicacao": "Funções **executivas**, comportamento e fluência = frontal. Caiu em 2021 e 2022 (pós-COVID).",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Provas P2 de SAI 147 e 2022"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Após AVC, sem déficit motor nem sensitivo, não executa atos sob comando verbal, mas os faz espontaneamente. Déficit:",
+      "alternativas": [
+        {
+          "texto": "Anosognosia",
+          "correta": false
+        },
+        {
+          "texto": "Disartria",
+          "correta": false
+        },
+        {
+          "texto": "Prosopagnosia",
+          "correta": false
+        },
+        {
+          "texto": "Hemianopsia",
+          "correta": false
+        },
+        {
+          "texto": "Apraxia",
+          "correta": true
+        }
+      ],
+      "explicacao": "Apraxia **ideomotora**.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 2022"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Após AVC, não consegue copiar um desenho, sem déficit de força, sensibilidade ou visão:",
+      "alternativas": [
+        {
+          "texto": "Afasia",
+          "correta": false
+        },
+        {
+          "texto": "Agnosia",
+          "correta": false
+        },
+        {
+          "texto": "Apraxia (construtiva)",
+          "correta": true
+        },
+        {
+          "texto": "Disfunção executiva",
+          "correta": false
+        },
+        {
+          "texto": "Anosognosia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Incapacidade de organizar o desenho no espaço, sem déficit primário: lesão parietal (mais à direita).",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 155"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "Sensibilidade primária normal, mas não reconhece pelo tato um objeto que reconhece ao ver:",
+      "alternativas": [
+        {
+          "texto": "Estereognosia e córtex parietal ipsilateral",
+          "correta": false
+        },
+        {
+          "texto": "Estereognosia e córtex temporal ipsilateral",
+          "correta": false
+        },
+        {
+          "texto": "Astereognosia e córtex parietal contralateral",
+          "correta": true
+        },
+        {
+          "texto": "Astereognosia e córtex temporal contralateral",
+          "correta": false
+        },
+        {
+          "texto": "Astereognosia e córtex occipital contralateral",
+          "correta": false
+        }
+      ],
+      "explicacao": "Agnosia tátil: córtex somestésico associativo, **parietal**, do lado **oposto** à mão.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 155"
+    },
+    {
+      "id": "b08",
+      "tipo": "multipla",
+      "enunciado": "Lesão que gera heminegligência e anosognosia:",
+      "alternativas": [
+        {
+          "texto": "Frontal",
+          "correta": false
+        },
+        {
+          "texto": "Temporal",
+          "correta": false
+        },
+        {
+          "texto": "Parietal (não dominante, em geral direito)",
+          "correta": true
+        },
+        {
+          "texto": "Occipital",
+          "correta": false
+        }
+      ],
+      "explicacao": "Ignora o hemiespaço esquerdo e não reconhece o próprio déficit.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 154"
+    },
+    {
+      "id": "b09",
+      "tipo": "multipla",
+      "enunciado": "Não reconhece rostos (nem de familiares), embora descreva o que vê:",
+      "alternativas": [
+        {
+          "texto": "Alexia",
+          "correta": false
+        },
+        {
+          "texto": "Prosopagnosia",
+          "correta": true
+        },
+        {
+          "texto": "Anosognosia",
+          "correta": false
+        },
+        {
+          "texto": "Apraxia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Occipitotemporal (giro fusiforme). Caiu nas P2 154 e 156.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Provas P2 de SAI 154 e 156"
+    },
+    {
+      "id": "b10",
+      "tipo": "multipla",
+      "enunciado": "Não reconhece objetos pela visão, mas reconhece pelo tato e pelo som. Lesão:",
+      "alternativas": [
+        {
+          "texto": "Tronco",
+          "correta": false
+        },
+        {
+          "texto": "Lobo occipital (agnosia visual)",
+          "correta": true
+        },
+        {
+          "texto": "Lobo temporal",
+          "correta": false
+        },
+        {
+          "texto": "Lobo frontal",
+          "correta": false
+        },
+        {
+          "texto": "Lobo parietal",
+          "correta": false
+        }
+      ],
+      "explicacao": "Visão preservada, mas sem reconhecimento: córtex visual associativo (occipitotemporal).",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 151"
+    }
+  ],
+  "flashcards": []
+}

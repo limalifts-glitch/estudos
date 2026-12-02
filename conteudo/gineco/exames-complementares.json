@@ -1,0 +1,681 @@
+{
+  "id": "gineco-exames",
+  "materia": "Semiologia ginecológica",
+  "grupo": "Exame e investigação",
+  "tema": "Investigação ginecológica complementar",
+  "modulo": "M4",
+  "fonte": "Aula \"Semiologia ginecológica: exames complementares\" (Profa. Helena Nagy) e provas P2 de SAI",
+  "criadoEm": "2026-12-02",
+  "roteiro": "| Citologia oncótica (Papanicolau) | Aula |\n|---|---|\n| Quem | **25 a 64 anos** (aula: 25–65), com vida sexual; pode ficar **trienal** após exames anuais negativos (aula: 3 negativos; Ministério da Saúde: 2) |\n| Preparo | **Abstinência sexual 24 h**; sem cremes ou duchas por **72 h** (aula) |\n| Material | Lâmina, fixador (álcool), **espátula de Ayre** na ectocérvice com **giro de 360°**, **escova endocervical** no canal |\n\n| Células do esfregaço | Como são |\n|---|---|\n| **Superficiais** | Núcleo **picnótico**, citoplasma **eosinófilo** |\n| **Intermediárias** | Aglomeradas, núcleo arredondado, citoplasma **basófilo** |\n| **Parabasais** | Arredondadas, **núcleo volumoso**, citoplasma basófilo (atrofia) |\n\n| Achado na citologia | Significa |\n|---|---|\n| **Bacilos de Döderlein** | Lactobacilos **Gram-positivos**, flora normal: glicogênio → ácido lático, pH ácido |\n| **Clue cells** | *Gardnerella* (vaginose) |\n| **Coilocitose** (halo perinuclear) | **HPV**: 6 e 11 → condiloma; 16 e 18 → câncer |\n| **\"Olho de coruja\"** | **CMV** |\n| Núcleo em **vidro fosco**, multinucleação | **Herpes** |\n| NIC I / NIC II–III | **LSIL** / **HSIL** (Bethesda) |\n\n| Exame | Pontos de prova |\n|---|---|\n| **Vulvoscopia** | Prurido ou ardor crônico, lesões visíveis, imunodeprimidas. **Ácido acético 5%**, teste de **Collins** (azul de toluidina 1%: cora núcleos) e Schiller |\n| **Colposcopia** | Colposcópio (aumento de 5–40×, filtro verde para vasos). **Ácido acético 5%** coagula as **proteínas nucleares** → epitélio **acetobranco**. **Lugol (Schiller)**: epitélio normal com glicogênio fica **marrom**; área **iodo-negativa** é suspeita |\n| Colposcopia anormal | Acetobranco, **pontilhado**, **mosaico**, leucoplasia, iodo-negativo, **vasos atípicos** |\n| Colposcopia insatisfatória | **JEC não visível**, inflamação/atrofia intensa, colo não visível |\n| **USG pélvica** | **Transabdominal com bexiga cheia** ou **endovaginal com bexiga vazia** (5–9 MHz). SUA, massa pélvica, malformações |\n| **Histeroscopia** | SUA, **sangramento pós-menopausa**, infertilidade, lesão intracavitária |\n| **USG mamária** | Mama densa ou **BI-RADS 0**, jovens, gestantes e lactantes, próteses, abscessos, guiar punção |\n\n**SUA (PALM-COEIN):** **P**ólipo, **A**denomiose, **L**eiomioma, **M**alignidade · **C**oagulopatia, **O**vulatória, **E**ndometrial, **I**atrogênica, **N**ão classificada. SUA com exame normal → **USG endovaginal**.\n\n| BI-RADS (mamografia) | Risco de malignidade |\n|---|---|\n| **0** | Incompleto: precisa de exame complementar (USG) |\n| **1** | Normal (0%) |\n| **2** | Benigno (0%) |\n| **3** | Provavelmente benigno (**< 2%**) |\n| **4** | Suspeito: 4A 2–10%, 4B 10–50%, 4C 50–95% |\n| **5** | Altamente suspeito (**> 95%**) |\n| **6** | Câncer já comprovado por biópsia |\n\n**Rastreamento mamográfico:** SBM e CBR a partir dos **40 anos** (anual); Ministério da Saúde de **50 a 69 anos**, a cada **2 anos**. Suspeitos: **microcalcificações agrupadas e pleomórficas**, nódulo **espiculado**. Nódulo fica palpável a partir de **~1 cm**.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Paciente obesa, 38 anos, com sangramento uterino anormal e exame ginecológico normal. Que exame complementar e por quê?",
+      "alternativas": [
+        {
+          "texto": "Vulvoscopia, pois o sangramento pode vir da vulva",
+          "correta": false
+        },
+        {
+          "texto": "Colposcopia, pois o MS recomenda rastreamento nessa idade, independentemente da citologia",
+          "correta": false
+        },
+        {
+          "texto": "Ultrassonografia endovaginal pélvica, pois o sangramento pode ser uterino",
+          "correta": true
+        },
+        {
+          "texto": "Ressonância da pelve, por ser o melhor exame do útero",
+          "correta": false
+        }
+      ],
+      "explicacao": "USG endovaginal é o primeiro exame no SUA: barato e confiável. Caiu em 2021, no compilado e na P2 155.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Compilado de provas P2 de SAI; P2 155"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Avalie as proposições e assinale a FALSA:",
+      "alternativas": [
+        {
+          "texto": "Na coleta de conteúdo vaginal não se usa lubrificante no espéculo",
+          "correta": false
+        },
+        {
+          "texto": "A ecografia pélvica pode ser abdominal com bexiga cheia ou vaginal com bexiga vazia e avalia endométrio e ovários",
+          "correta": false
+        },
+        {
+          "texto": "A colposcopia observa o colo com um aparelho óptico (colposcópio) após a introdução do espéculo",
+          "correta": false
+        },
+        {
+          "texto": "A mamografia deve ser anual a partir dos 40 anos e a cada dois anos a partir dos 50",
+          "correta": true
+        }
+      ],
+      "explicacao": "Mistura recomendações: SBM/CBR = anual a partir dos 40; Ministério da Saúde = **bienal dos 50 aos 69**.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Compilado de provas P2 de SAI (2022)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Sobre exames de imagem em ginecologia, assinale a FALSA:",
+      "alternativas": [
+        {
+          "texto": "A USG endovaginal é feita com a bexiga vazia",
+          "correta": false
+        },
+        {
+          "texto": "A histeroscopia é indicada em sangramento pós-menopausa",
+          "correta": false
+        },
+        {
+          "texto": "BI-RADS 0 indica avaliação incompleta, que precisa de exame complementar",
+          "correta": false
+        },
+        {
+          "texto": "BI-RADS 3 corresponde a cerca de 95% de chance de malignidade",
+          "correta": true
+        },
+        {
+          "texto": "A USG mamária é útil em mamas densas",
+          "correta": false
+        }
+      ],
+      "explicacao": "BI-RADS 3 = **provavelmente benigno (< 2%)**; > 95% = BI-RADS **5**. Caiu na P2 154.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "BI-RADS",
+        "palavra trocada"
+      ],
+      "referencia": "Prova P2 de SAI 154"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Na colposcopia, o ácido acético a 5%:",
+      "alternativas": [
+        {
+          "texto": "Dissolve as proteínas nucleares, apagando as áreas atípicas",
+          "correta": false
+        },
+        {
+          "texto": "Coagula (precipita) as proteínas nucleares; áreas com muitos núcleos ficam acetobrancas",
+          "correta": true
+        },
+        {
+          "texto": "Cora o glicogênio de marrom",
+          "correta": false
+        },
+        {
+          "texto": "Serve para hemostasia",
+          "correta": false
+        }
+      ],
+      "explicacao": "A P2 154 deu como errada a alternativa que dizia que as proteínas eram **dissolvidas**. Lugol cora o glicogênio; pasta de Monsel faz hemostasia.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "colposcopia",
+        "palavra trocada"
+      ],
+      "referencia": "Prova P2 de SAI 154"
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Na citologia oncótica, as células SUPERFICIAIS têm:",
+      "alternativas": [
+        {
+          "texto": "Núcleo picnótico e citoplasma eosinófilo",
+          "correta": true
+        },
+        {
+          "texto": "Núcleo volumoso e citoplasma basófilo",
+          "correta": false
+        },
+        {
+          "texto": "Aglomerados com núcleo arredondado e citoplasma basófilo",
+          "correta": false
+        },
+        {
+          "texto": "Halo perinuclear",
+          "correta": false
+        }
+      ],
+      "explicacao": "Intermediárias = aglomeradas e basófilas; parabasais = núcleo volumoso. Halo perinuclear = **coilócito (HPV)**. Na P2 154, a errada descrevia as superficiais como as de transição.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "citologia",
+        "palavra trocada"
+      ],
+      "referencia": "Prova P2 de SAI 154"
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Na coleta do Papanicolau, a espátula de Ayre na ectocérvice deve:",
+      "alternativas": [
+        {
+          "texto": "Ficar parada por 10 s",
+          "correta": false
+        },
+        {
+          "texto": "Girar 360°",
+          "correta": true
+        },
+        {
+          "texto": "Girar 90°",
+          "correta": false
+        },
+        {
+          "texto": "Ser substituída pela escova endocervical",
+          "correta": false
+        }
+      ],
+      "explicacao": "Caiu na P2 157 (\"giro de 360°\"). A escova endocervical colhe do canal.",
+      "dificuldade": "facil",
+      "tags": [
+        "prova SAI",
+        "citologia"
+      ],
+      "referencia": "Prova P2 de SAI 157"
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Halo perinuclear claro (coilocitose) na citologia sugere:",
+      "alternativas": [
+        {
+          "texto": "Citomegalovírus",
+          "correta": false
+        },
+        {
+          "texto": "Herpes simples",
+          "correta": false
+        },
+        {
+          "texto": "HPV",
+          "correta": true
+        },
+        {
+          "texto": "Candida",
+          "correta": false
+        }
+      ],
+      "explicacao": "CMV = \"olho de coruja\"; herpes = vidro fosco e multinucleação.",
+      "dificuldade": "facil",
+      "tags": [
+        "citologia"
+      ],
+      "referencia": "Aula de exames complementares em ginecologia"
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "Teste de Schiller positivo (alterado) é:",
+      "alternativas": [
+        {
+          "texto": "Área que fica marrom com o lugol",
+          "correta": false
+        },
+        {
+          "texto": "Área iodo-negativa (não cora com lugol)",
+          "correta": true
+        },
+        {
+          "texto": "Área acetobranca",
+          "correta": false
+        },
+        {
+          "texto": "Sangramento ao toque",
+          "correta": false
+        }
+      ],
+      "explicacao": "O epitélio escamoso normal tem **glicogênio** e fica marrom. Área que não cora = suspeita.",
+      "dificuldade": "medio",
+      "tags": [
+        "colposcopia"
+      ],
+      "referencia": "Aula de exames complementares em ginecologia"
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "NÃO é achado colposcópico anormal:",
+      "alternativas": [
+        {
+          "texto": "Mosaico",
+          "correta": false
+        },
+        {
+          "texto": "Pontilhado",
+          "correta": false
+        },
+        {
+          "texto": "Vasos atípicos",
+          "correta": false
+        },
+        {
+          "texto": "Epitélio colunar",
+          "correta": true
+        }
+      ],
+      "explicacao": "Epitélio escamoso, colunar e zona de transformação normal são achados **normais**.",
+      "dificuldade": "facil",
+      "tags": [
+        "colposcopia"
+      ],
+      "referencia": "Aula de exames complementares em ginecologia"
+    },
+    {
+      "id": "q08",
+      "tipo": "multipla",
+      "enunciado": "A colposcopia é considerada insatisfatória quando:",
+      "alternativas": [
+        {
+          "texto": "Há epitélio acetobranco",
+          "correta": false
+        },
+        {
+          "texto": "A junção escamocolunar não é visível",
+          "correta": true
+        },
+        {
+          "texto": "Há ectopia",
+          "correta": false
+        },
+        {
+          "texto": "O teste de Schiller é negativo",
+          "correta": false
+        }
+      ],
+      "explicacao": "Também por inflamação/atrofia intensa ou colo não visível.",
+      "dificuldade": "medio",
+      "tags": [
+        "colposcopia"
+      ],
+      "referencia": "Aula de exames complementares em ginecologia"
+    },
+    {
+      "id": "q09",
+      "tipo": "multipla",
+      "enunciado": "Na ultrassonografia transabdominal pélvica, a bexiga deve estar:",
+      "alternativas": [
+        {
+          "texto": "Cheia",
+          "correta": true
+        },
+        {
+          "texto": "Vazia",
+          "correta": false
+        },
+        {
+          "texto": "Sondada",
+          "correta": false
+        },
+        {
+          "texto": "Indiferente",
+          "correta": false
+        }
+      ],
+      "explicacao": "A bexiga cheia é a \"janela acústica\". Na endovaginal, a bexiga fica **vazia**.",
+      "dificuldade": "facil",
+      "tags": [
+        "USG"
+      ],
+      "referencia": "Aula de exames complementares em ginecologia"
+    },
+    {
+      "id": "q10",
+      "tipo": "multipla",
+      "enunciado": "Lesão ovariana com áreas sólidas mal definidas e sombra acústica (\"ponta de iceberg\"):",
+      "alternativas": [
+        {
+          "texto": "Cisto folicular",
+          "correta": false
+        },
+        {
+          "texto": "Endometrioma",
+          "correta": false
+        },
+        {
+          "texto": "Teratoma cístico (cisto dermoide)",
+          "correta": true
+        },
+        {
+          "texto": "Cistadenoma seroso",
+          "correta": false
+        }
+      ],
+      "explicacao": "Contém gordura, osso e dentes. Endometrioma = cápsula espessa e conteúdo espesso; cisto folicular = anecoico, liso, sem septos.",
+      "dificuldade": "medio",
+      "tags": [
+        "USG"
+      ],
+      "referencia": "Aula de exames complementares em ginecologia"
+    },
+    {
+      "id": "q11",
+      "tipo": "caso_clinico",
+      "titulo": "Exames complementares em gineco",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Para a citologia, pede-se abstinência sexual de 24 h e evitar cremes e duchas por 72 h.",
+          "resposta": true,
+          "explicacao": "Como na aula."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Bacilos de Döderlein são Gram-negativos e alcalinizam a vagina.",
+          "resposta": false,
+          "explicacao": "São **Gram-positivos** e **acidificam** (ácido lático)."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Clue cells sugerem vaginose por Gardnerella.",
+          "resposta": true,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O teste de Collins usa azul de toluidina para realçar áreas com mais alteração nuclear.",
+          "resposta": true,
+          "explicacao": "Usado na vulvoscopia."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A histeroscopia é indicada no sangramento pós-menopausa e na infertilidade.",
+          "resposta": true,
+          "explicacao": ""
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Cistos teca-luteínicos são múltiplos, bilaterais e associados à mola hidatiforme.",
+          "resposta": true,
+          "explicacao": "Excesso de hCG."
+        }
+      ],
+      "rotulo": "Julgue as afirmações",
+      "dificuldade": "medio",
+      "tags": [
+        "palavra trocada"
+      ],
+      "referencia": "Aula de exames complementares em ginecologia"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Papanicolau: faixa etária",
+      "verso": "**25 a 64 anos** (aula: 25–65).",
+      "tags": [
+        "gineco",
+        "citologia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Papanicolau: preparo",
+      "verso": "Abstinência **24 h**; sem cremes ou duchas por **72 h** (aula).",
+      "tags": [
+        "gineco",
+        "citologia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Giro da espátula de Ayre",
+      "verso": "**360°** na ectocérvice.",
+      "tags": [
+        "gineco",
+        "citologia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Células superficiais",
+      "verso": "Núcleo **picnótico**, citoplasma **eosinófilo**.\n\n**Não confunda:** intermediárias e parabasais têm citoplasma **basófilo**.",
+      "tags": [
+        "gineco",
+        "citologia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Coilocitose",
+      "verso": "Halo perinuclear: **HPV**.\n\n**Não confunda:** CMV = olho de coruja; herpes = vidro fosco.",
+      "tags": [
+        "gineco",
+        "citologia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "HPV de baixo × alto risco",
+      "verso": "**6 e 11**: condiloma. **16 e 18**: câncer.",
+      "tags": [
+        "gineco",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "Bacilos de Döderlein",
+      "verso": "Lactobacilos **Gram-positivos**; produzem ácido lático (pH ácido).",
+      "tags": [
+        "gineco",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "NIC I e NIC II–III no Bethesda",
+      "verso": "NIC I = **LSIL**; NIC II–III = **HSIL**.",
+      "tags": [
+        "gineco",
+        "citologia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — O ácido acético dissolve as proteínas nucleares.",
+      "verso": "**FALSO.** **Coagula/precipita** as proteínas → epitélio acetobranco.",
+      "tags": [
+        "gineco",
+        "colposcopia",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "Lugol na colposcopia (Schiller)",
+      "verso": "Epitélio normal com glicogênio fica **marrom**; área **iodo-negativa** é suspeita.",
+      "tags": [
+        "gineco",
+        "colposcopia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "Achados colposcópicos anormais",
+      "verso": "Acetobranco, **pontilhado**, **mosaico**, leucoplasia, iodo-negativo, **vasos atípicos**.",
+      "tags": [
+        "gineco",
+        "colposcopia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "Colposcopia insatisfatória",
+      "verso": "**JEC não visível**, inflamação/atrofia intensa, colo não visível.",
+      "tags": [
+        "gineco",
+        "colposcopia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "USG transabdominal × endovaginal",
+      "verso": "Transabdominal: **bexiga cheia**. Endovaginal: **bexiga vazia**.",
+      "tags": [
+        "gineco",
+        "USG",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c14",
+      "tipo": "basico",
+      "frente": "Primeiro exame na SUA com exame físico normal",
+      "verso": "**USG endovaginal.**",
+      "tags": [
+        "gineco",
+        "USG",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c15",
+      "tipo": "cloze",
+      "texto": "PALM-COEIN: {{c1::pólipo}}, {{c2::adenomiose}}, {{c3::leiomioma}}, {{c4::malignidade}}; coagulopatia, {{c5::ovulatória}}, endometrial, iatrogênica, não classificada.",
+      "tags": [
+        "gineco"
+      ]
+    },
+    {
+      "id": "c16",
+      "tipo": "basico",
+      "frente": "Indicações de histeroscopia",
+      "verso": "SUA, **sangramento pós-menopausa**, infertilidade, lesão intracavitária.",
+      "tags": [
+        "gineco",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c17",
+      "tipo": "basico",
+      "frente": "V ou F — BI-RADS 3 tem cerca de 95% de chance de malignidade.",
+      "verso": "**FALSO.** BI-RADS 3 = **< 2%**. > 95% = BI-RADS **5**.",
+      "tags": [
+        "gineco",
+        "BI-RADS",
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c18",
+      "tipo": "basico",
+      "frente": "BI-RADS 0",
+      "verso": "Avaliação **incompleta**: precisa de complemento (ex.: USG).",
+      "tags": [
+        "gineco",
+        "BI-RADS",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c19",
+      "tipo": "basico",
+      "frente": "BI-RADS 6",
+      "verso": "Câncer **já confirmado** por biópsia.",
+      "tags": [
+        "gineco",
+        "BI-RADS",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c20",
+      "tipo": "basico",
+      "frente": "Rastreamento mamográfico: SBM × Ministério da Saúde",
+      "verso": "SBM/CBR: a partir dos **40** (anual). MS: **50–69**, a cada **2 anos**.",
+      "tags": [
+        "gineco",
+        "mamografia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c21",
+      "tipo": "basico",
+      "frente": "Achado mamográfico mais suspeito",
+      "verso": "**Microcalcificações agrupadas pleomórficas** e nódulo **espiculado**.",
+      "tags": [
+        "gineco",
+        "mamografia",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c22",
+      "tipo": "basico",
+      "frente": "Quando pedir USG mamária",
+      "verso": "Mama densa/**BI-RADS 0**, jovens, gestantes e lactantes, próteses, abscessos, guiar punção.",
+      "tags": [
+        "gineco",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c23",
+      "tipo": "basico",
+      "frente": "Teratoma na USG",
+      "verso": "Áreas sólidas com **sombra acústica** (\"ponta de iceberg\"): gordura, osso, dentes.",
+      "tags": [
+        "gineco",
+        "USG",
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c24",
+      "tipo": "basico",
+      "frente": "Teste de Collins",
+      "verso": "**Azul de toluidina 1%** na vulvoscopia: realça áreas com mais alteração nuclear.",
+      "tags": [
+        "gineco",
+        "pergunta de prova"
+      ]
+    }
+  ]
+}

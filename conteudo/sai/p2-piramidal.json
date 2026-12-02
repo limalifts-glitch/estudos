@@ -1,0 +1,46 @@
+{
+  "id": "sai-p2-piramidal",
+  "materia": "Semiologia neurológica",
+  "grupo": "Sistema motor",
+  "tema": "Síndrome piramidal: NMS × NMI",
+  "modulo": "M4",
+  "fonte": "Provas P2 de SAI (turmas 145–157): compilado, provas e relatos dos alunos",
+  "criadoEm": "2026-12-02",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Na fase de liberação da síndrome piramidal, NÃO se espera:",
+      "alternativas": [
+        {
+          "texto": "Tônus que aumenta com a velocidade do movimento passivo",
+          "correta": false
+        },
+        {
+          "texto": "Aumento dos reflexos superficiais patológicos",
+          "correta": false
+        },
+        {
+          "texto": "Resistência maior no início do movimento passivo (canivete)",
+          "correta": false
+        },
+        {
+          "texto": "Atrofia importante",
+          "correta": true
+        },
+        {
+          "texto": "Fraqueza",
+          "correta": false
+        }
+      ],
+      "explicacao": "Atrofia importante é do **NMI**. No NMS há só atrofia leve, por desuso.",
+      "dificuldade": "medio",
+      "tags": [
+        "prova SAI",
+        "banco de questões"
+      ],
+      "referencia": "Prova P2 de SAI 147"
+    }
+  ],
+  "flashcards": []
+}
