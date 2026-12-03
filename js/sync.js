@@ -9,7 +9,7 @@ const API = 'https://api.github.com';
 const ARQ = 'estudos-sync.json';
 const ESPERA = 30e3; // depois de uma mudança, sincroniza após 30 s sem novas mudanças
 
-let rodando = null, timer = 0, pendente = false;
+let rodando = null, timer = 0, pendente = false, conferiuOutros = false;
 const ouvintes = new Set();
 export const aoSincronizar = fn => ouvintes.add(fn);
 
@@ -31,13 +31,20 @@ async function gh(caminho, token, opcoes = {}) {
   return r.json();
 }
 
-async function acharOuCriarGist(token) {
+// Todos os Gists do Estudos nesta conta, o mais antigo primeiro (se dois aparelhos criaram um cada, todos usam o mais antigo).
+async function listarGists(token) {
+  const achados = [];
   for (let pag = 1; pag <= 5; pag++) {
     const lista = await gh(`/gists?per_page=100&page=${pag}`, token);
-    const g = lista.find(x => x.files && x.files[ARQ]);
-    if (g) return g.id;
+    achados.push(...lista.filter(x => x.files && x.files[ARQ]));
     if (lista.length < 100) break;
   }
+  return achados.sort((a, b) => Date.parse(a.created_at || 0) - Date.parse(b.created_at || 0)).map(g => g.id);
+}
+
+async function acharOuCriarGist(token) {
+  const ids = await listarGists(token);
+  if (ids.length) return ids[0];
   const novo = await gh('/gists', token, { method: 'POST', body: JSON.stringify({ description: 'Estudos: progresso sincronizado (não apagar)', public: false, files: { [ARQ]: { content: JSON.stringify(exportarBackup()) } } }) });
   return novo.id;
 }
@@ -83,7 +90,18 @@ export function sincronizar(forcar = false) {
         id = await acharOuCriarGist(token); await setMeta('syncGist', id); remoto = await lerRemoto(token, id);
       }
       let veio = { cards: 0, log: 0, erros: 0, provas: 0, custom: 0 };
-      if (remoto && remoto.app === 'estudos') veio = await importarBackup(remoto, { silencioso: true });
+      const somar = v => { for (const k in veio) veio[k] += v[k] || 0; };
+      if (remoto && remoto.app === 'estudos') somar(await importarBackup(remoto, { silencioso: true }));
+      // Uma vez por abertura do app: junta Gists duplicados (criados por aparelhos diferentes) no mais antigo.
+      if (forcar || !conferiuOutros) {
+        const ids = await listarGists(token);
+        for (const outro of ids.filter(x => x !== id)) {
+          const r = await lerRemoto(token, outro).catch(() => null);
+          if (r && r.app === 'estudos') somar(await importarBackup(r, { silencioso: true }));
+        }
+        if (ids.length && ids[0] !== id) { id = ids[0]; await setMeta('syncGist', id); remoto = null; }
+        conferiuOutros = true;
+      }
       const mudouAqui = forcar || pendente || veio.cards + veio.log + veio.erros + veio.provas + veio.custom > 0 || !remoto || temLocalNovo(remoto);
       pendente = false;
       if (mudouAqui) await gh(`/gists/${id}`, token, { method: 'PATCH', body: JSON.stringify({ files: { [ARQ]: { content: JSON.stringify(exportarBackup()) } } }) });

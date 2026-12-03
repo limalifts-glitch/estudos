@@ -151,7 +151,18 @@ async function iniciar() {
     if (r === 'atualizado') { toast('Conteúdo protegido atualizado.'); if (!['/quiz', '/cards', '/criar', '/ferramentas'].includes(rotaAtual)) navegar(); }
   });
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-    navigator.serviceWorker.register('service-worker.js').catch(err => console.warn('SW', err));
+    // Versão nova do app: recarrega sozinho (sem isso, a novidade só aparecia na 2ª abertura).
+    const tinhaSW = !!navigator.serviceWorker.controller;
+    let recarregou = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (!tinhaSW || recarregou) return;
+      recarregou = true;
+      if (['/quiz', '/cards', '/criar'].includes(rotaAtual)) toast('App atualizado: feche e abra de novo para ver as novidades.', 6000);
+      else location.reload();
+    });
+    navigator.serviceWorker.register('service-worker.js').then(reg => {
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
+    }).catch(err => console.warn('SW', err));
   }
 }
 
