@@ -8,6 +8,7 @@ import { renderProvas, provasFuturas, resetEdicaoProva } from './calendar.js';
 import { renderPainel, sequencia, feitosHoje } from './stats.js';
 import { renderBiblioteca, renderTema } from './biblioteca.js';
 import { atualizarProtegido } from './protegido.js';
+import { iniciarSync, aoSincronizar } from './sync.js';
 import { renderCriar, renderFerramentas, aplicarTema } from './ferramentas.js';
 import { esc, diasAte, rotuloDias, fmtData, plural, rota, toast } from './util.js';
 
@@ -140,6 +141,11 @@ async function iniciar() {
   await carregarConteudo();
   window.addEventListener('hashchange', navegar);
   navegar();
+  aoSincronizar((veio, total) => {
+    if (total && !['/quiz', '/cards', '/criar'].includes(rotaAtual)) navegar();
+    if (veio.provas) toast('Provas sincronizadas do outro aparelho');
+  });
+  iniciarSync().catch(err => console.warn('sync', err));
   atualizarProtegido().then(r => {
     if (r === 'senha') toast('A senha do conteúdo protegido mudou: digite a nova em Ferramentas.', 6000);
     if (r === 'atualizado') { toast('Conteúdo protegido atualizado.'); if (!['/quiz', '/cards', '/criar', '/ferramentas'].includes(rotaAtual)) navegar(); }

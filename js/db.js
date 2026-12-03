@@ -66,23 +66,33 @@ export async function carregarTudo() {
   try { navigator.storage?.persist?.(); } catch { /* opcional */ }
 }
 
+// Avisos de mudança do progresso (usados pela sincronização). Meta não conta.
+const ouvintesMudanca = new Set();
+let silencio = 0;
+export const aoMudar = fn => ouvintesMudanca.add(fn);
+function mudou(store) { if (store !== 'meta' && !silencio) ouvintesMudanca.forEach(fn => fn(store)); }
+
 export function salvar(store, obj) {
+  mudou(store);
   S[store].set(obj[STORES[store]], obj);
   return req(store, 'readwrite', s => s.put(obj)).catch(erroGravar);
 }
 
 export function salvarVarios(store, lista) {
+  if (lista.length) mudou(store);
   for (const o of lista) S[store].set(o[STORES[store]], o);
   return req(store, 'readwrite', s => { lista.forEach(o => s.put(o)); }).catch(erroGravar);
 }
 
 export function remover(store, chave) {
+  mudou(store);
   S[store].delete(chave);
   return req(store, 'readwrite', s => s.delete(chave)).catch(erroGravar);
 }
 
 // Histórico: {kind:'q'|'c', id, m (matéria), t (tema), ok, r (nota do card), ts}
 export async function registrar(e) {
+  mudou('log');
   S.log.push(e);
   const k = await req('log', 'readwrite', s => s.add(e)).catch(erroGravar);
   if (k != null) e._k = k;
@@ -118,12 +128,16 @@ export function exportarBackup() {
     erros: [...S.erros.values()],
     provas: [...S.provas.values()],
     custom: [...S.custom.values()].filter(r => !r.protegido), // o conteúdo protegido volta com a senha
-    meta: [...S.meta.values()].filter(r => r.k !== 'chaveProtegida' && r.k !== 'protegidoVersao'),
+    meta: [...S.meta.values()].filter(r => r.k !== 'chaveProtegida' && r.k !== 'protegidoVersao' && !r.k.startsWith('sync')),
   };
 }
 
 // Mescla um backup com os dados atuais (não apaga nada; vence o registro mais recente).
-export async function importarBackup(b) {
+export async function importarBackup(b, { silencioso = false } = {}) {
+  if (silencioso) silencio++;
+  try { return await importarBackupInterno(b); } finally { if (silencioso) silencio--; }
+}
+async function importarBackupInterno(b) {
   if (!b || b.app !== 'estudos' || !Array.isArray(b.cards)) throw new Error('Este arquivo não é um backup do Estudos.');
   const cont = { cards: 0, log: 0, erros: 0, provas: 0, custom: 0 };
 

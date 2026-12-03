@@ -74,5 +74,6 @@ Correções de atividades continuam no chat. Se o usuário pedir, as questões e
 - `js/quiz.js`: questões e caderno de erros (sai após 3 acertos em dias diferentes; o acerto no dia do erro não conta).
 - `js/cards.js`, `js/stats.js`, `js/biblioteca.js`, `js/ferramentas.js`, `js/app.js`.
 - Chat de dúvidas: `ferramentas/duvidas/index.html` é publicado como Artifact privado no claude.ai (usa a conta Claude do aluno, sem chave nem custo de API; histórico privado em `data/users/<id>`). `js/duvidas.js` monta os links (`#i-<pacote>--<item>`, `#t-<matéria>--<tema>`). `conhecimento.json` é gerado e não vai para o git. Conteúdo protegido/local não entra na base.
+- **Sincronização** (`js/sync.js`): Gist secreto na conta GitHub do aluno (arquivo `estudos-sync.json`). O aluno cola em cada aparelho um token com escopo `gist` (Ferramentas > Sincronização); nunca peça nem manuseie o token. Sincroniza ao abrir, ao voltar ao app, 30 s após mudanças e a cada 5 min. Mescla com `importarBackup` (vence o mais recente). As chaves `sync*` do meta não vão no backup.
 - `service-worker.js`: **ao alterar qualquer arquivo do app, aumentar `VERSAO`** e incluir arquivos novos em `SHELL`. O conteúdo (`/conteudo/`) é buscado na rede primeiro e, sem rede, vem do cache.
 - Testar localmente: `python -m http.server 8765` na pasta (ou `abrir.bat`). Aberto via `file://`, o app não funciona.

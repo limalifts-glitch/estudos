@@ -1,6 +1,7 @@
 // Criar conteúdo no app, importar pacotes, backup, configurações.
 
 import { S, salvar, getMeta, setMeta, exportarBackup, importarBackup, apagarProgresso } from './db.js';
+import { conectar, desconectar, sincronizar, estadoSync } from './sync.js';
 import { C, validarPacote, reconstruir, carregarConteudo, materias, temasDe } from './content.js';
 import { desbloquear, bloquear, desbloqueado } from './protegido.js';
 import { esc, toast, baixar, lerArquivo, slug, uid, chaveDia, plural } from './util.js';
@@ -120,6 +121,32 @@ function relatorio(el, { ok, erros }) {
     ${erros.length ? `<div class="aviso bad"><b>Problemas:</b><ul>${erros.map(e => `<li>${esc(e)}</li>`).join('')}</ul></div>` : ''}`;
 }
 
+function cartaoSync() {
+  const st = estadoSync();
+  if (st.ativo) return `
+    <div class="cartao">
+      <h2>Sincronização</h2>
+      <p class="peq">✅ Ligada neste aparelho. Progresso, provas, caderno de erros e sequência de dias vão e voltam sozinhos (ao abrir o app, ao voltar para ele e 30 s depois de estudar).</p>
+      <p class="peq mudo">${st.ultimo ? 'Última sincronização: ' + new Date(st.ultimo).toLocaleString('pt-BR') : 'Ainda não sincronizou.'}</p>
+      ${st.erro ? `<div class="aviso bad peq">Último erro: ${esc(st.erro)}</div>` : ''}
+      <div class="botoes"><button class="btn prim" data-a="sync-agora">Sincronizar agora</button><button class="btn" data-a="sync-sair">Desligar neste aparelho</button></div>
+    </div>`;
+  return `
+    <div class="cartao">
+      <h2>Sincronização</h2>
+      <p class="peq">Para o progresso aparecer igual no PC, no tablet e no celular. Usa um <b>Gist secreto</b> na sua conta do GitHub (grátis).</p>
+      <ol class="peq">
+        <li>Abra <a href="https://github.com/settings/tokens/new?scopes=gist&description=Estudos%20sync" target="_blank" rel="noopener">github.com/settings/tokens/new</a> (já vem com o escopo <b>gist</b> marcado).</li>
+        <li>Em <b>Expiration</b>, escolha <b>No expiration</b> e toque em <b>Generate token</b>.</li>
+        <li>Copie o token (começa com <code>ghp_</code>) e cole abaixo. Faça o mesmo em cada aparelho, com o mesmo token.</li>
+      </ol>
+      <form id="f-sync"><label class="campo"><span>Token do GitHub</span><input type="password" id="t-sync" autocomplete="off" required placeholder="ghp_…"></label>
+      <button class="btn prim" type="submit">Conectar</button></form>
+      <div id="r-sync" style="margin-top:10px"></div>
+      <p class="peq mudo">O token fica só neste aparelho e não vai no backup. Ele só dá acesso aos seus Gists.</p>
+    </div>`;
+}
+
 export function renderFerramentas(root) {
   const locais = [...S.custom.values()].filter(r => !r.excluido && r.pacote && !r.protegido);
   const prot = [...S.custom.values()].filter(r => r.protegido && r.pacote);
@@ -152,6 +179,8 @@ export function renderFerramentas(root) {
         <form id="f-senha"><label class="campo"><span>Senha</span><input type="password" id="t-senha" autocomplete="off" required></label>
         <button class="btn prim" type="submit">Desbloquear</button></form><div id="r-senha" style="margin-top:10px"></div>`}
     </div>
+
+    ${cartaoSync()}
 
     <div class="cartao">
       <h2>Backup do progresso</h2>
@@ -225,6 +254,19 @@ export function renderFerramentas(root) {
   root.querySelector('#c-novos').onchange = e => { const n = Math.max(0, Math.min(500, Math.round(Number(e.target.value) || 0))); e.target.value = n; setMeta('novosPorDia', n); toast('Salvo'); };
   root.querySelector('#c-emb').onchange = e => { setMeta('embaralharAlt', e.target.checked); toast('Salvo'); };
 
+  const fsync = root.querySelector('#f-sync');
+  if (fsync) fsync.onsubmit = async e => {
+    e.preventDefault();
+    const bt = fsync.querySelector('button'); bt.disabled = true;
+    const rs = root.querySelector('#r-sync');
+    rs.innerHTML = '<p class="peq mudo">Conectando…</p>';
+    try {
+      const veio = await conectar(root.querySelector('#t-sync').value);
+      toast(veio && (veio.log || veio.cards || veio.provas) ? 'Conectado: progresso do outro aparelho trazido' : 'Conectado: este aparelho agora sincroniza', 4000);
+      renderFerramentas(root);
+    } catch (err) { rs.innerHTML = `<div class="aviso bad">${esc(err.message)}</div>`; bt.disabled = false; }
+  };
+
   root.onclick = async e => {
     const tb = e.target.closest('[data-tema]');
     if (tb) { await setMeta('tema', tb.dataset.tema); aplicarTema(); renderFerramentas(root); return; }
@@ -245,6 +287,12 @@ export function renderFerramentas(root) {
       if (r && confirm(`Excluir o pacote local "${r.pacote.tema}"?`)) { await salvar('custom', { id: r.id, excluido: true, atualizado: Date.now() }); reconstruir(); renderFerramentas(root); toast('Excluído'); }
     } else if (a === 'bloquear') {
       if (confirm('Tirar o conteúdo protegido deste aparelho? Seu progresso fica guardado.')) { await bloquear(); renderFerramentas(root); }
+    } else if (a === 'sync-agora') {
+      b.disabled = true;
+      try { await sincronizar(true); toast('Sincronizado'); } catch (err) { toast(err.message, 5000); }
+      renderFerramentas(root);
+    } else if (a === 'sync-sair') {
+      if (confirm('Parar de sincronizar neste aparelho? O progresso daqui continua salvo.')) { await desconectar(); renderFerramentas(root); }
     } else if (a === 'exp-backup') {
       baixar(`estudos-backup-${chaveDia()}.json`, JSON.stringify(exportarBackup()));
       await setMeta('ultimoBackup', Date.now());
