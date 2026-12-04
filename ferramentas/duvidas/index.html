@@ -51,6 +51,15 @@ button, textarea, input, select { font: inherit; color: inherit; }
 .exemplo { display: flex; flex-direction: column; text-align: left; padding: 12px 14px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); cursor: pointer; min-width: 0; }
 .exemplo:hover { border-color: var(--primary); }
 .exemplo small { display: block; color: var(--muted); font-size: .8rem; margin-bottom: 2px; }
+.prontas { display: flex; flex-direction: column; gap: 10px; }
+details.pronta { border: 1px solid var(--border); border-radius: 12px; background: var(--surface); }
+details.pronta > summary { list-style: none; display: flex; gap: 10px; align-items: flex-start; padding: 12px 14px; cursor: pointer; }
+details.pronta > summary::-webkit-details-marker { display: none; }
+details.pronta > summary::before { content: "›"; flex: none; width: 1em; font-size: 1.3rem; line-height: 1.1; color: var(--primary); font-weight: 700; transition: transform .15s; }
+details.pronta[open] > summary::before { transform: rotate(90deg); }
+details.pronta > summary:hover { color: var(--primary); }
+details.pronta .tit small { display: block; color: var(--muted); font-size: .8rem; margin-bottom: 2px; }
+details.pronta > .msg { padding: 0 14px 14px; border-top: 1px solid var(--border); padding-top: 12px; }
 
 .msg { min-width: 0; }
 .msg.eu { align-self: flex-end; max-width: 88%; background: var(--primary-soft); border-radius: 16px 16px 4px 16px; padding: 10px 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
@@ -253,11 +262,80 @@ async function aplicarHash() {
 }
 
 // ---------- tela ----------
+// Perguntas de exemplo já respondidas (ficam fechadas; abrem ao tocar).
 const EXEMPLOS = [
-  ['Comparar', 'Compare os compartimentos da coxa e da perna em uma tabela'],
-  ['Pegadinha de prova', 'Como não confundir o espaço quadrangular com o triangular?'],
-  ['Raciocínio', 'Por que o túnel do carpo poupa a sensibilidade da palma?'],
-  ['Treinar', 'Faça 3 questões no estilo da prova de ICTC sobre hérnias inguinais'],
+  ['Comparar', 'Compare os compartimentos da coxa e da perna em uma tabela', String.raw`### Coxa
+| Compartimento | Músculos | Nervo | Ação principal | Vasos |
+|---|---|---|---|---|
+| **Anterior** | Sartório, quadríceps (reto femoral, vastos lateral, medial e intermédio), iliopsoas (parte distal) | **Femoral** (L2–L4) | Flexão do quadril, **extensão do joelho** | Artéria femoral |
+| **Medial** | Adutores longo, curto e magno, grácil, obturador externo (pectíneo na transição) | **Obturatório** (L2–L4) | **Adução** da coxa | Obturatória e femoral profunda |
+| **Posterior** | Semitendíneo, semimembranáceo, bíceps femoral | **Isquiático**: parte tibial (cabeça curta do bíceps: fibular comum) | Extensão do quadril, **flexão do joelho** | Perfurantes da femoral profunda |
+
+### Perna
+| Compartimento | Músculos | Nervo | Ação principal | Vasos |
+|---|---|---|---|---|
+| **Anterior** | Tibial anterior, extensor longo dos dedos, extensor longo do hálux, fibular terceiro | **Fibular profundo** | **Dorsiflexão** (tibial anterior também inverte) | Tibial anterior |
+| **Lateral** | Fibular longo e fibular curto | **Fibular superficial** | **Eversão** do pé | Ramos da fibular (não tem artéria própria) |
+| **Posterior superficial** | Gastrocnêmio, sóleo, plantar | **Tibial** | **Flexão plantar** | Ramos surais |
+| **Posterior profundo** | Poplíteo, flexor longo dos dedos, flexor longo do hálux, tibial posterior | **Tibial** | Flexão plantar, inversão, flexão dos dedos | Tibial posterior e fibular |
+
+### Pegadinhas
+- Cada compartimento tem **um nervo**: femoral, obturatório e isquiático na coxa; fibular profundo, fibular superficial e tibial na perna. A banca troca **profundo × superficial**.
+- **Pé caído** = lesão do **fibular comum** no colo da fíbula, que perde o anterior e o lateral da perna.
+- A **síndrome compartimental** é mais comum no compartimento **anterior da perna**.`],
+  ['Pegadinha de prova', 'Como não confundir o espaço quadrangular com o triangular?', String.raw`Os dois ficam entre o **redondo menor (em cima)** e o **redondo maior (embaixo)**, separados pela **cabeça longa do tríceps**. O úmero fecha o lado lateral do quadrangular.
+
+| | **Espaço quadrangular** | **Espaço triangular** | **Intervalo (fenda) triangular** |
+|---|---|---|---|
+| Posição | **Lateral** à cabeça longa do tríceps | **Medial** à cabeça longa do tríceps | Abaixo do redondo maior |
+| Limites | Redondo menor (sup.), redondo maior (inf.), cabeça longa do tríceps (med.), **colo cirúrgico do úmero** (lat.) | Redondo menor (sup.), redondo maior (inf.), cabeça longa do tríceps (lat.) | Redondo maior (sup.), cabeça longa do tríceps (med.), cabeça lateral do tríceps/úmero (lat.) |
+| Conteúdo | **Nervo axilar** + artéria **circunflexa umeral posterior** | Artéria **circunflexa da escápula** (sem nervo) | **Nervo radial** + artéria **braquial profunda** |
+
+### Macete
+- **Quadrangular = 4 lados = nervo axilar** (o que tem nervo e osso).
+- **Triangular = só artéria** (circunflexa da escápula).
+- **Intervalo triangular = radial** (desce para o sulco do nervo radial).
+
+### Como cai
+- **Fratura do colo cirúrgico** ou **luxação anterior do ombro** lesam o **axilar**: o deltoide fica fraco na abdução e há anestesia na face lateral do ombro.
+- A troca clássica da banca: colocar o axilar no **triangular** ou a circunflexa **da escápula** no quadrangular.`],
+  ['Raciocínio', 'Por que o túnel do carpo poupa a sensibilidade da palma?', String.raw`Porque o **ramo cutâneo palmar do nervo mediano** sai **antes** do túnel do carpo, a uns 3–5 cm acima do punho, e passa **por cima do retináculo dos flexores**, não por dentro do túnel.
+
+- Na **síndrome do túnel do carpo** o nervo é comprimido **dentro** do túnel. Por isso só sofre o que passa ali:
+  - **Sensibilidade**: face palmar do polegar, indicador, médio e metade lateral do anelar (e as pontas desses dedos no dorso).
+  - **Motor**: o **ramo recorrente** para a eminência tenar (abdutor curto, oponente e flexor curto do polegar) e os lumbricais 1 e 2. Nos casos avançados há **atrofia tenar**.
+- A **palma (pele da eminência tenar e centro da palma) fica normal**, porque o ramo cutâneo palmar já passou por fora.
+
+### Para que serve na prova
+- **Palma normal + dedos alterados** → lesão **no punho** (túnel do carpo).
+- **Palma também alterada** → lesão **acima do punho** (antebraço, pronador ou cotovelo).
+- Manobras: **Tinel** (percussão sobre o túnel) e **Phalen** (flexão do punho por 60 s).`],
+  ['Treinar', 'Faça 3 questões no estilo da prova de ICTC sobre hérnias inguinais', String.raw`**1.** Na herniorrafia, o saco herniário é encontrado passando **medialmente** aos vasos epigástricos inferiores, pela parede posterior do canal, no trígono inguinal. Trata-se de hérnia:
+A) inguinal indireta
+B) inguinal direta
+C) femoral
+D) de Spiegel
+E) obturatória
+
+**Gabarito: B.** A **direta** sai **medial** aos epigástricos inferiores, pelo **trígono de Hesselbach**, que é limitado pela borda lateral do reto abdominal, pelos vasos epigástricos inferiores e pelo ligamento inguinal. A **indireta** sai **lateral** a eles, pelo anel inguinal profundo, dentro do funículo. A banca troca **medial × lateral**.
+
+**2.** Assinale a **INCORRETA** sobre o canal inguinal:
+A) A parede anterior é formada pela aponeurose do oblíquo externo.
+B) A parede posterior é formada pela fáscia transversal.
+C) O assoalho é formado pelo ligamento inguinal.
+D) O nervo ilioinguinal percorre o canal.
+E) O anel inguinal profundo é uma abertura na aponeurose do oblíquo externo.
+
+**Gabarito: E.** O anel **profundo** fica na **fáscia transversal**. O anel **superficial** é que fica na aponeurose do oblíquo externo. A troca é **profundo × superficial**.
+
+**3.** Mulher de 72 anos com abaulamento doloroso **abaixo** do ligamento inguinal. Sobre a hérnia femoral, é correto:
+A) Passa acima do ligamento inguinal.
+B) Situa-se lateral à veia femoral.
+C) É mais frequente em homens.
+D) Tem baixo risco de encarceramento.
+E) Passa pelo canal femoral, medial à veia femoral.
+
+**Gabarito: E.** A hérnia femoral passa **abaixo** do ligamento inguinal, pelo **canal femoral**, **medial à veia femoral**. É mais comum em **mulheres** e tem **alto** risco de encarceramento. Pegadinha: mesmo nas mulheres, a hérnia **mais comum** continua sendo a **inguinal indireta**.`],
 ];
 const SEGUIR_ITEM = {
   q: ['Por que as outras alternativas estão erradas?', 'Explique do zero, em passos curtos', 'Que palavra a banca trocaria aqui?'],
@@ -316,7 +394,17 @@ function desenhar() {
       el('p', '', sobre ? 'O item já está anexado à pergunta. Escreva sua dúvida ou escolha um começo.' : 'A resposta procura primeiro nas suas questões, flashcards e roteiros, mostra de onde veio e avisa quando usa conhecimento geral.'));
     const g = el('div', 'exemplos');
     if (sobre) SEGUIR_ITEM[sobre.tipo].forEach(t => g.append(botaoPergunta('exemplo', t)));
-    else EXEMPLOS.forEach(([r, t]) => { const b = botaoPergunta('exemplo', t); b.prepend(el('small', '', r)); g.append(b); });
+    else {
+      g.className = 'prontas';
+      EXEMPLOS.forEach(([r, t, resp]) => {
+        const d = el('details', 'pronta'), sm = el('summary');
+        const txt = el('span', 'tit'); txt.append(el('small', '', r), document.createTextNode(t));
+        sm.append(txt); d.append(sm);
+        const corpo = el('div', 'msg ia'); corpo.innerHTML = md(resp);
+        const ac = el('div', 'acoes'); ac.append(botaoPergunta('chip', 'Aprofundar com o Claude'));
+        ac.lastChild.dataset.perg = t; corpo.append(ac); d.append(corpo); g.append(d);
+      });
+    }
     s.append(g); c.append(s);
     if (sampleVisto && !sample) c.append(el('p', 'nota', 'O Claude não está disponível nesta tela. Abra este link no claude.ai ou no app do Claude, com a sua conta conectada.'));
     return;
