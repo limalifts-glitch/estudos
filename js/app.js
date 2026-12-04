@@ -9,6 +9,7 @@ import { renderPainel, sequencia, feitosHoje } from './stats.js';
 import { renderBiblioteca, renderTema } from './biblioteca.js';
 import { atualizarProtegido } from './protegido.js';
 import { iniciarSync, aoSincronizar } from './sync.js';
+import { renderDuvidas } from './duvidas.js';
 import { renderCriar, renderFerramentas, aplicarTema } from './ferramentas.js';
 import { esc, diasAte, rotuloDias, fmtData, plural, rota, toast } from './util.js';
 
@@ -83,8 +84,9 @@ const ROTAS = {
   '/painel': [renderPainel, 'painel'],
   '/criar': [renderCriar, null],
   '/ferramentas': [renderFerramentas, null],
+  '/duvidas': [renderDuvidas, null],
 };
-const TITULOS = { '/': 'Início', '/biblioteca': 'Biblioteca', '/tema': 'Tema', '/questoes': 'Questões', '/quiz': 'Questões', '/cards': 'Flashcards', '/erros': 'Caderno de erros', '/provas': 'Provas', '/painel': 'Painel', '/criar': 'Criar', '/ferramentas': 'Ferramentas' };
+const TITULOS = { '/': 'Início', '/biblioteca': 'Biblioteca', '/tema': 'Tema', '/questoes': 'Questões', '/quiz': 'Questões', '/cards': 'Flashcards', '/erros': 'Caderno de erros', '/provas': 'Provas', '/painel': 'Painel', '/criar': 'Criar', '/ferramentas': 'Ferramentas', '/duvidas': 'Tira-dúvidas' };
 
 let rotaAtual = null;
 function navegar() {

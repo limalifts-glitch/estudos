@@ -1,6 +1,6 @@
 // Service worker: deixa o app e o conteúdo disponíveis offline.
 // IMPORTANTE: ao mudar qualquer arquivo do app (html/css/js), aumente VERSAO.
-const VERSAO = 'estudos-v10';
+const VERSAO = 'estudos-v11';
 
 const SHELL = [
   './',
@@ -27,6 +27,7 @@ const SHELL = [
   'icons/icon-maskable-512.png',
   'conteudo/manifest.json',
   'conteudo/relatorios.json',
+  'conteudo/duvidas.json',
 ];
 
 self.addEventListener('install', e => {

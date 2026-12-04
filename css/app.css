@@ -407,3 +407,12 @@ details[open] > summary { margin-bottom: 6px; }
   main { margin: 0 !important; padding: 0 !important; max-width: none; }
   .cartao { box-shadow: none; break-inside: avoid; }
 }
+
+/* Tira-dúvidas: perguntas prontas, fechadas com › e abertas com ⌄ */
+details.pronta { padding: 0; }
+details.pronta > summary { list-style: none; display: flex; gap: 10px; align-items: flex-start; padding: 14px 16px; cursor: pointer; font-weight: 600; }
+details.pronta > summary::-webkit-details-marker { display: none; }
+details.pronta > summary::before { content: "›"; flex: none; width: 1em; font-size: 1.35rem; line-height: 1; color: var(--primary); transition: transform .15s; }
+details.pronta[open] > summary::before { transform: rotate(90deg); }
+details.pronta > summary small { display: block; font-weight: 400; color: var(--muted); font-size: .8rem; margin-bottom: 2px; }
+details.pronta > .roteiro-txt { padding: 12px 16px 16px; border-top: 1px solid var(--border); }
