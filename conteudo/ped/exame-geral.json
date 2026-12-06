@@ -1,0 +1,213 @@
+{
+  "id": "ped-exame-geral",
+  "materia": "Semiologia pediátrica",
+  "grupo": "Consulta, crescimento e desenvolvimento",
+  "tema": "Exame físico geral",
+  "modulo": "M4",
+  "fonte": "Prática PED, Revisão SCA e roteiro HC-UFPE 2026",
+  "criadoEm": "2026-12-06",
+  "roteiro": "**Sinais vitais (Revisão SCA)**\n\n| Idade | FC (bpm) | FR (irpm) |\n|---|---|---|\n| RN | 120–160 | **40–45** |\n| Lactente | 90–140 | 25–35 |\n| Pré-escolar | 80–110 | 20–25 |\n| Escolar | 75–100 | 18–20 |\n| Adolescente/adulto | 60–90 | 16–18 |\n\n- Taquipneia (OMS, para pneumonia): **≥ 60 irpm < 2 meses; ≥ 50 de 2 a 12 meses; ≥ 40 de 1 a 5 anos**. Contar a FR por **1 minuto**, com a criança calma, antes de manipular.\n- Temperatura axilar: normal até ~37,2–37,5 °C; febre ≥ 37,8 °C (axilar).\n- Ectoscopia (estado geral): **atividade/reatividade, fácies, atitude, biótipo, hidratação, coloração (palidez, icterícia, cianose), perfusão (enchimento capilar < 2–3 s), edema, fala, marcha**.\n- **Hidratação**: estado de alerta, como bebe, olhos (lágrimas, encovados), boca e língua, **sinal da prega**, pulso e enchimento capilar. Lactente: **fontanela deprimida**.\n- **Linfonodos**: até 1 cm (cervical/axilar) e 1,5 cm (inguinal) costumam ser normais; supraclavicular palpável é sempre suspeito.\n- Ordem prática: o que incomoda menos primeiro (inspeção, ausculta com a criança calma, no colo da mãe); **orofaringe e otoscopia por último**.",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Qual a FR normal de um RN?",
+      "alternativas": [
+        {
+          "texto": "16–18 irpm",
+          "correta": false
+        },
+        {
+          "texto": "20–25 irpm",
+          "correta": false
+        },
+        {
+          "texto": "25–35 irpm",
+          "correta": false
+        },
+        {
+          "texto": "40–45 irpm",
+          "correta": true
+        }
+      ],
+      "explicacao": "Tabela da Revisão SCA. Lactente 25–35; pré-escolar 20–25; escolar 18–20.",
+      "dificuldade": "facil",
+      "referencia": "Revisão SCA (monitoria)"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Qual a FC normal de um escolar?",
+      "alternativas": [
+        {
+          "texto": "120–160 bpm",
+          "correta": false
+        },
+        {
+          "texto": "90–140 bpm",
+          "correta": false
+        },
+        {
+          "texto": "75–100 bpm",
+          "correta": true
+        },
+        {
+          "texto": "50–70 bpm",
+          "correta": false
+        }
+      ],
+      "explicacao": "RN 120–160; lactente 90–140; pré-escolar 80–110.",
+      "dificuldade": "facil",
+      "referencia": "Revisão SCA (monitoria)"
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Lactente de 6 meses com FR de 54 irpm, contada em 1 minuto, em repouso. Interpretação (critério OMS):",
+      "alternativas": [
+        {
+          "texto": "Normal",
+          "correta": false
+        },
+        {
+          "texto": "Taquipneia (≥ 50 irpm de 2 a 12 meses)",
+          "correta": true
+        },
+        {
+          "texto": "Bradipneia",
+          "correta": false
+        },
+        {
+          "texto": "Só é taquipneia acima de 60",
+          "correta": false
+        }
+      ],
+      "explicacao": "< 2 m: ≥ 60; 2–12 m: ≥ 50; 1–5 anos: ≥ 40.",
+      "dificuldade": "medio"
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Qual sequência faz mais sentido no exame de um lactente choroso no colo da mãe?",
+      "alternativas": [
+        {
+          "texto": "Otoscopia, orofaringe, ausculta, palpação",
+          "correta": false
+        },
+        {
+          "texto": "Inspeção e contagem da FR, ausculta, palpação; orofaringe e otoscopia por último",
+          "correta": true
+        },
+        {
+          "texto": "Palpação abdominal primeiro",
+          "correta": false
+        },
+        {
+          "texto": "Começar pelo que dói",
+          "correta": false
+        }
+      ],
+      "explicacao": "Procedimentos incômodos ficam para o fim.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q05",
+      "tipo": "certo_errado",
+      "enunciado": "Linfonodo supraclavicular palpável na criança é sempre achado suspeito.",
+      "resposta": true,
+      "explicacao": "Investigar (linfoma, doença mediastinal).",
+      "dificuldade": "medio"
+    },
+    {
+      "id": "q06",
+      "tipo": "certo_errado",
+      "enunciado": "A fontanela anterior deprimida no lactente sugere desidratação.",
+      "resposta": true,
+      "explicacao": "Abaulada sugere hipertensão intracraniana.",
+      "dificuldade": "facil"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "FC e FR do RN?",
+      "verso": "FC **120–160**; FR **40–45**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "FC e FR do lactente?",
+      "verso": "FC **90–140**; FR **25–35**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "FC e FR do pré-escolar?",
+      "verso": "FC **80–110**; FR **20–25**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "FC e FR do escolar?",
+      "verso": "FC **75–100**; FR **18–20**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Taquipneia pela OMS?",
+      "verso": "**≥ 60** (< 2 m), **≥ 50** (2–12 m), **≥ 40** (1–5 anos).",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "O que deixar para o fim no exame da criança pequena?",
+      "verso": "**Orofaringe e otoscopia.**",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — A FR do lactente deve ser contada em 15 segundos e multiplicada por 4.",
+      "verso": "**FALSO.** Contar por **1 minuto** (respiração irregular).",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — Enchimento capilar > 3 s sugere má perfusão.",
+      "verso": "**VERDADEIRO.** Normal ≤ 2–3 s; pensar em desidratação ou choque.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — Linfonodo cervical de 0,8 cm, móvel e indolor, é achado comum na criança.",
+      "verso": "**VERDADEIRO.** Até 1 cm cervical/axilar é habitual; supraclavicular é suspeito.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}

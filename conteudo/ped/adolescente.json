@@ -1,0 +1,625 @@
+{
+  "id": "ped-adolescente",
+  "materia": "Semiologia pediátrica",
+  "grupo": "Recém-nascido e adolescente",
+  "tema": "Adolescente",
+  "modulo": "M4",
+  "fonte": "Resumo SCA P2, roteiro HC-UFPE 2026 e provas antigas de SCA",
+  "criadoEm": "2026-12-06",
+  "roteiro": "- Faixa etária: **OMS 10 a 19 anos**; **ECA 12 a 18 anos**. **Puberdade** (componente físico, maturação sexual) **≠ adolescência** (físico + psicológico + social).\n- Consulta: **duas anamneses** (responsáveis + adolescente a sós). Ter **menos de 18 anos não impede** atendimento a sós. Exceções: déficit intelectual que impeça responder, transtorno psiquiátrico grave, o próprio adolescente não querer ficar sozinho.\n- **Sigilo**: garantido, e o adolescente deve saber **quando ele pode ser quebrado** (risco de vida para si ou terceiros, abuso, gravidez de risco). A confidencialidade não é exclusiva do adolescente.\n- Particularidades da anamnese (HEADSSS): casa, escola, atividades, **drogas e álcool**, **sexualidade**, **suicídio/humor**, segurança, uso de telas, mudanças corporais. **Escolaridade** e **antecedentes pré-natais** **não** são particularidades desta consulta (na 154: \"o que NÃO se pergunta na consulta individual\" = antecedentes pré-natais).\n- Exame físico: ambiente **privado**; **pode conversar** durante o exame; explicar os achados; não precisa estar totalmente despido; outro profissional presente para **evitar fantasias** (não para \"auxiliar\"). Tratamento e procedimentos são **discutidos com o adolescente e a família**.\n- **Tanner** a partir de ~8 anos (independe da menarca). Menina: inspeção e palpação das mamas, depois genitália em **posição ginecológica**. Menino: **decúbito dorsal ou de pé** (nunca sentado).\n\n| Estágio | Menina (M) | Menino (G) |\n|---|---|---|\n| 2 | **Telarca** (broto mamário): 1º sinal | **Volume testicular ≥ 4 mL**: 1º sinal |\n| 3 | Mama e aréola crescem **sem separação** de contornos | Pênis cresce em **comprimento** |\n| 4 | Aréola forma **segundo contorno** (menarca ~M4) | Pênis cresce em **diâmetro**, glande |\n| 5 | Mama adulta | Adulto |\n\nPelos (P): P2 finos e esparsos na base · **P3 mais grossos, escuros, encaracolados, esparsos na sínfise** · P4 tipo adulto sem atingir coxas · P5 adulto, atinge coxas.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "A faixa etária que engloba a adolescência é:",
+      "alternativas": [
+        {
+          "texto": "10 a 19 anos pelo ECA",
+          "correta": false
+        },
+        {
+          "texto": "12 a 19 anos pelo ECA",
+          "correta": false
+        },
+        {
+          "texto": "10 a 19 anos pela OMS",
+          "correta": true
+        },
+        {
+          "texto": "10 a 18 anos pela OMS",
+          "correta": false
+        },
+        {
+          "texto": "12 a 18 anos pela OMS",
+          "correta": false
+        }
+      ],
+      "explicacao": "**OMS: 10 a 19 anos.** O ECA define adolescente de **12 a 18 anos**. A troca de órgão × faixa é a pegadinha.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)",
+      "fixarOrdem": true
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Dentro da semiologia pediátrica, são particularidades da semiologia do adolescente, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Uso de álcool e drogas",
+          "correta": false
+        },
+        {
+          "texto": "Escolaridade",
+          "correta": true
+        },
+        {
+          "texto": "Estadiamento de Tanner",
+          "correta": false
+        },
+        {
+          "texto": "Mudanças corporais",
+          "correta": false
+        },
+        {
+          "texto": "Atividade sexual",
+          "correta": false
+        }
+      ],
+      "explicacao": "Escolaridade é perguntada em qualquer idade. Álcool/drogas, sexualidade, Tanner e mudanças corporais são próprios do adolescente.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Em relação aos conceitos abaixo, é INCORRETO afirmar:",
+      "alternativas": [
+        {
+          "texto": "Adolescência e puberdade são sinônimos",
+          "correta": true
+        },
+        {
+          "texto": "A puberdade é o componente físico da adolescência",
+          "correta": false
+        },
+        {
+          "texto": "A puberdade inicia-se com o surgimento da maturação sexual",
+          "correta": false
+        },
+        {
+          "texto": "A adolescência engloba componentes físicos, psicológicos e sociais",
+          "correta": false
+        }
+      ],
+      "explicacao": "Puberdade é só a parte **biológica**; adolescência é o processo bio-psico-social.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Assinale a situação em que o adolescente **pode** ser atendido a sós:",
+      "alternativas": [
+        {
+          "texto": "Ter déficit intelectual que o incapacite de responder às perguntas",
+          "correta": false
+        },
+        {
+          "texto": "Ter menos de 18 anos",
+          "correta": true
+        },
+        {
+          "texto": "Ter distúrbio psiquiátrico grave",
+          "correta": false
+        },
+        {
+          "texto": "O próprio paciente não quer ficar sozinho com o profissional",
+          "correta": false
+        }
+      ],
+      "explicacao": "A idade menor que 18 anos **não impede** a consulta individual. As outras três são exceções em que o responsável deve estar presente.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Ana, 12 anos, ainda não menstruou. Exame: aumento da mama e da aréola **sem separação dos contornos**; pelos pubianos mais grossos, escuros e encaracolados, espalhados esparsamente pela sínfise púbica. Estadiamento:",
+      "alternativas": [
+        {
+          "texto": "M3P4",
+          "correta": false
+        },
+        {
+          "texto": "M4P4",
+          "correta": false
+        },
+        {
+          "texto": "M3P3",
+          "correta": true
+        },
+        {
+          "texto": "M4P3",
+          "correta": false
+        }
+      ],
+      "explicacao": "Mama e aréola crescendo **sem segundo contorno** = M3. Pelos grossos, escuros, encaracolados e **esparsos na sínfise** = P3. Caiu de novo na turma 154.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "Qual o primeiro sinal feminino de puberdade?",
+      "alternativas": [
+        {
+          "texto": "Pubarca",
+          "correta": false
+        },
+        {
+          "texto": "Telarca",
+          "correta": true
+        },
+        {
+          "texto": "Ginecomastia",
+          "correta": false
+        },
+        {
+          "texto": "Menarca",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Telarca** (M2). A menarca vem ~2 anos depois (~M4).",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "b07",
+      "tipo": "multipla",
+      "enunciado": "Qual o primeiro sinal masculino de puberdade?",
+      "alternativas": [
+        {
+          "texto": "Ginecomastia",
+          "correta": false
+        },
+        {
+          "texto": "Aumento testicular",
+          "correta": true
+        },
+        {
+          "texto": "Estirão de crescimento",
+          "correta": false
+        },
+        {
+          "texto": "Mudança no timbre de voz",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Aumento do volume testicular (≥ 4 mL, G2)**. O estirão masculino é tardio (G4).",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "b08",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Consulta do adolescente",
+      "caso": "Verdadeiro ou falso:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na primeira consulta são feitas 2 anamneses: a dos responsáveis e a do adolescente, cujo motivo nem sempre coincide.",
+          "resposta": true,
+          "explicacao": "Duas anamneses."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O profissional deve ter cultura geral e humanística, formação ética e respeitar o pudor do adolescente.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O adolescente deve ser informado das circunstâncias em que o sigilo poderá ser interrompido.",
+          "resposta": true,
+          "explicacao": "Risco à vida, abuso."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O pediatra deve acolher o adolescente com respeito e sem preconceitos.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A confidencialidade é garantida somente para os pacientes adolescentes.",
+          "resposta": false,
+          "explicacao": "Vale para todo paciente."
+        }
+      ],
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "b09",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Consulta do adolescente (2)",
+      "caso": "Sobre a consulta médica do adolescente:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O tratamento deve ser discutido com os familiares.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O exame físico é feito da mesma forma que no pré-escolar.",
+          "resposta": false,
+          "explicacao": "Inclui o **estadiamento puberal** (Tanner), que não se faz no lactente/pré-escolar."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A anamnese é o momento mais importante e fundamental para o diagnóstico.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Procedimentos diagnósticos devem ser discutidos com o adolescente e os familiares.",
+          "resposta": true
+        }
+      ],
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "b10",
+      "tipo": "multipla",
+      "enunciado": "São particularidades do exame físico do adolescente, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "É importante que o adolescente saiba que o local do exame é privado",
+          "correta": false
+        },
+        {
+          "texto": "Durante o exame físico, não se pode conversar para esclarecer aspectos duvidosos da anamnese",
+          "correta": true
+        },
+        {
+          "texto": "É fundamental explicar de forma clara os achados do exame",
+          "correta": false
+        },
+        {
+          "texto": "Deve haver outro profissional no local para evitar que o adolescente fantasie ou projete desejos sexuais no médico",
+          "correta": false
+        }
+      ],
+      "explicacao": "Durante o exame **pode-se conversar** e esclarecer dúvidas da anamnese.",
+      "tags": [
+        "banco de questões",
+        "prova SCA",
+        "palavra trocada"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "b11",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Renata, 10 anos, ainda não menstruou",
+      "caso": "Avaliação da genitália e do desenvolvimento puberal de Renata:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "É fundamental que o médico explique de forma clara os achados do exame.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "É importante que Renata saiba que o local é privado e que ninguém vai entrar.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Em Renata não se faz o estadiamento de mamas e pelos (Tanner), pois ela ainda não menstruou.",
+          "resposta": false,
+          "explicacao": "Tanner é feito **independentemente da menarca**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A paciente deve estar completamente despida durante o exame.",
+          "resposta": false,
+          "explicacao": "Expõe-se uma região por vez, respeitando o pudor."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Não se faz o exame da genitália em posição ginecológica, pois ela ainda não menstruou.",
+          "resposta": false,
+          "explicacao": "Depois das mamas, a genitália externa é inspecionada em **posição ginecológica** (ex.: hímen imperfurado)."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Deve haver outro profissional no local para auxiliar o médico durante o exame.",
+          "resposta": false,
+          "explicacao": "O segundo profissional é para **evitar fantasias**, não para auxiliar."
+        }
+      ],
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154). Gabarito revisado: uma versão antiga marcou V em \"não se faz posição ginecológica\"; o compilado mais recente e o comentário do Porto dão F."
+    },
+    {
+      "id": "b12",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Paulo, 10 anos, irmão de 14 já entrou na puberdade",
+      "caso": "Avaliação da genitália e do desenvolvimento puberal de Paulo:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "É fundamental explicar os achados do exame de forma clara.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "É importante que Paulo saiba que o local é privado.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Durante o exame não se conversa nem se esclarecem aspectos da anamnese.",
+          "resposta": false,
+          "explicacao": "Pode-se conversar."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Para o Tanner de Paulo, inspeciona-se e palpa-se a genitália; ele pode estar em decúbito dorsal, de pé ou sentado.",
+          "resposta": false,
+          "explicacao": "**Nunca sentado**: decúbito dorsal ou de pé."
+        }
+      ],
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "b13",
+      "tipo": "multipla",
+      "enunciado": "Na turma 154: o que **não** se deve perguntar na consulta individual do adolescente?",
+      "alternativas": [
+        {
+          "texto": "Religião",
+          "correta": false
+        },
+        {
+          "texto": "Ideação suicida",
+          "correta": false
+        },
+        {
+          "texto": "Antecedentes pré-natais",
+          "correta": true
+        },
+        {
+          "texto": "Uso de eletrônicos",
+          "correta": false
+        }
+      ],
+      "explicacao": "Antecedentes pré-natais são perguntados aos **responsáveis**. Na conversa a sós entram humor/suicídio, sexualidade, drogas, telas, religião.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "b14",
+      "tipo": "multipla",
+      "enunciado": "Nos meninos, a sequência dos estágios genitais de Tanner é:",
+      "alternativas": [
+        {
+          "texto": "G2 pênis cresce em comprimento; G3 aumenta o testículo; G4 diâmetro",
+          "correta": false
+        },
+        {
+          "texto": "G2 aumento do volume testicular; G3 pênis cresce em comprimento; G4 pênis cresce em diâmetro",
+          "correta": true
+        },
+        {
+          "texto": "G2 aparecem pelos; G3 aumenta o testículo; G4 voz",
+          "correta": false
+        },
+        {
+          "texto": "G2 estirão; G3 testículo; G4 pênis",
+          "correta": false
+        }
+      ],
+      "explicacao": "Gabarito discutido no 2º exercício: **G2 testículo, G3 comprimento, G4 diâmetro**.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "q01",
+      "tipo": "certo_errado",
+      "enunciado": "Telarca aos 9 anos com pelos esparsos na base dos grandes lábios corresponde a M2P2.",
+      "resposta": true,
+      "explicacao": "Broto mamário = M2; pelos finos e esparsos = P2.",
+      "dificuldade": "medio"
+    },
+    {
+      "id": "q02",
+      "tipo": "certo_errado",
+      "enunciado": "Um adolescente de 15 anos não pode ser atendido sozinho sem autorização por escrito dos pais.",
+      "resposta": false,
+      "explicacao": "Tem direito ao atendimento a sós e ao sigilo; menos de 18 anos não impede.",
+      "tags": [
+        "palavra trocada"
+      ],
+      "dificuldade": "facil"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Adolescência pela OMS e pelo ECA?",
+      "verso": "OMS **10 a 19 anos**; ECA **12 a 18 anos**.\n\n**Não confunda:** Banca troca órgão e faixa.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Primeiro sinal de puberdade na menina e no menino?",
+      "verso": "Menina: **telarca** (M2). Menino: **testículo ≥ 4 mL** (G2).\n\n**Não confunda:** Menarca e estirão são tardios.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Posição para o Tanner genital masculino?",
+      "verso": "**Decúbito dorsal ou de pé.**\n\n**Não confunda:** Nunca sentado.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Segundo profissional no exame do adolescente serve para quê?",
+      "verso": "Evitar que o adolescente **fantasie/projete** desejos no médico.\n\n**Não confunda:** Não é para \"auxiliar\".",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Quando o adolescente NÃO deve ser atendido a sós?",
+      "verso": "Déficit intelectual, transtorno psiquiátrico grave ou se **ele não quiser**.\n\n**Não confunda:** Ter < 18 anos não impede.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "M3 descreve o quê?",
+      "verso": "Mama e aréola crescem **sem separação** de contornos.\n\n**Não confunda:** M4 = aréola em segundo contorno.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "P3 descreve o quê?",
+      "verso": "Pelos **mais grossos, escuros, encaracolados**, esparsos na sínfise.\n\n**Não confunda:** P4 = tipo adulto sem atingir coxas.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — Puberdade e adolescência são sinônimos.",
+      "verso": "**FALSO.** Puberdade = componente **físico**; adolescência = bio-psico-social.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — Não se faz Tanner na menina que ainda não menstruou.",
+      "verso": "**FALSO.** Faz-se **independentemente da menarca** (a partir de ~8 anos).",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "V ou F — Durante o exame físico do adolescente não se deve conversar.",
+      "verso": "**FALSO.** Pode conversar e esclarecer a anamnese.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "V ou F — Escolaridade é particularidade da semiologia do adolescente.",
+      "verso": "**FALSO.** Pergunta-se em qualquer idade (EXCETO da questão).",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "V ou F — No menino, G3 corresponde ao crescimento do pênis em diâmetro.",
+      "verso": "**FALSO.** G3 = **comprimento**; G4 = diâmetro.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c13",
+      "tipo": "basico",
+      "frente": "V ou F — O adolescente deve saber em que situações o sigilo pode ser quebrado.",
+      "verso": "**VERDADEIRO.** Risco de vida para si ou outros, abuso.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "id": "ped-locomotor",
+  "materia": "Semiologia pediátrica",
+  "grupo": "Exame por aparelhos",
+  "tema": "Aparelho locomotor",
+  "modulo": "M4",
+  "fonte": "Resumo SCA P2, Revisão SCA e provas antigas de SCA",
+  "criadoEm": "2026-12-06",
+  "roteiro": "- A avaliação começa **observando** a criança andar, deitar, vestir-se, subir na maca. Sequência: **inspeção → palpação → mobilidade (ativa antes da passiva) → manobras**.\n- **Comparar sempre os lados** (inspeção, palpação e movimentos) e **começar pelo lado sem dor**.\n- Inspeção: volume articular, rubor, desalinhamento, deformidades. **Crepitação é achado de palpação**, não de inspeção.\n- Dor óssea com calor, rubor e edema → infecção, tumor ou trauma (≠ \"dor do crescimento\": noturna, bilateral, sem sinais inflamatórios, sem limitação). Hipermobilidade: **escala de Beighton**.\n\n| Achado | Definição | Fisiológico até |\n|---|---|---|\n| **Geno varo** | joelhos **afastados**, pernas em \"arco\" (parênteses) | **~2 anos** |\n| **Geno valgo** | joelhos **juntos**, tornozelos afastados (\"X\") | pico aos 3–4 anos, regride até **6–8 anos** |\n| **Pé plano** | sem arco plantar | arco forma-se aos **2–3 anos** (até ~6 anos ainda pode ser flexível) |\n| Marcha na ponta dos pés | | até ~3 anos (persistente → investigar) |\n| Escápula alada | fraqueza do serrátil anterior | não é escoliose |\n\n- Malformações: **amelia** = ausência do membro · **focomelia** = mãos/pés ligados ao tronco por membro **curto/rudimentar** (não é \"aumento\") · **sindactilia** = dedos fundidos · **polidactilia** · **braquidactilia** = dedos curtos.\n- Quadril do RN (displasia do desenvolvimento do quadril), em decúbito dorsal, quadril e joelho fletidos a 90°:\n  - **Barlow** (provocativa): **adução** + pressão posterior → a cabeça **sai** (luxa) do acetábulo.\n  - **Ortolani** (redutora): **abdução** → a cabeça luxada **volta** ao acetábulo com \"clunk\".",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "As manobras de Ortolani e Barlow, realizadas no exame do recém-nascido, avaliam:",
+      "alternativas": [
+        {
+          "texto": "Joelhos varos",
+          "correta": false
+        },
+        {
+          "texto": "Luxação congênita do quadril",
+          "correta": true
+        },
+        {
+          "texto": "Pé torto congênito",
+          "correta": false
+        },
+        {
+          "texto": "Joelhos valgos",
+          "correta": false
+        },
+        {
+          "texto": "Síndrome de hiperextensão do joelho",
+          "correta": false
+        }
+      ],
+      "explicacao": "Displasia do desenvolvimento do quadril. Repetiu em várias turmas, inclusive a 154.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Sobre as manobras de Ortolani e Barlow, assinale a correta:",
+      "alternativas": [
+        {
+          "texto": "Barlow consiste em estender a perna com a coxa fletida",
+          "correta": false,
+          "comentario": "Barlow é **adução** com pressão posterior."
+        },
+        {
+          "texto": "Ortolani é feita com o RN em decúbito lateral",
+          "correta": false,
+          "comentario": "Decúbito **dorsal**."
+        },
+        {
+          "texto": "Ortolani consiste na flexão dos membros inferiores seguida da abdução da coxa",
+          "correta": true
+        },
+        {
+          "texto": "Para realizar Barlow, o quadril precisa estar luxado",
+          "correta": false,
+          "comentario": "Barlow testa se um quadril **reduzido** é luxável; Ortolani reduz o luxado."
+        }
+      ],
+      "explicacao": "Ortolani = flexão + **abdução** (reduz). Barlow = **adução** + pressão (luxa).",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Em relação ao aparelho locomotor na infância, assinale a correta:",
+      "alternativas": [
+        {
+          "texto": "Geno valgo é a curvatura dos joelhos para fora, com afastamento entre eles",
+          "correta": false,
+          "comentario": "Isso é **geno varo**."
+        },
+        {
+          "texto": "Geno varo pode ser fisiológico e não necessita acompanhamento",
+          "correta": false,
+          "comentario": "Fisiológico até ~2 anos, mas **precisa de acompanhamento**."
+        },
+        {
+          "texto": "Pés planos são normais até a idade pré-escolar e o arco se desenvolve entre 2 e 6 anos",
+          "correta": false,
+          "comentario": "Banca: arco aos **2–3 anos**."
+        },
+        {
+          "texto": "A manobra de Ortolani é positiva quando a cabeça do fêmur luxada é colocada de volta no acetábulo",
+          "correta": true
+        }
+      ],
+      "explicacao": "Ortolani = **redução** palpável (\"clunk\").",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "b04",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Locomotor (Moodle)",
+      "caso": "Sobre a semiologia do sistema locomotor em crianças e adolescentes:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na inspeção das articulações, observam-se aumento de volume, rubor, deformidades e crepitações; a mobilidade pode ser avaliada com manobras ativas ou passivas.",
+          "resposta": false,
+          "explicacao": "**Crepitação** é avaliada na **palpação**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Compara-se direito e esquerdo na inspeção e palpação, mas a análise dos movimentos é feita só na estrutura acometida, sem comparação.",
+          "resposta": false,
+          "explicacao": "Comparar os lados **em todo o exame**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O geno varo é praticamente universal entre 2 e 5 anos; se persistir após 6–8 anos, encaminhar.",
+          "resposta": false,
+          "explicacao": "Entre 2 e 6–8 anos o fisiológico é o **valgo**; o varo é fisiológico até ~2 anos."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Ao começar a andar, os pés são planos e o arco plantar se desenvolve por volta de 2–3 anos; arcos pronunciados entre 1 e 3 anos merecem investigação.",
+          "resposta": true,
+          "explicacao": "Pé cavo precoce sugere doença neuromuscular."
+        }
+      ],
+      "tags": [
+        "banco de questões",
+        "prova SCA",
+        "palavra trocada"
+      ],
+      "dificuldade": "dificil",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "b05",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Locomotor e edema",
+      "caso": "Sobre a semiologia da criança e do adolescente:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A avaliação musculoesquelética começa observando o caminhar, deitar, vestir-se e subir na maca, e o exame deve sempre começar pelo lado com dor.",
+          "resposta": false,
+          "explicacao": "Começar pelo lado **sem dor**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Uma criança com geno valgo apresenta afastamento dos joelhos, com formato de aro entre as pernas.",
+          "resposta": false,
+          "explicacao": "Isso é **geno varo**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O termo amelia descreve a ausência de um membro, e focomelia, um aumento do tamanho de um membro.",
+          "resposta": false,
+          "explicacao": "Focomelia = membro **curto/rudimentar** (mãos ou pés quase ligados ao tronco)."
+        }
+      ],
+      "tags": [
+        "banco de questões",
+        "prova SCA",
+        "palavra trocada"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154). Gabarito revisado: num registro antigo a resposta \"V\" para focomelia aparece marcada como erro do aluno."
+    },
+    {
+      "id": "b06",
+      "tipo": "multipla",
+      "enunciado": "2º exercício: lactente de 18 meses com pé plano e joelhos discretamente valgos, sem dor. A conduta é:",
+      "alternativas": [
+        {
+          "texto": "Palmilha ortopédica",
+          "correta": false
+        },
+        {
+          "texto": "Radiografia de membros inferiores",
+          "correta": false
+        },
+        {
+          "texto": "Tranquilizar os pais: achados fisiológicos para a idade",
+          "correta": true
+        },
+        {
+          "texto": "Encaminhar ao ortopedista",
+          "correta": false
+        }
+      ],
+      "explicacao": "Arco plantar se forma aos **2–3 anos**; valgismo discreto é fisiológico.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Ao examinar o quadril do RN, o examinador aduz a coxa e empurra posteriormente, sentindo a cabeça femoral sair do acetábulo. Qual manobra e o que significa?",
+      "alternativas": [
+        {
+          "texto": "Ortolani positivo: quadril luxado",
+          "correta": false
+        },
+        {
+          "texto": "Barlow positivo: quadril luxável (instável)",
+          "correta": true
+        },
+        {
+          "texto": "Galeazzi positivo: encurtamento",
+          "correta": false
+        },
+        {
+          "texto": "Barlow negativo",
+          "correta": false
+        }
+      ],
+      "explicacao": "Barlow = provoca a luxação de um quadril instável.",
+      "dificuldade": "medio"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Criança de 7 anos com dor na perna há 1 semana, que a acorda à noite, com calor, edema e rubor sobre a tíbia. Interpretação:",
+      "alternativas": [
+        {
+          "texto": "Dor do crescimento",
+          "correta": false
+        },
+        {
+          "texto": "Sinal de alarme: infecção, tumor ou trauma",
+          "correta": true
+        },
+        {
+          "texto": "Hipermobilidade articular",
+          "correta": false
+        },
+        {
+          "texto": "Geno valgo fisiológico",
+          "correta": false
+        }
+      ],
+      "explicacao": "Dor do crescimento **não** tem sinais flogísticos nem é localizada e persistente.",
+      "dificuldade": "medio"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Ortolani × Barlow?",
+      "verso": "Ortolani **reduz** (abdução, \"clunk\"). Barlow **luxa** (adução + pressão posterior).\n\n**Não confunda:** Ambas são do quadril, não do joelho.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Geno varo × geno valgo?",
+      "verso": "Varo = joelhos **afastados** (arco). Valgo = joelhos **juntos** (X).",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Até quando o geno valgo é fisiológico?",
+      "verso": "Até **6–8 anos** (pico aos 3–4).\n\n**Não confunda:** Varo fisiológico até ~2 anos.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Arco plantar se forma quando?",
+      "verso": "**2 a 3 anos.**\n\n**Não confunda:** Pé plano no lactente é normal.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Por qual lado começar o exame?",
+      "verso": "**Pelo lado sem dor**, comparando sempre.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Focomelia é?",
+      "verso": "Membro **curto/rudimentar** (mão ou pé próximo ao tronco).\n\n**Não confunda:** Amelia = ausência; focomelia **não** é aumento.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — Crepitação é avaliada na inspeção.",
+      "verso": "**FALSO.** Na **palpação**.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — A análise dos movimentos dispensa comparação entre os lados.",
+      "verso": "**FALSO.** Comparar sempre.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — Geno valgo é o afastamento dos joelhos em formato de aro.",
+      "verso": "**FALSO.** Isso é geno **varo**.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "V ou F — Ortolani é positiva quando a cabeça luxada volta ao acetábulo.",
+      "verso": "**VERDADEIRO.** Manobra redutora.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "V ou F — Para fazer a manobra de Barlow o quadril precisa estar luxado.",
+      "verso": "**FALSO.** Barlow testa se o quadril **reduzido** luxa.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c12",
+      "tipo": "basico",
+      "frente": "V ou F — Arco plantar pronunciado entre 1 e 3 anos merece investigação.",
+      "verso": "**VERDADEIRO.** Pé cavo precoce → doença neuromuscular.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}

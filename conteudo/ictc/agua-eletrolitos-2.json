@@ -1,0 +1,354 @@
+{
+  "id": "ictc-agua-eletrolitos-2",
+  "materia": "ICTC",
+  "grupo": "Cirurgia: assuntos da prova",
+  "tema": "Água e eletrólitos",
+  "modulo": "M4",
+  "fonte": "Resumo de água e eletrólitos no paciente cirúrgico (ICTC)",
+  "criadoEm": "2026-12-06",
+  "roteiro": "**Volume**\n- Água corporal: **2/3 intracelular**, 1/3 extracelular (intravascular + intersticial). Forças de Starling: **hidrostática** empurra para fora; **oncótica (albumina)** segura dentro. Na sepse, o capilar fica permeável e a albumina escapa → edema.\n- Reguladores: **SRAA** (aldosterona retém Na⁺ e água, troca por K⁺) e **ADH** (retém água livre); **peptídeos natriuréticos** são o freio.\n- **Hipovolemia**: hipotensão, **taquicardia**, mucosas secas, turgor ↓, **oligúria < 0,5 mL/kg/h**, confusão; hematócrito ↑ (hemoconcentração), **ureia/creatinina > 20:1** (pré-renal), lactato ↑.\n- **Hipervolemia**: edema, **turgência jugular**, ganho de peso rápido, dispneia e estertores (congestão), HAS; hematócrito ↓ (hemodiluição), BNP ↑.\n- Débito urinário: alvo **≥ 0,5 mL/kg/h** no adulto; interpretar junto com FC, PA e perfusão.\n- Causas intraoperatórias: sangramento subestimado, soluções inadequadas, **evaporação** de cavidades abertas, transfusão maciça, **vasodilatação anestésica** (hipovolemia relativa: não encher demais).\n\n**Sódio**\n- Hipernatremia (> 145): perda de água livre (vômitos, diarreia, sudorese, ventilação), salina hipertônica, **diabetes insípido** (pós-hipofisectomia).\n- Hiponatremia (< 135): **soluções hipotônicas** (SG 5%, SF 0,45%), **SIADH** (dor, opioides, náusea, estresse cirúrgico), perda de Na⁺ maior que de água.\n- Aguda (< 48 h) × crônica (> 48 h): na crônica, corrigir **≤ 8–10 mEq/L em 24 h**; rápido demais → **mielinólise pontina** (desmielinização osmótica). Hipernatremia corrigida rápido → **edema cerebral**.\n\n**Potássio**\n- Hipocalemia (< 3,5): vômitos, diarreia, SNG, fístulas, **diuréticos**, **insulina/glicose**, **alcalose**, NPT sem K⁺. ECG: **onda U**, T achatada, QT longo; íleo paralítico, câimbras. Grave (< 2,5): KCl EV com monitor.\n- Hipercalemia (> 5): reposição excessiva, **lise celular** (rabdomiólise, queimadura, trauma), IRA/IRC, **espironolactona, IECA, BRA**, acidose. ECG: **T apiculada**, PR longo, QRS largo → FV/assistolia.\n- Emergência (> 6 com ECG alterado): **1) gluconato de cálcio** (estabiliza a membrana, **não baixa o K⁺**) → **2) insulina + glicose** (± bicarbonato se acidose, β2) → **3) remover**: furosemida, resinas, **diálise**.\n\n**Cálcio, magnésio e fósforo**\n- Cálcio: ~50% ionizado (ativo), ~40% ligado à albumina, ~10% complexado. **PTH** e vitamina D sobem; calcitonina baixa (pouco relevante).\n- **Hipocalcemia** (< 8,5 ou ionizado < 1,1): **pós-tireoidectomia/paratireoidectomia**, hipomagnesemia, falta de vitamina D, **pancreatite** (saponificação). Parestesia perioral, tetania, **Chvostek** (percussão do facial), **Trousseau** (espasmo carpopedal com manguito), **QT longo**, laringoespasmo. Tratar: **gluconato de cálcio 10% EV lento**, cálcio oral + calcitriol, **corrigir o Mg**.\n- **Hipercalcemia** (> 10,5): hiperparatireoidismo primário, **metástase óssea**, imobilização. \"**Stones, bones, abdominal groans, thrones, psychic moans**\" (cálculos, dor óssea, dor abdominal e constipação, poliúria, confusão). Tratar: **SF** → **furosemida** (após hidratar) → bisfosfonato, calcitonina.\n- Magnésio: cofator, necessário à liberação do PTH; perdido com diuréticos, alcoolismo. Fósforo: ATP; regulado com Ca²⁺ e PTH.\n- Perioperatório moderno: **terapia guiada por metas**, **ERAS** (evitar sobrecarga hídrica), monitorar eletrólitos, gasometria e lactato.",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Paciente no 2º dia de pós-operatório com FC 118, PA 92×60, mucosas secas, diurese 0,3 mL/kg/h, ureia/creatinina 32. O quadro indica:",
+      "alternativas": [
+        {
+          "texto": "Hipervolemia",
+          "correta": false
+        },
+        {
+          "texto": "Hipovolemia com hipoperfusão renal pré-renal",
+          "correta": true
+        },
+        {
+          "texto": "Necrose tubular aguda estabelecida",
+          "correta": false
+        },
+        {
+          "texto": "Resposta normal ao trauma",
+          "correta": false
+        }
+      ],
+      "explicacao": "Relação **ureia/creatinina > 20:1** = pré-renal: a ureia é reabsorvida no túbulo quando há pouca perfusão.",
+      "dificuldade": "medio",
+      "referencia": "Resumo de água e eletrólitos (ICTC)"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Qual achado sugere **hipervolemia**?",
+      "alternativas": [
+        {
+          "texto": "Hematócrito elevado",
+          "correta": false
+        },
+        {
+          "texto": "Turgência jugular, estertores pulmonares e ganho de peso rápido",
+          "correta": true
+        },
+        {
+          "texto": "Ureia/creatinina > 20",
+          "correta": false
+        },
+        {
+          "texto": "Lactato elevado com mucosas secas",
+          "correta": false
+        }
+      ],
+      "explicacao": "Hemodiluição (Ht ↓), BNP ↑, edema.",
+      "dificuldade": "facil",
+      "referencia": "Resumo de água e eletrólitos (ICTC)"
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Hiponatremia no pós-operatório com urina concentrada, em paciente euvolêmico com dor e em uso de opioides. Causa mais provável:",
+      "alternativas": [
+        {
+          "texto": "Diabetes insípido",
+          "correta": false
+        },
+        {
+          "texto": "SIADH",
+          "correta": true
+        },
+        {
+          "texto": "Hiperaldosteronismo",
+          "correta": false
+        },
+        {
+          "texto": "Perda de água livre",
+          "correta": false
+        }
+      ],
+      "explicacao": "Dor, náusea, opioides e estresse cirúrgico liberam ADH.",
+      "dificuldade": "medio",
+      "referencia": "Resumo de água e eletrólitos (ICTC)"
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Paciente pós-tireoidectomia com parestesia perioral e espasmo do carpo ao insuflar o manguito. Qual é o sinal e o tratamento imediato?",
+      "alternativas": [
+        {
+          "texto": "Chvostek; bicarbonato",
+          "correta": false
+        },
+        {
+          "texto": "Trousseau; gluconato de cálcio 10% EV lento",
+          "correta": true
+        },
+        {
+          "texto": "Trousseau; furosemida",
+          "correta": false
+        },
+        {
+          "texto": "Chvostek; insulina + glicose",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Trousseau** = espasmo carpopedal com manguito; **Chvostek** = contração facial à percussão do nervo facial. Corrigir também o **magnésio**.",
+      "dificuldade": "facil",
+      "referencia": "Resumo de água e eletrólitos (ICTC)"
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Na hipercalemia com alteração no ECG, qual medida **não reduz** o potássio sérico, mas é a primeira a ser feita?",
+      "alternativas": [
+        {
+          "texto": "Insulina + glicose",
+          "correta": false
+        },
+        {
+          "texto": "Gluconato de cálcio",
+          "correta": true
+        },
+        {
+          "texto": "Furosemida",
+          "correta": false
+        },
+        {
+          "texto": "Resina de troca",
+          "correta": false
+        }
+      ],
+      "explicacao": "O cálcio **estabiliza a membrana** cardíaca; depois desloca-se (insulina) e remove-se o K⁺.",
+      "tags": [
+        "palavra trocada"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Resumo de água e eletrólitos (ICTC)"
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "Qual alteração do ECG é típica da **hipocalemia**?",
+      "alternativas": [
+        {
+          "texto": "Onda T apiculada",
+          "correta": false
+        },
+        {
+          "texto": "Onda U proeminente",
+          "correta": true
+        },
+        {
+          "texto": "QRS alargado e onda sinusoidal",
+          "correta": false
+        },
+        {
+          "texto": "Supradesnível de ST",
+          "correta": false
+        }
+      ],
+      "explicacao": "T apiculada é da **hiper**calemia.",
+      "tags": [
+        "palavra trocada"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Resumo de água e eletrólitos (ICTC)"
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "Paciente com metástases ósseas, confuso, constipado, com poliúria e Ca 14 mg/dL. Primeira medida:",
+      "alternativas": [
+        {
+          "texto": "Furosemida em bolus antes de hidratar",
+          "correta": false
+        },
+        {
+          "texto": "Hidratação vigorosa com soro fisiológico",
+          "correta": true
+        },
+        {
+          "texto": "Gluconato de cálcio",
+          "correta": false
+        },
+        {
+          "texto": "Restrição hídrica",
+          "correta": false
+        }
+      ],
+      "explicacao": "Hidratar primeiro; furosemida só **depois** de corrigir a volemia; bisfosfonato e calcitonina.",
+      "dificuldade": "medio",
+      "referencia": "Resumo de água e eletrólitos (ICTC)"
+    },
+    {
+      "id": "q08",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Sódio: aguda × crônica",
+      "caso": "Julgue sobre os distúrbios do sódio:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na hiponatremia crônica (> 48 h), a correção não deve passar de 8–10 mEq/L em 24 h.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A correção rápida da hiponatremia crônica causa edema cerebral.",
+          "resposta": false,
+          "explicacao": "Causa **mielinólise pontina** (desmielinização osmótica). Edema cerebral é da correção rápida da **hiper**natremia."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O diabetes insípido após cirurgia hipofisária causa hipernatremia com poliúria.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Soro glicosado 5% em excesso pode causar hiponatremia dilucional.",
+          "resposta": true
+        }
+      ],
+      "tags": [
+        "palavra trocada"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Resumo de água e eletrólitos (ICTC)"
+    },
+    {
+      "id": "q09",
+      "tipo": "certo_errado",
+      "enunciado": "A vasodilatação da anestesia causa hipovolemia relativa, e repor volume de forma agressiva por isso pode levar a edema pulmonar.",
+      "resposta": true,
+      "explicacao": "Há queda de PA sem perda real de volume.",
+      "dificuldade": "medio",
+      "referencia": "Resumo de água e eletrólitos (ICTC)"
+    },
+    {
+      "id": "q10",
+      "tipo": "certo_errado",
+      "enunciado": "A hipomagnesemia facilita a correção da hipocalcemia.",
+      "resposta": false,
+      "explicacao": "Ela **dificulta**: o Mg é necessário para liberar PTH.",
+      "dificuldade": "facil",
+      "referencia": "Resumo de água e eletrólitos (ICTC)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c-l01",
+      "tipo": "basico",
+      "frente": "Ureia/creatinina > 20:1 indica?",
+      "verso": "**Hipoperfusão pré-renal.**\n\n**Não confunda:** Na NTA a relação fica normal ou baixa.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-l02",
+      "tipo": "basico",
+      "frente": "Débito urinário mínimo aceitável no adulto?",
+      "verso": "**0,5 mL/kg/h.**",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-l03",
+      "tipo": "basico",
+      "frente": "Ordem do tratamento da hipercalemia grave?",
+      "verso": "**Gluconato de cálcio → insulina + glicose (± bicarbonato, β2) → furosemida, resina, diálise.**\n\n**Não confunda:** Cálcio não baixa o K⁺.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-l04",
+      "tipo": "basico",
+      "frente": "Chvostek × Trousseau?",
+      "verso": "Chvostek: contração facial à **percussão do facial**. Trousseau: espasmo **carpopedal com manguito**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-l05",
+      "tipo": "basico",
+      "frente": "Mnemônico da hipercalcemia?",
+      "verso": "**Stones, bones, abdominal groans, thrones, psychic moans.**",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-l06",
+      "tipo": "basico",
+      "frente": "Correção da hiponatremia crônica: limite?",
+      "verso": "**8–10 mEq/L em 24 h** (risco de mielinólise pontina).",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-l07",
+      "tipo": "basico",
+      "frente": "V ou F — Onda U proeminente é sinal de hipercalemia.",
+      "verso": "**FALSO.** É de **hipo**calemia.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-l08",
+      "tipo": "basico",
+      "frente": "V ou F — Insulina e alcalose deslocam o potássio para dentro da célula.",
+      "verso": "**VERDADEIRO.** Causam hipocalemia.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-l09",
+      "tipo": "basico",
+      "frente": "V ou F — A hipocalcemia é complicação da tireoidectomia.",
+      "verso": "**VERDADEIRO.** Lesão/retirada das paratireoides.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-l10",
+      "tipo": "basico",
+      "frente": "V ou F — Na hipovolemia o hematócrito cai.",
+      "verso": "**FALSO.** **Sobe** (hemoconcentração); cai na hipervolemia.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-l11",
+      "tipo": "basico",
+      "frente": "V ou F — Espironolactona, IECA e BRA podem causar hipercalemia.",
+      "verso": "**VERDADEIRO.** Poupadores de K⁺.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": "ped-cabeca-orl",
+  "materia": "Semiologia pediátrica",
+  "grupo": "Exame por aparelhos",
+  "tema": "Cabeça, pescoço e ORL",
+  "modulo": "M4",
+  "fonte": "Prática PED e simulação da prova prática",
+  "criadoEm": "2026-12-06",
+  "roteiro": "- **Crânio**: forma, suturas, **fontanelas** (anterior fecha 9–18 m; posterior até 2 m; tensa/abaulada × deprimida), craniotabes, PC.\n- **Olhos**: reflexo vermelho, fotomotor, estrabismo (intermitente é aceitável até ~4–6 meses), conjuntivas (palidez, icterícia).\n- **Ouvidos** (otoscopia): tracionar o pavilhão **para baixo e para trás no lactente** (para cima e para trás na criança maior). **Membrana timpânica normal: translúcida, acinzentada, com triângulo luminoso e cabo do martelo visíveis**. Otite média aguda: membrana **hiperemiada e abaulada**, opaca.\n- **Nariz** (rinoscopia anterior): mucosa, secreção, desvio de septo; **cornetos** graduados em cruzes (hipertrofia 1+ a 4+/4+).\n- **Boca/orofaringe**: abaixador de língua, pedir \"Ah\". **Tonsilas (amígdalas) graus 0 a 4** (Brodsky): 0 dentro da fossa · 1 < 25% · 2 25–50% · 3 50–75% · 4 > 75% da orofaringe. Dentes, gengivas, mucosas, palato, língua.\n- **Pescoço**: linfonodos (cadeias, tamanho, mobilidade, dor), tireoide, torcicolo, massas (cisto tireoglosso na linha média, branquial lateral).",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Na otoscopia de um lactente de 8 meses, como tracionar o pavilhão auricular?",
+      "alternativas": [
+        {
+          "texto": "Para cima e para trás",
+          "correta": false
+        },
+        {
+          "texto": "Para baixo e para trás",
+          "correta": true
+        },
+        {
+          "texto": "Para a frente",
+          "correta": false
+        },
+        {
+          "texto": "Não se traciona",
+          "correta": false
+        }
+      ],
+      "explicacao": "O conduto do lactente é mais curto e retilíneo; na criança maior, para cima e para trás.",
+      "dificuldade": "medio"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Qual descrição corresponde a uma membrana timpânica **normal**?",
+      "alternativas": [
+        {
+          "texto": "Hiperemiada e abaulada",
+          "correta": false
+        },
+        {
+          "texto": "Translúcida, acinzentada, com triângulo luminoso e cabo do martelo visíveis",
+          "correta": true
+        },
+        {
+          "texto": "Opaca com nível líquido",
+          "correta": false
+        },
+        {
+          "texto": "Retraída com bolsa",
+          "correta": false
+        }
+      ],
+      "explicacao": "Abaulamento e hiperemia = otite média aguda.",
+      "dificuldade": "facil",
+      "referencia": "Simulação de prova prática de SCA e Prática PED (monitoria)"
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Tonsilas palatinas ocupando entre 50% e 75% da orofaringe são classificadas como:",
+      "alternativas": [
+        {
+          "texto": "Grau 1",
+          "correta": false
+        },
+        {
+          "texto": "Grau 2",
+          "correta": false
+        },
+        {
+          "texto": "Grau 3",
+          "correta": true
+        },
+        {
+          "texto": "Grau 4",
+          "correta": false
+        }
+      ],
+      "explicacao": "1 < 25%; 2 25–50%; **3 50–75%**; 4 > 75%.",
+      "dificuldade": "medio"
+    },
+    {
+      "id": "q04",
+      "tipo": "certo_errado",
+      "enunciado": "O estrabismo constante após os 6 meses de idade deve ser investigado.",
+      "resposta": true,
+      "explicacao": "Risco de ambliopia.",
+      "dificuldade": "medio"
+    },
+    {
+      "id": "q05",
+      "tipo": "certo_errado",
+      "enunciado": "O cisto do ducto tireoglosso é tipicamente uma massa na linha média do pescoço que se move com a deglutição.",
+      "resposta": true,
+      "explicacao": "Cisto branquial é lateral.",
+      "dificuldade": "medio"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Otoscopia no lactente: tracionar para onde?",
+      "verso": "**Para baixo e para trás.**\n\n**Não confunda:** Na criança maior: para cima e para trás.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Membrana timpânica normal?",
+      "verso": "**Translúcida, acinzentada, triângulo luminoso e cabo do martelo visíveis.**\n\n**Não confunda:** OMA: hiperemiada e abaulada.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Graus das tonsilas?",
+      "verso": "0 na fossa · 1 < 25% · 2 25–50% · 3 50–75% · 4 > 75%.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — Membrana timpânica abaulada e hiperemiada é normal no choro.",
+      "verso": "**FALSO.** Choro dá **hiperemia**, mas o **abaulamento** indica OMA.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — Cornetos nasais hipertróficos são graduados em cruzes (1+ a 4+).",
+      "verso": "**VERDADEIRO.** Ex.: cornetos 2+/4+ na rinite.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — Cisto branquial ocorre na linha média do pescoço.",
+      "verso": "**FALSO.** É **lateral**; na linha média é o tireoglosso.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}

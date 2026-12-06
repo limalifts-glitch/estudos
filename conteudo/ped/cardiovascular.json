@@ -1,0 +1,211 @@
+{
+  "id": "ped-cardiovascular",
+  "materia": "Semiologia pediátrica",
+  "grupo": "Exame por aparelhos",
+  "tema": "Aparelho cardiovascular",
+  "modulo": "M4",
+  "fonte": "Prática PED, Revisão SCA e 2º exercício de SCA",
+  "criadoEm": "2026-12-06",
+  "roteiro": "- **Anamnese**: cansaço/sudorese **às mamadas**, cianose, **baixo ganho ponderoestatural** (comum nas cardiopatias congênitas), infecções respiratórias de repetição, síncope, dor torácica.\n- **Inspeção e palpação**: cianose central, baqueteamento, abaulamento precordial, **ictus** (lactente: 4º EIC por fora da linha hemiclavicular; **escolar: 5º EIC esquerdo** na linha hemiclavicular), frêmitos.\n- **Pulsos nos 4 membros**: **pulsos femorais fracos/ausentes** com braquiais amplos → **coarctação da aorta** (medir PA nos 4 membros).\n- **Ausculta** nos focos (mitral, tricúspide, aórtico, pulmonar, aórtico acessório), com a criança calma. **B3 pode ser fisiológica na criança**; arritmia sinusal respiratória é normal.\n- **Sopros** (Levine, 1 a 6): 1+ só com atenção · 2+ suave, fácil de ouvir · 3+ moderado **sem frêmito** · 4+ alto **com frêmito** · 5+ audível com a borda do estetoscópio · 6+ com o estetoscópio afastado.\n- **Sopro inocente**: sistólico, suave (≤ 2+), sem frêmito, muda com a posição, criança assintomática. Sinais de alarme: diastólico, ≥ 3+, frêmito, sintomas, cianose, B2 anormal.\n- FC: RN 120–160 · lactente 90–140 · pré-escolar 80–110 · escolar 75–100.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "2º exercício (cardiovascular): assinale a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "A palpação dos pulsos nos 4 membros ajuda a diagnosticar a coarctação da aorta",
+          "correta": false
+        },
+        {
+          "texto": "A arritmia sinusal respiratória é normal na criança",
+          "correta": false
+        },
+        {
+          "texto": "O crescimento ponderoestatural insuficiente não é característico das cardiopatias congênitas",
+          "correta": true
+        },
+        {
+          "texto": "Cansaço e sudorese às mamadas podem indicar insuficiência cardíaca no lactente",
+          "correta": false
+        }
+      ],
+      "explicacao": "Déficit de crescimento é **muito comum** nas cardiopatias com hiperfluxo ou IC.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154). Alternativas reconstruídas a partir da discussão do 2º exercício (só a incorreta foi registrada).",
+      "fixarOrdem": true
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Lactente com pulsos braquiais amplos e **femorais muito fracos**. Hipótese:",
+      "alternativas": [
+        {
+          "texto": "Persistência do canal arterial",
+          "correta": false
+        },
+        {
+          "texto": "Coarctação da aorta",
+          "correta": true
+        },
+        {
+          "texto": "Comunicação interatrial",
+          "correta": false
+        },
+        {
+          "texto": "Normal",
+          "correta": false
+        }
+      ],
+      "explicacao": "Medir PA nos 4 membros.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Sopro alto, palpável como frêmito, audível só com o estetoscópio encostado. Grau:",
+      "alternativas": [
+        {
+          "texto": "2+/6",
+          "correta": false
+        },
+        {
+          "texto": "3+/6",
+          "correta": false
+        },
+        {
+          "texto": "4+/6",
+          "correta": true
+        },
+        {
+          "texto": "6+/6",
+          "correta": false
+        }
+      ],
+      "explicacao": "Frêmito começa no **4+**. 5+ ouve com a borda; 6+ com o estetoscópio afastado.",
+      "dificuldade": "medio",
+      "referencia": "Revisão SCA (monitoria)"
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Onde se palpa o ictus de um escolar normal?",
+      "alternativas": [
+        {
+          "texto": "3º EIC esquerdo",
+          "correta": false
+        },
+        {
+          "texto": "4º EIC, por fora da hemiclavicular",
+          "correta": false
+        },
+        {
+          "texto": "5º EIC esquerdo, na linha hemiclavicular",
+          "correta": true
+        },
+        {
+          "texto": "Apêndice xifoide",
+          "correta": false
+        }
+      ],
+      "explicacao": "No lactente, 4º EIC por fora da hemiclavicular.",
+      "dificuldade": "medio",
+      "referencia": "Simulação de prova prática de SCA e Prática PED (monitoria)"
+    },
+    {
+      "id": "q04",
+      "tipo": "certo_errado",
+      "enunciado": "A terceira bulha (B3) pode ser fisiológica na criança.",
+      "resposta": true,
+      "explicacao": "Parede torácica fina e enchimento ventricular rápido.",
+      "dificuldade": "medio",
+      "referencia": "Simulação de prova prática de SCA e Prática PED (monitoria)"
+    },
+    {
+      "id": "q05",
+      "tipo": "certo_errado",
+      "enunciado": "Sopro diastólico na criança costuma ser inocente.",
+      "resposta": false,
+      "explicacao": "Sopro **diastólico** é sempre patológico.",
+      "dificuldade": "medio"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Pulsos femorais fracos com braquiais amplos?",
+      "verso": "**Coarctação da aorta.**",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "A partir de que grau o sopro tem frêmito?",
+      "verso": "**4+/6.**\n\n**Não confunda:** 3+ é moderado, sem frêmito.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Características do sopro inocente?",
+      "verso": "Sistólico, suave (≤ 2+), sem frêmito, muda com a posição, assintomático.\n\n**Não confunda:** Diastólico é sempre patológico.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Ictus do escolar?",
+      "verso": "**5º EIC esquerdo, linha hemiclavicular.**\n\n**Não confunda:** Lactente: 4º EIC.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Grau 6+/6 de sopro?",
+      "verso": "Audível com o **estetoscópio afastado** do tórax.\n\n**Não confunda:** 5+ = com a borda.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — Crescimento ponderoestatural insuficiente não é característico das cardiopatias congênitas.",
+      "verso": "**FALSO.** É **característico** (2º exercício).",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — B3 é sempre patológica na criança.",
+      "verso": "**FALSO.** Pode ser **fisiológica**.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — A arritmia sinusal respiratória é normal na criança.",
+      "verso": "**VERDADEIRO.** FC aumenta na inspiração.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}

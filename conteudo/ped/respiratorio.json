@@ -1,0 +1,242 @@
+{
+  "id": "ped-respiratorio",
+  "materia": "Semiologia pediátrica",
+  "grupo": "Exame por aparelhos",
+  "tema": "Aparelho respiratório",
+  "modulo": "M4",
+  "fonte": "Prática PED, Revisão SCA e simulação da prova prática",
+  "criadoEm": "2026-12-06",
+  "roteiro": "- **Forma do tórax** (Revisão SCA): **RN redondo** (diâmetro anteroposterior > laterolateral) → **lactente elíptico** (AP semelhante ao LL) → **após 7 anos cilíndrico** (LL > AP).\n- **Tipo respiratório**: lactente **abdominal/diafragmático** (e respiração **nasal** obrigatória nos primeiros meses) → 3 a 7 anos **toracoabdominal** → > 7 anos **torácico** (meninos podem manter abdominal).\n- FR: RN 40–45 · lactente 25–35 · pré-escolar 20–25 · escolar 18–20.\n- **Sinais de esforço**: batimento de asa nasal, **tiragem** (subcostal, intercostal, de fúrcula), retração xifoide, gemência, balanço toracoabdominal, cianose.\n- Ritmos: **Kussmaul** (profunda e rápida: cetoacidose) · **Cheyne-Stokes** (crescendo-decrescendo com apneia: ICC, lesão neurológica) · **Biot** (irregular com apneias: lesão de tronco).\n- **Palpação**: expansibilidade, **frêmito toracovocal** (no lactente, pelo choro): **aumentado na consolidação**, diminuído no derrame e pneumotórax.\n- **Percussão**: submacicez/macicez (consolidação, derrame), hipertimpanismo (pneumotórax, hiperinsuflação).\n- **Ausculta**: MV; estertores **finos** (crepitantes: pneumonia, congestão) × grossos (secreção); sibilos (broncoespasmo); estridor (obstrução alta: laringite).\n\n| | Pneumonia (consolidação) | Derrame pleural |\n|---|---|---|\n| FTV | **aumentado** | **diminuído/abolido** |\n| Percussão | submaciço | maciço |\n| Ausculta | MV ↓, **estertores finos**, sopro tubário | MV abolido |",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Qual a forma normal do tórax de um escolar de 9 anos?",
+      "alternativas": [
+        {
+          "texto": "Redonda (AP > LL)",
+          "correta": false
+        },
+        {
+          "texto": "Elíptica (AP semelhante ao LL)",
+          "correta": false
+        },
+        {
+          "texto": "Cilíndrica (LL > AP)",
+          "correta": true
+        },
+        {
+          "texto": "Em quilha",
+          "correta": false
+        }
+      ],
+      "explicacao": "Redondo no RN, elíptico no lactente, **cilíndrico após 7 anos**.",
+      "dificuldade": "facil",
+      "referencia": "Revisão SCA (monitoria)"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Tipo respiratório predominante no lactente:",
+      "alternativas": [
+        {
+          "texto": "Torácico",
+          "correta": false
+        },
+        {
+          "texto": "Abdominal (diafragmático)",
+          "correta": true
+        },
+        {
+          "texto": "Toracoabdominal",
+          "correta": false
+        },
+        {
+          "texto": "Costal superior",
+          "correta": false
+        }
+      ],
+      "explicacao": "Toracoabdominal de 3 a 7 anos; torácico depois.",
+      "dificuldade": "facil",
+      "referencia": "Simulação de prova prática de SCA e Prática PED (monitoria)"
+    },
+    {
+      "id": "q03",
+      "tipo": "caso_clinico",
+      "titulo": "Estação: pneumonia",
+      "caso": "Pré-escolar de 4 anos com febre e tosse há 4 dias. FR 48 irpm, tiragem subcostal. Na base direita: frêmito toracovocal aumentado, submacicez e estertores finos.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "A FR é:",
+          "alternativas": [
+            {
+              "texto": "Normal para a idade",
+              "correta": false
+            },
+            {
+              "texto": "Taquipneia (≥ 40 irpm de 1 a 5 anos)",
+              "correta": true
+            },
+            {
+              "texto": "Bradipneia",
+              "correta": false
+            },
+            {
+              "texto": "Normal porque há febre",
+              "correta": false
+            }
+          ]
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "O conjunto de achados indica:",
+          "alternativas": [
+            {
+              "texto": "Derrame pleural",
+              "correta": false
+            },
+            {
+              "texto": "Consolidação (pneumonia)",
+              "correta": true
+            },
+            {
+              "texto": "Pneumotórax",
+              "correta": false
+            },
+            {
+              "texto": "Broncoespasmo",
+              "correta": false
+            }
+          ],
+          "explicacao": "FTV **aumentado** + submacicez + crepitantes = consolidação."
+        },
+        {
+          "tipo": "discursiva",
+          "enunciado": "Que sinais de esforço respiratório você procuraria?",
+          "gabarito": "Batimento de asa nasal, tiragem (subcostal, intercostal, fúrcula), retração xifoide, gemência, balanço toracoabdominal, cianose."
+        }
+      ],
+      "dificuldade": "medio",
+      "referencia": "Simulação de prova prática de SCA e Prática PED (monitoria)"
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Respiração profunda e rápida em criança com cetoacidose diabética chama-se:",
+      "alternativas": [
+        {
+          "texto": "Cheyne-Stokes",
+          "correta": false
+        },
+        {
+          "texto": "Biot",
+          "correta": false
+        },
+        {
+          "texto": "Kussmaul",
+          "correta": true
+        },
+        {
+          "texto": "Paradoxal",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Kussmaul** compensa a acidose metabólica eliminando CO₂.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q05",
+      "tipo": "certo_errado",
+      "enunciado": "No derrame pleural, o frêmito toracovocal está aumentado.",
+      "resposta": false,
+      "explicacao": "Está **diminuído/abolido**; aumenta na consolidação.",
+      "tags": [
+        "palavra trocada"
+      ],
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q06",
+      "tipo": "certo_errado",
+      "enunciado": "No lactente, o frêmito toracovocal pode ser avaliado durante o choro.",
+      "resposta": true,
+      "explicacao": "Como ele não fala \"33\", usa-se a vibração do **choro**.",
+      "dificuldade": "facil"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Forma do tórax por idade?",
+      "verso": "**RN redondo → lactente elíptico → > 7 anos cilíndrico.**",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Tipo respiratório por idade?",
+      "verso": "Lactente **abdominal** · 3–7 anos **toracoabdominal** · > 7 anos **torácico**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "FTV na pneumonia × derrame?",
+      "verso": "Pneumonia **aumentado**; derrame **diminuído**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Achados de consolidação?",
+      "verso": "FTV ↑, **submacicez**, **estertores finos**, sopro tubário.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Kussmaul, Cheyne-Stokes e Biot?",
+      "verso": "Kussmaul: profunda e rápida (acidose). Cheyne-Stokes: crescendo-decrescendo + apneia. Biot: irregular com apneias.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — O tórax do RN é cilíndrico.",
+      "verso": "**FALSO.** É **redondo** (AP > LL).",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — Estridor indica obstrução da via aérea alta.",
+      "verso": "**VERDADEIRO.** Ex.: laringite.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — Tiragem subcostal é sinal de esforço respiratório.",
+      "verso": "**VERDADEIRO.** Junto com batimento de asa nasal, gemência e retração de fúrcula.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}

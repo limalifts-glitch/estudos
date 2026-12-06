@@ -1,6 +1,6 @@
 {
-  "versao": 6,
-  "atualizadoEm": "2026-12-02",
+  "versao": 7,
+  "atualizadoEm": "2026-12-06",
   "pacotes": [
     { "arquivo": "anatomia/introducao.json", "materia": "Anatomia", "tema": "Introdução à anatomia" },
     { "arquivo": "anatomia/osteologia.json", "materia": "Anatomia", "tema": "Osteologia (generalidades)" },
@@ -10,9 +10,11 @@
     { "arquivo": "ictc/pos-operatorio.json", "materia": "ICTC", "grupo": "Cirurgia: assuntos da prova", "tema": "Cuidados pós-operatórios" },
     { "arquivo": "ictc/nutricao-remit.json", "materia": "ICTC", "grupo": "Cirurgia: assuntos da prova", "tema": "Nutrição em cirurgia e resposta metabólica ao trauma" },
     { "arquivo": "ictc/agua-eletrolitos.json", "materia": "ICTC", "grupo": "Cirurgia: assuntos da prova", "tema": "Água e eletrólitos" },
+    { "arquivo": "ictc/agua-eletrolitos-2.json", "materia": "ICTC", "grupo": "Cirurgia: assuntos da prova", "tema": "Água e eletrólitos" },
     { "arquivo": "ictc/transplantes.json", "materia": "ICTC", "grupo": "Cirurgia: assuntos da prova", "tema": "Transplante de órgãos" },
     { "arquivo": "ictc/minimamente-invasiva.json", "materia": "ICTC", "grupo": "Cirurgia: assuntos da prova", "tema": "Cirurgia minimamente invasiva" },
     { "arquivo": "ictc/antibioticoterapia.json", "materia": "ICTC", "grupo": "Cirurgia: assuntos da prova", "tema": "Antibioticoterapia e infecção em cirurgia" },
+    { "arquivo": "ictc/antibioticoterapia-2.json", "materia": "ICTC", "grupo": "Cirurgia: assuntos da prova", "tema": "Antibioticoterapia e infecção em cirurgia" },
     { "arquivo": "ictc/cicatrizacao.json", "materia": "ICTC", "grupo": "Cirurgia: assuntos da prova", "tema": "Cicatrização de feridas" },
 
     { "arquivo": "ictc/choque.json", "materia": "ICTC", "grupo": "Cirurgia: fora da lista da prova", "tema": "Choque: fisiopatologia e tratamento" },
@@ -114,6 +116,20 @@
     { "arquivo": "neuro/nervos-perifericos.json", "materia": "Semiologia neurológica", "grupo": "Sensibilidade e medula", "tema": "Nervos periféricos e padrões de lesão" },
 
     { "arquivo": "neuro/funcoes-corticais.json", "materia": "Semiologia neurológica", "grupo": "Funções corticais superiores", "tema": "Cognição, linguagem, praxias, gnosias e demências" },
-    { "arquivo": "sai/p2-corticais.json", "materia": "Semiologia neurológica", "grupo": "Funções corticais superiores", "tema": "Cognição, linguagem, praxias, gnosias e demências" }
+    { "arquivo": "sai/p2-corticais.json", "materia": "Semiologia neurológica", "grupo": "Funções corticais superiores", "tema": "Cognição, linguagem, praxias, gnosias e demências" },
+    { "arquivo": "ped/anamnese-roteiros.json", "materia": "Semiologia pediátrica", "grupo": "Consulta, crescimento e desenvolvimento", "tema": "Roteiros clínicos em pediatria" },
+    { "arquivo": "ped/crescimento.json", "materia": "Semiologia pediátrica", "grupo": "Consulta, crescimento e desenvolvimento", "tema": "Crescimento infantil" },
+    { "arquivo": "ped/exame-geral.json", "materia": "Semiologia pediátrica", "grupo": "Consulta, crescimento e desenvolvimento", "tema": "Exame físico geral" },
+    { "arquivo": "ped/desenvolvimento.json", "materia": "Semiologia pediátrica", "grupo": "Consulta, crescimento e desenvolvimento", "tema": "Desenvolvimento infantil (DNPM)" },
+    { "arquivo": "ped/cabeca-orl.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Cabeça, pescoço e ORL" },
+    { "arquivo": "ped/respiratorio.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Aparelho respiratório" },
+    { "arquivo": "ped/cardiovascular.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Aparelho cardiovascular" },
+    { "arquivo": "ped/digestorio.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Abdome e aparelho digestório" },
+    { "arquivo": "ped/genital.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Aparelho genital" },
+    { "arquivo": "ped/nefrourologico.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Nefrourológico e edema" },
+    { "arquivo": "ped/locomotor.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Aparelho locomotor" },
+    { "arquivo": "ped/neurologico.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Neurológico na infância" },
+    { "arquivo": "ped/recem-nascido.json", "materia": "Semiologia pediátrica", "grupo": "Recém-nascido e adolescente", "tema": "Recém-nascido" },
+    { "arquivo": "ped/adolescente.json", "materia": "Semiologia pediátrica", "grupo": "Recém-nascido e adolescente", "tema": "Adolescente" }
   ]
 }

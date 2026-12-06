@@ -1,0 +1,163 @@
+{
+  "id": "ped-anamnese-roteiros",
+  "materia": "Semiologia pediátrica",
+  "grupo": "Consulta, crescimento e desenvolvimento",
+  "tema": "Roteiros clínicos em pediatria",
+  "modulo": "M4",
+  "fonte": "Roteiro de Semiologia Pediátrica HC-UFPE 2026 e simulação da prova prática",
+  "criadoEm": "2026-12-06",
+  "roteiro": "**Como é a prova prática**: 1 estação por aluno, com um caso clínico. Você precisa **dizer a faixa etária**, **classificar pelo menos um índice antropométrico** (ex.: IMC/idade, peso/idade) e responder sobre o sistema da estação, às vezes **demonstrando o exame num boneco**. Entrar de jaleco fechado e cabelo preso, cumprimentar, apresentar-se e **dizer que lavou as mãos**.\n\n**Roteiro de anamnese (HC-UFPE 2026)**: fichas para **0–2, 3–9 e 10–19 anos**.\n\n| Parte | Pontos próprios da pediatria |\n|---|---|\n| Identificação | informante e grau de parentesco, confiabilidade |\n| QP / motivo da consulta | em puericultura ou doença crônica, registrar o **motivo da consulta** |\n| HDA | cronologia, características, tratamentos; o que não se relaciona vai para o IS |\n| IS | por aparelhos |\n| Medicações em uso | ferro, vitaminas A, D, E, zinco |\n| Antecedentes | **gestação** (pré-natal, sorologias, intercorrências), **parto/perinatal** (IG, peso, **Apgar**, AIG/PIG/GIG, internação), **triagens neonatais** (pezinho, olhinho, orelhinha, coraçãozinho, linguinha), doenças, internações, alergias |\n| Alimentação | aleitamento materno, introdução alimentar, dieta atual |\n| Imunização | conferir a caderneta |\n| Crescimento e desenvolvimento | curvas e marcos (Caderneta) |\n| Hábitos | sono, **telas**, atividade física, escola |\n| Família e social | doenças familiares, **dinâmica familiar**, moradia, saneamento, renda |\n\n- Antropometria por idade: **PC e PT até 2 anos**; **comprimento até 2 anos**, **altura a partir de 2 anos**; Tanner de 8 a 18 anos; PA a partir de 3 anos.\n- **Hipóteses diagnósticas por problemas**. No **ambulatório**, o primeiro problema é a **promoção da saúde** (crescimento, desenvolvimento, vacinas, alimentação); na **enfermaria**, começa pela doença aguda.\n- Consulta subsequente: intercorrências desde a última consulta, adesão, reavaliação dos problemas.",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Na lista de problemas de uma consulta de **ambulatório** de puericultura, o primeiro item deve ser:",
+      "alternativas": [
+        {
+          "texto": "A doença aguda que motivou a consulta",
+          "correta": false
+        },
+        {
+          "texto": "Promoção da saúde (crescimento, desenvolvimento, vacinação, alimentação)",
+          "correta": true
+        },
+        {
+          "texto": "Os antecedentes familiares",
+          "correta": false
+        },
+        {
+          "texto": "A classificação socioeconômica",
+          "correta": false
+        }
+      ],
+      "explicacao": "No ambulatório começa-se pela promoção da saúde; na enfermaria, pela doença aguda.",
+      "dificuldade": "medio",
+      "referencia": "Roteiro de Semiologia Pediátrica HC-UFPE 2026"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Qual medida antropométrica **não** faz parte da rotina de uma criança de 5 anos?",
+      "alternativas": [
+        {
+          "texto": "Peso",
+          "correta": false
+        },
+        {
+          "texto": "Altura (estadiômetro de parede)",
+          "correta": false
+        },
+        {
+          "texto": "Perímetro cefálico",
+          "correta": true
+        },
+        {
+          "texto": "IMC",
+          "correta": false
+        }
+      ],
+      "explicacao": "PC e PT são rotina **até 2 anos**.",
+      "dificuldade": "facil",
+      "referencia": "Roteiro HC-UFPE 2026"
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Quais itens pertencem aos **antecedentes perinatais** da anamnese pediátrica?",
+      "alternativas": [
+        {
+          "texto": "Hábitos de sono e telas",
+          "correta": false
+        },
+        {
+          "texto": "IG, peso ao nascer, Apgar, classificação AIG/PIG/GIG e intercorrências neonatais",
+          "correta": true
+        },
+        {
+          "texto": "Calendário vacinal",
+          "correta": false
+        },
+        {
+          "texto": "Renda familiar",
+          "correta": false
+        }
+      ],
+      "explicacao": "Também tipo de parto e internação em UTI neonatal.",
+      "dificuldade": "facil",
+      "referencia": "Roteiro HC-UFPE 2026"
+    },
+    {
+      "id": "q04",
+      "tipo": "certo_errado",
+      "enunciado": "Na anamnese pediátrica, devem-se registrar as triagens neonatais: testes do pezinho, olhinho, orelhinha, coraçãozinho e linguinha.",
+      "resposta": true,
+      "explicacao": "Fazem parte dos antecedentes.",
+      "dificuldade": "facil",
+      "referencia": "Roteiro HC-UFPE 2026"
+    },
+    {
+      "id": "q05",
+      "tipo": "discursiva",
+      "enunciado": "Ao entrar na estação da prova prática, o que você deve fazer antes de responder ao caso?",
+      "gabarito": "Entrar de **jaleco fechado e cabelo preso**, cumprimentar, **apresentar-se** e **dizer que lavou as mãos**. Depois: **faixa etária**, **classificação antropométrica** e o exame do sistema pedido.",
+      "dificuldade": "facil",
+      "referencia": "Simulação de prova prática de SCA e Prática PED (monitoria)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Fichas do roteiro HC-UFPE por idade?",
+      "verso": "**0–2, 3–9 e 10–19 anos.**",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Primeiro problema na lista do ambulatório?",
+      "verso": "**Promoção da saúde.**\n\n**Não confunda:** Na enfermaria começa pela doença aguda.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "O que sempre se faz na estação prática?",
+      "verso": "**Faixa etária + 1 índice antropométrico classificado + exame do sistema.**",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "V ou F — Perímetro cefálico é medido em toda consulta até os 10 anos.",
+      "verso": "**FALSO.** Rotina **até 2 anos**.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "V ou F — Na anamnese pediátrica pergunta-se sobre uso de telas e sono.",
+      "verso": "**VERDADEIRO.** Hábitos de vida.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — Medicações como ferro e vitamina D entram na anamnese pediátrica.",
+      "verso": "**VERDADEIRO.** Suplementação de rotina.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}

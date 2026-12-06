@@ -1,0 +1,281 @@
+{
+  "id": "ped-genital",
+  "materia": "Semiologia pediátrica",
+  "grupo": "Exame por aparelhos",
+  "tema": "Aparelho genital",
+  "modulo": "M4",
+  "fonte": "Resumo SCA P2, Revisão SCA e provas antigas de SCA",
+  "criadoEm": "2026-12-06",
+  "roteiro": "- Exame sempre com o **responsável presente**, explicando o que será feito; observar sinais de **abuso**.\n\n**Masculino**\n\n| Achado | O que é | Conduta |\n|---|---|---|\n| **Fimose** | incapacidade de retrair o prepúcio para expor a glande | fisiológica até ~4–5 anos (aderências); tratar se balanopostite, ITU, balonamento importante |\n| **Parafimose** | prepúcio retraído preso atrás da glande | **urgência** |\n| **Hipospádia** | meato na face **ventral** (balânica, peniana, penoescrotal, perineal) | não circuncidar (prepúcio serve para a correção) |\n| **Epispádia** | meato na face **dorsal** | associada a extrofia vesical |\n| **Testículo retrátil** | sobe pelo cremaster, mas **desce à bolsa** com manobra e fica | benigno, só acompanhar |\n| **Criptorquidia** | testículo **no trajeto normal** de descida (abdome, canal), não desce | **cirurgia** (6–18 meses): risco de **infertilidade e câncer** |\n| **Testículo ectópico** | **fora do trajeto** normal (períneo, femoral) | cirurgia |\n| **Anorquia** | ausência de testículo | exige **exames** (USG, hormônios) |\n| **Hidrocele** | líquido na túnica vaginal, transilumina | comum no RN; costuma regredir |\n\n- Estreitamento do meato = **estenose de meato** (não é epispádia).\n\n**Feminino**\n- RN: **secreção mucoide ou sanguinolenta** pela passagem de **hormônios maternos**, edema de grandes lábios, hiperpigmentação. **Hímen imperfurado** é **anormal**.\n- **Sinéquia de pequenos lábios**: fusão adquirida (hipoestrogenismo, irritação), comum no lactente, mas a banca considera **falso** chamá-la de \"fisiológica\". Sinéquia ≠ hímen imperfurado.\n- Pelos pubianos grossos após 10 anos = **puberdade normal**, não alteração endócrina.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Na semiótica da genitália feminina, assinale a correta:",
+      "alternativas": [
+        {
+          "texto": "Pelos pubianos mais grossos refletem alteração endocrinológica, especialmente após os 10 anos",
+          "correta": false,
+          "comentario": "Após os 10 anos é **puberdade normal**."
+        },
+        {
+          "texto": "A RN pode apresentar fisiologicamente hipodesenvolvimento dos pequenos lábios e hímen imperfurado",
+          "correta": false,
+          "comentario": "Hímen imperfurado é **anormal**."
+        },
+        {
+          "texto": "A secreção vaginal sanguinolenta na primeira semana pode ocorrer pela passagem transplacentária de hormônios maternos",
+          "correta": true
+        },
+        {
+          "texto": "A sinéquia é a fusão dos pequenos lábios nos primeiros meses e é considerada fisiológica",
+          "correta": false,
+          "comentario": "Para a banca, a sinéquia **não** é fisiológica."
+        }
+      ],
+      "explicacao": "Privação dos estrogênios maternos → \"minimenstruação\". Em outra versão, a alternativa errada era \"sinéquia **ou hímen imperfurado**... fisiológico\".",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154). Gabarito revisado: alguns livros descrevem a sinéquia como comum e benigna; a banca considera \"fisiológica\" falso."
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Assinale a alternativa correta (genitália masculina):",
+      "alternativas": [
+        {
+          "texto": "No neonato predominam sintomas urinários; no escolar, gerais",
+          "correta": false,
+          "comentario": "Inverso."
+        },
+        {
+          "texto": "Anorquia é quando não se palpam os testículos e não precisa de exame complementar",
+          "correta": false,
+          "comentario": "Anorquia **exige** exames."
+        },
+        {
+          "texto": "A epispádia caracteriza-se pelo estreitamento do meato uretral",
+          "correta": false,
+          "comentario": "Epispádia é meato **dorsal**; estreitamento = estenose de meato."
+        },
+        {
+          "texto": "Se o pediatra localizar os testículos no canal inguinal e conseguir levá-los até a bolsa, trata-se de testículo retrátil",
+          "correta": true
+        }
+      ],
+      "explicacao": "Retrátil = **desce com manobra**. Criptorquídico não desce.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Questão do 2º exercício sobre o aparelho geniturinário masculino. A criptorquidia:",
+      "alternativas": [
+        {
+          "texto": "É sempre fisiológica até os 5 anos",
+          "correta": false
+        },
+        {
+          "texto": "Associa-se a infertilidade e risco aumentado de câncer testicular",
+          "correta": true
+        },
+        {
+          "texto": "É o testículo que sobe com o reflexo cremastérico e desce com manobra",
+          "correta": false
+        },
+        {
+          "texto": "Dispensa tratamento se unilateral",
+          "correta": false
+        }
+      ],
+      "explicacao": "Testículo fora da bolsa sofre com a temperatura: **infertilidade e neoplasia**. Correção cirúrgica precoce.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Assinale a FALSA sobre a genitália masculina (2º exercício):",
+      "alternativas": [
+        {
+          "texto": "Fimose é a incapacidade de retrair o prepúcio para expor a glande",
+          "correta": false
+        },
+        {
+          "texto": "Criptorquidia é a gônada localizada em qualquer ponto **fora** do seu trajeto normal de descida",
+          "correta": true
+        },
+        {
+          "texto": "Hipospádia é o meato uretral na face ventral do pênis",
+          "correta": false
+        },
+        {
+          "texto": "Testículo retrátil pode ser levado à bolsa e permanece nela",
+          "correta": false
+        }
+      ],
+      "explicacao": "Fora do trajeto = **ectópico**. Criptorquidia = parado **no trajeto normal**.",
+      "tags": [
+        "banco de questões",
+        "prova SCA",
+        "palavra trocada"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)",
+      "fixarOrdem": true
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Menina recém-nascida com sangramento vaginal discreto no 5º dia, bom estado geral. Conduta:",
+      "alternativas": [
+        {
+          "texto": "Investigar coagulopatia",
+          "correta": false
+        },
+        {
+          "texto": "Suspeitar de abuso",
+          "correta": false
+        },
+        {
+          "texto": "Tranquilizar: privação de hormônios maternos",
+          "correta": true
+        },
+        {
+          "texto": "Encaminhar à ginecologia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Fisiológico e autolimitado. Caiu na turma 154 dentro da lista de achados normais do RN.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q01",
+      "tipo": "certo_errado",
+      "enunciado": "A fimose é fisiológica no lactente e na maioria das vezes se resolve até os 4–5 anos.",
+      "resposta": true,
+      "explicacao": "Aderências balanoprepuciais normais.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q02",
+      "tipo": "certo_errado",
+      "enunciado": "A parafimose pode aguardar a próxima consulta de puericultura.",
+      "resposta": false,
+      "explicacao": "É **urgência**: risco de isquemia da glande.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q03",
+      "tipo": "certo_errado",
+      "enunciado": "Na hipospádia, a circuncisão deve ser feita logo ao nascer.",
+      "resposta": false,
+      "explicacao": "O prepúcio é usado na **correção cirúrgica**.",
+      "dificuldade": "medio"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Testículo retrátil × criptorquídico?",
+      "verso": "Retrátil **desce à bolsa** com manobra (benigno). Criptorquídico **não desce**, está no trajeto (cirurgia).\n\n**Não confunda:** Fora do trajeto = ectópico.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Complicações da criptorquidia?",
+      "verso": "**Infertilidade e câncer testicular.**",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Hipospádia × epispádia?",
+      "verso": "Hipospádia = meato **ventral**; epispádia = meato **dorsal**.\n\n**Não confunda:** Estreitamento do meato = estenose.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Anorquia precisa de exame complementar?",
+      "verso": "**Sim** (USG, hormônios).",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Sangramento vaginal na RN é?",
+      "verso": "**Fisiológico**: hormônios maternos.\n\n**Não confunda:** Hímen imperfurado é anormal.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — A sinéquia de pequenos lábios é um achado fisiológico.",
+      "verso": "**FALSO.** A banca marcou **falso**.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — Criptorquidia é o testículo fora do trajeto normal de descida.",
+      "verso": "**FALSO.** Fora do trajeto = **ectópico**.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — A epispádia é o estreitamento do meato uretral.",
+      "verso": "**FALSO.** Epispádia = meato **dorsal**.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — O hímen imperfurado é fisiológico na RN.",
+      "verso": "**FALSO.** É malformação; diagnóstico pela inspeção.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "V ou F — Parafimose é urgência.",
+      "verso": "**VERDADEIRO.** Redução manual imediata.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}

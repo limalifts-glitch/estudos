@@ -1,0 +1,426 @@
+{
+  "id": "ictc-antibioticoterapia-2",
+  "materia": "ICTC",
+  "grupo": "Cirurgia: assuntos da prova",
+  "tema": "Antibioticoterapia e infecção em cirurgia",
+  "modulo": "M4",
+  "fonte": "Resumo de antibioticoterapia (ICTC) e questões de concurso",
+  "criadoEm": "2026-12-06",
+  "roteiro": "**Antibioticoprofilaxia: o que mais cai**\n- Indicação depende do **risco** de infecção do sítio cirúrgico (ISC), da **gravidade** se ela ocorrer (ex.: cirurgia cardíaca, prótese) e da **eficácia** da profilaxia naquela cirurgia (ex.: hemorroidectomia: região muito vascularizada, profilaxia não muda o desfecho).\n- Cirurgia **limpa**: em geral **sem** profilaxia, **exceto**: > 70 anos, desnutrição, imunodepressão, urgência, **prótese/tela**, diabetes descompensado, obesidade mórbida, doença valvar, mais de 3 diagnósticos (ASA alto), **esplenectomia**, hérnia incisional volumosa ou multirrecidivada.\n- **Quando**: na **indução anestésica**, **30–60 min antes da incisão** (nível tecidual ativo no momento do corte). **Vancomicina e fluoroquinolonas: até 120 min antes** (infusão lenta).\n- **Droga**: 1ª geração, espectro dirigido à flora esperada: **cefazolina** (meia-vida ~2 h); cólon/anaeróbios: **cefazolina + metronidazol**. Poupar os de última geração; **evitar aminoglicosídeos** (OMS). Alergia a penicilina: vancomicina (ou clindamicina).\n- **Repique**: a cada **2 meias-vidas** (cefazolina: a cada ~4 h) ou se sangramento grande.\n- **Duração**: dose única/durante a cirurgia; **não ultrapassar 24 h**. Prolongar para \"proteger\" drenos, cateteres ou tubos **não** é recomendado. Prótese: no máximo 24–48 h.\n- **Erros comuns**: droga inadequada, **dose cedo demais**, **não repicar**, **prolongar** após a cirurgia.\n- **Fatores de risco de ISC**: extremos de idade, infecção à distância, desnutrição, obesidade, diabetes, irradiação, hipóxia, tabagismo, **hipotermia**; internação pré-operatória longa, **tricotomia na véspera**, uso prévio de antibiótico; contaminação intraoperatória, cirurgia longa, bisturi elétrico em excesso, próteses e drenos, **hemostasia deficiente**.\n- **Antibiótico curativo**: em infecção estabelecida; **controle do foco** (drenar, desbridar) + suporte + antibiótico (empírico de amplo espectro → ajustar pelo antibiograma). Suspender após **48–72 h sem febre, leucócitos < 12.000 sem desvio**, consciência normal. **Abscesso localizado drenado em paciente estável e cirurgia orificial proctológica não precisam de antibiótico.**\n- Interações: **sinergismo** β-lactâmico + aminoglicosídeo; **antagonismo** β-lactâmico (bactericida) + bacteriostático (tetraciclina, cloranfenicol). Toxicidade: aminoglicosídeo (nefro e ototoxicidade), cloranfenicol (aplasia medular).",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Quando deve ser administrada a antibioticoprofilaxia cirúrgica?",
+      "alternativas": [
+        {
+          "texto": "24 horas antes do procedimento",
+          "correta": false
+        },
+        {
+          "texto": "Minutos antes da incisão da pele (na indução anestésica)",
+          "correta": true
+        },
+        {
+          "texto": "Durante o procedimento, após a incisão",
+          "correta": false
+        },
+        {
+          "texto": "Três dias após a cirurgia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Precisa haver **nível tecidual** no momento do corte: 30–60 min antes, na indução.",
+      "tags": [
+        "questões de concurso"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Concurso de residência (Hospital Mário Gatti, 2023)"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Sobre a antibioticoprofilaxia, assinale a correta:",
+      "alternativas": [
+        {
+          "texto": "Preferem-se antibióticos bacteriostáticos",
+          "correta": false,
+          "comentario": "Preferem-se **bactericidas** (cefazolina)."
+        },
+        {
+          "texto": "É raro surgirem cepas resistentes",
+          "correta": false,
+          "comentario": "Todo uso altera a ecologia microbiana e seleciona resistência."
+        },
+        {
+          "texto": "Deve cobrir todos os patógenos possíveis",
+          "correta": false,
+          "comentario": "Cobre a flora **mais provável** do sítio."
+        },
+        {
+          "texto": "A primeira dose deve ser administrada, idealmente, 30 a 60 minutos antes da incisão",
+          "correta": true
+        }
+      ],
+      "tags": [
+        "questões de concurso"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Concurso (Prefeitura de Ervália, 2019)"
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Sobre a antibioticoprofilaxia, assinale a correta:",
+      "alternativas": [
+        {
+          "texto": "Aminoglicosídeos têm a vantagem de níveis teciduais mais precoces",
+          "correta": false,
+          "comentario": "A OMS recomenda **evitar** aminoglicosídeos na profilaxia."
+        },
+        {
+          "texto": "Carbapenêmicos são a primeira escolha",
+          "correta": false,
+          "comentario": "Devem ser **poupados**."
+        },
+        {
+          "texto": "Recomenda-se o uso rotineiro de cefalosporinas de 3ª geração",
+          "correta": false,
+          "comentario": "A rotina é **1ª geração** (cefazolina)."
+        },
+        {
+          "texto": "A administração deve ser feita dentro dos 60 minutos antes da incisão",
+          "correta": true
+        }
+      ],
+      "tags": [
+        "questões de concurso"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Concurso (Santa Casa de Rondonópolis, 2020)"
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "A profilaxia deve ser feita até 1 hora antes da incisão, EXCETO para:",
+      "alternativas": [
+        {
+          "texto": "Cefazolina e cefuroxima, até 30 min antes",
+          "correta": false
+        },
+        {
+          "texto": "Vancomicina e fluoroquinolonas, que podem ser iniciadas até 2 horas antes",
+          "correta": true
+        },
+        {
+          "texto": "Aminoglicosídeos, imediatamente antes da incisão",
+          "correta": false
+        },
+        {
+          "texto": "Penicilinas, após a indução",
+          "correta": false
+        }
+      ],
+      "explicacao": "Vancomicina e fluoroquinolonas exigem **infusão lenta**: começar até 120 min antes.",
+      "tags": [
+        "questões de concurso"
+      ],
+      "dificuldade": "medio",
+      "referencia": "CESPE/Cebraspe, 2018"
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Sobre a antibioticoprofilaxia (recomendações do CDC), assinale a INCORRETA:",
+      "alternativas": [
+        {
+          "texto": "O antibiótico deve ser dado antes da cirurgia para haver concentração adequada na incisão",
+          "correta": false
+        },
+        {
+          "texto": "A profilaxia deve ser mantida por 48 horas após o término da cirurgia para garantir eficácia",
+          "correta": true
+        },
+        {
+          "texto": "A escolha se baseia no procedimento e nos patógenos mais prováveis",
+          "correta": false
+        },
+        {
+          "texto": "A administração tardia reduz a eficácia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Não passar de **24 h**; prolongar só aumenta resistência, *C. difficile* e custo.",
+      "tags": [
+        "questões de concurso"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Concurso (UFSC, 2009)"
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "Em relação à antibioticoprofilaxia, todas estão corretas, EXCETO:",
+      "alternativas": [
+        {
+          "texto": "Está indicada nas situações de maior risco de ISC, como cirurgias potencialmente contaminadas e contaminadas",
+          "correta": false
+        },
+        {
+          "texto": "Está indicada quando o risco é baixo mas as consequências são graves, como cirurgias limpas com prótese",
+          "correta": false
+        },
+        {
+          "texto": "Deve ser feita, idealmente, 30 a 60 minutos antes da incisão",
+          "correta": false
+        },
+        {
+          "texto": "Recomenda-se amplo espectro para cobrir todos os patógenos possíveis",
+          "correta": true
+        }
+      ],
+      "explicacao": "O espectro é **dirigido** à flora esperada.",
+      "tags": [
+        "questões de concurso"
+      ],
+      "dificuldade": "facil",
+      "referencia": "PSU-MG, 2012"
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "A respeito das infecções em cirurgia, é INCORRETO afirmar:",
+      "alternativas": [
+        {
+          "texto": "Mesmo em cirurgias limpas, a profilaxia está indicada em pacientes acima de 70 anos",
+          "correta": false
+        },
+        {
+          "texto": "Toda vez que for detectada infecção de ferida operatória, deve-se iniciar antibioticoterapia",
+          "correta": true
+        },
+        {
+          "texto": "Hipotermia, desnutrição e tabagismo são fatores de risco para infecção do sítio cirúrgico",
+          "correta": false
+        },
+        {
+          "texto": "A profilaxia é recomendada em cirurgias contaminadas",
+          "correta": false
+        }
+      ],
+      "explicacao": "O tratamento da infecção de ferida é **abrir, drenar e fazer curativo**; antibiótico só com celulite extensa ou repercussão sistêmica.",
+      "tags": [
+        "questões de concurso"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Concurso (UFPE, 2009). Gabarito revisado: o material trazia \"A\" e \"C\", mas ambas são verdadeiras; a incorreta é B."
+    },
+    {
+      "id": "q08",
+      "tipo": "multipla",
+      "enunciado": "Sobre a antibioticoprofilaxia, é correto afirmar:",
+      "alternativas": [
+        {
+          "texto": "Deve ser feita em todas as cirurgias",
+          "correta": false
+        },
+        {
+          "texto": "Deve ocorrer no pós-operatório imediato",
+          "correta": false
+        },
+        {
+          "texto": "A escolha deve considerar os microrganismos mais prováveis e a área anatômica",
+          "correta": true
+        },
+        {
+          "texto": "Deve durar no mínimo 72 horas",
+          "correta": false
+        }
+      ],
+      "explicacao": "Profilaxia não é para todas as cirurgias, é **pré-incisão** e dura **≤ 24 h**; o espectro segue a flora da região operada.",
+      "tags": [
+        "questões de concurso"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Concurso (UFMG, 2022)"
+    },
+    {
+      "id": "q09",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Antibiótico curativo",
+      "caso": "Sobre o uso **curativo** de antibióticos em cirurgia:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O controle do foco (drenar abscesso, desbridar) é pilar do tratamento, junto com suporte e antibiótico.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Pode-se suspender o antibiótico após 48–72 h sem febre, com leucócitos < 12.000 sem desvio e consciência normal.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Abscesso localizado drenado em paciente clinicamente estável sempre exige antibiótico.",
+          "resposta": false,
+          "explicacao": "A drenagem basta."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na cirurgia orificial proctológica, com ou sem pus, o antibiótico é obrigatório.",
+          "resposta": false,
+          "explicacao": "Não é necessário."
+        }
+      ],
+      "dificuldade": "medio",
+      "referencia": "Resumo de antibioticoterapia (ICTC)"
+    },
+    {
+      "id": "q10",
+      "tipo": "multipla",
+      "enunciado": "Qual combinação é exemplo de **antagonismo** entre antibióticos?",
+      "alternativas": [
+        {
+          "texto": "Penicilina + gentamicina",
+          "correta": false
+        },
+        {
+          "texto": "Cefalosporina + aminoglicosídeo",
+          "correta": false
+        },
+        {
+          "texto": "Penicilina + tetraciclina",
+          "correta": true
+        },
+        {
+          "texto": "Ciprofloxacino + aminoglicosídeo",
+          "correta": false
+        }
+      ],
+      "explicacao": "Bacteriostático (tetraciclina, cloranfenicol) reduz o efeito do β-lactâmico, que só mata bactérias em multiplicação. β-lactâmico + aminoglicosídeo = **sinergismo**.",
+      "dificuldade": "medio",
+      "referencia": "Resumo de antibioticoterapia (ICTC)"
+    },
+    {
+      "id": "q11",
+      "tipo": "certo_errado",
+      "enunciado": "Em cirurgia de 6 horas com cefazolina, deve-se repicar a dose cerca de 4 horas após a primeira.",
+      "resposta": true,
+      "explicacao": "Repique a cada **2 meias-vidas** (cefazolina ~2 h → 4 h).",
+      "dificuldade": "medio",
+      "referencia": "Resumo de antibioticoterapia (ICTC)"
+    },
+    {
+      "id": "q12",
+      "tipo": "certo_errado",
+      "enunciado": "Manter o antibiótico profilático enquanto houver dreno reduz a infecção.",
+      "resposta": false,
+      "explicacao": "Não é recomendado: só seleciona resistência.",
+      "dificuldade": "facil",
+      "referencia": "Resumo de antibioticoterapia (ICTC)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c-l01",
+      "tipo": "basico",
+      "frente": "Momento da antibioticoprofilaxia?",
+      "verso": "Na **indução**, **30–60 min antes da incisão**.\n\n**Não confunda:** Vanco e quinolonas: até 120 min antes.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-l02",
+      "tipo": "basico",
+      "frente": "Repique da profilaxia?",
+      "verso": "A cada **2 meias-vidas** (cefazolina ~4 h) ou sangramento grande.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-l03",
+      "tipo": "basico",
+      "frente": "Duração máxima da profilaxia?",
+      "verso": "**24 h** (dose única na maioria).\n\n**Não confunda:** Não prolongar por drenos.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-l04",
+      "tipo": "basico",
+      "frente": "Droga padrão da profilaxia? E no cólon?",
+      "verso": "**Cefazolina**; cólon: **cefazolina + metronidazol**.\n\n**Não confunda:** Evitar aminoglicosídeos e 3ª geração de rotina.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-l05",
+      "tipo": "basico",
+      "frente": "Erros mais comuns na profilaxia?",
+      "verso": "Droga errada, **dose muito precoce**, **não repicar**, **prolongar**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-l06",
+      "tipo": "basico",
+      "frente": "Infecção de ferida operatória: tratamento?",
+      "verso": "**Abrir, drenar e curativo**; antibiótico se celulite/sistêmico.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-l07",
+      "tipo": "basico",
+      "frente": "V ou F — A profilaxia deve cobrir todos os patógenos possíveis com amplo espectro.",
+      "verso": "**FALSO.** Espectro **dirigido** à flora provável.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-l08",
+      "tipo": "basico",
+      "frente": "V ou F — Cirurgia limpa em paciente de 75 anos tem indicação de profilaxia.",
+      "verso": "**VERDADEIRO.** Idade > 70 é exceção.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-l09",
+      "tipo": "basico",
+      "frente": "V ou F — Tricotomia na véspera reduz infecção.",
+      "verso": "**FALSO.** Aumenta: fazer só se necessária, **logo antes**, com tricotomizador.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-l10",
+      "tipo": "basico",
+      "frente": "V ou F — Penicilina + tetraciclina é exemplo de sinergismo.",
+      "verso": "**FALSO.** É **antagonismo**; sinergismo: β-lactâmico + aminoglicosídeo.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-l11",
+      "tipo": "basico",
+      "frente": "V ou F — Vancomicina pode ser iniciada até 2 horas antes da incisão.",
+      "verso": "**VERDADEIRO.** Infusão lenta.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}

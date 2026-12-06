@@ -1,0 +1,406 @@
+{
+  "id": "ped-neurologico",
+  "materia": "Semiologia pediátrica",
+  "grupo": "Exame por aparelhos",
+  "tema": "Neurológico na infância",
+  "modulo": "M4",
+  "fonte": "Resumo SCA P2, Revisão SCA e provas antigas de SCA",
+  "criadoEm": "2026-12-06",
+  "roteiro": "**Reflexos primitivos (quando somem)**\n\n| Reflexo | Como pesquisar | Resposta | Some |\n|---|---|---|---|\n| **Sucção** | tocar os lábios | movimentos de sucção | ~2–3 meses (vira voluntária) |\n| **Busca (voracidade)** | tocar a bochecha perto da boca | vira a face para o estímulo | 3–4 meses |\n| **Marcha reflexa** | em pé, apoiado nas axilas | \"dá passos\" | ~2 meses |\n| **Galant** | estimular a pele paravertebral | curva o tronco para o lado | ~2–4 meses |\n| **Moro** | susto, som, queda brusca da cabeça | abre os braços (abdução/extensão, mãos abertas) e depois \"abraça\" | **~6 meses** |\n| **Preensão palmar** | pressão na palma | fecha a mão | ~4–6 meses |\n| **Preensão plantar** | pressão abaixo dos dedos do pé | flexão dos dedos | **9–15 meses** (presente aos 9 meses na prova) |\n| **Tônico-cervical assimétrico** | girar a cabeça | \"esgrimista\" | ~3–4 meses |\n| **Cutâneo-plantar** | estimular a planta | **extensão** (Babinski) até ~1–2 anos | depois **flexão** = normal (aos 3 anos: flexão) |\n\n- Persistência ou assimetria de reflexo primitivo → lesão (plexo braquial, fratura de clavícula, encefalopatia).\n- **Tônus**: RN tem **hipertonia flexora** fisiológica, que diminui até ~6 meses.\n- **Fontanela** anterior fecha **9–18 meses**; posterior até **2 meses**. Abaulada = hipertensão intracraniana; deprimida = desidratação.\n- **Irritação meníngea**: rigidez de nuca, **Kernig**, **Brudzinski** (no lactente, a fontanela abaulada vale mais). **Glasgow pediátrico** usa o choro na resposta verbal.\n- Força 0 a 5. **Gowers** (levantar \"escalando\" as próprias pernas) = fraqueza proximal (Duchenne).\n- Coordenação por brincadeira (pegar objetos, índex-nariz no maior), marcha, equilíbrio (Romberg no escolar).",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Entre os reflexos primitivos, qual é encontrado em um lactente saudável de 9 meses?",
+      "alternativas": [
+        {
+          "texto": "Preensão palmar",
+          "correta": false
+        },
+        {
+          "texto": "Marcha reflexa",
+          "correta": false
+        },
+        {
+          "texto": "Reflexo de Moro",
+          "correta": false
+        },
+        {
+          "texto": "Preensão plantar",
+          "correta": true
+        },
+        {
+          "texto": "Sucção reflexa",
+          "correta": false
+        }
+      ],
+      "explicacao": "A **preensão plantar** é a última a sumir (9–15 meses). As fontes variam (outra questão diz 6 meses), mas para a banca ela está presente aos 9 meses.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "O reflexo presente em uma criança saudável de 3 anos é:",
+      "alternativas": [
+        {
+          "texto": "Reflexo de Moro",
+          "correta": false
+        },
+        {
+          "texto": "Reflexo de preensão plantar",
+          "correta": false
+        },
+        {
+          "texto": "Reflexo tônico-cervical assimétrico",
+          "correta": false
+        },
+        {
+          "texto": "Reflexo cutâneo-plantar em flexão",
+          "correta": true
+        }
+      ],
+      "explicacao": "Após ~1–2 anos o cutâneo-plantar é **em flexão** (normal do pré-escolar ao idoso). Repetiu na 154.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Os reflexos primitivos do RN trazem informações sobre seu estado de saúde. Assinale a correta:",
+      "alternativas": [
+        {
+          "texto": "A sucção reflexa surge quando os lábios são tocados, desencadeando movimentos de sucção dos lábios e da língua",
+          "correta": true
+        },
+        {
+          "texto": "O Moro surge quando se toca a bochecha perto da boca e a criança desloca a face para o estímulo",
+          "correta": false,
+          "comentario": "Isso é o reflexo de **busca** (voracidade)."
+        },
+        {
+          "texto": "Preensão palmar e plantar se obtêm com pressão na palma e **acima** dos dedos do pé",
+          "correta": false,
+          "comentario": "Na plantar, a pressão é feita na **base dos dedos, pela planta**."
+        },
+        {
+          "texto": "O cutâneo-plantar é desencadeado por estímulo brusco, como bater palmas",
+          "correta": false,
+          "comentario": "Isso é o **Moro**."
+        }
+      ],
+      "explicacao": "Sucção reflexa = toque nos lábios.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154). Gabarito revisado: alternativa C adaptada, porque na versão original ela também estava correta (gabarito oficial: A)."
+    },
+    {
+      "id": "b04",
+      "tipo": "caso_clinico",
+      "titulo": "Associe o reflexo à descrição",
+      "caso": "Questão de associação do Moodle (2021).",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "Estímulo na planta: hálux para cima e os outros dedos abertos em leque.",
+          "alternativas": [
+            {
+              "texto": "Babinski (cutâneo-plantar em extensão)",
+              "correta": true
+            },
+            {
+              "texto": "Preensão plantar",
+              "correta": false
+            },
+            {
+              "texto": "Moro",
+              "correta": false
+            },
+            {
+              "texto": "Marcha reflexa",
+              "correta": false
+            }
+          ],
+          "explicacao": "Normal no lactente até ~1–2 anos."
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "Toque do dedo do examinador na planta provoca flexão em massa dos dedos, que persiste até retirar o estímulo.",
+          "alternativas": [
+            {
+              "texto": "Babinski",
+              "correta": false
+            },
+            {
+              "texto": "Preensão plantar",
+              "correta": true
+            },
+            {
+              "texto": "Galant",
+              "correta": false
+            },
+            {
+              "texto": "Sucção",
+              "correta": false
+            }
+          ],
+          "explicacao": "Banca: some aos 6 meses nesta questão (outras fontes: 9–15 meses)."
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "Desencadeado por susto ou movimento brusco: abre os braços com as palmas para cima e depois os fecha.",
+          "alternativas": [
+            {
+              "texto": "Moro",
+              "correta": true
+            },
+            {
+              "texto": "Tônico-cervical",
+              "correta": false
+            },
+            {
+              "texto": "Busca",
+              "correta": false
+            },
+            {
+              "texto": "Landau",
+              "correta": false
+            }
+          ],
+          "explicacao": "Some ~6 meses."
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "Primitivo, desaparece por volta de 2 meses (torna-se voluntário) e é importante para o aleitamento.",
+          "alternativas": [
+            {
+              "texto": "Sucção reflexa",
+              "correta": true
+            },
+            {
+              "texto": "Moro",
+              "correta": false
+            },
+            {
+              "texto": "Preensão palmar",
+              "correta": false
+            },
+            {
+              "texto": "Marcha",
+              "correta": false
+            }
+          ]
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "Em pé, apoiado nas axilas, ergue uma perna como se andasse; some até 2 meses.",
+          "alternativas": [
+            {
+              "texto": "Marcha reflexa",
+              "correta": true
+            },
+            {
+              "texto": "Galant",
+              "correta": false
+            },
+            {
+              "texto": "Babinski",
+              "correta": false
+            },
+            {
+              "texto": "Moro",
+              "correta": false
+            }
+          ]
+        }
+      ],
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Lactente de 4 meses com Moro **assimétrico** (o braço direito não abre). Hipóteses:",
+      "alternativas": [
+        {
+          "texto": "Normal para a idade",
+          "correta": false
+        },
+        {
+          "texto": "Lesão do plexo braquial ou fratura de clavícula à direita",
+          "correta": true
+        },
+        {
+          "texto": "Hipertonia fisiológica",
+          "correta": false
+        },
+        {
+          "texto": "Meningite",
+          "correta": false
+        }
+      ],
+      "explicacao": "Assimetria de reflexo primitivo = lesão periférica ou central do lado que não responde.",
+      "dificuldade": "medio"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Escolar com febre, cefaleia e vômitos. Ao fletir passivamente o pescoço, ele flete os quadris e joelhos. Qual sinal?",
+      "alternativas": [
+        {
+          "texto": "Kernig",
+          "correta": false
+        },
+        {
+          "texto": "Brudzinski",
+          "correta": true
+        },
+        {
+          "texto": "Lasègue",
+          "correta": false
+        },
+        {
+          "texto": "Gowers",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Brudzinski** (nucal). Kernig = dor/resistência ao estender o joelho com quadril fletido.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q03",
+      "tipo": "certo_errado",
+      "enunciado": "A fontanela anterior fecha normalmente entre 9 e 18 meses.",
+      "resposta": true,
+      "explicacao": "A posterior fecha até ~2 meses.",
+      "dificuldade": "facil"
+    },
+    {
+      "id": "q04",
+      "tipo": "certo_errado",
+      "enunciado": "O sinal de Gowers indica fraqueza da musculatura distal.",
+      "resposta": false,
+      "explicacao": "Indica fraqueza **proximal** (cintura pélvica), típica de Duchenne.",
+      "tags": [
+        "palavra trocada"
+      ],
+      "dificuldade": "medio"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Reflexo primitivo presente aos 9 meses?",
+      "verso": "**Preensão plantar.**\n\n**Não confunda:** Moro, marcha e preensão palmar já sumiram.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Cutâneo-plantar normal aos 3 anos?",
+      "verso": "**Em flexão.**\n\n**Não confunda:** Babinski (extensão) é normal só até ~1–2 anos.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "Moro some quando?",
+      "verso": "**~6 meses.**",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "Tocar a bochecha e o bebê virar a boca para o lado é?",
+      "verso": "Reflexo de **busca**.\n\n**Não confunda:** Não é Moro nem sucção.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Gowers positivo indica?",
+      "verso": "Fraqueza **proximal** (Duchenne).",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "Fechamento das fontanelas?",
+      "verso": "Anterior **9–18 meses**; posterior até **2 meses**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — O reflexo cutâneo-plantar é desencadeado por bater palmas.",
+      "verso": "**FALSO.** Estímulo sonoro/brusco desencadeia o **Moro**.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — A marcha reflexa desaparece por volta dos 2 meses.",
+      "verso": "**VERDADEIRO.** Sucção, marcha e Galant somem cedo (~2 meses); Moro ~6 m; preensão plantar por último.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — O RN normal tem hipotonia global.",
+      "verso": "**FALSO.** Tem **hipertonia flexora** fisiológica.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c10",
+      "tipo": "basico",
+      "frente": "V ou F — O reflexo de Moro se transforma em atividade voluntária.",
+      "verso": "**FALSO.** Ele **desaparece**.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c11",
+      "tipo": "basico",
+      "frente": "V ou F — No Glasgow pediátrico, a resposta verbal é avaliada pelo choro.",
+      "verso": "**VERDADEIRO.** Choro adequado, consolável ou não, gemência.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}

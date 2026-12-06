@@ -1,0 +1,276 @@
+{
+  "id": "ped-crescimento",
+  "materia": "Semiologia pediátrica",
+  "grupo": "Consulta, crescimento e desenvolvimento",
+  "tema": "Crescimento infantil",
+  "modulo": "M4",
+  "fonte": "Prática PED, simulação da prova prática e Revisão SCA",
+  "criadoEm": "2026-12-06",
+  "roteiro": "| Medida | Como | Até / desde |\n|---|---|---|\n| **Peso** | **balança pediátrica**, criança **deitada/sentada e despida** | até **2 anos ou ~15–16 kg**; depois balança de plataforma, roupas leves, descalça |\n| **Comprimento** | deitado no **antropômetro (estadiômetro) de mesa**, 2 pessoas | **até 2 anos** |\n| **Altura** | **estadiômetro de parede**, de pé, \"posição de soldado\", calcanhares, nádegas, escápulas e occipício encostados (4 pontos) | **a partir de 2 anos** |\n| **PC** | fita inextensível na maior circunferência: **glabela**, acima das orelhas, **proeminência occipital**; medir **3 vezes e ficar com a maior** (não a média) | até 2 anos |\n| PT | na linha dos **mamilos** | até 2 anos |\n\n- PC ao nascer ~**35 cm**; microcefalia < 32 cm (termo) ou < −2 DP na curva.\n- **Curvas da OMS** (Caderneta): peso/idade, comprimento/estatura/idade, IMC/idade, PC/idade.\n- Classificação por escore-z (IMC/idade, < 5 anos): < −3 magreza acentuada · −3 a −2 magreza · −2 a +1 **eutrofia** · +1 a +2 **risco de sobrepeso** · +2 a +3 sobrepeso · > +3 obesidade. (5–10 anos: +1 a +2 sobrepeso, +2 a +3 obesidade, > +3 obesidade grave.)\n- Estatura/idade: < −3 muito baixa · −3 a −2 baixa · ≥ −2 **adequada**. Peso/idade (< 10 anos): < −3 muito baixo · −3 a −2 baixo · −2 a +2 **adequado** · > +2 elevado.\n- No **prematuro**, plotar pela **idade corrigida**.",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "caso_clinico",
+      "titulo": "Estação: lactente de 1 ano (idade corrigida)",
+      "caso": "Lactente de 1 ano e 2 meses, ex-prematuro de 32 semanas. Peso 11,5 kg; comprimento 78 cm; IMC 18,9 kg/m². Ao plotar na idade corrigida (1 ano): IMC entre z +1 e +2; comprimento entre 0 e +2; peso entre 0 e +2; PC 46 cm entre 0 e +2.",
+      "subquestoes": [
+        {
+          "tipo": "multipla",
+          "enunciado": "Classificação do IMC/idade:",
+          "alternativas": [
+            {
+              "texto": "Eutrofia",
+              "correta": false
+            },
+            {
+              "texto": "Risco de sobrepeso",
+              "correta": true
+            },
+            {
+              "texto": "Sobrepeso",
+              "correta": false
+            },
+            {
+              "texto": "Obesidade",
+              "correta": false
+            }
+          ],
+          "explicacao": "Menores de 5 anos: z entre +1 e +2 = **risco de sobrepeso**."
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "Classificação do comprimento/idade:",
+          "alternativas": [
+            {
+              "texto": "Baixa estatura",
+              "correta": false
+            },
+            {
+              "texto": "Comprimento adequado para a idade",
+              "correta": true
+            },
+            {
+              "texto": "Alta estatura",
+              "correta": false
+            },
+            {
+              "texto": "Muito baixa",
+              "correta": false
+            }
+          ],
+          "explicacao": "≥ −2 z = adequado."
+        },
+        {
+          "tipo": "multipla",
+          "enunciado": "Como medir o PC?",
+          "alternativas": [
+            {
+              "texto": "Fita na altura das sobrancelhas, uma medida",
+              "correta": false
+            },
+            {
+              "texto": "Fita na glabela, acima das orelhas e na proeminência occipital, 3 medidas, registrar a maior",
+              "correta": true
+            },
+            {
+              "texto": "Fita sobre as orelhas, fazer a média de 3",
+              "correta": false
+            },
+            {
+              "texto": "Com o paquímetro",
+              "correta": false
+            }
+          ],
+          "explicacao": "Nunca faça a média."
+        }
+      ],
+      "dificuldade": "medio",
+      "referencia": "Simulação de prova prática de SCA e Prática PED (monitoria)"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Até quando a criança é pesada na balança pediátrica e medida deitada?",
+      "alternativas": [
+        {
+          "texto": "Até 6 meses",
+          "correta": false
+        },
+        {
+          "texto": "Até 2 anos (ou cerca de 15–16 kg na balança)",
+          "correta": true
+        },
+        {
+          "texto": "Até 5 anos",
+          "correta": false
+        },
+        {
+          "texto": "Até conseguir ficar de pé",
+          "correta": false
+        }
+      ],
+      "explicacao": "Depois, balança de plataforma e estadiômetro de parede.",
+      "dificuldade": "facil",
+      "referencia": "Simulação de prova prática de SCA e Prática PED (monitoria)"
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Pré-escolar de 4 anos com IMC/idade entre z +2 e +3. Classificação:",
+      "alternativas": [
+        {
+          "texto": "Risco de sobrepeso",
+          "correta": false
+        },
+        {
+          "texto": "Sobrepeso",
+          "correta": true
+        },
+        {
+          "texto": "Obesidade",
+          "correta": false
+        },
+        {
+          "texto": "Eutrofia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Em < 5 anos: +2 a +3 = sobrepeso (> +3 obesidade).",
+      "dificuldade": "medio",
+      "referencia": "Tabela de índices antropométricos (Revisão SCA)"
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Escolar de 8 anos com IMC/idade entre z +2 e +3. Classificação:",
+      "alternativas": [
+        {
+          "texto": "Sobrepeso",
+          "correta": false
+        },
+        {
+          "texto": "Obesidade",
+          "correta": true
+        },
+        {
+          "texto": "Obesidade grave",
+          "correta": false
+        },
+        {
+          "texto": "Risco de sobrepeso",
+          "correta": false
+        }
+      ],
+      "explicacao": "De **5 a 10 anos** muda: +1 a +2 sobrepeso; **+2 a +3 obesidade**; > +3 obesidade grave.",
+      "tags": [
+        "palavra trocada"
+      ],
+      "dificuldade": "dificil",
+      "referencia": "Tabela de índices antropométricos (Revisão SCA)"
+    },
+    {
+      "id": "q05",
+      "tipo": "certo_errado",
+      "enunciado": "A altura com estadiômetro de parede é usada a partir dos 2 anos, com calcanhares, nádegas, escápulas e occipício encostados.",
+      "resposta": true,
+      "explicacao": "Posição de soldado.",
+      "dificuldade": "facil",
+      "referencia": "Simulação de prova prática de SCA e Prática PED (monitoria)"
+    },
+    {
+      "id": "q06",
+      "tipo": "certo_errado",
+      "enunciado": "Ao medir o PC três vezes, registra-se a média das medidas.",
+      "resposta": false,
+      "explicacao": "Registra-se a **maior** medida.",
+      "tags": [
+        "palavra trocada"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Simulação de prova prática de SCA e Prática PED (monitoria)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c01",
+      "tipo": "basico",
+      "frente": "Comprimento × altura: qual instrumento e idade?",
+      "verso": "Comprimento: **antropômetro de mesa, deitado, até 2 anos**. Altura: **estadiômetro de parede, a partir de 2 anos**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c02",
+      "tipo": "basico",
+      "frente": "Referências para medir o PC?",
+      "verso": "**Glabela, acima das orelhas, proeminência occipital**; 3 medidas, a **maior**.\n\n**Não confunda:** Nunca a média.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c03",
+      "tipo": "basico",
+      "frente": "IMC z +1 a +2 em menor de 5 anos?",
+      "verso": "**Risco de sobrepeso.**\n\n**Não confunda:** Em 5–10 anos, z +1 a +2 = sobrepeso.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c04",
+      "tipo": "basico",
+      "frente": "PC ao nascer no termo?",
+      "verso": "~**35 cm**.\n\n**Não confunda:** Microcefalia < 32 cm.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c05",
+      "tipo": "basico",
+      "frente": "Prematuro: plota-se a curva por qual idade?",
+      "verso": "**Idade corrigida.**",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c06",
+      "tipo": "basico",
+      "frente": "V ou F — A balança pediátrica é usada até ~15–16 kg, com a criança despida.",
+      "verso": "**VERDADEIRO.** Depois, balança de plataforma com roupas leves.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c07",
+      "tipo": "basico",
+      "frente": "V ou F — O perímetro torácico é medido na linha dos mamilos.",
+      "verso": "**VERDADEIRO.** Rotina até 2 anos, como o PC.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c08",
+      "tipo": "basico",
+      "frente": "V ou F — Estatura/idade entre −3 e −2 z é estatura adequada.",
+      "verso": "**FALSO.** É **baixa estatura**; adequada é ≥ −2.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c09",
+      "tipo": "basico",
+      "frente": "V ou F — Em criança de 8 anos, IMC z +2 a +3 é sobrepeso.",
+      "verso": "**FALSO.** De 5 a 10 anos, +2 a +3 = **obesidade**.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}
