@@ -1,0 +1,580 @@
+{
+  "id": "ictc-pre-operatorio-2",
+  "materia": "ICTC",
+  "grupo": "Cirurgia: assuntos da prova",
+  "tema": "Cuidados pré-operatórios",
+  "modulo": "M4",
+  "fonte": "Aula de Avaliação e preparo pré-operatório (ICTC UFPE, 2026)",
+  "criadoEm": "2026-12-08",
+  "roteiro": "**Avaliação e preparo pré-operatório (aula da disciplina, baseada no Sabiston 22ª ed.)**\n\n**Objetivos:** avaliar o paciente, **identificar e compensar comorbidades**, reconhecer os riscos cirúrgicos e adotar medidas de prevenção. Riscos a somar: **do paciente** (idade, comorbidades), **da doença** e **do procedimento** (porte).\n\n**Risco do procedimento**\n| Risco | Características | Exemplos |\n|---|---|---|\n| Baixo | pouca agressão e perda sanguínea, curta duração | herniorrafia inguinal, colecistectomia laparoscópica, artroscopia |\n| Intermediário | agressão e sangramento moderados, pode abrir cavidade | colectomia eletiva, gastrectomia, nefrectomia |\n| Alto | grande agressão, sangramento e duração | pancreatoduodenectomia, hepatectomia maior, transplantes |\n\n**Classificação ASA**\n| ASA | Definição | Exemplo |\n|---|---|---|\n| I | saudável | jovem sem comorbidades |\n| II | doença sistêmica **leve**, sem limitação funcional | HAS ou DM bem controlados |\n| III | doença sistêmica **grave**, com limitação, não incapacitante | IC estável, **DPOC moderada a grave** |\n| IV | doença grave que é **ameaça constante à vida** | IC descompensada, DRC em diálise |\n| V | moribundo, sem expectativa de sobreviver 24 h sem a cirurgia | choque séptico |\n| VI | morte encefálica | doador de órgãos |\n\n**Capacidade funcional (METs):** 1 MET = repouso; caminhar no plano a 4 km/h ≈ 3 METs; **subir um lance de escadas ≈ 4 METs**. **≥ 4 METs = menor risco** cardiovascular; < 4 METs = maior risco. Avaliar pela história ou pelo questionário **DASI**.\n**RCRI (Lee):** 1 ponto cada: cirurgia de alto risco, doença coronariana, IC, AVC/AIT, creatinina > 2 mg/dL, DM em uso de insulina.\n**Goldman:** idade > 70 (5), IAM < 6 meses (10), **B3 ou estase jugular (11, o maior peso)**, estenose aórtica grave (3), arritmia no ECG (7), creatinina > 3 (3), cirurgia de grande porte (3). Classes: I 0–5 (~0,7%), II 6–12 (~7%), III 13–25 (~14%), IV ≥ 26 (~78%).\n\n**Exames:** paciente saudável, ASA I, cirurgia de baixo risco → **não pedir exames de rotina**. Pedir de forma **seletiva**: comorbidade, alteração na história/exame, ASA ≥ II, cirurgia de médio/grande porte ou com sangramento. *\"Solicite um exame apenas quando o resultado puder mudar a conduta.\"* (Bateria de rotina para todos é prática antiga, dos anos 70–80.)\n- Cardiopatia: ECG, ecocardiograma (suspeita de disfunção, valvopatia, dispneia), troponina/BNP selecionados.\n- Pneumopatia: radiografia de tórax, espirometria, gasometria.\n- Nefropatia: creatinina/TFG, eletrólitos, EAS.\n\n**Nutrição:** desnutrição = perda > 5% em 1 mês ou > 10% em 6 meses, perda de massa muscular, ingesta < 50–75% por > 1–2 semanas; albumina < 3,5 g/dL, linfócitos < 1.500/mm³, transferrina < 250 mg/dL. Dieta **enteral preferencial**; parenteral (central) se obstrução intestinal com previsão > 10 dias; imunonutrição (glutamina, arginina).\n\n**Jejum (paciente saudável, cirurgia eletiva)**\n| Ingestão | Jejum mínimo |\n|---|---|\n| Líquidos claros (água, suco sem polpa, chá) | **2 h** |\n| Maltodextrina/bebida com carboidrato | **2 h** |\n| Leite materno | 4 h |\n| Fórmula infantil, leite não humano | 6 h |\n| Refeição leve (torrada, chá) | **6 h** |\n| Refeição gordurosa / carne | **8 h** |\n\n**Medicamentos**\n| Suspender | Quando |\n|---|---|\n| Antiagregantes (AAS, clopidogrel, prasugrel, ticagrelor) | 5–7 dias antes (AAS pode ser mantido em algumas situações) |\n| Varfarina | 5 dias antes |\n| DOACs (rivaroxabana, apixabana, dabigatrana) | 1–2 dias antes (conforme sangramento e função renal) |\n| HBPM | profilática 12 h antes; terapêutica 24 h antes |\n| **Inibidores de SGLT2** (dapagliflozina, empagliflozina) | **3–4 dias antes** (risco de **cetoacidose euglicêmica**) |\n| Metformina, sulfonilureias | **no dia** da cirurgia |\n\n**Manter:** betabloqueadores (não suspender abruptamente), bloqueadores de canal de cálcio, outros anti-hipertensivos (ajustar), broncodilatadores/corticoide inalatório, levotiroxina, **antiepilépticos** (tomar na manhã da cirurgia com pouca água).\n\n**Profilaxia de TEV (Caprini)**\n- 1 ponto: idade 41–60, cirurgia pequena (< 45 min), varizes, IMC > 25, DPOC, acamado.\n- 2 pontos: 61–74 anos, cirurgia grande (> 45 min) ou laparoscópica > 45 min, neoplasia, gesso em MI.\n- 3 pontos: **≥ 75 anos**, TVP/TEP prévia, trombofilia, neoplasia em atividade/quimioterapia, AVC (< 1 mês), trauma múltiplo, fratura de quadril/pelve/MMII (< 1 mês).\n- 5 pontos: **artroplastia eletiva de quadril/joelho**, **lesão medular aguda** (< 1 mês).\n- (Na tabela original de Caprini, fratura, AVC e trauma múltiplo valem 5; aqui segue a tabela da aula.)\n| Risco | TVP sem profilaxia | Conduta | Duração |\n|---|---|---|---|\n| Baixo (0–2) | < 1% | deambulação precoce, hidratação | — |\n| Moderado (3–4) | 1–3% | HNF 5.000 UI 2x/dia ou HBPM profilática | ≥ 7–10 dias |\n| Alto (≥ 5) | 3–6% | HNF 5.000 UI 3x/dia ou HBPM + métodos mecânicos | ≥ 7–10 dias; **até 28 dias** em cirurgia oncológica abdominal/pélvica de grande porte |\nInsuficiência renal: ajustar HBPM ou preferir HNF. Alto risco de sangramento: começar com profilaxia **mecânica**.\n\n**Grau de contaminação (CDC/NHSN)**\n| Classe | Características | Exemplos | Risco de ISC |\n|---|---|---|---|\n| I Limpa | sem inflamação, sem abrir tratos | herniorrafia, tireoidectomia | < 2% |\n| II Potencialmente contaminada | abertura **controlada** de trato digestivo, respiratório, genital ou urinário | **colecistectomia eletiva**, colectomia com preparo | < 10% |\n| III Contaminada | abertura com contaminação significativa, inflamação aguda **não purulenta**, ferida traumática recente | apendicite aguda sem perfuração, colectomia por diverticulite | ≈ 20% |\n| IV Infectada (suja) | infecção estabelecida, pus, tecido necrótico, víscera perfurada | **apendicite perfurada com abscesso**, perfuração com peritonite | > 40% |\n\n**Antibioticoprofilaxia (cefazolina):** indicar em limpa **com prótese/tela de risco**, potencialmente contaminada, contaminada e procedimentos com alto risco de ISC. Não indicar em limpa sem prótese (hérnia sem tela, tireoide, mama). Hérnia inguinal com tela em paciente de baixo risco: **não** é rotina (considerar em imunossuprimido, diabetes, obesidade, desnutrição, corticoide, neoplasia).\n- Dose: **1 g (< 120 kg) / 2 g (≥ 120 kg)** IV, **30–60 min antes da incisão**; repetir a dose se cirurgia **> 4 h** ou perda sanguínea **> 1.500 mL**; **dose única** na maioria; **não passar de 24 h**.\n- Alergia: clindamicina 600 mg ou vancomicina 15 mg/kg (infusão lenta); se precisar de Gram-negativo, associar aztreonam ou gentamicina.",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Homem de 68 anos, com **DPOC moderada a grave**, controlada, clinicamente estável e em tratamento regular, sem exacerbação atual, será submetido a colectomia eletiva por neoplasia de cólon. De acordo com a classificação do estado físico da ASA, esse paciente é:",
+      "alternativas": [
+        {
+          "texto": "ASA I",
+          "correta": false
+        },
+        {
+          "texto": "ASA II",
+          "correta": false
+        },
+        {
+          "texto": "ASA III",
+          "correta": true
+        },
+        {
+          "texto": "ASA IV",
+          "correta": false
+        },
+        {
+          "texto": "ASA V",
+          "correta": false
+        }
+      ],
+      "explicacao": "Doença sistêmica **grave** com limitação funcional, mas não incapacitante e sem ameaça constante à vida = **ASA III**. ASA II seria doença leve bem controlada (HAS, DM); ASA IV, doença que ameaça a vida (IC descompensada).",
+      "tags": [
+        "questão da aula"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Aula de Avaliação e preparo pré-operatório (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Homem de 67 anos fará ressecção de neoplasia em caráter eletivo. Realiza atividades domésticas leves, toma banho e se veste sozinho, caminha no plano a 3–4 km/h por curtas distâncias, mas **não consegue subir um lance de escadas** sem interromper por dispneia. Qual a classificação da capacidade funcional e sua implicação?",
+      "alternativas": [
+        {
+          "texto": "Capacidade funcional ≥ 4 METs, indicando menor risco cardiovascular",
+          "correta": false
+        },
+        {
+          "texto": "Capacidade funcional < 4 METs, indicando maior risco cardiovascular perioperatório",
+          "correta": true
+        },
+        {
+          "texto": "Capacidade funcional ≥ 4 METs, sem impacto no risco",
+          "correta": false
+        },
+        {
+          "texto": "Capacidade funcional < 4 METs, sem impacto no risco",
+          "correta": false
+        },
+        {
+          "texto": "Capacidade funcional ≥ 4 METs, porém com indicação de testes adicionais",
+          "correta": false
+        }
+      ],
+      "explicacao": "Caminhar no plano ≈ 3 METs; subir um lance de escadas ≈ **4 METs**. Quem não chega a 4 METs tem **maior risco** cardiovascular perioperatório.",
+      "tags": [
+        "questão da aula"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Aula de Avaliação e preparo pré-operatório (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Homem de 28 anos, saudável, **ASA I**, assintomático, sem medicamentos, exame físico normal e boa capacidade funcional, será submetido a herniorrafia inguinal eletiva. Qual a conduta mais adequada quanto aos exames pré-operatórios?",
+      "alternativas": [
+        {
+          "texto": "Hemograma, glicemia, creatinina e eletrólitos",
+          "correta": false
+        },
+        {
+          "texto": "Hemograma e coagulograma",
+          "correta": false
+        },
+        {
+          "texto": "ECG por causa do procedimento anestésico",
+          "correta": false
+        },
+        {
+          "texto": "Radiografia de tórax e ECG",
+          "correta": false
+        },
+        {
+          "texto": "Não solicitar exames de rotina na ausência de indicação clínica",
+          "correta": true
+        }
+      ],
+      "explicacao": "Paciente saudável + cirurgia de baixo risco: exames de rotina **não** são necessários (Sabiston 22ª ed.). Só peça o que pode mudar a conduta.",
+      "tags": [
+        "questão da aula"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Aula de Avaliação e preparo pré-operatório (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Mulher de 45 anos, ASA I, fará colecistectomia videolaparoscópica eletiva às **10 h**. Na véspera, às **22 h**, comeu uma refeição leve (torradas e suco sem polpa). Às **7 h** ingeriu 200 mL de água. Está assintomática. Qual a conduta em relação ao jejum?",
+      "alternativas": [
+        {
+          "texto": "Adiar, pois o jejum mínimo de líquidos claros é de 6 horas",
+          "correta": false
+        },
+        {
+          "texto": "Adiar, pois o jejum mínimo de sólidos é de 8 horas",
+          "correta": false
+        },
+        {
+          "texto": "Manter a cirurgia, pois o jejum está adequado",
+          "correta": true
+        },
+        {
+          "texto": "Permitir 200 mL de maltodextrina até 1 hora antes da cirurgia",
+          "correta": false
+        },
+        {
+          "texto": "Dar maltodextrina às 8 h e adiar o procedimento",
+          "correta": false
+        }
+      ],
+      "explicacao": "Refeição leve exige **6 h** (ela tem 12 h); água (líquido claro) exige **2 h** (ela tem 3 h). Jejum adequado. A aula discutiu um recurso sobre \"na véspera, às 22 h\": foi **indeferido**, pois a expressão se refere à noite anterior à cirurgia.",
+      "tags": [
+        "questão da aula"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Aula de Avaliação e preparo pré-operatório (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Homem de 62 anos, com DM2 em uso de **metformina** e **empagliflozina**, fará cirurgia abdominal eletiva. Qual o manejo pré-operatório desses antidiabéticos?",
+      "alternativas": [
+        {
+          "texto": "Manter ambos, inclusive na manhã da cirurgia",
+          "correta": false
+        },
+        {
+          "texto": "Suspender a metformina no dia da cirurgia e o inibidor de SGLT2 previamente (3–4 dias), pelo risco de cetoacidose euglicêmica",
+          "correta": true
+        },
+        {
+          "texto": "Suspender ambos sete dias antes",
+          "correta": false
+        },
+        {
+          "texto": "Suspender só a metformina três dias antes e manter a empagliflozina",
+          "correta": false
+        },
+        {
+          "texto": "Trocar obrigatoriamente ambos por insulina sete dias antes",
+          "correta": false
+        }
+      ],
+      "explicacao": "**iSGLT2: suspender 3–4 dias antes** (cetoacidose **euglicêmica**). Metformina e sulfonilureias: suspender **no dia**.",
+      "tags": [
+        "questão da aula"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Aula de Avaliação e preparo pré-operatório (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "Homem de 58 anos, previamente hígido, com dor abdominal há 72 h, febre e irritação peritoneal. A TC mostra apêndice espessado com realce parietal e **coleção periapendicular** (apendicite aguda complicada). Pela classificação do grau de contaminação, a cirurgia é:",
+      "alternativas": [
+        {
+          "texto": "Limpa, risco de ISC < 2%",
+          "correta": false
+        },
+        {
+          "texto": "Potencialmente contaminada, risco < 10%",
+          "correta": false
+        },
+        {
+          "texto": "Contaminada, risco ≈ 20%",
+          "correta": false
+        },
+        {
+          "texto": "Infectada, risco de ISC > 40%",
+          "correta": true
+        },
+        {
+          "texto": "Não é possível classificar com essas informações",
+          "correta": false
+        }
+      ],
+      "explicacao": "Infecção já estabelecida (abscesso/coleção, perfuração) = **classe IV, infectada**, risco > 40%. Apendicite aguda **sem** perfuração seria contaminada (III).",
+      "tags": [
+        "questão da aula"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Aula de Avaliação e preparo pré-operatório (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "Homem de 65 anos, 82 kg, fará colectomia eletiva por adenocarcinoma de cólon, sem alergias e sem infecção. A cirurgia deve durar cerca de **5 horas**. Qual a conduta em relação à antibioticoprofilaxia?",
+      "alternativas": [
+        {
+          "texto": "Não fazer profilaxia, pois não há infecção estabelecida",
+          "correta": false
+        },
+        {
+          "texto": "Cefazolina após a incisão e manter por 2 dias",
+          "correta": false
+        },
+        {
+          "texto": "Cefazolina 30–60 min antes da incisão, sem repique",
+          "correta": false
+        },
+        {
+          "texto": "Cefazolina 30–60 min antes da incisão e nova dose intraoperatória após 4 horas",
+          "correta": true
+        },
+        {
+          "texto": "Cefazolina 24 horas antes e manter por 48 horas após",
+          "correta": false
+        }
+      ],
+      "explicacao": "Dose 30–60 min antes da incisão (2 g só se ≥ 120 kg) e **repique se a cirurgia passar de 4 h** ou sangrar > 1.500 mL. Na prática de colectomia, associa-se metronidazol para anaeróbios.",
+      "tags": [
+        "questão da aula"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Aula de Avaliação e preparo pré-operatório (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q08",
+      "tipo": "multipla",
+      "enunciado": "No índice de risco cardíaco de **Goldman**, o fator com **maior pontuação** isolada é:",
+      "alternativas": [
+        {
+          "texto": "Idade > 70 anos",
+          "correta": false
+        },
+        {
+          "texto": "Infarto do miocárdio há menos de 6 meses",
+          "correta": false
+        },
+        {
+          "texto": "Terceira bulha ou estase jugular",
+          "correta": true
+        },
+        {
+          "texto": "Estenose aórtica grave",
+          "correta": false
+        },
+        {
+          "texto": "Cirurgia intraperitoneal",
+          "correta": false
+        }
+      ],
+      "explicacao": "B3/estase jugular (sinais de IC) = **11 pontos**; IAM < 6 meses = 10; arritmia = 7; idade > 70 = 5; estenose aórtica, creatinina > 3 e grande porte = 3.",
+      "dificuldade": "medio",
+      "referencia": "Aula de Avaliação e preparo pré-operatório (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q09",
+      "tipo": "multipla",
+      "enunciado": "Paciente de 70 anos com câncer gástrico fará gastrectomia (cirurgia > 45 min). Pelo escore de **Caprini**, qual é a pontuação e a conduta de profilaxia de TEV?",
+      "alternativas": [
+        {
+          "texto": "2 pontos: apenas deambulação precoce",
+          "correta": false
+        },
+        {
+          "texto": "4 pontos: profilaxia farmacológica por pelo menos 7–10 dias",
+          "correta": false
+        },
+        {
+          "texto": "7 pontos (alto risco): HNF 3x/dia ou HBPM + métodos mecânicos, considerando estender até 28 dias",
+          "correta": true
+        },
+        {
+          "texto": "5 pontos: apenas compressão pneumática",
+          "correta": false
+        },
+        {
+          "texto": "1 ponto: sem profilaxia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Idade 61–74 (2) + cirurgia de grande porte > 45 min (2) + neoplasia em atividade (3) = 7 → **alto risco (≥ 5)**: farmacológica + mecânica; em cirurgia oncológica abdominal de grande porte, **estender até 28 dias**.",
+      "dificuldade": "dificil",
+      "referencia": "Aula de Avaliação e preparo pré-operatório (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q10",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Manejo de medicamentos no pré-operatório",
+      "caso": "Julgue cada conduta para uma cirurgia eletiva de médio porte:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Suspender o betabloqueador na véspera para evitar bradicardia intraoperatória.",
+          "resposta": false,
+          "explicacao": "Betabloqueador é **mantido**; a suspensão abrupta causa rebote (taquicardia, isquemia)."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Suspender a varfarina 5 dias antes.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Suspender rivaroxabana ou apixabana 1–2 dias antes, conforme risco de sangramento e função renal.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Suspender o antiepiléptico no dia da cirurgia por causa do jejum.",
+          "resposta": false,
+          "explicacao": "Antiepilépticos são **mantidos**, tomados na manhã da cirurgia com pequeno volume de água."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Enoxaparina em dose terapêutica deve ser suspensa 24 h antes; em dose profilática, 12 h antes.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Clopidogrel deve ser suspenso 5–7 dias antes, quando o risco de sangramento justificar.",
+          "resposta": true
+        }
+      ],
+      "dificuldade": "medio",
+      "referencia": "Aula de Avaliação e preparo pré-operatório (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q11",
+      "tipo": "discursiva",
+      "enunciado": "Cite os tempos mínimos de jejum para paciente saudável em cirurgia eletiva: líquidos claros, maltodextrina, leite materno, fórmula/leite não humano, refeição leve e refeição gordurosa.",
+      "gabarito": "Líquidos claros **2 h**; maltodextrina **2 h**; leite materno **4 h**; fórmula/leite não humano **6 h**; refeição leve **6 h**; refeição gordurosa/carne **8 h**. Em urgência, obstrução ou gastroparesia, individualizar (estômago cheio).",
+      "referencia": "Aula de Avaliação e preparo pré-operatório (ICTC UFPE, 2026)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c-p01",
+      "tipo": "basico",
+      "frente": "Paciente com IC estável ou DPOC moderada a grave, sem descompensação: qual ASA?",
+      "verso": "**ASA III** (doença sistêmica grave, com limitação, não incapacitante).\n\n**Não confunda:** ASA II = doença **leve** bem controlada; ASA IV = **ameaça constante à vida** (IC descompensada, DRC dialítica).",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p02",
+      "tipo": "basico",
+      "frente": "ASA V e ASA VI: definições.",
+      "verso": "V = **moribundo**, sem expectativa de sobreviver 24 h (ex.: choque séptico). VI = **morte encefálica** (doador de órgãos).",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p03",
+      "tipo": "basico",
+      "frente": "Qual atividade corresponde a 4 METs e qual o significado na avaliação pré-operatória?",
+      "verso": "**Subir um lance de escadas** (≈ 4 METs). ≥ 4 METs = **menor** risco cardiovascular.\n\n**Não confunda:** Caminhar no plano a 4 km/h ≈ 3 METs, ainda abaixo do limiar.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p04",
+      "tipo": "basico",
+      "frente": "Quais os 6 critérios do RCRI (Lee)?",
+      "verso": "Cirurgia de alto risco; doença coronariana; IC; AVC/AIT; **creatinina > 2 mg/dL**; DM em uso de **insulina**. 1 ponto cada.\n\n**Não confunda:** No Goldman o corte de creatinina é **> 3 mg/dL**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p05",
+      "tipo": "basico",
+      "frente": "Qual fator tem o maior peso no índice de Goldman?",
+      "verso": "**B3 ou estase jugular** (11 pontos).\n\n**Não confunda:** IAM < 6 meses vale **10**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p06",
+      "tipo": "basico",
+      "frente": "Paciente ASA I, cirurgia de pequeno porte: quais exames pré-operatórios pedir?",
+      "verso": "**Nenhum de rotina.** Exames são seletivos, só quando podem mudar a conduta.\n\n**Não confunda:** A bateria para todos é prática antiga (anos 70–80).",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p07",
+      "tipo": "basico",
+      "frente": "Inibidor de SGLT2: quando suspender antes da cirurgia e por quê?",
+      "verso": "**3–4 dias antes**, pelo risco de **cetoacidose euglicêmica**.\n\n**Não confunda:** Metformina e sulfonilureia: suspender só **no dia**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p08",
+      "tipo": "basico",
+      "frente": "Varfarina × DOAC × HBPM: quando suspender?",
+      "verso": "Varfarina **5 dias**; DOAC **1–2 dias**; HBPM profilática **12 h**, terapêutica **24 h** antes.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p09",
+      "tipo": "basico",
+      "frente": "Jejum de refeição leve × gordurosa × líquidos claros.",
+      "verso": "Leve **6 h**; gordurosa/carne **8 h**; líquidos claros e maltodextrina **2 h**.\n\n**Não confunda:** Leite materno 4 h; fórmula 6 h.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p10",
+      "tipo": "basico",
+      "frente": "Caprini (tabela da aula): quais condições valem 5 pontos?",
+      "verso": "**Artroplastia eletiva de quadril/joelho** e **lesão medular aguda** (< 1 mês).\n\n**Não confunda:** Na aula, AVC, trauma múltiplo e fratura de quadril/pelve/MMII (< 1 mês) valem **3** (na tabela original de Caprini valem 5).",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p11",
+      "tipo": "basico",
+      "frente": "Caprini alto risco (≥ 5): conduta e duração.",
+      "verso": "HNF 5.000 UI **3x/dia** ou HBPM profilática **+ métodos mecânicos**, por ≥ 7–10 dias; **até 28 dias** em cirurgia oncológica abdominal/pélvica de grande porte.\n\n**Não confunda:** Moderado (3–4): HNF **2x/dia** ou HBPM, sem obrigatoriedade de mecânico.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p12",
+      "tipo": "basico",
+      "frente": "Colecistectomia eletiva: qual o grau de contaminação?",
+      "verso": "**Potencialmente contaminada (II)**: abertura controlada da via biliar. Risco de ISC < 10%.\n\n**Não confunda:** Apendicite **perfurada com abscesso** = infectada (IV).",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p13",
+      "tipo": "basico",
+      "frente": "Cefazolina profilática: dose, momento, repique e término.",
+      "verso": "**1 g** (< 120 kg) ou **2 g** (≥ 120 kg) IV, **30–60 min antes da incisão**; repetir se cirurgia **> 4 h** ou sangramento **> 1.500 mL**; dose única, **não passar de 24 h**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p14",
+      "tipo": "basico",
+      "frente": "Alergia à cefazolina: qual a alternativa de profilaxia?",
+      "verso": "**Clindamicina 600 mg IV** ou **vancomicina 15 mg/kg** (infusão lenta); se precisar cobrir Gram-negativo, associar aztreonam ou gentamicina.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p15",
+      "tipo": "basico",
+      "frente": "V ou F — Hipertenso bem controlado, sem limitação funcional, é ASA III.",
+      "verso": "**FALSO.** Doença sistêmica **leve** bem controlada = **ASA II**.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p16",
+      "tipo": "basico",
+      "frente": "V ou F — Capacidade funcional < 4 METs associa-se a menor risco cardiovascular perioperatório.",
+      "verso": "**FALSO.** < 4 METs = **maior** risco; ≥ 4 METs = menor risco.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p17",
+      "tipo": "basico",
+      "frente": "V ou F — Antiepilépticos devem ser suspensos no dia da cirurgia.",
+      "verso": "**FALSO.** São **mantidos**, tomados de manhã com pouca água.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p18",
+      "tipo": "basico",
+      "frente": "V ou F — O betabloqueador deve ser mantido no pré-operatório, evitando suspensão abrupta.",
+      "verso": "**VERDADEIRO.** Suspender bruscamente causa rebote adrenérgico.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p19",
+      "tipo": "basico",
+      "frente": "V ou F — Inibidores de SGLT2 são suspensos no dia da cirurgia, como a metformina.",
+      "verso": "**FALSO.** iSGLT2: **3–4 dias antes**; metformina: no dia.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p20",
+      "tipo": "basico",
+      "frente": "V ou F — O jejum mínimo para refeição leve é de 8 horas.",
+      "verso": "**FALSO.** Refeição leve: **6 h**. Refeição **gordurosa**/carne: 8 h.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p21",
+      "tipo": "basico",
+      "frente": "V ou F — Pela classificação de Caprini, idade ≥ 75 anos vale 3 pontos.",
+      "verso": "**VERDADEIRO.** 41–60 anos = 1; 61–74 = 2; ≥ 75 = 3.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p22",
+      "tipo": "basico",
+      "frente": "V ou F — Na herniorrafia inguinal com tela em paciente de baixo risco, a antibioticoprofilaxia é rotina.",
+      "verso": "**FALSO.** Em baixo risco **não** é rotina; considerar em imunossuprimidos, diabéticos, obesos, desnutridos, em uso de corticoide ou com neoplasia.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p23",
+      "tipo": "basico",
+      "frente": "V ou F — A cefazolina profilática deve ser repetida em cirurgias com mais de 4 horas ou perda sanguínea acima de 1.500 mL.",
+      "verso": "**VERDADEIRO.** Repique a cada ~2 meias-vidas (cefazolina ≈ 4 h) ou após sangramento grande.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p24",
+      "tipo": "basico",
+      "frente": "V ou F — Apendicite aguda sem perfuração é cirurgia infectada (classe IV).",
+      "verso": "**FALSO.** Inflamação aguda **não purulenta** = **contaminada (III)**. Infectada (IV) = pus, abscesso, perfuração.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p25",
+      "tipo": "basico",
+      "frente": "V ou F — Pelo índice de Goldman, pontuação ≥ 26 (classe IV) associa-se a cerca de 78% de complicações cardíacas.",
+      "verso": "**VERDADEIRO.** Classe I 0–5 (0,7%); II 6–12 (7%); III 13–25 (14%); IV ≥ 26 (78%).",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}

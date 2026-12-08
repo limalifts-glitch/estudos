@@ -1,0 +1,577 @@
+{
+  "id": "ictc-cicatrizacao-2",
+  "materia": "ICTC",
+  "grupo": "Cirurgia: assuntos da prova",
+  "tema": "Cicatrização de feridas",
+  "modulo": "M4",
+  "fonte": "Aula de Cicatrização (ICTC UFPE, 2026)",
+  "criadoEm": "2026-12-08",
+  "roteiro": "**Cicatrização (aula da disciplina)**\n\n**Reparo × regeneração:** regeneração refaz o tecido original (fígado, embrião); no adulto quase sempre há **reparo** (cicatriz). Ferida **aguda** fecha em 2–4 semanas; **crônica** > 6 semanas, presa na **fase inflamatória**.\n\n**Fases (sobrepostas)**\n| Fase | Tempo | Eventos | Células |\n|---|---|---|---|\n| **Inflamatória** | dias 1–6 | **vasoconstrição** imediata (TXA₂) e hemostasia → **vasodilatação** e ↑ permeabilidade; limpeza da ferida | plaquetas (PDGF); neutrófilos 24–48 h; **macrófagos 48–96 h (célula principal)** |\n| **Proliferativa** | dias 4–14 | epitelização (começa em **24 h**, ferida suturada fecha em **48 h**); **angiogênese** (VEGF, TNF-α); **tecido de granulação**; colágeno (TGF-β) | **fibroblastos** e células endoteliais |\n| **Maturação/remodelação** | dia 12 até 2 anos | **contração** (miofibroblastos, α-actina); colágeno **III → I** (80% tipo I no fim); força tênsil máx. ~80% da pele | **miofibroblastos**, fibroblastos |\n\n- **Macrófago:** a única célula realmente **essencial** (orquestra citocinas e fatores de crescimento; fagocita debris, bactérias e matriz danificada).\n- **Colágeno:** tipo **I** predomina na pele e na cicatriz madura; tipo **III** é o inicial (com fibronectina). A **hidroxilação** de prolina e lisina exige **vitamina C, O₂ e ferro**.\n- Fatores de crescimento: PDGF (quimiotaxia), TGF-β (colágeno, fibrose), VEGF (angiogênese), EGF/KGF (epitelização), FGF.\n\n**Fatores que prejudicam:** **infecção** (o mais comum), isquemia/hipóxia/anemia, desnutrição (albumina; vitaminas **C**, A, K, B; zinco), **diabetes**, idade, **corticoides** (vitamina A reverte em parte) e quimioterápicos (doxorrubicina), uremia, radioterapia, tabagismo, doenças sistêmicas, **tensão** na ferida.\n\n**Fechamento:** 1ª intenção = bordas aproximadas (sutura); **2ª intenção** = ferida aberta, granulação e contração; **3ª intenção** (primária retardada) = ferida contaminada deixada aberta e fechada dias depois. **Enxerto** não tem vascularização própria (nutre-se por **embebição**); **retalho** leva seu pedículo vascular.\n\n**Queloide × cicatriz hipertrófica**\n| | Queloide | Hipertrófica |\n|---|---|---|\n| Limites | **ultrapassa** a lesão original | restrita à lesão |\n| Evolução | não regride; recidiva muito após excisão | pode **regredir** espontaneamente |\n| Momento | meses depois | semanas após a lesão |\n| Locais / fatores | lóbulo da orelha, esterno, ombros; genética, pele negra | áreas de **tensão** e flexão |\nÚlcera de **Marjolin**: carcinoma espinocelular em cicatriz crônica (queimadura).\n\n**Curativos:** o ideal mantém meio **úmido** (epitelização ~50% mais rápida).\n| Leito | Curativo |\n|---|---|\n| Granulação seca | AGE (óleo de girassol), **hidrogel** |\n| Fibrina ou necrose superficial sem infecção | desbridamento químico/autolítico: **colagenase, hidrogel** |\n| Exsudativa | **alginato de cálcio**, espumas, hidrofibras |\n| Necrose com infecção ou necrose seca | **desbridamento cirúrgico** |\n**Ferida infectada:** retirar pontos e drenar, limpar/desbridar, antibiótico tópico ou sistêmico, **sulfadiazina de prata**, curativos antimicrobianos.",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Assinale a célula que faz a **limpeza** da ferida cirúrgica, com alto poder fagocítico, removendo células inviáveis, matriz extracelular danificada, debris e bactérias.",
+      "alternativas": [
+        {
+          "texto": "Fibroblasto",
+          "correta": false
+        },
+        {
+          "texto": "Macrófago",
+          "correta": true
+        },
+        {
+          "texto": "Linfócitos B",
+          "correta": false
+        },
+        {
+          "texto": "Linfócitos T (CD4 e CD8)",
+          "correta": false
+        },
+        {
+          "texto": "Neutrófilos segmentados e eosinófilos",
+          "correta": false
+        }
+      ],
+      "explicacao": "O **macrófago** (48–96 h) fagocita e coordena a fase inflamatória; o neutrófilo chega antes (24–48 h) mas não é essencial.",
+      "tags": [
+        "questões de concurso"
+      ],
+      "dificuldade": "facil",
+      "referencia": "SES-PE 2025 (R3 Cirurgia), questão da aula"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Na fase inflamatória da cicatrização de uma ferida, ocorre:",
+      "alternativas": [
+        {
+          "texto": "Vasodilatação intensa de arteríolas e capilares, seguida de vasoconstrição e diminuição da permeabilidade",
+          "correta": false,
+          "comentario": "A ordem é inversa: **vasoconstrição** primeiro, depois vasodilatação e **aumento** da permeabilidade."
+        },
+        {
+          "texto": "Formação de tecido com leito capilar, fibroblastos, macrófagos e frouxo arranjo de colágeno, fibronectina e ácido hialurônico",
+          "correta": false,
+          "comentario": "Isso é o **tecido de granulação**, da fase proliferativa."
+        },
+        {
+          "texto": "Tentativa de limitar o dano com parada do sangramento, selamento da superfície e remoção de tecido necrótico, corpos estranhos e bactérias",
+          "correta": true
+        },
+        {
+          "texto": "Movimento centrípeto de toda a espessura da pele, reduzindo a cicatriz desorganizada",
+          "correta": false,
+          "comentario": "É a **contração**, da maturação (miofibroblastos)."
+        }
+      ],
+      "tags": [
+        "questões de concurso"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Centro Médico de Campinas (CMC-SP) 2019, questão da aula"
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Sobre o processo de cicatrização de feridas, assinale a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "Numa úlcera de pressão, a escara ou o exsudato fibrinoso refletem a fase proliferativa",
+          "correta": false,
+          "comentario": "Escara e fibrina refletem a fase **inflamatória** prolongada (ferida crônica)."
+        },
+        {
+          "texto": "O macrófago é a única célula verdadeiramente fundamental para a cicatrização, pois orquestra a liberação de citocinas e estimula os processos subsequentes",
+          "correta": true
+        },
+        {
+          "texto": "Na lesão aguda, ocorre vasodilatação intensa seguida de vasoconstrição e parada do sangramento",
+          "correta": false,
+          "comentario": "Primeiro **vasoconstrição**."
+        },
+        {
+          "texto": "Os fibroblastos começam a produzir colágeno durante a fase de maturação",
+          "correta": false,
+          "comentario": "Começam na fase **proliferativa**."
+        },
+        {
+          "texto": "O tecido cicatrizado é repleto de cristas interpapilares, aumentando a ancoragem da neoepiderme",
+          "correta": false,
+          "comentario": "A cicatriz **perde** as cristas interpapilares (ancoragem mais frágil)."
+        }
+      ],
+      "tags": [
+        "questões de concurso"
+      ],
+      "dificuldade": "medio",
+      "referencia": "HFA 2018, questão da aula"
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Sobre o processo de cicatrização, é correto afirmar:",
+      "alternativas": [
+        {
+          "texto": "Na fase inflamatória ocorre vasoconstrição imediata seguida de vasodilatação; os macrófagos são as células mais importantes dessa fase",
+          "correta": true
+        },
+        {
+          "texto": "Na remodelação o colágeno tipo I é substituído pelo tipo III, e a cicatriz atinge 80% da força tênsil aos 3 meses",
+          "correta": false,
+          "comentario": "É o **III que é substituído pelo I**."
+        },
+        {
+          "texto": "Na fase proliferativa (4–15 dias) há diminuição da angiogênese",
+          "correta": false,
+          "comentario": "A angiogênese **aumenta** (tecido de granulação)."
+        },
+        {
+          "texto": "A epitelização começa com 12 h e só termina no fim da remodelação",
+          "correta": false,
+          "comentario": "Começa em ~24 h e fecha a ferida suturada em ~48 h."
+        },
+        {
+          "texto": "O predomínio de fibroblastos ocorre na fase inflamatória",
+          "correta": false,
+          "comentario": "Fibroblastos predominam na **proliferativa**."
+        }
+      ],
+      "tags": [
+        "questões de concurso"
+      ],
+      "dificuldade": "medio",
+      "referencia": "IAMSPE-SP 2020, questão da aula"
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Com relação aos curativos de ferida operatória, assinale a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "Devem ser molhados no banho para facilitar a troca no 1º dia",
+          "correta": false,
+          "comentario": "Nas primeiras 24–48 h o curativo deve ficar seco e fechado."
+        },
+        {
+          "texto": "Curativos oclusivos protegem a ferida da acidificação do meio",
+          "correta": false,
+          "comentario": "O curativo oclusivo **mantém** o meio levemente ácido, que inibe bactérias."
+        },
+        {
+          "texto": "Pomadas antimicrobianas são usadas rotineiramente até a retirada dos pontos",
+          "correta": false,
+          "comentario": "Não há indicação de rotina."
+        },
+        {
+          "texto": "Curativos de hidrogel mantêm o meio úmido em base com granulação, facilitando o desbridamento autolítico de tecido necrótico",
+          "correta": true
+        },
+        {
+          "texto": "Curativos a vácuo são mais indicados em feridas secas e superficiais",
+          "correta": false,
+          "comentario": "Vácuo é para feridas **exsudativas, profundas** e cavitárias."
+        }
+      ],
+      "tags": [
+        "questões de concurso"
+      ],
+      "dificuldade": "medio",
+      "referencia": "SES-PE 2015, questão da aula"
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "Mulher de 32 anos no **13º dia** de pós-operatório de abdominoplastia apresenta abertura da ferida operatória na linha de sutura, com bordas afastadas e leito exposto, sem sinais de fasciite ou alças expostas. Qual o diagnóstico?",
+      "alternativas": [
+        {
+          "texto": "Fasciite necrotizante",
+          "correta": false
+        },
+        {
+          "texto": "Infecção superficial de ferida",
+          "correta": false
+        },
+        {
+          "texto": "Deiscência de ferida operatória",
+          "correta": true
+        },
+        {
+          "texto": "Evisceração",
+          "correta": false
+        }
+      ],
+      "explicacao": "Separação das bordas da ferida = **deiscência**. Na abdominoplastia a tensão da sutura e a infecção são os principais fatores.",
+      "tags": [
+        "questão da aula"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Aula de Cicatrização (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q07",
+      "tipo": "multipla",
+      "enunciado": "No caso anterior (deiscência no 13º DPO de abdominoplastia), quais parecem ter sido os principais fatores predisponentes?",
+      "alternativas": [
+        {
+          "texto": "Infecção de ferida e tensão na cicatriz",
+          "correta": true
+        },
+        {
+          "texto": "Má perfusão tecidual e obesidade",
+          "correta": false
+        },
+        {
+          "texto": "Infecção de ferida e falta de repouso",
+          "correta": false
+        },
+        {
+          "texto": "Tensão na cicatriz e erro do cirurgião",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Infecção** (fator que mais prejudica a cicatrização) e **tensão** (abdominoplastia resseca pele e fecha sob tensão).",
+      "tags": [
+        "questão da aula"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Aula de Cicatrização (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q08",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Ferida com cicatrização por segunda intenção",
+      "caso": "Ferida aberta deixada para cicatrizar por segunda intenção. Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na fase inicial (inflamatória), a célula predominante e essencial é o macrófago.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na fase de tecido de granulação, predominam fibroblastos e há intensa angiogênese.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A contração da ferida, na maturação, é feita pelos miofibroblastos.",
+          "resposta": true,
+          "explicacao": "Contêm α-actina de músculo liso."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O colágeno inicial é o tipo I, depois substituído pelo tipo III.",
+          "resposta": false,
+          "explicacao": "Inicial é o **III** (com fibronectina); na cicatriz madura predomina o **I** (~80%)."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A cicatrização por segunda intenção depende de granulação e contração.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A cicatriz madura recupera 100% da força tênsil da pele normal.",
+          "resposta": false,
+          "explicacao": "Atinge no máximo **~80%**."
+        }
+      ],
+      "dificuldade": "medio",
+      "referencia": "Aula de Cicatrização (ICTC UFPE, 2026) (caso clínico com respostas da aula)"
+    },
+    {
+      "id": "q09",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Queloide e cicatriz hipertrófica",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O queloide ultrapassa os limites da lesão original; a cicatriz hipertrófica fica restrita a ela.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O queloide costuma regredir espontaneamente.",
+          "resposta": false,
+          "explicacao": "Quem pode regredir é a **hipertrófica**. O queloide não regride e recidiva após excisão."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Queloides são mais frequentes nos membros inferiores.",
+          "resposta": false,
+          "explicacao": "Mais em **lóbulo da orelha, região esternal e ombros**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A cicatriz hipertrófica aparece em áreas de tensão e flexão.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Úlcera de Marjolin é um carcinoma espinocelular em cicatriz crônica, classicamente de queimadura.",
+          "resposta": true
+        }
+      ],
+      "dificuldade": "medio",
+      "referencia": "Aula de Cicatrização (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q10",
+      "tipo": "multipla",
+      "enunciado": "Ferida com tecido de granulação recoberto por **fibrina** e pequena área de necrose superficial, sem sinais de infecção. O curativo mais adequado é:",
+      "alternativas": [
+        {
+          "texto": "Desbridamento cirúrgico amplo",
+          "correta": false
+        },
+        {
+          "texto": "Colagenase ou hidrogel (desbridamento enzimático/autolítico)",
+          "correta": true
+        },
+        {
+          "texto": "Alginato de cálcio",
+          "correta": false
+        },
+        {
+          "texto": "Gaze seca trocada a cada 6 horas",
+          "correta": false
+        }
+      ],
+      "explicacao": "Fibrina/necrose superficial sem infecção → desbridamento químico (**colagenase**) ou autolítico (**hidrogel**). Cirúrgico: necrose com infecção ou necrose seca extensa. Alginato: feridas exsudativas.",
+      "dificuldade": "facil",
+      "referencia": "Aula de Cicatrização (ICTC UFPE, 2026)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c-p01",
+      "tipo": "basico",
+      "frente": "Quais as três fases da cicatrização e seus tempos?",
+      "verso": "**Inflamatória** (dias 1–6), **proliferativa** (4–14) e **maturação/remodelação** (dia 12 até ~2 anos), sobrepostas.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p02",
+      "tipo": "basico",
+      "frente": "Célula principal e essencial da fase inflamatória.",
+      "verso": "**Macrófago** (48–96 h).\n\n**Não confunda:** O **neutrófilo** chega primeiro (24–48 h), mas não é essencial.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p03",
+      "tipo": "basico",
+      "frente": "Primeiro evento vascular após a lesão.",
+      "verso": "**Vasoconstrição** (TXA₂) e hemostasia; depois vasodilatação e aumento da permeabilidade.\n\n**Não confunda:** A banca inverte a ordem: \"vasodilatação seguida de vasoconstrição\" está errado.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p04",
+      "tipo": "basico",
+      "frente": "Célula predominante na fase proliferativa e o tecido formado.",
+      "verso": "**Fibroblasto**; tecido de **granulação** (capilares, fibroblastos, macrófagos, colágeno III, fibronectina, ácido hialurônico).",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p05",
+      "tipo": "basico",
+      "frente": "Quem faz a contração da ferida?",
+      "verso": "**Miofibroblastos** (α-actina de músculo liso), na maturação.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p06",
+      "tipo": "basico",
+      "frente": "Colágeno inicial × colágeno da cicatriz madura.",
+      "verso": "Inicial: **tipo III** (+ fibronectina). Madura: **tipo I** (~80%).\n\n**Não confunda:** A banca troca: \"I substituído pelo III\" está errado.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p07",
+      "tipo": "basico",
+      "frente": "O que a hidroxilação de prolina/lisina exige?",
+      "verso": "**Vitamina C, O₂ e ferro.**",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p08",
+      "tipo": "basico",
+      "frente": "Fator que mais prejudica a cicatrização.",
+      "verso": "**Infecção.**\n\n**Não confunda:** Outros: isquemia, desnutrição, DM, corticoide, idade, radioterapia, tensão.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p09",
+      "tipo": "basico",
+      "frente": "Quanto tempo leva a epitelização da ferida suturada?",
+      "verso": "Começa em ~**24 h** e a ferida fica selada em ~**48 h**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p10",
+      "tipo": "basico",
+      "frente": "Força tênsil máxima de uma cicatriz.",
+      "verso": "**~80%** da pele íntegra.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p11",
+      "tipo": "basico",
+      "frente": "Enxerto × retalho.",
+      "verso": "Enxerto: **sem** vascularização própria (embebição). Retalho: leva seu **pedículo** vascular.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p12",
+      "tipo": "basico",
+      "frente": "Primeira, segunda e terceira intenção.",
+      "verso": "1ª: bordas aproximadas. 2ª: aberta, granulação + contração. 3ª: fechamento **primário retardado** de ferida contaminada.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p13",
+      "tipo": "basico",
+      "frente": "Curativo de ferida exsudativa.",
+      "verso": "**Alginato de cálcio**, espumas, hidrofibras.\n\n**Não confunda:** Hidrogel é para feridas **secas** ou com necrose superficial.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p14",
+      "tipo": "basico",
+      "frente": "Ferida infectada: conduta.",
+      "verso": "Retirar pontos e drenar, limpar/desbridar, antibiótico tópico ou sistêmico, **sulfadiazina de prata**/curativos antimicrobianos.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p15",
+      "tipo": "basico",
+      "frente": "V ou F — Na fase inflamatória, ocorre vasodilatação seguida de vasoconstrição.",
+      "verso": "**FALSO.** Primeiro **vasoconstrição**, depois vasodilatação.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p16",
+      "tipo": "basico",
+      "frente": "V ou F — O macrófago é a única célula verdadeiramente essencial à cicatrização.",
+      "verso": "**VERDADEIRO.** Orquestra citocinas e fatores de crescimento (HFA 2018).",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p17",
+      "tipo": "basico",
+      "frente": "V ou F — Na remodelação, o colágeno tipo I é substituído pelo tipo III.",
+      "verso": "**FALSO.** O **III** é substituído pelo **I**.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p18",
+      "tipo": "basico",
+      "frente": "V ou F — A angiogênese diminui na fase proliferativa.",
+      "verso": "**FALSO.** A angiogênese **aumenta** (VEGF), formando o tecido de granulação.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p19",
+      "tipo": "basico",
+      "frente": "V ou F — O fibroblasto predomina na fase inflamatória.",
+      "verso": "**FALSO.** Predomina na **proliferativa**. Na inflamatória: neutrófilos e **macrófagos**.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p20",
+      "tipo": "basico",
+      "frente": "V ou F — O queloide ultrapassa os limites da lesão original e não regride espontaneamente.",
+      "verso": "**VERDADEIRO.** A hipertrófica fica restrita à lesão e pode regredir.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p21",
+      "tipo": "basico",
+      "frente": "V ou F — A cicatriz hipertrófica ultrapassa os limites da ferida original.",
+      "verso": "**FALSO.** Fica **restrita** à lesão; quem ultrapassa é o queloide.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p22",
+      "tipo": "basico",
+      "frente": "V ou F — O meio úmido acelera a epitelização em cerca de 50%.",
+      "verso": "**VERDADEIRO.** Por isso o curativo ideal mantém umidade.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p23",
+      "tipo": "basico",
+      "frente": "V ou F — Necrose seca ou infectada deve ser tratada com hidrogel.",
+      "verso": "**FALSO.** Necrose infectada ou seca → **desbridamento cirúrgico**.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p24",
+      "tipo": "basico",
+      "frente": "V ou F — Ferida crônica é a que não fecha em mais de 6 semanas, geralmente presa na fase inflamatória.",
+      "verso": "**VERDADEIRO.** Ferida aguda fecha em 2–4 semanas.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p25",
+      "tipo": "basico",
+      "frente": "V ou F — O enxerto de pele mantém seu próprio pedículo vascular.",
+      "verso": "**FALSO.** Quem tem pedículo é o **retalho**; o enxerto vive de **embebição**.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}

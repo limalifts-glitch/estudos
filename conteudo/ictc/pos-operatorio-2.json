@@ -1,0 +1,449 @@
+{
+  "id": "ictc-pos-operatorio-2",
+  "materia": "ICTC",
+  "grupo": "Cirurgia: assuntos da prova",
+  "tema": "Cuidados pós-operatórios",
+  "modulo": "M4",
+  "fonte": "Aula de Cuidados pós-operatórios (ICTC UFPE, 2026)",
+  "criadoEm": "2026-12-08",
+  "roteiro": "**Cuidados pós-operatórios: complicações (aula da disciplina)**\n\n**Febre no pós-operatório:** ocorre em **22–33%** dos pacientes de médio porte. Temperatura normal 36,0–37,8 °C (axilar 36,6–37,2 °C, ~0,6 °C abaixo da oral; menor de madrugada, maior entre 16–18 h). Mecanismo: pirógenos (IL-1, IL-6, TNF-α) → **PGE₂** no hipotálamo eleva o ponto de ajuste.\n\n**Causa da febre conforme o dia**\n| Causa | Dia mais comum | Pontos-chave |\n|---|---|---|\n| **Atelectasia** | **1–3 dias** (mais nas primeiras 24–48 h) | febre baixa, taquipneia, MV diminuído na base; RX: opacidade, perda de volume, deslocamento de fissuras. Tratar com **fisioterapia respiratória**, espirometria de incentivo, controle da dor, deambulação precoce |\n| **Hipertermia maligna** | durante ou logo após a indução (minutos a horas) | ver abaixo |\n| **Infecção urinária** | **3–5 dias** | sonda vesical é o principal fator; *E. coli* e Gram-negativos; urocultura antes do antibiótico; **retirar ou trocar a sonda** |\n| **Infecção superficial da ferida** | **5–7 dias** | eritema, calor, secreção serosa ou purulenta; *S. aureus*, estreptococos; **abrir a ferida e drenar**, antibiótico conforme gravidade |\n| **Infecção precoce por *Clostridium*** | **2–3 dias** (48–72 h) | dor intensa desproporcional, edema, pele violácea, **crepitação**, toxemia; Gram: bacilos Gram-positivos; **desbridamento cirúrgico imediato + penicilina G e clindamicina** |\n| **Infecção profunda do sítio cirúrgico** | 5–7 dias (até 30 dias) | fáscia/músculo/cavidade; **TC com contraste**; drenagem (percutânea ou cirúrgica) + antibiótico |\n| **TEP** | qualquer momento | dispneia súbita, dor pleurítica, taquicardia, hipoxemia |\nOutras causas: infecção intra-abdominal, infecção de cateter, TVP.\n\n**Hipertermia maligna:** reação hipermetabólica do músculo esquelético a **anestésicos inalatórios** (sevoflurano, desflurano, isoflurano) e **succinilcolina**; mutação no receptor de **rianodina (RYR1)** → liberação excessiva de Ca²⁺. Sinais: **aumento do CO₂ expirado** (sinal precoce), taquicardia, rigidez muscular, hipertermia (> 38,5 °C, sinal tardio), acidose, hiperpotassemia, mioglobinúria. Conduta: **suspender os agentes desencadeantes + dantrolene IV 2,5 mg/kg** (repetir conforme resposta), O₂ 100%, corrigir acidose e hiperpotassemia, resfriar; UTI por 24–48 h. Diagnóstico confirmatório: teste de contratura muscular, teste genético.\n\n**Seroma × hematoma:** seroma = acúmulo de soro e linfa no subcutâneo (espaço morto), abaulamento **indolor e flutuante**, líquido claro, tratado com punção/aspiração. Hematoma = sangue e coágulos, abaulamento **doloroso**, equimose, risco de **infecção e deiscência**.\n\n**Deiscência de aponeurose × evisceração:** deiscência = separação da **fáscia** com pele íntegra (risco de **hérnia incisional**). Evisceração = rompimento de **todas as camadas**, com alças expostas = **emergência cirúrgica**.\n\n**Fístulas gastrointestinais:** comunicação anormal entre duas superfícies epitelizadas. Fatores: Crohn, doença diverticular, DII, trauma, **deiscência anastomótica**, cirurgia prévia, radioterapia, câncer. Débito: **baixo < 500 mL/dia, alto > 500 mL/dia**. Conduta: avaliar anatomia, **controlar o débito e proteger a pele**, **suporte nutricional** (enteral ou parenteral) e hidroeletrolítico.\n\n**TEP:** maioria por TVP de membros inferiores. Fatores: cirurgia de grande porte, imobilização, neoplasia, obesidade. **Wells:** sinais de TVP 3; TEP mais provável que outros diagnósticos 3; FC > 100 1,5; imobilização ≥ 3 dias ou cirurgia em 4 semanas 1,5; TEV prévio 1,5; hemoptise 1; neoplasia ativa 1. Baixa ≤ 1; intermediária 2–6; alta ≥ 7. Baixa/intermediária → D-dímero; alta → **angiotomografia de artérias pulmonares** (exame de escolha). Tratar com **anticoagulação** (HBPM ou HNF); casos graves (instabilidade): trombólise ou trombectomia.",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Homem de 58 anos, no **2º dia** de pós-operatório de colectomia por adenocarcinoma, evolui com febre de 38,2 °C, dispneia leve e dor torácica discreta. Hemodinamicamente estável, murmúrio vesicular **diminuído na base direita**, sem ruídos adventícios. Qual o achado radiológico mais provável?",
+      "alternativas": [
+        {
+          "texto": "Consolidação de lobo inferior direito compatível com pneumonia",
+          "correta": false
+        },
+        {
+          "texto": "Derrame pleural à direita",
+          "correta": false
+        },
+        {
+          "texto": "Atelectasia laminar basal direita",
+          "correta": true
+        },
+        {
+          "texto": "Pneumotórax à direita",
+          "correta": false
+        },
+        {
+          "texto": "Edema pulmonar intersticial",
+          "correta": false
+        }
+      ],
+      "explicacao": "Febre nas primeiras 24–72 h com MV diminuído na base = **atelectasia**, a causa mais frequente de febre precoce.",
+      "tags": [
+        "questão da aula"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Aula de Cuidados pós-operatórios (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Homem de 28 anos, durante colecistectomia laparoscópica eletiva, desenvolve aumento rápido da temperatura para 40 °C, taquicardia, hipertensão, rigidez muscular e **elevação progressiva do CO₂ expirado**. A gasometria mostra acidose metabólica e hipercalemia. Qual a conduta imediata?",
+      "alternativas": [
+        {
+          "texto": "Suspender os agentes desencadeantes e administrar dantrolene",
+          "correta": true
+        },
+        {
+          "texto": "Resfriamento externo e bicarbonato de sódio, apenas",
+          "correta": false
+        },
+        {
+          "texto": "Betabloqueador",
+          "correta": false
+        },
+        {
+          "texto": "Suspender a cirurgia e dar diurético de alça",
+          "correta": false
+        },
+        {
+          "texto": "Corticoide e anti-histamínico",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Hipertermia maligna** (anestésico inalatório/succinilcolina, mutação RYR1). Conduta: suspender os desencadeantes + **dantrolene 2,5 mg/kg IV**; resfriamento e correções são suporte.",
+      "tags": [
+        "questão da aula"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Aula de Cuidados pós-operatórios (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Mulher de 68 anos, diabética e hipertensa, no **4º dia** de pós-operatório de colecistectomia videolaparoscópica, com febre de 38,2 °C, disúria e polaciúria. Mantém **sonda vesical** desde a cirurgia. Estável, abdome flácido, ferida sem sinais de infecção. EAS: leucocitúria +++, nitrito positivo e bacteriúria. Urocultura coletada. Qual a conduta?",
+      "alternativas": [
+        {
+          "texto": "Retirar a sonda vesical, iniciar antibioticoterapia empírica e ajustar conforme a urocultura",
+          "correta": true
+        },
+        {
+          "texto": "Manter a sonda e aguardar a urocultura para iniciar antibiótico",
+          "correta": false
+        },
+        {
+          "texto": "Substituir a sonda e iniciar antibiótico empírico",
+          "correta": false
+        },
+        {
+          "texto": "Manter a sonda, iniciar antibiótico empírico e ajustar depois",
+          "correta": false
+        },
+        {
+          "texto": "Investigar outras causas de febre e manter a sonda sem antibiótico",
+          "correta": false
+        }
+      ],
+      "explicacao": "ITU associada a cateter (3–5 dias): **retirar a sonda** quando não for mais necessária, urocultura antes do antibiótico, empírico ajustado pela cultura.",
+      "tags": [
+        "questão da aula"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Aula de Cuidados pós-operatórios (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Homem de 65 anos, no **2º dia** após colectomia por neoplasia de cólon, com febre de 39 °C, taquicardia e **dor intensa desproporcional** na incisão. Há edema, pele violácea e **crepitação** ao redor da ferida. Evolui com hipotensão e toxemia. Qual a conduta inicial?",
+      "alternativas": [
+        {
+          "texto": "Antibioticoterapia oral e observação",
+          "correta": false
+        },
+        {
+          "texto": "Abertura parcial da ferida e curativos locais",
+          "correta": false
+        },
+        {
+          "texto": "Desbridamento cirúrgico imediato associado a antibioticoterapia intravenosa",
+          "correta": true
+        },
+        {
+          "texto": "Antibioticoterapia IV isolada com reavaliação em 48 h",
+          "correta": false
+        },
+        {
+          "texto": "Punção da ferida para cultura antes de qualquer intervenção",
+          "correta": false
+        }
+      ],
+      "explicacao": "Infecção precoce (48–72 h) por ***Clostridium*** (crepitação = gás): **desbridamento imediato e repetido** + penicilina G e clindamicina (alternativa metronidazol) ± cobertura de Gram-negativos.",
+      "tags": [
+        "questão da aula"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Aula de Cuidados pós-operatórios (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Homem de 68 anos, no **6º dia** de pós-operatório de cirurgia abdominal de grande porte, com dispneia súbita, taquicardia e dor torácica ventilatório-dependente. PA 120/80 mmHg, FC 120 bpm, SpO₂ 90%. Estável hemodinamicamente. Suspeita de TEP. Qual o exame mais indicado para confirmar?",
+      "alternativas": [
+        {
+          "texto": "Radiografia de tórax",
+          "correta": false
+        },
+        {
+          "texto": "Eletrocardiograma",
+          "correta": false
+        },
+        {
+          "texto": "Dosagem de D-dímero",
+          "correta": false
+        },
+        {
+          "texto": "Angiotomografia de artérias pulmonares",
+          "correta": true
+        },
+        {
+          "texto": "USG Doppler de membros inferiores",
+          "correta": false
+        }
+      ],
+      "explicacao": "Wells: cirurgia recente 1,5 + FC > 100 1,5 + TEP como diagnóstico mais provável 3 = 6 (intermediária, no limite da alta). Paciente estável: **angio-TC de artérias pulmonares**, exame de escolha. O D-dímero só serve para **excluir** e no pós-operatório está quase sempre elevado, por isso não confirma nada.",
+      "tags": [
+        "questão da aula"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Aula de Cuidados pós-operatórios (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q06",
+      "tipo": "multipla",
+      "enunciado": "No pós-operatório de laparotomia, um paciente tem saída de grande quantidade de líquido serossanguinolento pela ferida no 6º dia. Ao exame, a pele está aberta e há **alças intestinais visíveis**. O diagnóstico e a conduta são:",
+      "alternativas": [
+        {
+          "texto": "Seroma; punção e curativo compressivo",
+          "correta": false
+        },
+        {
+          "texto": "Deiscência de aponeurose; cinta e reparo eletivo da hérnia",
+          "correta": false
+        },
+        {
+          "texto": "Evisceração; proteger as alças com compressas úmidas e reoperar com urgência",
+          "correta": true
+        },
+        {
+          "texto": "Infecção superficial; abrir pontos e drenar",
+          "correta": false
+        },
+        {
+          "texto": "Fístula enterocutânea; dieta zero e nutrição parenteral",
+          "correta": false
+        }
+      ],
+      "explicacao": "Rompimento de **todas** as camadas com alças expostas = **evisceração**: emergência cirúrgica. O líquido serossanguinolento (\"água de carne\") costuma anunciar a deiscência da fáscia.",
+      "dificuldade": "medio",
+      "referencia": "Aula de Cuidados pós-operatórios (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q07",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Seroma, hematoma e fístulas",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O seroma é um abaulamento indolor e flutuante com líquido claro, comum após grandes descolamentos (espaço morto).",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O hematoma raramente se infecta e não aumenta o risco de deiscência.",
+          "resposta": false,
+          "explicacao": "O hematoma é bom meio de cultura e aumenta o risco de **infecção e deiscência**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Fístula de alto débito é a que drena mais de 500 mL/dia.",
+          "resposta": true,
+          "explicacao": "Baixo débito < 500 mL/dia."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "A deiscência anastomótica é um fator de risco para fístula gastrointestinal.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O tratamento inicial da fístula inclui controle do débito, proteção da pele e suporte nutricional e hidroeletrolítico.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na deiscência de aponeurose a pele está sempre aberta e as alças ficam expostas.",
+          "resposta": false,
+          "explicacao": "Na deiscência a **pele está íntegra**; alças expostas = evisceração."
+        }
+      ],
+      "dificuldade": "medio",
+      "referencia": "Aula de Cuidados pós-operatórios (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q08",
+      "tipo": "discursiva",
+      "enunciado": "Relacione as causas de febre no pós-operatório com o período em que são mais comuns: atelectasia, infecção urinária, infecção superficial de ferida, infecção por *Clostridium* e infecção profunda do sítio cirúrgico.",
+      "gabarito": "Atelectasia: **1–3 dias** (principalmente 24–48 h). Clostridium: **2–3 dias** (48–72 h). ITU: **3–5 dias**. Infecção superficial: **5–7 dias**. Infecção profunda: **5–7 dias, até 30 dias** (1 ano com prótese). Hipertermia maligna: minutos a horas após a indução.",
+      "referencia": "Aula de Cuidados pós-operatórios (ICTC UFPE, 2026)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c-p01",
+      "tipo": "basico",
+      "frente": "Causa mais comum de febre nas primeiras 48 h de pós-operatório.",
+      "verso": "**Atelectasia** (1–3 dias): tratar com fisioterapia respiratória, espirometria de incentivo, analgesia e deambulação.\n\n**Não confunda:** ITU 3–5 dias; ferida 5–7 dias.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p02",
+      "tipo": "basico",
+      "frente": "Febre no 5º–7º dia com eritema e secreção na incisão: diagnóstico e conduta.",
+      "verso": "**Infecção superficial da ferida** (*S. aureus*, estreptococos): **abrir e drenar**, cuidados locais; antibiótico conforme gravidade e cultura.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p03",
+      "tipo": "basico",
+      "frente": "Dor desproporcional, pele violácea e crepitação na ferida no 2º dia: diagnóstico e conduta.",
+      "verso": "**Infecção por *Clostridium*** (bacilos Gram-positivos anaeróbios): **desbridamento cirúrgico imediato** + penicilina G e clindamicina.\n\n**Não confunda:** Infecção superficial comum aparece no 5º–7º dia e não crepita.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p04",
+      "tipo": "basico",
+      "frente": "Hipertermia maligna: desencadeantes, defeito e tratamento.",
+      "verso": "**Inalatórios** halogenados e **succinilcolina**; mutação do receptor de **rianodina (RYR1)**; suspender os agentes + **dantrolene 2,5 mg/kg IV**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p05",
+      "tipo": "basico",
+      "frente": "Sinal mais precoce de hipertermia maligna no intraoperatório.",
+      "verso": "**Aumento do CO₂ expirado** (ETCO₂) e taquicardia.\n\n**Não confunda:** A hipertermia propriamente dita é sinal **tardio**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p06",
+      "tipo": "basico",
+      "frente": "Principal fator de risco de ITU no pós-operatório e conduta.",
+      "verso": "**Sonda vesical de demora.** Urocultura antes do antibiótico, empírico ajustado à cultura, **retirar/trocar a sonda**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p07",
+      "tipo": "basico",
+      "frente": "Seroma × hematoma: como diferenciar?",
+      "verso": "Seroma: soro e linfa, **indolor, flutuante**, líquido claro. Hematoma: sangue e coágulos, **doloroso**, equimose, risco de infecção e deiscência.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p08",
+      "tipo": "basico",
+      "frente": "Deiscência de aponeurose × evisceração.",
+      "verso": "Deiscência: falha da **fáscia** com pele íntegra → risco de hérnia incisional. Evisceração: ruptura de **todas as camadas** com alças expostas → **emergência cirúrgica**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p09",
+      "tipo": "basico",
+      "frente": "Fístula gastrointestinal: corte de débito e pilares do tratamento.",
+      "verso": "**Baixo < 500 mL/dia; alto > 500 mL/dia.** Avaliar anatomia, controlar débito e proteger a pele, suporte nutricional e hidroeletrolítico.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p10",
+      "tipo": "basico",
+      "frente": "Wells para TEP: itens de 3 pontos.",
+      "verso": "**Sinais clínicos de TVP** e **TEP mais provável que outros diagnósticos** (3 cada).\n\n**Não confunda:** FC > 100, imobilização/cirurgia recente e TEV prévio valem 1,5; hemoptise e neoplasia, 1.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p11",
+      "tipo": "basico",
+      "frente": "Exame de escolha para confirmar TEP no paciente estável.",
+      "verso": "**Angiotomografia de artérias pulmonares.**\n\n**Não confunda:** D-dímero só serve para **excluir** em baixa/intermediária probabilidade.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p12",
+      "tipo": "basico",
+      "frente": "Infecção profunda do sítio cirúrgico: até quando, exame e tratamento.",
+      "verso": "Até **30 dias** da cirurgia; **TC com contraste**; drenagem percutânea ou cirúrgica + antibiótico de amplo espectro ajustado à cultura.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p13",
+      "tipo": "basico",
+      "frente": "V ou F — A hipertermia maligna é causada por mutação no receptor de rianodina e tratada com dantrolene.",
+      "verso": "**VERDADEIRO.** RYR1 → liberação excessiva de Ca²⁺; dantrolene 2,5 mg/kg IV.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p14",
+      "tipo": "basico",
+      "frente": "V ou F — A infecção superficial da ferida operatória costuma surgir entre o 1º e o 2º dia de pós-operatório.",
+      "verso": "**FALSO.** Surge em **5–7 dias**. No 2º–3º dia, pensar em *Clostridium* ou estreptococo.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p15",
+      "tipo": "basico",
+      "frente": "V ou F — A ITU pós-operatória é mais comum entre o 3º e o 5º dia e tem a sonda vesical como principal fator de risco.",
+      "verso": "**VERDADEIRO.** Retirar ou trocar a sonda faz parte do tratamento.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p16",
+      "tipo": "basico",
+      "frente": "V ou F — Na deiscência de aponeurose, a pele está aberta com alças expostas.",
+      "verso": "**FALSO.** Pele **íntegra**; alças expostas = **evisceração**.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p17",
+      "tipo": "basico",
+      "frente": "V ou F — O seroma é um abaulamento doloroso com equimose.",
+      "verso": "**FALSO.** Doloroso com equimose = **hematoma**. Seroma é indolor e flutuante.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p18",
+      "tipo": "basico",
+      "frente": "V ou F — Fístula de alto débito é aquela que drena mais de 500 mL/dia.",
+      "verso": "**VERDADEIRO.** Baixo débito: < 500 mL/dia.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p19",
+      "tipo": "basico",
+      "frente": "V ou F — Na suspeita de TEP de alta probabilidade em paciente estável, o exame indicado é o D-dímero.",
+      "verso": "**FALSO.** Alta probabilidade → **angiotomografia**. D-dímero só para excluir em baixa/intermediária.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p20",
+      "tipo": "basico",
+      "frente": "V ou F — O tratamento da infecção por Clostridium na ferida é antibiótico venoso isolado com reavaliação em 48 h.",
+      "verso": "**FALSO.** **Desbridamento cirúrgico imediato** (e repetido) + antibiótico.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p21",
+      "tipo": "basico",
+      "frente": "V ou F — A temperatura axilar é cerca de 0,6 °C menor que a oral.",
+      "verso": "**VERDADEIRO.** Normal axilar 36,6–37,2 °C.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}

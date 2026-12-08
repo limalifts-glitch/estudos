@@ -1,0 +1,263 @@
+{
+  "id": "ictc-antibioticoterapia-3",
+  "materia": "ICTC",
+  "grupo": "Cirurgia: assuntos da prova",
+  "tema": "Antibioticoterapia e infecção em cirurgia",
+  "modulo": "M4",
+  "fonte": "Aula de Princípios de antibióticos em cirurgia (ICTC UFPE, 2026)",
+  "criadoEm": "2026-12-08",
+  "roteiro": "**Princípios de antibióticos em cirurgia (aula da disciplina): complemento**\n\n**Princípios de Keighley (1976):** a profilaxia deve (1) ser dada **antes** da contaminação, com nível tecidual no momento da incisão; (2) cobrir a flora **provável**; (3) ter **curta duração**; (4) ser usada só quando o risco ou a gravidade da infecção justificam.\n\n- **Antibiótico bom não salva cirurgia ruim:** técnica, hemostasia e controle do foco vêm antes.\n- **Cefazolina** cobre mais de **50%** das cirurgias. Cefalosporina de 3ª geração **não é mais eficaz** que a de 1ª na profilaxia (e seleciona resistência).\n- **Dose inicial** depende do volume de distribuição, da ligação proteica e do **peso** (desnutrido tem menos proteína → mais droga livre).\n- **Excreção:** drogas de excreção **hepática** exigem cautela na hepatopatia; de excreção **renal** (aminoglicosídeos, vancomicina), ajuste na insuficiência renal. **CIM** (concentração inibitória mínima) guia a escolha e a dose.\n- **Toxicidade:** cloranfenicol → **aplasia medular**; aminoglicosídeos → **nefro e ototoxicidade**; cefalosporinas IV → **tromboflebite**.\n- **Sinergismo:** β-lactâmico + aminoglicosídeo. **Antagonismo:** bactericida (β-lactâmico) + bacteriostático (tetraciclina, cloranfenicol).\n\n**Erros comuns:** dose **cedo demais** (ex.: no trauma, horas antes da cirurgia), não repicar, **prolongar** o uso (ex.: em cirurgia plástica \"até tirar o dreno\").\n\n**Situações especiais**\n- Neutropênico, imunossuprimido ou diabético descompensado: cefalosporina de **3ª/4ª geração ± metronidazol**.\n- Uso recente de antibiótico/internação (flora hospitalar, MRSA): **vancomicina** iniciada **2 h antes**.\n- Sem antibiótico: **cirurgia orificial proctológica** (hemorroidectomia), **abscesso localizado drenado** em paciente estável.\n\n**Uso curativo:** 5–7 dias (ou guiado por clínica); suspender com 48–72 h **afebril**, leucograma normal e melhora clínica. Controle do foco é obrigatório.\n\n**Atenção a uma divergência:** o quadro de seleção desta aula marca cirurgias limpas **e potencialmente contaminadas** como \"sem antibiótico\". A aula de pré-operatório (Sabiston, CDC) **indica** profilaxia nas potencialmente contaminadas (ex.: trato GI, biliar). Na prova, siga a regra do Sabiston, salvo se o enunciado reproduzir o quadro desta aula.",
+  "questoes": [
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Segundo os princípios de Keighley para antibioticoprofilaxia, é **INCORRETO**:",
+      "alternativas": [
+        {
+          "texto": "O antibiótico deve estar em nível tecidual no momento da contaminação (incisão)",
+          "correta": false
+        },
+        {
+          "texto": "O espectro deve cobrir a flora mais provável do sítio operado",
+          "correta": false
+        },
+        {
+          "texto": "A profilaxia deve ser mantida até a retirada de drenos e cateteres",
+          "correta": true
+        },
+        {
+          "texto": "Só deve ser usada quando o risco ou a gravidade da infecção justificam",
+          "correta": false
+        }
+      ],
+      "explicacao": "Profilaxia é de **curta duração** (dose única/até 24 h); manter \"até tirar o dreno\" é um dos erros mais comuns.",
+      "dificuldade": "facil",
+      "referencia": "Aula de Princípios de antibióticos em cirurgia (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Sobre a escolha do antibiótico profilático, assinale a CORRETA:",
+      "alternativas": [
+        {
+          "texto": "Cefalosporinas de 3ª geração são mais eficazes que as de 1ª na profilaxia",
+          "correta": false
+        },
+        {
+          "texto": "A cefazolina é adequada para mais da metade das cirurgias",
+          "correta": true
+        },
+        {
+          "texto": "Aminoglicosídeos são a primeira escolha pela baixa toxicidade",
+          "correta": false
+        },
+        {
+          "texto": "A dose inicial independe do peso e do estado nutricional",
+          "correta": false
+        }
+      ],
+      "explicacao": "Cefazolina cobre > 50% das cirurgias. 3ª geração **não** é superior na profilaxia; aminoglicosídeos são nefro/ototóxicos; a dose depende de peso, distribuição e ligação proteica.",
+      "dificuldade": "facil",
+      "referencia": "Aula de Princípios de antibióticos em cirurgia (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q03",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Toxicidade e interações",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O cloranfenicol pode causar aplasia de medula óssea.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Aminoglicosídeos são nefrotóxicos e ototóxicos.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Cefalosporinas IV podem causar tromboflebite no local da infusão.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "β-lactâmico associado a aminoglicosídeo é exemplo clássico de antagonismo.",
+          "resposta": false,
+          "explicacao": "É **sinergismo**. Antagonismo: β-lactâmico + bacteriostático (tetraciclina, cloranfenicol)."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Drogas de excreção renal exigem ajuste de dose na insuficiência renal.",
+          "resposta": true
+        }
+      ],
+      "dificuldade": "medio",
+      "referencia": "Aula de Princípios de antibióticos em cirurgia (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q04",
+      "tipo": "multipla",
+      "enunciado": "Em qual situação **não** está indicado antibiótico?",
+      "alternativas": [
+        {
+          "texto": "Paciente estável com abscesso subcutâneo localizado já drenado",
+          "correta": true
+        },
+        {
+          "texto": "Paciente neutropênico com peritonite",
+          "correta": false
+        },
+        {
+          "texto": "Cirurgia limpa com implante de prótese",
+          "correta": false
+        },
+        {
+          "texto": "Colectomia eletiva",
+          "correta": false
+        }
+      ],
+      "explicacao": "Abscesso localizado drenado em paciente estável e cirurgia orificial proctológica dispensam antibiótico.",
+      "dificuldade": "medio",
+      "referencia": "Aula de Princípios de antibióticos em cirurgia (ICTC UFPE, 2026)"
+    },
+    {
+      "id": "q05",
+      "tipo": "multipla",
+      "enunciado": "Paciente internado há 3 semanas, com uso recente de antibióticos, será operado. Qual a conduta profilática citada na aula?",
+      "alternativas": [
+        {
+          "texto": "Cefazolina na indução",
+          "correta": false
+        },
+        {
+          "texto": "Vancomicina iniciada cerca de 2 h antes da incisão",
+          "correta": true
+        },
+        {
+          "texto": "Não fazer profilaxia",
+          "correta": false
+        },
+        {
+          "texto": "Ciprofloxacino oral na véspera",
+          "correta": false
+        }
+      ],
+      "explicacao": "Flora hospitalar/MRSA: **vancomicina**, que exige infusão lenta e começa até **2 h antes**.",
+      "dificuldade": "medio",
+      "referencia": "Aula de Princípios de antibióticos em cirurgia (ICTC UFPE, 2026)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c-p01",
+      "tipo": "basico",
+      "frente": "Princípios de Keighley da antibioticoprofilaxia.",
+      "verso": "Antes da contaminação (nível na incisão); flora **provável**; **curta duração**; só quando risco/gravidade justificam.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p02",
+      "tipo": "basico",
+      "frente": "Cefalosporina de 3ª geração é melhor que a de 1ª na profilaxia?",
+      "verso": "**Não.** Não é mais eficaz e seleciona resistência; a **cefazolina** serve para > 50% das cirurgias.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p03",
+      "tipo": "basico",
+      "frente": "Toxicidade típica: cloranfenicol, aminoglicosídeos e cefalosporinas IV.",
+      "verso": "Cloranfenicol: **aplasia medular**. Aminoglicosídeos: **nefro e ototoxicidade**. Cefalosporinas IV: **tromboflebite**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p04",
+      "tipo": "basico",
+      "frente": "Exemplo de sinergismo e de antagonismo entre antibióticos.",
+      "verso": "Sinergismo: **β-lactâmico + aminoglicosídeo**. Antagonismo: **β-lactâmico + tetraciclina/cloranfenicol**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p05",
+      "tipo": "basico",
+      "frente": "Profilaxia no neutropênico, imunossuprimido ou diabético descompensado.",
+      "verso": "Cefalosporina de **3ª/4ª geração ± metronidazol**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p06",
+      "tipo": "basico",
+      "frente": "Quando não usar antibiótico em cirurgia?",
+      "verso": "Cirurgia **orificial proctológica**; **abscesso localizado drenado** em paciente estável; limpa sem prótese em paciente de baixo risco.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p07",
+      "tipo": "basico",
+      "frente": "Erros comuns na antibioticoprofilaxia.",
+      "verso": "Dose **cedo demais**, não repicar, droga inadequada, **prolongar** o uso (ex.: até tirar dreno).",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p08",
+      "tipo": "basico",
+      "frente": "V ou F — Antibiótico bom compensa cirurgia ruim.",
+      "verso": "**FALSO.** \"Bons antibióticos não cobrem má cirurgia\": técnica, hemostasia e controle do foco vêm antes.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p09",
+      "tipo": "basico",
+      "frente": "V ou F — A dose inicial do antibiótico depende do peso, da distribuição e da ligação proteica.",
+      "verso": "**VERDADEIRO.** O desnutrido tem menos albumina → mais droga livre.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p10",
+      "tipo": "basico",
+      "frente": "V ou F — Na cirurgia orificial proctológica, a antibioticoprofilaxia é rotina.",
+      "verso": "**FALSO.** Região muito vascularizada: profilaxia **não** muda o desfecho.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p11",
+      "tipo": "basico",
+      "frente": "V ou F — Paciente com uso recente de antibiótico pode receber vancomicina iniciada 2 h antes da cirurgia.",
+      "verso": "**VERDADEIRO.** Infusão lenta; cobre MRSA da flora hospitalar.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p12",
+      "tipo": "basico",
+      "frente": "V ou F — O antibiótico curativo deve ser mantido até a normalização do PCR, por no mínimo 14 dias.",
+      "verso": "**FALSO.** Em geral **5–7 dias**; suspender com 48–72 h afebril, leucograma normal e melhora clínica.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}
