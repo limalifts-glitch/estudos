@@ -1,0 +1,416 @@
+{
+  "id": "ped-digestorio-2",
+  "materia": "Semiologia pediátrica",
+  "grupo": "Exame por aparelhos",
+  "tema": "Abdome e aparelho digestório",
+  "modulo": "M4",
+  "fonte": "Aulas de Abdome e aparelho digestório, partes 1 e 2 (SCA UFPE, 2026)",
+  "criadoEm": "2026-12-08",
+  "roteiro": "**Aula de abdome e aparelho digestório (SCA 2026): complemento**\n\n**Cooperação por idade:** RN e lactente até 6 meses = **passivos**; pré-escolar = **resistência**; escolar = **obedece comandos**. Regras: boa iluminação, examinar a criança toda, ambiente aquecido, evitar manipulação desnecessária, criança com fome atrapalha, paciência.\n\n**Boca:** lábios (cor: cianose, palidez, icterícia; lábio leporino, edema, ressecamento, **queilose, queilite angular, queilite herpética, mucocele**); mandíbula (**prognatismo, micrognatia**: alteração de mandíbula, não de língua); má oclusão; dentes (hipoplasia, macro/microdontia, amelogênese imperfeita); gengivas (equimoses, sangramento, cisto de erupção); parotidite.\n**Língua:** macroglossia, aglossia, microglossia, **anquiloglossia** (teste da linguinha), língua bífida, **geográfica**, **saburrosa**, **em morango/framboesa** (escarlatina, Kawasaki). Faringe: palato ogival; tonsilas graduadas de 0 a 4.\n\n**O que perguntar por órgão**\n| Órgão | Perguntar |\n|---|---|\n| Estômago | fome e apetite, epigastralgia, azia, vômito |\n| Pâncreas | esteatorreia, dor abdominal, diabetes |\n| Fígado e baço | dor, **icterícia**, ascite, sangramentos |\n| Delgado | dor, aspecto das fezes |\n| Grosso | dor, constipação, distensão, flatulência |\n| Ânus e reto | imperfuração, prolapso, fístula, fissuras, abuso, pólipos/hemorroidas, incontinência e **encoprese** |\n\n**Fezes:** frequência, volume, características, esforço, dor; o padrão muda com a **idade** (mecônio → fezes líquidas no aleitamento exclusivo, sem esforço → mais consistentes após a alimentação complementar).\n- **Hematoquezia:** sangue **vivo** misturado às fezes (origem baixa). **Enterorragia:** grande volume de sangue vivo. **Melena:** fezes **pretas** (sangue digerido, origem alta). Sais de ferro escurecem as fezes (diferencial de melena).\n- **Diarreia:** ↓ consistência; **persistente > 2 semanas**; **crônica > 4 semanas**; esteatorreia = excesso de gordura.\n\n**Exame do abdome (inspeção → ausculta → palpação → percussão)**\n- **Inspeção:** 9 regiões; forma normal (globoso, semigloboso, plano, escavado); formas anormais (**Prune Belly**, extrofia de bexiga); abaulamentos (súbito/progressivo, localizado/global, líquido/gasoso/maciço); **ondas peristálticas** (normalmente ausentes; visíveis = **estenose hipertrófica do piloro**/obstrução); **circulação colateral** (porta ou cava inferior; hipertensão porta).\n- **Ausculta:** ruídos hidroaéreos = **borborigmo**, auscultar no **QID**; na obstrução, **aumentados e depois silêncio**; procurar **sopros**.\n- **Palpação superficial:** sensibilidade, pele, tumorações, continuidade, tensão, **piparote** (onda líquida). **Profunda:** decúbito dorsal, examinador **à direita**, mãos aquecidas e espalmadas (**RN: 2 dedos**), aprofundar na **expiração**, regiões dolorosas **por último**.\n- **Fígado:** RN e lactente **2–3 cm** do RCD; pré-escolar **1–2 cm** (a aula de RN cita 1–2 cm no RN). Baço: palpação simples e bimanual.\n- **Percussão:** timpanismo normal ou **exagerado (gases)**; **macicez** = fígado, baço, tumores (e líquido).",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Criança com abdome distendido; à percussão há **timpanismo aumentado** difusamente. Esse achado indica:",
+      "alternativas": [
+        {
+          "texto": "Ascite de pequeno volume",
+          "correta": false
+        },
+        {
+          "texto": "Acúmulo de fezes (fecaloma)",
+          "correta": false
+        },
+        {
+          "texto": "Excesso de gases intestinais",
+          "correta": true
+        },
+        {
+          "texto": "Hepatoesplenomegalia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Timpanismo exagerado = **gás**. Ascite, fezes e vísceras aumentadas dão **macicez**.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Lactente com vômitos em jato após as mamadas. À inspeção do abdome, observam-se **ondas peristálticas visíveis** no andar superior. A principal hipótese é:",
+      "alternativas": [
+        {
+          "texto": "Doença do refluxo gastroesofágico",
+          "correta": false
+        },
+        {
+          "texto": "Estenose hipertrófica do piloro",
+          "correta": true
+        },
+        {
+          "texto": "Constipação intestinal",
+          "correta": false
+        },
+        {
+          "texto": "Adenite mesentérica",
+          "correta": false
+        }
+      ],
+      "explicacao": "Ondas peristálticas normalmente **não** são vistas; visíveis sugerem obstrução, classicamente a **estenose hipertrófica do piloro**.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Escolar refere que, ao engolir, sente o alimento \"parar\" no meio do peito, com desconforto retroesternal. O sintoma principal descrito é:",
+      "alternativas": [
+        {
+          "texto": "Odinofagia",
+          "correta": false
+        },
+        {
+          "texto": "Disfagia",
+          "correta": true
+        },
+        {
+          "texto": "Pirose",
+          "correta": false
+        },
+        {
+          "texto": "Regurgitação",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Disfagia** = dificuldade de deglutir (alimento que \"entala\"). **Odinofagia** = dor **ao** deglutir. A banca usou o desconforto retroesternal como distrator.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "medio",
+      "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas). Enunciado reconstruído: o relato diz que a criança tinha dor retroesternal e a resposta era disfagia."
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Criança evacua várias vezes ao dia, com esforço e vontade persistente de evacuar, mas pouco ou nada sai. Esse sintoma é:",
+      "alternativas": [
+        {
+          "texto": "Encoprese",
+          "correta": false
+        },
+        {
+          "texto": "Tenesmo",
+          "correta": true
+        },
+        {
+          "texto": "Puxo",
+          "correta": false
+        },
+        {
+          "texto": "Incontinência fecal",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Tenesmo** = sensação de evacuação incompleta com vontade persistente. Encoprese = perda de fezes em local inadequado após a idade de controle.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
+    },
+    {
+      "id": "b05",
+      "tipo": "multipla",
+      "enunciado": "Lactente com diarreia: a mãe nota diminuição da diurese e sede intensa; olhos levemente fundos e mucosas **levemente secas**; criança irritada, bebe com avidez; prega desaparece lentamente; pulso cheio. A classificação é:",
+      "alternativas": [
+        {
+          "texto": "Sem desidratação",
+          "correta": false
+        },
+        {
+          "texto": "Desidratação (algum grau)",
+          "correta": true
+        },
+        {
+          "texto": "Desidratação grave",
+          "correta": false
+        },
+        {
+          "texto": "Choque hipovolêmico",
+          "correta": false
+        }
+      ],
+      "explicacao": "Dois ou mais sinais (irritada, sede, olhos fundos, prega lenta) = **desidratação**. Grave exige letargia, bebe mal ou não bebe, prega **muito** lenta (> 2 s), pulso fraco.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "medio",
+      "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Sobre a palpação profunda do abdome na criança, é **INCORRETO**:",
+      "alternativas": [
+        {
+          "texto": "O paciente fica em decúbito dorsal e o examinador à sua direita",
+          "correta": false
+        },
+        {
+          "texto": "As mãos devem estar aquecidas e espalmadas; no RN, usam-se 2 dedos",
+          "correta": false
+        },
+        {
+          "texto": "Aprofunda-se a palpação durante a inspiração",
+          "correta": true
+        },
+        {
+          "texto": "As regiões dolorosas são palpadas por último",
+          "correta": false
+        }
+      ],
+      "explicacao": "Aprofunda-se na **expiração**, quando a parede relaxa.",
+      "tags": [
+        "questão da aula"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Aulas de Abdome e aparelho digestório, partes 1 e 2 (SCA UFPE, 2026)"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Sobre o sangue nas fezes, assinale a correta:",
+      "alternativas": [
+        {
+          "texto": "Hematoquezia é a eliminação de fezes enegrecidas por sangue digerido",
+          "correta": false
+        },
+        {
+          "texto": "Melena sugere sangramento digestivo alto; o uso de sais de ferro é diagnóstico diferencial",
+          "correta": true
+        },
+        {
+          "texto": "Raios de sangue vivo nas fezes sugerem hemorragia digestiva alta",
+          "correta": false
+        },
+        {
+          "texto": "Enterorragia é sangue oculto detectado apenas em exame",
+          "correta": false
+        }
+      ],
+      "explicacao": "Melena = fezes pretas (sangue digerido, origem **alta**); ferro escurece as fezes. Hematoquezia/raios de sangue = origem **baixa**.",
+      "dificuldade": "medio",
+      "referencia": "Aulas de Abdome e aparelho digestório, partes 1 e 2 (SCA UFPE, 2026)"
+    },
+    {
+      "id": "q03",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Inspeção, ausculta e percussão do abdome",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Os ruídos hidroaéreos (borborigmo) são auscultados preferencialmente no quadrante inferior direito.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Na obstrução intestinal, os ruídos ficam aumentados inicialmente e depois podem desaparecer (silêncio).",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Ondas peristálticas visíveis são achado normal no lactente magro.",
+          "resposta": false,
+          "explicacao": "Normalmente **ausentes**; visíveis sugerem obstrução (estenose de piloro)."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Circulação colateral no abdome pode indicar hipertensão porta ou obstrução da veia cava inferior.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Diarreia persistente é a que dura mais de 4 semanas.",
+          "resposta": false,
+          "explicacao": "Persistente > **2 semanas**; crônica > **4 semanas**."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Micrognatia é uma alteração da língua.",
+          "resposta": false,
+          "explicacao": "É alteração da **mandíbula** (como o prognatismo)."
+        }
+      ],
+      "dificuldade": "medio",
+      "referencia": "Aulas de Abdome e aparelho digestório, partes 1 e 2 (SCA UFPE, 2026)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c-p01",
+      "tipo": "basico",
+      "frente": "Cooperação da criança no exame abdominal conforme a idade.",
+      "verso": "RN e lactente até 6 meses: **passivos**; pré-escolar: **resistência**; escolar: **obedece comandos**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p02",
+      "tipo": "basico",
+      "frente": "Ondas peristálticas visíveis no lactente sugerem o quê?",
+      "verso": "**Estenose hipertrófica do piloro** (obstrução). Normalmente estão ausentes.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p03",
+      "tipo": "basico",
+      "frente": "Timpanismo aumentado na percussão abdominal significa:",
+      "verso": "**Excesso de gases.**\n\n**Não confunda:** Ascite, fezes e massas dão **macicez**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p04",
+      "tipo": "basico",
+      "frente": "Onde auscultar o borborigmo e como fica na obstrução?",
+      "verso": "**QID**; na obstrução, ruídos **aumentados e depois silêncio**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p05",
+      "tipo": "basico",
+      "frente": "Disfagia × odinofagia.",
+      "verso": "Disfagia: **dificuldade** de deglutir (alimento entala). Odinofagia: **dor** ao deglutir.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p06",
+      "tipo": "basico",
+      "frente": "Tenesmo: definição.",
+      "verso": "Vontade persistente de evacuar com sensação de esvaziamento **incompleto**, com esforço e pouca ou nenhuma eliminação.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p07",
+      "tipo": "basico",
+      "frente": "Diarreia persistente × crônica.",
+      "verso": "Persistente: **> 2 semanas**. Crônica: **> 4 semanas**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p08",
+      "tipo": "basico",
+      "frente": "Hematoquezia × melena × enterorragia.",
+      "verso": "Hematoquezia: sangue **vivo** nas fezes. Melena: fezes **pretas** (sangue digerido, origem alta). Enterorragia: **grande volume** de sangue vivo.\n\n**Não confunda:** Sais de ferro escurecem as fezes e imitam melena.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p09",
+      "tipo": "basico",
+      "frente": "Técnica da palpação profunda do abdome na criança.",
+      "verso": "Decúbito dorsal, examinador **à direita**, mãos aquecidas e espalmadas (**RN: 2 dedos**), aprofundar na **expiração**, doloroso por **último**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p10",
+      "tipo": "basico",
+      "frente": "Borda hepática normal abaixo do RCD: lactente × pré-escolar.",
+      "verso": "RN e lactente: **2–3 cm**; pré-escolar: **1–2 cm** (aula de digestório).",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p11",
+      "tipo": "basico",
+      "frente": "Língua em framboesa/morango: lembrar de quê?",
+      "verso": "**Escarlatina** e **doença de Kawasaki**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p12",
+      "tipo": "basico",
+      "frente": "V ou F — Hematoquezia é a eliminação de sangue digerido, com fezes enegrecidas.",
+      "verso": "**FALSO.** Isso é **melena**. Hematoquezia = sangue **vivo** nas fezes.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p13",
+      "tipo": "basico",
+      "frente": "V ou F — Ondas peristálticas visíveis são normais no lactente.",
+      "verso": "**FALSO.** Normalmente **ausentes**; sugerem obstrução (estenose de piloro).",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p14",
+      "tipo": "basico",
+      "frente": "V ou F — A palpação profunda do abdome é aprofundada na inspiração.",
+      "verso": "**FALSO.** Na **expiração**.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p15",
+      "tipo": "basico",
+      "frente": "V ou F — Timpanismo aumentado no abdome sugere ascite.",
+      "verso": "**FALSO.** Sugere **gases**; ascite dá **macicez** (móvel).",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p16",
+      "tipo": "basico",
+      "frente": "V ou F — O pré-escolar costuma oferecer resistência ao exame, enquanto o escolar obedece comandos.",
+      "verso": "**VERDADEIRO.** Até 6 meses a criança é passiva.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p17",
+      "tipo": "basico",
+      "frente": "V ou F — Diarreia crônica é a que dura mais de 4 semanas.",
+      "verso": "**VERDADEIRO.** Persistente: mais de 2 semanas.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "id": "ped-locomotor-2",
+  "materia": "Semiologia pediátrica",
+  "grupo": "Exame por aparelhos",
+  "tema": "Aparelho locomotor",
+  "modulo": "M4",
+  "fonte": "Aula de Semiologia do aparelho locomotor (SCA UFPE, 2026)",
+  "criadoEm": "2026-12-08",
+  "roteiro": "**Aula de aparelho locomotor (SCA 2026): complemento**\n\n**Antes do exame:** observar a criança **caminhar até a sala, tirar a roupa, subir e deitar na maca**. Comparar direito × esquerdo; **não começar pelo lado doloroso**; movimento **ativo antes do passivo**. Ordem: **ossos → músculos → articulações → estruturas periarticulares**.\n**Anamnese:** alteração da marcha, deformidades, tumefações, fraqueza, dores ósseas e articulares.\n\n**Ossos (inspeção):** anomalias estruturais: **amelia** (ausência do membro), **focomelia** (mãos/pés ligados ao tronco), **sindactilia** (dedos unidos), **braquidactilia** (dedos curtos), polidactilia (dedo extra). Assimetrias: encurtamento congênito (**DDQ**: Barlow e Ortolani), secundário a doença, crescimento exagerado (hemangioma, fístula AV, linfangioma, sinovite crônica).\n**DDQ:** displasia = desenvolvimento deficiente do acetábulo e fêmur proximal; **luxação** = perda completa da relação cabeça-acetábulo; **subluxação** = deslocamento parcial.\n\n**Alinhamento (criança descalça, em pé, examinador de frente)**\n| Idade | Fisiológico |\n|---|---|\n| até **2 anos** | **genu varo** |\n| até **6–8 anos** | **genu valgo** |\n| início da marcha | **pé plano**; arco plantar aos **2–3 anos** |\n| primeiros meses | pés varos |\n| até 5 anos (aula) | marcha na ponta dos pés ocasional |\nEncaminhar: **varo após 2 anos**, **valgo excessivo após 6**, **assimetria**, deformidade muito acentuada. Unilateral/assimétrico: tumor, deformidade congênita, trauma. Extremo simétrico: doença **metabólica ou endócrina**. (Dica: \"valGUM\" = joelhos **juntos**; \"vaRUM\" = joelhos afastados.)\n\n**Postura:** escápulas aladas; curvaturas; **teste de Adams** (flexão do tronco: giba = escoliose estrutural); altura das cristas ilíacas e pregas glúteas.\n**Músculos:** ausência congênita, atrofia, aumento de volume (**pseudo-hipertrofia de panturrilha**), contratura; força. **Sinal de Gowers** (levantar-se \"escalando\" as próprias coxas) = fraqueza proximal, **distrofia muscular de Duchenne**.\n**Articulações:** volume, rubor, calor, dor, crepitação, postura antálgica; **hipermobilidade** pelo **escore de Beighton** (0–9; **≥ 4 = hipermobilidade**): polegar no antebraço, 5º dedo > 90°, cotovelo > 10°, joelho > 10° (cada lado) e palmas no chão com joelhos estendidos. Mobilidade **patológica**: hipotonia neurológica, artrite crônica com destruição epifisária.\n**Periarticulares:** tendões, bainhas (tenossinovite, cisto sinovial), bursas, **enteses**.\n**Coluna:** lordose, cifose, escoliose, espinha bífida, cisto pilonidal, **tufos de pelos** (disrafismo).",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Menino de 6 anos cai com frequência e, para levantar-se do chão, **apoia as mãos nas coxas**, \"escalando\" o próprio corpo. Há aumento de volume das panturrilhas. A principal hipótese é:",
+      "alternativas": [
+        {
+          "texto": "Paralisia cerebral",
+          "correta": false
+        },
+        {
+          "texto": "Distrofia muscular de Duchenne",
+          "correta": true
+        },
+        {
+          "texto": "Atrofia muscular espinhal",
+          "correta": false
+        },
+        {
+          "texto": "Displasia do desenvolvimento do quadril",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Sinal de Gowers** (fraqueza de cintura pélvica) + pseudo-hipertrofia de panturrilha em menino = **Duchenne**.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "RN apresenta **união do 1º e 2º quirodáctilos**; os demais dedos são normais. O achado é:",
+      "alternativas": [
+        {
+          "texto": "Polidactilia",
+          "correta": false
+        },
+        {
+          "texto": "Sindactilia",
+          "correta": true
+        },
+        {
+          "texto": "Braquidactilia",
+          "correta": false
+        },
+        {
+          "texto": "Clinodactilia",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Sindactilia** = fusão de dedos. Polidactilia = dedo **extra**; braquidactilia = dedos **curtos**; clinodactilia = encurvamento do 5º dedo.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Criança de 2–3 anos, saudável, com **pé plano** ao ficar em pé. A conduta é:",
+      "alternativas": [
+        {
+          "texto": "Encaminhar ao ortopedista para palmilha",
+          "correta": false
+        },
+        {
+          "texto": "Tranquilizar: o pé plano é fisiológico no início da marcha e o arco se forma por volta de 2–3 anos",
+          "correta": true
+        },
+        {
+          "texto": "Solicitar radiografia dos pés",
+          "correta": false
+        },
+        {
+          "texto": "Indicar fisioterapia",
+          "correta": false
+        }
+      ],
+      "explicacao": "Pé plano flexível é **normal** no início da marcha.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "P2 de SCA, turma 154 (gabarito tipo 1)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Menina de 4 anos com **genu valgo** bilateral e simétrico, leve, sem dor. A conduta é:",
+      "alternativas": [
+        {
+          "texto": "Encaminhar ao ortopedista com urgência",
+          "correta": false
+        },
+        {
+          "texto": "Tranquilizar: o valgo é fisiológico até 6–8 anos",
+          "correta": true
+        },
+        {
+          "texto": "Investigar raquitismo",
+          "correta": false
+        },
+        {
+          "texto": "Solicitar radiografia panorâmica",
+          "correta": false
+        }
+      ],
+      "explicacao": "Varo é fisiológico até **2 anos**; valgo até **6–8 anos**. Alerta: varo após 2 anos, valgo excessivo após 6, assimetria ou deformidade muito acentuada.",
+      "tags": [
+        "questão da aula"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Aula de Semiologia do aparelho locomotor (SCA UFPE, 2026)"
+    },
+    {
+      "id": "q02",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Exame do aparelho locomotor",
+      "caso": "Julgue:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O exame deve começar pelo lado doloroso, para definir logo a lesão.",
+          "resposta": false,
+          "explicacao": "**Não** iniciar pelo lado doloroso."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O movimento ativo é avaliado antes do passivo.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "No escore de Beighton, 4 ou mais pontos indicam hipermobilidade articular.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "O teste de Adams avalia a escoliose.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Genu varo unilateral e assimétrico é fisiológico até os 2 anos.",
+          "resposta": false,
+          "explicacao": "Assimetria **não** é fisiológica: pensar em tumor, deformidade congênita ou trauma."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Focomelia é a ausência completa do membro.",
+          "resposta": false,
+          "explicacao": "Ausência = **amelia**; focomelia = mãos/pés ligados diretamente ao tronco."
+        }
+      ],
+      "dificuldade": "medio",
+      "referencia": "Aula de Semiologia do aparelho locomotor (SCA UFPE, 2026)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c-p01",
+      "tipo": "basico",
+      "frente": "Até quando são fisiológicos o genu varo e o genu valgo?",
+      "verso": "Varo: até **2 anos**. Valgo: até **6–8 anos**.\n\n**Não confunda:** A banca troca as idades.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p02",
+      "tipo": "basico",
+      "frente": "Quando encaminhar alteração de alinhamento dos joelhos?",
+      "verso": "Varo **após 2 anos**, valgo excessivo **após 6**, **assimetria** ou deformidade muito acentuada.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p03",
+      "tipo": "basico",
+      "frente": "Quando aparece o arco plantar?",
+      "verso": "**2–3 anos**; antes disso o pé plano é normal.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p04",
+      "tipo": "basico",
+      "frente": "Sinal de Gowers: o que é e o que sugere?",
+      "verso": "Levantar-se do chão apoiando as mãos nas coxas (fraqueza proximal): **distrofia muscular de Duchenne**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p05",
+      "tipo": "basico",
+      "frente": "Amelia × focomelia.",
+      "verso": "Amelia: **ausência** do membro. Focomelia: mão/pé ligados ao **tronco**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p06",
+      "tipo": "basico",
+      "frente": "Sindactilia × braquidactilia × polidactilia.",
+      "verso": "Sindactilia: dedos **unidos**. Braquidactilia: dedos **curtos**. Polidactilia: dedo **extra**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p07",
+      "tipo": "basico",
+      "frente": "Escore de Beighton: pontuação e corte.",
+      "verso": "0–9 pontos (polegar, 5º dedo, cotovelo, joelho de cada lado + tronco); **≥ 4 = hipermobilidade**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p08",
+      "tipo": "basico",
+      "frente": "Luxação × subluxação × displasia do quadril.",
+      "verso": "Displasia: acetábulo/fêmur mal desenvolvidos. Luxação: perda **completa** da relação. Subluxação: perda **parcial**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p09",
+      "tipo": "basico",
+      "frente": "Ordem do exame do aparelho locomotor.",
+      "verso": "**Ossos → músculos → articulações → periarticulares**; ativo antes do passivo; lado doloroso por último.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p10",
+      "tipo": "basico",
+      "frente": "V ou F — O genu valgo é fisiológico até os 2 anos e o genu varo até os 6–8 anos.",
+      "verso": "**FALSO.** É o contrário: **varo até 2**, **valgo até 6–8**.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p11",
+      "tipo": "basico",
+      "frente": "V ou F — O pé plano é normal no início da marcha.",
+      "verso": "**VERDADEIRO.** O arco se forma aos 2–3 anos.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p12",
+      "tipo": "basico",
+      "frente": "V ou F — No escore de Beighton, 2 pontos já definem hipermobilidade.",
+      "verso": "**FALSO.** São **4 ou mais** pontos.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p13",
+      "tipo": "basico",
+      "frente": "V ou F — Varo ou valgo extremo e simétrico sugere doença metabólica ou endócrina.",
+      "verso": "**VERDADEIRO.** Unilateral/assimétrico sugere tumor, deformidade congênita ou trauma.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p14",
+      "tipo": "basico",
+      "frente": "V ou F — Polidactilia é a união de dois dedos.",
+      "verso": "**FALSO.** União = **sindactilia**; polidactilia = dedo **extra**.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p15",
+      "tipo": "basico",
+      "frente": "V ou F — O exame do locomotor deve começar pelo lado doloroso.",
+      "verso": "**FALSO.** Começar pelo lado **não** doloroso.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}

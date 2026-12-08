@@ -130,11 +130,18 @@
     { "arquivo": "ped/respiratorio.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Aparelho respiratório" },
     { "arquivo": "ped/cardiovascular.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Aparelho cardiovascular" },
     { "arquivo": "ped/digestorio.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Abdome e aparelho digestório" },
+    { "arquivo": "ped/digestorio-2.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Abdome e aparelho digestório" },
     { "arquivo": "ped/genital.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Aparelho genital" },
+    { "arquivo": "ped/genital-2.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Aparelho genital" },
     { "arquivo": "ped/nefrourologico.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Nefrourológico e edema" },
+    { "arquivo": "ped/nefrourologico-2.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Nefrourológico e edema" },
     { "arquivo": "ped/locomotor.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Aparelho locomotor" },
+    { "arquivo": "ped/locomotor-2.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Aparelho locomotor" },
     { "arquivo": "ped/neurologico.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Neurológico na infância" },
+    { "arquivo": "ped/neurologico-2.json", "materia": "Semiologia pediátrica", "grupo": "Exame por aparelhos", "tema": "Neurológico na infância" },
     { "arquivo": "ped/recem-nascido.json", "materia": "Semiologia pediátrica", "grupo": "Recém-nascido e adolescente", "tema": "Recém-nascido" },
-    { "arquivo": "ped/adolescente.json", "materia": "Semiologia pediátrica", "grupo": "Recém-nascido e adolescente", "tema": "Adolescente" }
+    { "arquivo": "ped/recem-nascido-2.json", "materia": "Semiologia pediátrica", "grupo": "Recém-nascido e adolescente", "tema": "Recém-nascido" },
+    { "arquivo": "ped/adolescente.json", "materia": "Semiologia pediátrica", "grupo": "Recém-nascido e adolescente", "tema": "Adolescente" },
+    { "arquivo": "ped/adolescente-2.json", "materia": "Semiologia pediátrica", "grupo": "Recém-nascido e adolescente", "tema": "Adolescente" }
   ]
 }

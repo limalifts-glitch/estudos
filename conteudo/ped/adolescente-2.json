@@ -1,0 +1,241 @@
+{
+  "id": "ped-adolescente-2",
+  "materia": "Semiologia pediátrica",
+  "grupo": "Recém-nascido e adolescente",
+  "tema": "Adolescente",
+  "modulo": "M4",
+  "fonte": "Aula de Semiologia do adolescente (SCA UFPE, 2026)",
+  "criadoEm": "2026-12-08",
+  "roteiro": "**Aula de semiologia do adolescente (SCA 2026): complemento**\n\n- **Faixa etária:** OMS **10–19 anos** (20 incompletos); ECA **12–18 anos**.\n- **Direito de ser atendido sozinho**, em espaço privado, **independentemente da idade**; confidencialidade e vínculo de confiança.\n- **Puberdade** = componente **físico** da adolescência; **adolescência** = físico + psicológico + social (não são sinônimos). Início: meninas 8–13 anos, meninos 9–14. **Primeiro sinal:** menina **broto mamário (telarca)**; menino **aumento testicular**.\n- **Consulta em dois momentos:** 1º com o adolescente e o acompanhante (história pregressa, **antecedentes perinatais**, vacinas: dados que a família informa); 2º com o **adolescente sozinho**. A anamnese é **dirigida ao adolescente**; o acompanhante completa o que ele não souber. Linguagem clara, sem termos técnicos.\n- **Conversa a sós** (o objetivo é a **autonomia** e o sigilo): relação familiar e violência, álcool, cigarro e **drogas** (imprescindível), imagem corporal, namoro e vida sexual, contracepção, IST, fuga de casa, **ideação suicida**, autolesão, alucinações.\n- **Sigilo:** nada é contado à família, **exceto** risco para si, para outros ou para a coletividade.\n- **Exame físico:** local privado (ninguém vai entrar); **acompanhante + outro profissional de saúde** presentes; explicar os achados com clareza; o adolescente quer um **adulto** (não um médico \"com postura de adolescente\"). Igual ao da criança, **mais o estadiamento de Tanner**: meninas **mamas (M) e pelos (P)**; meninos **genitália (G) e pelos (P)**. O estadiamento é feito independentemente de já ter menstruado.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Qual a principal importância do momento **a sós** com o adolescente durante a consulta?",
+      "alternativas": [
+        {
+          "texto": "Permitir que o médico examine sem a família por questões legais",
+          "correta": false
+        },
+        {
+          "texto": "Favorecer a autonomia do adolescente e a abordagem confidencial de temas como sexualidade, drogas e violência",
+          "correta": true
+        },
+        {
+          "texto": "Reduzir o tempo de consulta",
+          "correta": false
+        },
+        {
+          "texto": "Substituir a conversa com os pais",
+          "correta": false
+        }
+      ],
+      "explicacao": "O atendimento a sós respeita a **autonomia** e permite abordar temas sensíveis com **sigilo**.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "No momento **a sós** da consulta, o que **não** é objetivo perguntar ao adolescente?",
+      "alternativas": [
+        {
+          "texto": "Religião e espiritualidade",
+          "correta": false
+        },
+        {
+          "texto": "Ideação suicida",
+          "correta": false
+        },
+        {
+          "texto": "Antecedentes perinatais",
+          "correta": true
+        },
+        {
+          "texto": "Uso de eletrônicos",
+          "correta": false
+        }
+      ],
+      "explicacao": "Antecedentes perinatais são informados pelo **acompanhante**, no primeiro momento.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "medio",
+      "referencia": "P2 de SCA, turma 154 (gabarito tipo 1)"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Menina com mamas em que aréola e papila **formam uma elevação acima do contorno** da mama, e pelos pubianos do tipo adulto mas **sem atingir a face interna das coxas**. Menino com genitália e pelos nas mesmas fases. O estadiamento é:",
+      "alternativas": [
+        {
+          "texto": "M3P3 e G3P3",
+          "correta": false
+        },
+        {
+          "texto": "M4P4 e G4P4",
+          "correta": true
+        },
+        {
+          "texto": "M5P4 e G4P5",
+          "correta": false
+        },
+        {
+          "texto": "M4P3 e G3P4",
+          "correta": false
+        }
+      ],
+      "explicacao": "Mama com **segunda saliência** (aréola acima do contorno) = M4; pelo adulto sem chegar às coxas = P4. A banca deu as duas descrições em estágio **4**.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "medio",
+      "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas). Descrições reconstruídas: o relato só diz que a resposta era \"tudo 4\"."
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Assinale a **INCORRETA** sobre o atendimento do adolescente:",
+      "alternativas": [
+        {
+          "texto": "O adolescente tem direito de ser atendido sozinho, independentemente da idade",
+          "correta": false
+        },
+        {
+          "texto": "O sigilo pode ser quebrado quando há risco para o próprio adolescente ou para terceiros",
+          "correta": false
+        },
+        {
+          "texto": "Durante o exame físico deve haver acompanhante e outro profissional de saúde",
+          "correta": false
+        },
+        {
+          "texto": "Pela OMS, a adolescência vai dos 12 aos 18 anos",
+          "correta": true
+        }
+      ],
+      "explicacao": "OMS: **10–19 anos**; **12–18** é o ECA.",
+      "tags": [
+        "questão da aula"
+      ],
+      "dificuldade": "facil",
+      "referencia": "Aula de Semiologia do adolescente (SCA UFPE, 2026)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c-p01",
+      "tipo": "basico",
+      "frente": "Faixa etária da adolescência: OMS × ECA.",
+      "verso": "OMS **10–19 anos**; ECA **12–18 anos**.\n\n**Não confunda:** A banca troca as duas.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p02",
+      "tipo": "basico",
+      "frente": "Primeiro sinal puberal na menina e no menino.",
+      "verso": "Menina: **telarca** (broto mamário). Menino: **aumento testicular**.\n\n**Não confunda:** Pubarca não é o primeiro sinal.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p03",
+      "tipo": "basico",
+      "frente": "Puberdade × adolescência.",
+      "verso": "Puberdade = componente **físico**. Adolescência = **físico + psicológico + social**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p04",
+      "tipo": "basico",
+      "frente": "Quando o sigilo pode ser quebrado?",
+      "verso": "Risco **para si, para outros ou para a coletividade**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p05",
+      "tipo": "basico",
+      "frente": "O que se pergunta no momento a sós?",
+      "verso": "Família e violência, **drogas**, imagem corporal, sexualidade e contracepção, fuga, **ideação suicida**, autolesão, alucinações.\n\n**Não confunda:** Antecedentes perinatais são com o acompanhante.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p06",
+      "tipo": "basico",
+      "frente": "Tanner: o que se estadia em cada sexo?",
+      "verso": "Meninas: **mamas e pelos**. Meninos: **genitália e pelos**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p07",
+      "tipo": "basico",
+      "frente": "V ou F — Adolescência e puberdade são sinônimos.",
+      "verso": "**FALSO.** Puberdade é o componente **físico** da adolescência.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p08",
+      "tipo": "basico",
+      "frente": "V ou F — Pela OMS, a adolescência vai dos 12 aos 18 anos.",
+      "verso": "**FALSO.** OMS: **10–19**; 12–18 é o **ECA**.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p09",
+      "tipo": "basico",
+      "frente": "V ou F — O adolescente tem direito a ser atendido a sós independentemente da idade.",
+      "verso": "**VERDADEIRO.** Em espaço privado, com confidencialidade.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p10",
+      "tipo": "basico",
+      "frente": "V ou F — Na menina que ainda não menstruou, não se faz o estadiamento de Tanner.",
+      "verso": "**FALSO.** O estadiamento é feito **sempre**, independentemente da menarca.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p11",
+      "tipo": "basico",
+      "frente": "V ou F — Os antecedentes perinatais devem ser perguntados no momento a sós com o adolescente.",
+      "verso": "**FALSO.** São informados pelo **acompanhante**, no primeiro momento.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p12",
+      "tipo": "basico",
+      "frente": "V ou F — O médico deve adotar postura de adolescente para criar vínculo.",
+      "verso": "**FALSO.** O adolescente quer um **adulto** para conversar.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}

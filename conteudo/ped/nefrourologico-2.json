@@ -1,0 +1,307 @@
+{
+  "id": "ped-nefrourologico-2",
+  "materia": "Semiologia pediátrica",
+  "grupo": "Exame por aparelhos",
+  "tema": "Nefrourológico e edema",
+  "modulo": "M4",
+  "fonte": "Aula de Semiologia dos sistemas urinário e genital na infância e adolescência (SCA UFPE, 2026)",
+  "criadoEm": "2026-12-08",
+  "roteiro": "**Aula de sistema urinário (SCA 2026): complemento**\n\n**História:** sintomas urinários e **não urinários** (dor abdominal, edema, HAS, **falha de crescimento**); agudo × crônico; **estreptococcia prévia** (pele ou faringe → GNPE); história familiar.\n**Sinais de alerta de DRC:** creatinina acima do normal para a idade (TFG por **Schwartz**); USG com malformação renal **bilateral**; história familiar de DRC; **proteinúria persistente**; LRA prévia; **HAS**; atraso de crescimento sem causa; **noctúria** (déficit de concentração); anemia de difícil manejo sem ferropenia.\n**Controle vesical:** diurno no **2º–3º ano**; noturno **12–18 meses depois**.\n\n**Distúrbios de volume e frequência**\n| Termo | Definição da aula |\n|---|---|\n| Oligúria | < 500 mL/24 h/1,73 m² (ou < 1 mL/kg/h no lactente) |\n| Anúria | < 50 mL/24 h (< 100 mL/24 h no adolescente) |\n| Poliúria | > 40 mL/kg/24 h (ou > 2,8 L/24 h se ≥ 70 kg; > 2.500 mL no escolar/adolescente) |\n| Polaciúria | ↑ frequência (> 5 anos: > 8 micções/24 h) |\n| Estrangúria | micção **lenta e dolorosa** (espasmo do trígono e colo vesical) |\n| Disúria | dor, queimor ou desconforto à micção |\n| Noctúria | maior eliminação de urina à noite que de dia |\n**Pares que a banca troca:** **anúria × retenção urinária** (na retenção a urina é produzida mas não sai: **bexigoma** palpável); **estrangúria × disúria**; **enurese × noctúria**.\nOutros: esforço miccional, jato fraco ou partido, tenesmo urinário, **balonamento prepucial**; cor (colúria, hematúria), odor, aspecto (turvo, **espumoso** = proteinúria).\n\n**Volume e frequência normais:** 1–2 dias: 2–6 micções, 30–60 mL; 3–10 dias: 5–30, 100–300 mL; 2–12 meses: 5–30, 400–500 mL; 1–3 anos: 6–8, 500–600 mL; 5–8 anos: 6–8, 650–1.000 mL. O neonato pode urinar **até 30 vezes/dia** (polaciúria difícil de avaliar).\n\n**Por idade:** neonato = sintomas **gerais** e sutis (recusa alimentar, irritabilidade, febre ou hipotermia, icterícia, convulsão, desidratação); lactente = inespecíficos + urina fétida, choro à micção, **assadura persistente**; pré-escolar, escolar e adolescente = sintomas **mais específicos** (disúria, polaciúria, enurese, dor lombar, edema, febre).\n\n**Exame:** inspeção (abaulamento; massa abdominal × retroperitoneal, ex.: **tumor de Wilms**; jato); palpação (rim palpável normal **só no período neonatal**; bexiga; ângulo costovertebral); percussão (**punho-percussão de Murphy / sinal de Giordano**); ausculta (sopros: estenose de artéria renal).",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "Menino de 7 anos tinha controle urinário noturno havia mais de 1 ano e voltou a molhar a cama à noite. Qual o termo correto?",
+      "alternativas": [
+        {
+          "texto": "Enurese noturna primária",
+          "correta": false
+        },
+        {
+          "texto": "Enurese noturna secundária",
+          "correta": true
+        },
+        {
+          "texto": "Incontinência urinária primária",
+          "correta": false
+        },
+        {
+          "texto": "Polaciúria",
+          "correta": false
+        }
+      ],
+      "explicacao": "Enurese **secundária** = volta a perder urina após período de continência (≥ 6 meses). Primária = nunca adquiriu o controle.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Criança vítima de acidente automobilístico está há muitas horas sem urinar e apresenta **massa palpável em hipogastro**. O quadro é de:",
+      "alternativas": [
+        {
+          "texto": "Anúria",
+          "correta": false
+        },
+        {
+          "texto": "Oligúria",
+          "correta": false
+        },
+        {
+          "texto": "Retenção urinária",
+          "correta": true
+        },
+        {
+          "texto": "Estrangúria",
+          "correta": false
+        }
+      ],
+      "explicacao": "A urina é produzida mas não é eliminada: bexiga distendida (**bexigoma**). Anúria = rim não produz urina, bexiga vazia.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "P2 de SCA, turma 154 (gabarito tipo 1)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Escolar com micção **lenta e dolorosa**, gota a gota, por espasmo do trígono e do colo vesical. O termo é:",
+      "alternativas": [
+        {
+          "texto": "Disúria",
+          "correta": false
+        },
+        {
+          "texto": "Estrangúria",
+          "correta": true
+        },
+        {
+          "texto": "Noctúria",
+          "correta": false
+        },
+        {
+          "texto": "Tenesmo urinário",
+          "correta": false
+        }
+      ],
+      "explicacao": "**Estrangúria** = micção lenta e dolorosa por espasmo. Disúria = dor/queimor ao urinar, sem a lentidão espasmódica.",
+      "tags": [
+        "questão da aula"
+      ],
+      "dificuldade": "medio",
+      "referencia": "Aula de Semiologia dos sistemas urinário e genital na infância e adolescência (SCA UFPE, 2026)"
+    },
+    {
+      "id": "q02",
+      "tipo": "caso_clinico",
+      "rotulo": "Julgue as afirmações",
+      "titulo": "Sinais de alerta para doença renal crônica",
+      "caso": "Julgue se o achado é sinal de alerta para DRC na criança:",
+      "subquestoes": [
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Proteinúria persistente.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Noctúria.",
+          "resposta": true,
+          "explicacao": "Pode indicar déficit de concentração urinária."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Malformação renal bilateral na USG obstétrica.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Anemia ferropriva que responde bem ao ferro.",
+          "resposta": false,
+          "explicacao": "O alerta é anemia de **difícil manejo, descartada** a ferropenia."
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Atraso de crescimento sem fator identificável.",
+          "resposta": true
+        },
+        {
+          "tipo": "certo_errado",
+          "enunciado": "Hipertensão arterial.",
+          "resposta": true
+        }
+      ],
+      "dificuldade": "medio",
+      "referencia": "Aula de Semiologia dos sistemas urinário e genital na infância e adolescência (SCA UFPE, 2026)"
+    },
+    {
+      "id": "q03",
+      "tipo": "multipla",
+      "enunciado": "Sobre os sintomas urinários conforme a idade, assinale a correta:",
+      "alternativas": [
+        {
+          "texto": "No neonato predominam sintomas urinários específicos, como disúria e polaciúria",
+          "correta": false
+        },
+        {
+          "texto": "Polaciúria é fácil de avaliar no neonato, que urina até 6 vezes ao dia",
+          "correta": false
+        },
+        {
+          "texto": "No neonato predominam sintomas gerais (recusa alimentar, irritabilidade, febre ou hipotermia), e no escolar os sintomas são mais específicos",
+          "correta": true
+        },
+        {
+          "texto": "Assadura persistente não tem relação com doença urinária no lactente",
+          "correta": false
+        }
+      ],
+      "explicacao": "Quanto **menor** a criança, mais **inespecíficos** os sintomas. O neonato pode urinar até **30 vezes/dia**.",
+      "dificuldade": "medio",
+      "referencia": "Aula de Semiologia dos sistemas urinário e genital na infância e adolescência (SCA UFPE, 2026)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c-p01",
+      "tipo": "basico",
+      "frente": "Anúria × retenção urinária.",
+      "verso": "Anúria: rim **não produz** (< 50 mL/24 h; bexiga vazia). Retenção: urina produzida mas **não sai** (bexigoma palpável).",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p02",
+      "tipo": "basico",
+      "frente": "Estrangúria × disúria.",
+      "verso": "Estrangúria: micção **lenta e dolorosa** (espasmo do trígono/colo). Disúria: dor ou queimor ao urinar.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p03",
+      "tipo": "basico",
+      "frente": "Enurese × noctúria.",
+      "verso": "Enurese: perda **involuntária** de urina (dormindo) após a idade de controle. Noctúria: **maior volume** urinário à noite, acordado para urinar.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p04",
+      "tipo": "basico",
+      "frente": "Enurese primária × secundária.",
+      "verso": "Primária: **nunca** teve controle. Secundária: **voltou** a perder após período de continência.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p05",
+      "tipo": "basico",
+      "frente": "Idade de controle vesical diurno e noturno.",
+      "verso": "Diurno: **2º–3º ano**; noturno: **12–18 meses depois**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p06",
+      "tipo": "basico",
+      "frente": "Polaciúria acima de 5 anos: corte.",
+      "verso": "**> 8 micções/24 h.**",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p07",
+      "tipo": "basico",
+      "frente": "Anúria: corte da aula.",
+      "verso": "**< 50 mL/24 h** (< 100 mL/24 h no adolescente).",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p08",
+      "tipo": "basico",
+      "frente": "Cite 4 sinais de alerta de DRC na criança.",
+      "verso": "Proteinúria persistente; **HAS**; **noctúria**; atraso de crescimento sem causa; malformação renal bilateral; creatinina alta para a idade; LRA prévia; anemia difícil sem ferropenia; história familiar.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p09",
+      "tipo": "basico",
+      "frente": "Até quando o rim pode ser palpado normalmente?",
+      "verso": "No **período neonatal** (principalmente o direito, nas primeiras 48 h).",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p10",
+      "tipo": "basico",
+      "frente": "V ou F — Na anúria, a bexiga está distendida e palpável.",
+      "verso": "**FALSO.** Bexiga distendida = **retenção urinária**. Na anúria a bexiga está vazia.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p11",
+      "tipo": "basico",
+      "frente": "V ou F — Estrangúria é a micção lenta e dolorosa por espasmo do trígono e colo vesical.",
+      "verso": "**VERDADEIRO.** Associa-se a estenose uretral.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p12",
+      "tipo": "basico",
+      "frente": "V ou F — Enurese secundária é a criança que nunca adquiriu o controle urinário noturno.",
+      "verso": "**FALSO.** Isso é a **primária**. Secundária = volta a perder após período de controle.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p13",
+      "tipo": "basico",
+      "frente": "V ou F — No neonato, os sintomas de doença urinária costumam ser gerais e inespecíficos.",
+      "verso": "**VERDADEIRO.** Recusa alimentar, irritabilidade, febre/hipotermia, icterícia.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p14",
+      "tipo": "basico",
+      "frente": "V ou F — Urina espumosa sugere proteinúria.",
+      "verso": "**VERDADEIRO.** Ex.: síndrome nefrótica.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p15",
+      "tipo": "basico",
+      "frente": "V ou F — O controle vesical noturno é adquirido antes do diurno.",
+      "verso": "**FALSO.** Diurno no 2º–3º ano; noturno **12–18 meses depois**.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}

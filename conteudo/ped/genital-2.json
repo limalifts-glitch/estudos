@@ -1,0 +1,321 @@
+{
+  "id": "ped-genital-2",
+  "materia": "Semiologia pediátrica",
+  "grupo": "Exame por aparelhos",
+  "tema": "Aparelho genital",
+  "modulo": "M4",
+  "fonte": "Aula de Semiologia dos sistemas urinário e genital na infância e adolescência (SCA UFPE, 2026)",
+  "criadoEm": "2026-12-08",
+  "roteiro": "**Aula de aparelho genital (SCA 2026): complemento**\n\n**Postura no exame:** explicar procedimento e importância; examinar **ao final** e **com consentimento**; respeitar o pudor; **acompanhante familiar + outro profissional** (sobretudo no adolescente); luvas; linguagem acessível.\n**História:** telarca, ginecomastia, pubarca, menarca, DUM; atividade sexual, contracepção, drogas e **doping**; trauma, abuso, cirurgias, **parotidite** (orquite). Puberdade fisiológica: **meninas 8–13 anos, meninos 9–14 anos**. Família: infertilidade, anomalias genitais, DDS, exposição gestacional a drogas.\n\n**Pênis**\n| Achado | Pontos-chave |\n|---|---|\n| **Fimose fisiológica** | prepúcio não retrai; normal no RN e na infância (aderência balanoprepucial se desfaz gradualmente até a adolescência); graus 1–5 |\n| Fimose com **balonamento** | prepúcio infla na micção |\n| **Parafimose** | prepúcio retraído preso atrás da glande, edema: urgência |\n| **Balanopostite** | inflamação de glande e prepúcio (dor, edema, vermelhidão, coceira) |\n| Cisto de esmegma | acúmulo sob o prepúcio, benigno |\n| **Hipospádia** | meato na face **ventral**: distal (glandar, coronal, subcoronal), peniana, proximal (penoescrotal, escrotal, perineal) |\n| **Epispádia** | meato na face **dorsal** |\n| Difalia / afalia | duplicação / ausência (raríssimos) |\n| **Pênis inaparente** | obesidade, palmeado, embutido, **micropênis verdadeiro**; medida peniana **não** é rotina (RN: 2–3 cm) |\n\n**Bolsa escrotal vazia:** testículo **retrátil** (desce e fica), **ectópico/criptorquídico**, atrófico, **ausente (anorquia)**. **Hidrocele**: transiluminação positiva; diferencial com **hérnia inguinal**. Volume testicular pelo **orquidômetro de Prader**: Tanner I 1–3 mL; II 4–6; III 8–10; IV 12–15; V 20–25 (puberdade começa com **≥ 4 mL**).\n\n**Genitália feminina:** exame em posição de relógio. **RN:** epitélio vaginal róseo, **pequenos lábios proeminentes**, hímen redundante, clitóris evidente, secreção esbranquiçada e **sangramento** por hormônio materno. **Pré-puberal:** pequenos lábios **hipotróficos**. Alterações: **hímen imperfurado** (hidrocolpo), massas, **sinéquia de pequenos lábios**, corrimentos, trauma/abuso, dermatoses.\n\n**Genitália indiferenciada:** evitar o termo \"ambígua\"; usar **aparência genital atípica (AGA)** ou **diferença do desenvolvimento sexual (DDS)**. Conduta: **não atribuir o sexo** no registro, explicar à família que a genitália é indiferenciada e **iniciar a investigação**.",
+  "questoes": [
+    {
+      "id": "b01",
+      "tipo": "multipla",
+      "enunciado": "RN com genitália de aspecto indiferenciado, sem possibilidade de definir o sexo ao exame. Qual a conduta do médico?",
+      "alternativas": [
+        {
+          "texto": "Registrar como feminino, pelo aspecto predominante",
+          "correta": false
+        },
+        {
+          "texto": "Registrar como masculino e reavaliar na puberdade",
+          "correta": false
+        },
+        {
+          "texto": "Informar à família que a genitália é indiferenciada e iniciar a investigação, sem atribuir o sexo",
+          "correta": true
+        },
+        {
+          "texto": "Não comentar com a família até a alta",
+          "correta": false
+        }
+      ],
+      "explicacao": "Diferença do desenvolvimento sexual: **não atribuir sexo** antes da investigação (cariótipo, hormônios, imagem), comunicando a família com clareza.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
+    },
+    {
+      "id": "b02",
+      "tipo": "multipla",
+      "enunciado": "Recém-nascida de 5 dias com pequeno **sangramento vaginal**, bom estado geral. A explicação é:",
+      "alternativas": [
+        {
+          "texto": "Trauma de parto",
+          "correta": false
+        },
+        {
+          "texto": "Coagulopatia por deficiência de vitamina K",
+          "correta": false
+        },
+        {
+          "texto": "Ação dos hormônios maternos (privação estrogênica)",
+          "correta": true
+        },
+        {
+          "texto": "Abuso sexual",
+          "correta": false
+        }
+      ],
+      "explicacao": "Achado **fisiológico** na 1ª semana: privação do estrogênio materno (\"pseudomenstruação\").",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
+    },
+    {
+      "id": "b03",
+      "tipo": "multipla",
+      "enunciado": "Menina de 2 anos com os **pequenos lábios colados** na linha média, sem sintomas. O achado é:",
+      "alternativas": [
+        {
+          "texto": "Hímen imperfurado",
+          "correta": false
+        },
+        {
+          "texto": "Sinéquia de pequenos lábios",
+          "correta": true
+        },
+        {
+          "texto": "Hidrocolpo",
+          "correta": false
+        },
+        {
+          "texto": "Aparência genital atípica",
+          "correta": false
+        }
+      ],
+      "explicacao": "Fusão (aderência) dos pequenos lábios = **sinéquia**.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
+    },
+    {
+      "id": "b04",
+      "tipo": "multipla",
+      "enunciado": "Ao exame de escolar, os testículos estão na bolsa, com **consistência firme**, superfície lisa e indolores. O achado é:",
+      "alternativas": [
+        {
+          "texto": "Normal",
+          "correta": true
+        },
+        {
+          "texto": "Sugestivo de tumor testicular",
+          "correta": false
+        },
+        {
+          "texto": "Sugestivo de orquite",
+          "correta": false
+        },
+        {
+          "texto": "Sugestivo de hidrocele",
+          "correta": false
+        }
+      ],
+      "explicacao": "Testículo normal: **firme, elástico, liso, indolor**. Endurecido/pétreo e irregular sugere tumor; doloroso, orquite; transiluminação positiva, hidrocele.",
+      "tags": [
+        "banco de questões",
+        "prova SCA"
+      ],
+      "dificuldade": "facil",
+      "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
+    },
+    {
+      "id": "q01",
+      "tipo": "multipla",
+      "enunciado": "Sobre o pênis na infância, assinale a correta:",
+      "alternativas": [
+        {
+          "texto": "Hipospádia é o meato uretral na face dorsal do pênis",
+          "correta": false
+        },
+        {
+          "texto": "Fimose no lactente é sempre patológica e exige cirurgia",
+          "correta": false
+        },
+        {
+          "texto": "Parafimose é o prepúcio retraído que não volta, com edema da glande, sendo uma urgência",
+          "correta": true
+        },
+        {
+          "texto": "A medida do pênis deve ser feita em toda consulta de rotina",
+          "correta": false
+        }
+      ],
+      "explicacao": "Hipospádia = face **ventral** (epispádia = dorsal). Fimose do lactente é fisiológica. Medida peniana **não é rotina**.",
+      "dificuldade": "medio",
+      "referencia": "Aula de Semiologia dos sistemas urinário e genital na infância e adolescência (SCA UFPE, 2026)"
+    },
+    {
+      "id": "q02",
+      "tipo": "multipla",
+      "enunciado": "Pelo orquidômetro de Prader, o início da puberdade masculina corresponde a volume testicular de:",
+      "alternativas": [
+        {
+          "texto": "1–2 mL",
+          "correta": false
+        },
+        {
+          "texto": "≥ 4 mL",
+          "correta": true
+        },
+        {
+          "texto": "≥ 12 mL",
+          "correta": false
+        },
+        {
+          "texto": "20–25 mL",
+          "correta": false
+        }
+      ],
+      "explicacao": "O 1º sinal da puberdade no menino é o **aumento testicular** (≥ 4 mL, Tanner G2). 20–25 mL = adulto (G5).",
+      "dificuldade": "medio",
+      "referencia": "Aula de Semiologia dos sistemas urinário e genital na infância e adolescência (SCA UFPE, 2026)"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "c-p01",
+      "tipo": "basico",
+      "frente": "Hipospádia × epispádia.",
+      "verso": "Hipospádia: meato na face **ventral** (distal, peniana, proximal). Epispádia: face **dorsal**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p02",
+      "tipo": "basico",
+      "frente": "Fimose × parafimose.",
+      "verso": "Fimose: prepúcio **não retrai** (fisiológica na infância). Parafimose: prepúcio retraído **preso** atrás da glande, com edema: **urgência**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p03",
+      "tipo": "basico",
+      "frente": "Bolsa escrotal vazia: possibilidades.",
+      "verso": "Testículo **retrátil**, **criptorquídico/ectópico**, atrófico ou **ausente (anorquia)**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p04",
+      "tipo": "basico",
+      "frente": "Hidrocele × hérnia inguinal: dica do exame.",
+      "verso": "Hidrocele: **transiluminação positiva**, não redutível. Hérnia: redutível, pode ter conteúdo intestinal.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p05",
+      "tipo": "basico",
+      "frente": "Volume testicular (Prader) por estágio de Tanner.",
+      "verso": "I 1–3 mL; II **4–6**; III 8–10; IV 12–15; V 20–25 mL.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p06",
+      "tipo": "basico",
+      "frente": "Sangramento vaginal na recém-nascida: causa.",
+      "verso": "**Hormônios maternos** (privação estrogênica): fisiológico.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p07",
+      "tipo": "basico",
+      "frente": "Genitália indiferenciada: termo e conduta.",
+      "verso": "Usar **AGA ou DDS** (evitar \"ambígua\"); não atribuir sexo, informar a família e **investigar**.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p08",
+      "tipo": "basico",
+      "frente": "Idade de início da puberdade fisiológica.",
+      "verso": "Meninas **8–13** anos; meninos **9–14** anos.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p09",
+      "tipo": "basico",
+      "frente": "Quem deve estar presente no exame genital do adolescente?",
+      "verso": "**Acompanhante familiar e outro profissional de saúde**, com consentimento e ao final do exame.",
+      "tags": [
+        "pergunta de prova"
+      ]
+    },
+    {
+      "id": "c-p10",
+      "tipo": "basico",
+      "frente": "V ou F — Hipospádia é a abertura do meato uretral na face dorsal do pênis.",
+      "verso": "**FALSO.** Dorsal = **epispádia**. Hipospádia = face **ventral**.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p11",
+      "tipo": "basico",
+      "frente": "V ou F — Diante de genitália indiferenciada, o médico deve registrar o sexo mais provável para não atrasar o registro civil.",
+      "verso": "**FALSO.** **Não** atribuir o sexo; explicar e investigar.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p12",
+      "tipo": "basico",
+      "frente": "V ou F — A medida do comprimento peniano é rotina em toda consulta.",
+      "verso": "**FALSO.** Medida peniana **não é rotina**; faz-se na suspeita de micropênis.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p13",
+      "tipo": "basico",
+      "frente": "V ou F — Sangramento vaginal na primeira semana de vida pode ser fisiológico.",
+      "verso": "**VERDADEIRO.** Por privação dos hormônios maternos.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p14",
+      "tipo": "basico",
+      "frente": "V ou F — Testículo de consistência firme, liso e indolor é achado normal.",
+      "verso": "**VERDADEIRO.** Pétreo e irregular sugere tumor.",
+      "tags": [
+        "V ou F"
+      ]
+    },
+    {
+      "id": "c-p15",
+      "tipo": "basico",
+      "frente": "V ou F — Na recém-nascida os pequenos lábios costumam ser hipotróficos.",
+      "verso": "**FALSO.** Na RN são **proeminentes**; hipotróficos na fase **pré-puberal**.",
+      "tags": [
+        "V ou F"
+      ]
+    }
+  ]
+}
