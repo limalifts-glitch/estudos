@@ -8,7 +8,7 @@ O usuário manda materiais (PDF, slides, fotos, resumos); eu gero **pacotes JSON
 1. Ler o material e gerar `conteudo/<materia-slug>/<tema-slug>.json` no esquema abaixo. Para material novo do mesmo tema, crie um pacote novo (ex.: `osteologia-2.json`, id `anatomia-osteologia-2`) em vez de mexer nos ids de um que já existe.
 2. Adicionar o arquivo em `conteudo/manifest.json` (`pacotes[]`). **A ordem do manifest é a ordem em que grupos e temas aparecem** no app (use a ordem didática: NC I, II, III...).
 3. Rodar `python -I ferramentas/validar.py`: precisa dar **0 erro(s)**. Depois, atualizar o chat de dúvidas: `python -X utf8 -I ferramentas/base_duvidas.py` e republicar só o `conhecimento.json` no Artifact (slug `ee942190-7772-4233-8012-ec6fa85e4497`, https://claude.ai/artifact/WTipWXxBZ3Aq1WVq9h361L): `list_files` para pegar a versão e depois `publish_files` com `base_version` e `files=[{as: "conhecimento.json", path: <este repo>/ferramentas/duvidas/conhecimento.json}]`. O `index.html` só é republicado quando mudar.
-O passo a passo completo, com scripts de PDF e de manifesto, está na skill pessoal `estudos` (`C:\Users\caiod\.claude\skills\estudos`).
+O passo a passo completo, com scripts de PDF e de manifesto, está na skill pessoal `estudos` (`~/.claude/skills/estudos`, fora do repo).
 4. Revisar o conteúdo médico 3× (gabarito, explicações, coerência) antes de publicar.
 5. Publicar: `git add -A; git commit -m "..."; git push` (repo `limalifts-glitch/estudos`, GitHub Pages em https://limalifts-glitch.github.io/estudos/, publicado do branch main). Git e gh estão instalados e logados; numa sessão nova, recarregue o PATH se `git` não for encontrado.
 Correções de atividades continuam no chat. Se o usuário pedir, as questões erradas podem virar pacote.
