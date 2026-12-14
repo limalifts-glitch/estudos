@@ -43,7 +43,12 @@
         "palavra trocada"
       ],
       "referencia": "Banco ICTC — turma 147 (formulário corrigido: B)",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; nesta versão a safena **magna** está certa.",
+        "zero": "1. Os forames isquiáticos maior e menor são separados pelo ligamento **sacroespinal** (com a espinha isquiática).\n2. O sacrotuberal fecha o forame menor por baixo.",
+        "banca": "Troca **sacroespinal ↔ sacrotuberal**."
+      }
     },
     {
       "id": "b02",
@@ -80,7 +85,12 @@
         "palavra trocada"
       ],
       "referencia": "Banco ICTC — turma 145 (formulário corrigido: E)",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; nesta versão o sacroespinal está certo.",
+        "zero": "1. Pelo hiato safeno passa a **safena magna**.\n2. Ela desemboca na femoral.\n3. A parva vai para a poplítea.",
+        "banca": "Troca **magna ↔ parva**."
+      }
     },
     {
       "id": "b03",
@@ -115,7 +125,12 @@
         "prova ICTC",
         "trígono femoral"
       ],
-      "referencia": "Banco ICTC — turmas 154 e 155 (gabarito oficial: B)"
+      "referencia": "Banco ICTC — turmas 154 e 155 (gabarito oficial: B)",
+      "duvidas": {
+        "erradas": "- **(a)/(c)/(d)/(e)** atribuem as paredes às fáscias erradas.",
+        "zero": "1. Assoalho (posterior) do trígono: **iliopsoas e pectíneo** com suas fáscias.\n2. Teto (anterior): **fáscia lata**.",
+        "banca": "Coloca a fáscia lata no assoalho."
+      }
     },
     {
       "id": "q01",
@@ -148,7 +163,12 @@
       "tags": [
         "trígono femoral"
       ],
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "As outras ordens trocam as posições.",
+        "zero": "1. De lateral para medial: **N**ervo, **A**rtéria, **V**eia (e **L**infáticos).\n2. NAV(L).",
+        "banca": "Inverte a ordem."
+      }
     },
     {
       "id": "q02",
@@ -180,7 +200,12 @@
       "dificuldade": "facil",
       "tags": [
         "acesso femoral"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Lateral à artéria:** é o nervo.\n- **Acima do ligamento:** risco de hematoma retroperitoneal.\n- **Canal dos adutores / tubérculo púbico:** longe.",
+        "zero": "1. Palpe o pulso femoral.\n2. A **veia é medial** à artéria.\n3. Puncione **1–2 cm abaixo** do ligamento inguinal.",
+        "banca": "Coloca a veia lateral à artéria."
+      }
     },
     {
       "id": "q03",
@@ -192,7 +217,11 @@
         "estação",
         "trígono femoral"
       ],
-      "referencia": "Roteiro da prova prática"
+      "referencia": "Roteiro da prova prática",
+      "duvidas": {
+        "zero": "1. **Limites**: ligamento inguinal (superior), sartório (lateral), adutor longo (medial).\n2. **Assoalho**: iliopsoas e pectíneo; **teto**: fáscia lata.\n3. **Conteúdo** (lateral → medial): nervo, artéria, veia femorais (**NAV**).\n4. **Aplicação**: punção arterial e venosa, cateterismo.",
+        "banca": "Troca sartório ↔ adutor longo."
+      }
     }
   ],
   "flashcards": [

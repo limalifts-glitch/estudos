@@ -37,7 +37,12 @@
         "prova ICTC",
         "artéria axilar"
       ],
-      "referencia": "Banco ICTC — turma 129"
+      "referencia": "Banco ICTC — turma 129",
+      "duvidas": {
+        "erradas": "- **Axilar / subclávia direta:** não é a origem.",
+        "zero": "1. A **supraescapular** sai do **tronco tireocervical** (ramo da subclávia).\n2. Participa da rede anastomótica da escápula.",
+        "banca": "Coloca a origem na axilar."
+      }
     },
     {
       "id": "b02",
@@ -77,7 +82,12 @@
         "artéria axilar"
       ],
       "referencia": "Banco ICTC — turma 129",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **Torácica superior:** 1ª parte.\n- **Torácica lateral / toracoacromial:** 2ª parte.\n- **Torácica interna:** subclávia.",
+        "zero": "1. O peitoral menor divide a axilar em 3 partes.\n2. 3ª parte: **subescapular** e circunflexas do úmero.",
+        "banca": "Troca a parte de cada ramo."
+      }
     },
     {
       "id": "b03",
@@ -114,7 +124,12 @@
         "palavra trocada"
       ],
       "referencia": "Banco ICTC — turma 145",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; as outras são verdadeiras (nervo axilar no colo do úmero, toracodorsal, circunflexa da escápula pelo triangular, rede anastomótica).",
+        "zero": "1. A maior parte da linfa do membro superior vai para os linfonodos **umerais (laterais)**.\n2. Não para os subescapulares.",
+        "banca": "Troca **laterais ↔ subescapulares**."
+      }
     },
     {
       "id": "b04",
@@ -151,7 +166,12 @@
         "palavra trocada"
       ],
       "referencia": "Banco ICTC — turmas 147 (formulário corrigido) e 151",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; nesta versão a frase dos linfonodos laterais está certa.",
+        "zero": "1. Espaço **triangular**: circunflexa da escápula.\n2. Espaço **quadrangular**: nervo axilar + circunflexa posterior do úmero.",
+        "banca": "Troca **triangular ↔ quadrangular**."
+      }
     },
     {
       "id": "b05",
@@ -192,7 +212,12 @@
         "palavra trocada"
       ],
       "referencia": "Prova de ICTC de 01/07/26 (Q12); gabarito revisado (sem gabarito oficial)",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **(a)** superior = redondo **menor**; inferior = redondo **maior**.\n- **(c)** o axilar inerva **deltoide e redondo menor**.\n- **(d)** no triangular passa a circunflexa da escápula.\n- **(e)** é a cabeça longa do **tríceps**.",
+        "zero": "1. Espaço quadrangular: nervo **axilar** + circunflexa posterior do úmero.\n2. Compressão: fraqueza de **abdução** (deltoide) e **rotação lateral** (redondo menor).\n3. Hipotrofia do deltoide.",
+        "banca": "Inverte redondo maior ↔ menor nos limites."
+      }
     },
     {
       "id": "b06",
@@ -228,7 +253,12 @@
         "espaços do ombro"
       ],
       "referencia": "Banco ICTC — turma 150 (questão lembrada); gabarito revisado",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "Nervo axilar (quadrangular), braquial profunda e radial (intervalo triangular), circunflexa da escápula (triangular) **estão certos**.",
+        "zero": "1. A circunflexa **anterior** do úmero contorna o colo pela frente.\n2. Não passa por nenhum desses espaços.\n3. A **posterior** passa pelo quadrangular.",
+        "banca": "Troca circunflexa anterior ↔ posterior."
+      }
     },
     {
       "id": "b07",
@@ -263,7 +293,12 @@
         "prova ICTC",
         "axila"
       ],
-      "referencia": "Banco ICTC — turmas 154 e 155 (gabarito oficial: A)"
+      "referencia": "Banco ICTC — turmas 154 e 155 (gabarito oficial: A)",
+      "duvidas": {
+        "erradas": "Supraespinal, serrátil, subclávio, infraespinal e subescapular não formam as pregas axilares.",
+        "zero": "1. Prega axilar **anterior**: peitoral maior.\n2. Prega **posterior**: latíssimo do dorso.\n3. Os linfonodos superficiais ficam entre elas.",
+        "banca": "Troca latíssimo por subescapular."
+      }
     },
     {
       "id": "q01",
@@ -296,7 +331,12 @@
       "dificuldade": "facil",
       "tags": [
         "axila"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Toracodorsal:** latíssimo do dorso.\n- **Axilar:** deltoide.\n- **Supraescapular:** supra e infraespinal.\n- **Peitoral medial:** peitorais.",
+        "zero": "1. O **torácico longo** corre sobre o serrátil anterior.\n2. Lesado no esvaziamento axilar.\n3. Sem serrátil, a escápula se descola: **escápula alada**.",
+        "banca": "Troca torácico longo ↔ toracodorsal."
+      }
     }
   ],
   "flashcards": [

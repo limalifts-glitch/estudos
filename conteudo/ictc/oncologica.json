@@ -39,7 +39,12 @@
       "tags": [
         "banco de questões"
       ],
-      "referencia": "Banco ICTC (compilado da 2ª prova); turmas 145, 147 e 148"
+      "referencia": "Banco ICTC (compilado da 2ª prova); turmas 145, 147 e 148",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; são corretas as definições de operabilidade, ressecabilidade e biópsias.",
+        "zero": "1. A cirurgia é o principal tratamento **curativo** de muitos tumores sólidos.\n2. Além de diagnosticar e estadiar, ela **trata**.",
+        "banca": "Diz que a cirurgia não é terapêutica."
+      }
     },
     {
       "id": "b02",
@@ -72,7 +77,12 @@
       "tags": [
         "banco de questões"
       ],
-      "referencia": "Banco ICTC (compilado da 2ª prova); turmas 147 e 148"
+      "referencia": "Banco ICTC (compilado da 2ª prova); turmas 147 e 148",
+      "duvidas": {
+        "erradas": "Linfadenectomia, ressecção em bloco, troca de luvas e treinamento **são** princípios.",
+        "zero": "1. Os vasos do tumor são ligados **antes** de manipulá-lo.\n2. Isso evita jogar células tumorais na circulação.",
+        "banca": "Troca **antes ↔ após** a manipulação."
+      }
     },
     {
       "id": "b03",
@@ -105,7 +115,12 @@
       "tags": [
         "banco de questões"
       ],
-      "referencia": "Banco ICTC (compilado da 2ª prova); turmas 147, 148 e 154"
+      "referencia": "Banco ICTC (compilado da 2ª prova); turmas 147, 148 e 154",
+      "duvidas": {
+        "erradas": "Planejar, estimar prognóstico, avaliar resultados e trocar informações **são** objetivos.",
+        "zero": "1. O estadiamento **orienta** os estudos clínicos.\n2. Não os evita.",
+        "banca": "Coloca \"evitar pesquisas\" como objetivo."
+      }
     },
     {
       "id": "b04",
@@ -138,7 +153,12 @@
       "tags": [
         "banco de questões"
       ],
-      "referencia": "Banco ICTC — turma 154 e prova de 01/07/26"
+      "referencia": "Banco ICTC — turma 154 e prova de 01/07/26",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; as outras estão corretas.",
+        "zero": "1. **Treinamento específico** é princípio da cirurgia oncológica.\n2. Não é desnecessário em nenhuma área.",
+        "banca": "Diz que o treinamento é dispensável."
+      }
     },
     {
       "id": "q01",
@@ -170,7 +190,12 @@
       "dificuldade": "facil",
       "tags": [
         "ressecção"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **R0:** sem tumor residual.\n- **R2:** residual **macroscópico**.\n- **D1/D2:** linfadenectomia.",
+        "zero": "1. A olho nu a margem parece livre.\n2. No microscópio há tumor.\n3. = **R1** (residual microscópico).",
+        "banca": "Troca R1 ↔ R2."
+      }
     }
   ],
   "flashcards": [

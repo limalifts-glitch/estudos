@@ -8,7 +8,7 @@
   "criadoEm": "2026-12-06",
   "roteiro": "**Volume**\n- Água corporal: **2/3 intracelular**, 1/3 extracelular (intravascular + intersticial). Forças de Starling: **hidrostática** empurra para fora; **oncótica (albumina)** segura dentro. Na sepse, o capilar fica permeável e a albumina escapa → edema.\n- Reguladores: **SRAA** (aldosterona retém Na⁺ e água, troca por K⁺) e **ADH** (retém água livre); **peptídeos natriuréticos** são o freio.\n- **Hipovolemia**: hipotensão, **taquicardia**, mucosas secas, turgor ↓, **oligúria < 0,5 mL/kg/h**, confusão; hematócrito ↑ (hemoconcentração), **ureia/creatinina > 20:1** (pré-renal), lactato ↑.\n- **Hipervolemia**: edema, **turgência jugular**, ganho de peso rápido, dispneia e estertores (congestão), HAS; hematócrito ↓ (hemodiluição), BNP ↑.\n- Débito urinário: alvo **≥ 0,5 mL/kg/h** no adulto; interpretar junto com FC, PA e perfusão.\n- Causas intraoperatórias: sangramento subestimado, soluções inadequadas, **evaporação** de cavidades abertas, transfusão maciça, **vasodilatação anestésica** (hipovolemia relativa: não encher demais).\n\n**Sódio**\n- Hipernatremia (> 145): perda de água livre (vômitos, diarreia, sudorese, ventilação), salina hipertônica, **diabetes insípido** (pós-hipofisectomia).\n- Hiponatremia (< 135): **soluções hipotônicas** (SG 5%, SF 0,45%), **SIADH** (dor, opioides, náusea, estresse cirúrgico), perda de Na⁺ maior que de água.\n- Aguda (< 48 h) × crônica (> 48 h): na crônica, corrigir **≤ 8–10 mEq/L em 24 h**; rápido demais → **mielinólise pontina** (desmielinização osmótica). Hipernatremia corrigida rápido → **edema cerebral**.\n\n**Potássio**\n- Hipocalemia (< 3,5): vômitos, diarreia, SNG, fístulas, **diuréticos**, **insulina/glicose**, **alcalose**, NPT sem K⁺. ECG: **onda U**, T achatada, QT longo; íleo paralítico, câimbras. Grave (< 2,5): KCl EV com monitor.\n- Hipercalemia (> 5): reposição excessiva, **lise celular** (rabdomiólise, queimadura, trauma), IRA/IRC, **espironolactona, IECA, BRA**, acidose. ECG: **T apiculada**, PR longo, QRS largo → FV/assistolia.\n- Emergência (> 6 com ECG alterado): **1) gluconato de cálcio** (estabiliza a membrana, **não baixa o K⁺**) → **2) insulina + glicose** (± bicarbonato se acidose, β2) → **3) remover**: furosemida, resinas, **diálise**.\n\n**Cálcio, magnésio e fósforo**\n- Cálcio: ~50% ionizado (ativo), ~40% ligado à albumina, ~10% complexado. **PTH** e vitamina D sobem; calcitonina baixa (pouco relevante).\n- **Hipocalcemia** (< 8,5 ou ionizado < 1,1): **pós-tireoidectomia/paratireoidectomia**, hipomagnesemia, falta de vitamina D, **pancreatite** (saponificação). Parestesia perioral, tetania, **Chvostek** (percussão do facial), **Trousseau** (espasmo carpopedal com manguito), **QT longo**, laringoespasmo. Tratar: **gluconato de cálcio 10% EV lento**, cálcio oral + calcitriol, **corrigir o Mg**.\n- **Hipercalcemia** (> 10,5): hiperparatireoidismo primário, **metástase óssea**, imobilização. \"**Stones, bones, abdominal groans, thrones, psychic moans**\" (cálculos, dor óssea, dor abdominal e constipação, poliúria, confusão). Tratar: **SF** → **furosemida** (após hidratar) → bisfosfonato, calcitonina.\n- Magnésio: cofator, necessário à liberação do PTH; perdido com diuréticos, alcoolismo. Fósforo: ATP; regulado com Ca²⁺ e PTH.\n- Perioperatório moderno: **terapia guiada por metas**, **ERAS** (evitar sobrecarga hídrica), monitorar eletrólitos, gasometria e lactato.",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **Hipervolemia:** teria congestão.\n- **NTA:** relação ureia/creatinina < 20.\n- **Normal:** não.", "zero": "1. Taquicardia, PA baixa, mucosas secas, diurese baixa.\n2. Ureia/creatinina **> 20** = **pré-renal**.\n3. = hipovolemia com hipoperfusão renal.", "banca": "Troca pré-renal ↔ NTA."},
       "id": "q01",
       "tipo": "multipla",
       "enunciado": "Paciente no 2º dia de pós-operatório com FC 118, PA 92×60, mucosas secas, diurese 0,3 mL/kg/h, ureia/creatinina 32. O quadro indica:",
@@ -34,7 +34,7 @@
       "dificuldade": "medio",
       "referencia": "Resumo de água e eletrólitos (ICTC)"
     },
-    {
+    { "duvidas": {"erradas": "- **Ht alto / U/Cr > 20 / lactato com mucosa seca:** hipovolemia.", "zero": "1. Sobra volume: **turgência jugular**, **estertores**, **ganho de peso** rápido.", "banca": "Coloca Ht alto na hipervolemia."},
       "id": "q02",
       "tipo": "multipla",
       "enunciado": "Qual achado sugere **hipervolemia**?",
@@ -60,7 +60,7 @@
       "dificuldade": "facil",
       "referencia": "Resumo de água e eletrólitos (ICTC)"
     },
-    {
+    { "duvidas": {"erradas": "- **DI:** hipernatremia.\n- **Hiperaldosteronismo:** sódio normal ou alto.\n- **Perda de água livre:** hipernatremia.", "zero": "1. Dor, náusea, opioides e estresse liberam ADH.\n2. Retém água.\n3. Hiponatremia euvolêmica com urina concentrada = **SIADH**.", "banca": "Troca SIADH ↔ DI."},
       "id": "q03",
       "tipo": "multipla",
       "enunciado": "Hiponatremia no pós-operatório com urina concentrada, em paciente euvolêmico com dor e em uso de opioides. Causa mais provável:",
@@ -86,7 +86,7 @@
       "dificuldade": "medio",
       "referencia": "Resumo de água e eletrólitos (ICTC)"
     },
-    {
+    { "duvidas": {"erradas": "- **Chvostek:** percussão do facial.\n- **Bicarbonato / furosemida / insulina:** não tratam hipocalcemia.", "zero": "1. Espasmo do carpo com manguito = **Trousseau**.\n2. Hipocalcemia pós-tireoidectomia.\n3. **Gluconato de cálcio 10% EV lento**.\n4. Corrigir também o Mg.", "banca": "Troca Trousseau ↔ Chvostek."},
       "id": "q04",
       "tipo": "multipla",
       "enunciado": "Paciente pós-tireoidectomia com parestesia perioral e espasmo do carpo ao insuflar o manguito. Qual é o sinal e o tratamento imediato?",
@@ -112,7 +112,7 @@
       "dificuldade": "facil",
       "referencia": "Resumo de água e eletrólitos (ICTC)"
     },
-    {
+    { "duvidas": {"erradas": "Insulina, furosemida e resina **reduzem** o K⁺.", "zero": "1. O cálcio **não** muda o K⁺.\n2. Mas **estabiliza a membrana** do coração.\n3. Por isso vem primeiro.", "banca": "Diz que o cálcio baixa o K⁺."},
       "id": "q05",
       "tipo": "multipla",
       "enunciado": "Na hipercalemia com alteração no ECG, qual medida **não reduz** o potássio sérico, mas é a primeira a ser feita?",
@@ -141,7 +141,7 @@
       "dificuldade": "medio",
       "referencia": "Resumo de água e eletrólitos (ICTC)"
     },
-    {
+    { "duvidas": {"erradas": "- **T apiculada / QRS largo:** **hiper**calemia.\n- **Supra de ST:** isquemia.", "zero": "1. Hipocalemia: T achatada e **onda U** proeminente.", "banca": "Troca hipo ↔ hipercalemia."},
       "id": "q06",
       "tipo": "multipla",
       "enunciado": "Qual alteração do ECG é típica da **hipocalemia**?",
@@ -170,7 +170,7 @@
       "dificuldade": "facil",
       "referencia": "Resumo de água e eletrólitos (ICTC)"
     },
-    {
+    { "duvidas": {"erradas": "- **Furosemida antes de hidratar:** piora a desidratação.\n- **Cálcio:** piora.\n- **Restrição hídrica:** piora.", "zero": "1. Hipercalcemia causa poliúria e desidratação.\n2. Primeiro: **soro fisiológico** vigoroso.\n3. Depois bisfosfonato e calcitonina.", "banca": "Coloca a furosemida primeiro."},
       "id": "q07",
       "tipo": "multipla",
       "enunciado": "Paciente com metástases ósseas, confuso, constipado, com poliúria e Ca 14 mg/dL. Primeira medida:",
@@ -203,23 +203,23 @@
       "titulo": "Sódio: aguda × crônica",
       "caso": "Julgue sobre os distúrbios do sódio:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Certo.** Hiponatremia crônica: até **8–10 mEq/L em 24 h**.", "zero": "1. Correção lenta evita mielinólise.", "banca": "Troca por 20 mEq/L."},
           "tipo": "certo_errado",
           "enunciado": "Na hiponatremia crônica (> 48 h), a correção não deve passar de 8–10 mEq/L em 24 h.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Causa **mielinólise pontina**; edema cerebral é da correção rápida da **hiper**natremia.", "zero": "1. Hipo corrigida rápido: mielinólise.\n2. Hiper corrigida rápido: edema.", "banca": "Troca os dois."},
           "tipo": "certo_errado",
           "enunciado": "A correção rápida da hiponatremia crônica causa edema cerebral.",
           "resposta": false,
           "explicacao": "Causa **mielinólise pontina** (desmielinização osmótica). Edema cerebral é da correção rápida da **hiper**natremia."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Diabetes insípido pós-hipófise: **hipernatremia** com **poliúria**.", "zero": "1. Falta ADH.\n2. Perde água.", "banca": "Diz que causa hiponatremia."},
           "tipo": "certo_errado",
           "enunciado": "O diabetes insípido após cirurgia hipofisária causa hipernatremia com poliúria.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** SG 5% em excesso causa **hiponatremia dilucional**.", "zero": "1. A glicose é metabolizada.\n2. Sobra água livre.", "banca": "Diz que causa hipernatremia."},
           "tipo": "certo_errado",
           "enunciado": "Soro glicosado 5% em excesso pode causar hiponatremia dilucional.",
           "resposta": true
@@ -231,7 +231,7 @@
       "dificuldade": "medio",
       "referencia": "Resumo de água e eletrólitos (ICTC)"
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** A anestesia dilata vasos: hipovolemia **relativa**; repor agressivamente pode causar edema pulmonar.", "zero": "1. A PA cai sem perda real de volume.\n2. Excesso de soro vai para o pulmão.", "banca": "Diz que é hipovolemia absoluta."},
       "id": "q09",
       "tipo": "certo_errado",
       "enunciado": "A vasodilatação da anestesia causa hipovolemia relativa, e repor volume de forma agressiva por isso pode levar a edema pulmonar.",
@@ -240,7 +240,7 @@
       "dificuldade": "medio",
       "referencia": "Resumo de água e eletrólitos (ICTC)"
     },
-    {
+    { "duvidas": {"erradas": "**Errado.** A hipomagnesemia **dificulta**: o Mg é necessário para liberar PTH.", "zero": "1. Sem Mg, a paratireoide não libera PTH.\n2. O cálcio não sobe.\n3. Corrigir o Mg primeiro.", "banca": "Troca dificulta ↔ facilita."},
       "id": "q10",
       "tipo": "certo_errado",
       "enunciado": "A hipomagnesemia facilita a correção da hipocalcemia.",

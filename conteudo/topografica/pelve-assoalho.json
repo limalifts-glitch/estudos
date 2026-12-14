@@ -41,7 +41,12 @@
         "prova ICTC",
         "assoalho pélvico"
       ],
-      "referencia": "Banco ICTC — turma 151 (questão lembrada)"
+      "referencia": "Banco ICTC — turma 151 (questão lembrada)",
+      "duvidas": {
+        "erradas": "- **Obturador interno / piriforme:** paredes da pelve.\n- **Reto do abdome:** parede abdominal.\n- **Bulboesponjoso:** períneo superficial.",
+        "zero": "1. O assoalho pélvico sustenta as vísceras.\n2. Seu principal músculo é o **levantador do ânus**.\n3. Lesado no parto: **prolapso**.",
+        "banca": "Troca levantador do ânus por obturador interno."
+      }
     },
     {
       "id": "b02",
@@ -53,25 +58,45 @@
           "tipo": "certo_errado",
           "enunciado": "O diafragma pélvico é composto pelo levantador do ânus (puborretal, pubococcígeo e iliococcígeo) e pelo isquiococcígeo.",
           "resposta": true,
-          "explicacao": "Correta."
+          "explicacao": "Correta.",
+          "duvidas": {
+            "erradas": "**Certo.** Diafragma pélvico = **levantador do ânus** (puborretal, pubococcígeo, iliococcígeo) + **isquiococcígeo**.",
+            "zero": "1. São os músculos do assoalho.",
+            "banca": "Inclui o obturador interno."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O diafragma pélvico sustenta as vísceras pélvicas e resiste ao aumento da pressão intra-abdominal.",
           "resposta": true,
-          "explicacao": "Correta."
+          "explicacao": "Correta.",
+          "duvidas": {
+            "erradas": "**Certo.** Sustenta as vísceras e resiste à pressão abdominal.",
+            "zero": "1. Contrai ao tossir e fazer força.",
+            "banca": "Raramente trocado."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Os músculos do espaço superficial do períneo no trígono urogenital são o transverso superficial, o isquiocavernoso e o bulboesponjoso.",
           "resposta": true,
-          "explicacao": "Correta."
+          "explicacao": "Correta.",
+          "duvidas": {
+            "erradas": "**Certo.** Espaço superficial: **transverso superficial, isquiocavernoso, bulboesponjoso**.",
+            "zero": "1. Os três ficam abaixo da membrana do períneo.",
+            "banca": "Coloca o transverso profundo no superficial."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A linha transversal entre as extremidades anteriores dos túberes isquiáticos divide o períneo em trígono anal (posterior) e urogenital (anterior); este é fechado pela membrana do períneo, que separa os espaços profundo e superficial.",
           "resposta": true,
-          "explicacao": "Correta (a banca chamou essa linha de \"ponto central\")."
+          "explicacao": "Correta (a banca chamou essa linha de \"ponto central\").",
+          "duvidas": {
+            "erradas": "**Certo.** A linha entre os túberes divide o períneo em **anal** (posterior) e **urogenital** (anterior).",
+            "zero": "1. O urogenital tem a membrana do períneo, que separa os espaços profundo e superficial.",
+            "banca": "Inverte anal ↔ urogenital."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -115,7 +140,12 @@
       "dificuldade": "medio",
       "tags": [
         "pelve"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Obturador interno:** parede **lateral**.\n- **Levantador do ânus:** assoalho.\n- **Iliopsoas / quadrado lombar:** fora da pelve menor.",
+        "zero": "1. A parede **posterior** da pelve menor tem o **piriforme**.\n2. Sobre ele corre o **plexo sacral**.",
+        "banca": "Troca piriforme ↔ obturador interno."
+      }
     },
     {
       "id": "q02",
@@ -147,7 +177,12 @@
       "dificuldade": "medio",
       "tags": [
         "pudendo"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Túber isquiático, tubérculo púbico, EIAS e cóccix não são onde o pudendo cruza.",
+        "zero": "1. O **pudendo** (S2–S4) passa por trás da **espinha isquiática**.\n2. É ali que se faz o bloqueio.",
+        "banca": "Troca espinha ↔ túber isquiático."
+      }
     }
   ],
   "flashcards": [

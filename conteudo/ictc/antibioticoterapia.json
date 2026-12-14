@@ -39,7 +39,12 @@
         "banco de questões",
         "febre"
       ],
-      "referencia": "Banco ICTC — turma 129; gabarito revisado (compilados divergem)"
+      "referencia": "Banco ICTC — turma 129; gabarito revisado (compilados divergem)",
+      "duvidas": {
+        "erradas": "- **(a)** infecção de ferida aparece após o 5º dia.\n- **(c)** profilaxia não trata infecção.\n- **(d)** fístula e abscesso são mais tardios.",
+        "zero": "1. Febre em **48–72 h** = **atelectasia** (Wind).\n2. Conduta: exercícios respiratórios.\n3. Sem antibiótico de início.",
+        "banca": "Coloca infecção de ferida nas primeiras 48 h."
+      }
     },
     {
       "id": "b02",
@@ -74,7 +79,12 @@
         "banco de questões",
         "infecção de ferida"
       ],
-      "referencia": "Banco ICTC — turma 129"
+      "referencia": "Banco ICTC — turma 129",
+      "duvidas": {
+        "erradas": "- **(a)/(c)** não há dado sobre fatores do paciente.\n- **(d)** cirurgia limpa tem risco **< 2–5%**.",
+        "zero": "1. Herniorrafia = cirurgia **limpa**.\n2. Paciente jovem.\n3. Infecção sugere **falha na técnica asséptica** (gabarito da banca).",
+        "banca": "Diz que o risco intrínseco é 10%."
+      }
     },
     {
       "id": "b03",
@@ -108,7 +118,12 @@
         "banco de questões",
         "lavagem das mãos"
       ],
-      "referencia": "Banco ICTC — turma 129"
+      "referencia": "Banco ICTC — turma 129",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; as outras são verdadeiras sobre a lavagem das mãos.",
+        "zero": "1. Luvas podem ter microfuros.\n2. As mãos se contaminam ao retirá-las.\n3. Luva **não dispensa** a lavagem.",
+        "banca": "Diz que a luva dispensa a lavagem."
+      }
     },
     {
       "id": "b04",
@@ -145,7 +160,12 @@
         "banco de questões",
         "prevenção"
       ],
-      "referencia": "Banco ICTC — turma 129"
+      "referencia": "Banco ICTC — turma 129",
+      "duvidas": {
+        "erradas": "- **(b)** tricotomia logo antes, com tricotomizador.\n- **(c)** até 60 min antes.\n- **(d)** excesso de cautério cria necrose.\n- **(e)** pontos espaçados não previnem infecção.",
+        "zero": "1. **Normotermia** e **FiO₂ alta**.\n2. Melhoram a função dos neutrófilos e a perfusão da ferida.",
+        "banca": "Coloca a tricotomia na véspera."
+      }
     },
     {
       "id": "b05",
@@ -175,7 +195,12 @@
         "banco de questões",
         "febre"
       ],
-      "referencia": "Banco ICTC — turma 129; gabarito revisado (compilados divergem)"
+      "referencia": "Banco ICTC — turma 129; gabarito revisado (compilados divergem)",
+      "duvidas": {
+        "erradas": "- **Urinário / ferida / peritônio:** mais tardios ou menos frequentes sem dado de tempo.",
+        "zero": "1. Sem informar o dia, a banca considerou **pulmão**.\n2. Complicação respiratória é a causa mais comum de febre após cirurgia de abdome superior.\n3. Se disser 5º–7º dia, pense em ferida.",
+        "banca": "Muda o dia do pós-operatório para mudar a resposta."
+      }
     },
     {
       "id": "b06",
@@ -209,7 +234,12 @@
         "banco de questões",
         "infecção de ferida"
       ],
-      "referencia": "Banco ICTC — turmas 129 e 145"
+      "referencia": "Banco ICTC — turmas 129 e 145",
+      "duvidas": {
+        "erradas": "- **Antibiótico isolado / ferida fechada / câmara hiperbárica / repouso:** não drenam o pus.",
+        "zero": "1. Infecção de ferida = coleção.\n2. **Abrir, drenar e fazer curativo**.\n3. Antibiótico só se celulite extensa ou sinais sistêmicos.",
+        "banca": "Coloca antibiótico sistêmico como tratamento principal."
+      }
     },
     {
       "id": "b07",
@@ -247,7 +277,12 @@
         "banco de questões",
         "classificação"
       ],
-      "referencia": "Banco ICTC — turmas 148, 151 e 154"
+      "referencia": "Banco ICTC — turmas 148, 151 e 154",
+      "duvidas": {
+        "erradas": "- **Apendicectomias:** contaminadas ou infectadas (inflamação aguda).\n- **Hernioplastias:** limpas.",
+        "zero": "1. **Potencialmente contaminada** = abre trato colonizado de forma controlada, sem extravasamento.\n2. Colecistectomia eletiva abre a via biliar.",
+        "banca": "Muda a classificação pela via (vídeo × aberta)."
+      }
     },
     {
       "id": "b08",
@@ -281,7 +316,12 @@
         "banco de questões",
         "fatores de risco"
       ],
-      "referencia": "Banco ICTC — turma 148"
+      "referencia": "Banco ICTC — turma 148",
+      "duvidas": {
+        "erradas": "Infecção à distância, idade, obesidade e ASA **são** fatores do hospedeiro.",
+        "zero": "1. Hospedeiro = o **paciente**.\n2. **Cirurgião inexperiente** é fator do procedimento.",
+        "banca": "Inclui um fator da equipe como do hospedeiro."
+      }
     },
     {
       "id": "b09",
@@ -315,7 +355,12 @@
         "banco de questões",
         "infecção hospitalar"
       ],
-      "referencia": "Banco ICTC — turma 129; gabarito revisado (compilados divergem)"
+      "referencia": "Banco ICTC — turma 129; gabarito revisado (compilados divergem)",
+      "duvidas": {
+        "erradas": "- **(a)/(b)** falsas.\n- **(d)** a resposta clássica é gram-**negativos**.\n- **(e)** não é só resistência à penicilina.",
+        "zero": "1. Infecção hospitalar clássica: **gram-negativos multirresistentes**.\n2. Pseudomonas, Klebsiella, Acinetobacter.",
+        "banca": "Troca gram-negativo ↔ gram-positivo."
+      }
     },
     {
       "id": "b10",
@@ -352,7 +397,12 @@
         "banco de questões",
         "microbiologia"
       ],
-      "referencia": "Banco ICTC — turmas 148 e 151"
+      "referencia": "Banco ICTC — turmas 148 e 151",
+      "duvidas": {
+        "erradas": "- **Bacteroides:** bacilo gram-**negativo**.\n- **Peptococcus:** coco.\n- **Pseudomonas:** gram-negativo aeróbio.",
+        "zero": "1. Anaeróbio + **bacilo gram-positivo**.\n2. = **Clostridium** (gangrena gasosa).",
+        "banca": "Troca Clostridium ↔ Bacteroides."
+      }
     },
     {
       "id": "b11",
@@ -387,7 +437,12 @@
         "profilaxia"
       ],
       "referencia": "Banco ICTC — turmas 148 e 154",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **I:** errada, a profilaxia é sobretudo em potencialmente contaminadas e contaminadas.\n- **II:** errada, começa antes.",
+        "zero": "1. Profilaxia começa no **pré-operatório**.\n2. Até 60 min antes da incisão.\n3. Só a III está correta.",
+        "banca": "Diz que é indicada principalmente em cirurgias limpas."
+      }
     },
     {
       "id": "b12",
@@ -422,7 +477,12 @@
         "mecanismo"
       ],
       "referencia": "Banco ICTC — turma 148",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "Cada um isolado está certo; por isso a resposta é \"A, B e C\".",
+        "zero": "1. Penicilinas, carbapenêmicos e ampicilina-sulbactam são **β-lactâmicos**.\n2. Todos agem na **parede celular**.",
+        "banca": "Exclui o carbapenêmico."
+      }
     },
     {
       "id": "b13",
@@ -457,7 +517,12 @@
         "mecanismo"
       ],
       "referencia": "Banco ICTC — turmas 148, 151 e 154; gabarito revisado (alternativa adaptada)",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "Penicilinas, cefazolina, cefalotina e meropenem são **bactericidas**.",
+        "zero": "1. Bacteriostáticos: **clindamicina**, macrolídeos, tetraciclinas, cloranfenicol, sulfas.\n2. Na prova original vinha ciprofloxacino: a banca esperava a única não β-lactâmica.",
+        "banca": "Coloca uma fluoroquinolona como bacteriostática."
+      }
     },
     {
       "id": "b14",
@@ -494,7 +559,12 @@
         "banco de questões",
         "infecção hospitalar"
       ],
-      "referencia": "Banco ICTC — turma 129"
+      "referencia": "Banco ICTC — turma 129",
+      "duvidas": {
+        "erradas": "- **(a)** é do hospital de **origem**.\n- **(c)** inclui infecções após a alta.\n- **(d)** em incubação na admissão = comunitária.\n- **(e)** absurdo.",
+        "zero": "1. Incubação desconhecida.\n2. Infecção que surge **após 72 h** da admissão = **hospitalar**.",
+        "banca": "Troca 72 ↔ 24 h."
+      }
     }
   ],
   "flashcards": [

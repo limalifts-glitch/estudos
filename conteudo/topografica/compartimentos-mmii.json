@@ -35,7 +35,12 @@
       "tags": [
         "aprofundamento",
         "clínica"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Lateral / fibular superficial:** eversão e dorso do pé.\n- **Posterior / tibial / sural:** flexão plantar e planta.",
+        "zero": "1. Dor anterior + fraqueza de **dorsiflexão**.\n2. Dormência no **1º espaço** interdigital.\n3. = compartimento **anterior**, nervo **fibular profundo**.",
+        "banca": "Troca profundo ↔ superficial."
+      }
     },
     {
       "id": "q02",
@@ -64,7 +69,12 @@
       "tags": [
         "aprofundamento",
         "coxa"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Longa / ambas:** a longa é do tibial.\n- **Nenhuma:** a curta é do fibular comum.",
+        "zero": "1. Cabeça **curta** do bíceps = **fibular comum**.\n2. Os outros isquiotibiais = tibial.",
+        "banca": "Troca curta ↔ longa."
+      }
     },
     {
       "id": "q03",
@@ -93,7 +103,12 @@
       "tags": [
         "aprofundamento",
         "coxa"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Poplítea, obturatória e glútea superior não são a fonte principal.",
+        "zero": "1. O posterior da coxa é irrigado pelas **perfurantes** da femoral profunda.",
+        "banca": "Coloca a poplítea."
+      }
     },
     {
       "id": "q04",
@@ -123,7 +138,12 @@
       "tags": [
         "aprofundamento",
         "nervos"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Tibial:** flexão plantar.\n- **Fibular profundo isolado:** pouparia a eversão.\n- **Sural:** sensitivo.",
+        "zero": "1. O **fibular comum** contorna o colo da fíbula, superficial.\n2. Lesado: perde **dorsiflexão** (pé caído) e **eversão**.",
+        "banca": "Troca comum ↔ profundo."
+      }
     },
     {
       "id": "q05",
@@ -152,7 +172,12 @@
       "tags": [
         "aprofundamento",
         "perna"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Anterior (tibial anterior) e posteriores (tibial posterior, fibular) têm artérias.",
+        "zero": "1. O compartimento **lateral** não tem artéria própria.\n2. Recebe ramos da tibial anterior e da fibular.",
+        "banca": "Diz que a artéria fibular está no compartimento lateral."
+      }
     },
     {
       "id": "q06",
@@ -181,7 +206,12 @@
       "tags": [
         "aprofundamento",
         "coxa"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Obturatório inerva a parte **adutora**; femoral e glúteo inferior não inervam o adutor magno.",
+        "zero": "1. O adutor magno tem **dupla inervação**.\n2. Parte adutora: obturatório.\n3. Parte isquiotibial: **tibial**.",
+        "banca": "Atribui tudo ao obturatório."
+      }
     },
     {
       "id": "q07",
@@ -211,7 +241,12 @@
         "aprofundamento",
         "pé"
       ],
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "1ª, 3ª e 4ª camadas têm outros músculos.",
+        "zero": "1. Camadas da planta: 1ª (abdutores e flexor curto dos dedos), **2ª** (quadrado plantar, lumbricais, tendões longos), 3ª, 4ª (interósseos).",
+        "banca": "Coloca o quadrado plantar na 1ª camada."
+      }
     },
     {
       "id": "q08",
@@ -223,25 +258,45 @@
           "tipo": "certo_errado",
           "enunciado": "O fibular superficial inerva o compartimento anterior da perna.",
           "resposta": false,
-          "explicacao": "**Lateral**; o anterior é do **profundo**."
+          "explicacao": "**Lateral**; o anterior é do **profundo**.",
+          "duvidas": {
+            "erradas": "**Errado.** O fibular superficial inerva o **lateral**; o anterior é do **profundo**.",
+            "zero": "1. Anterior: profundo.\n2. Lateral: superficial.",
+            "banca": "Troca superficial ↔ profundo."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O septo intermuscular transverso separa os compartimentos posteriores superficial e profundo.",
           "resposta": true,
-          "explicacao": "Como na figura clássica do corte da perna."
+          "explicacao": "Como na figura clássica do corte da perna.",
+          "duvidas": {
+            "erradas": "**Certo.** O septo **transverso** separa posterior superficial e profundo.",
+            "zero": "1. Divide o compartimento posterior em dois andares.",
+            "banca": "Diz que separa anterior de lateral."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O poplíteo pertence ao compartimento posterior superficial.",
           "resposta": false,
-          "explicacao": "Ao **profundo**."
+          "explicacao": "Ao **profundo**.",
+          "duvidas": {
+            "erradas": "**Errado.** O **poplíteo** é do compartimento posterior **profundo**.",
+            "zero": "1. Superficial: gastrocnêmio, sóleo, plantar.\n2. Profundo: poplíteo, tibial posterior, flexores longos.",
+            "banca": "Coloca o poplíteo no superficial."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O nervo obturatório inerva o compartimento medial da coxa.",
           "resposta": true,
-          "explicacao": "Com as exceções: pectíneo (femoral) e parte do adutor magno (tibial)."
+          "explicacao": "Com as exceções: pectíneo (femoral) e parte do adutor magno (tibial).",
+          "duvidas": {
+            "erradas": "**Certo.** O **obturatório** inerva o compartimento medial da coxa.",
+            "zero": "1. Com exceções: pectíneo (femoral) e parte do adutor magno (tibial).",
+            "banca": "Troca obturatório ↔ femoral."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",

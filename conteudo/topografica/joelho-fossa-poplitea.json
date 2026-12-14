@@ -42,7 +42,12 @@
         "fossa poplítea"
       ],
       "referencia": "Banco ICTC — turma 145 (formulário corrigido)",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **(b)** os dois semi são **mediais**.\n- **(c)** o bíceps é só lateral.\n- **(d)** limites trocados.",
+        "zero": "1. Superolateral: **bíceps femoral**.\n2. Superomedial: **semimembranáceo e semitendíneo**.\n3. Inferiores: **cabeças do gastrocnêmio**.",
+        "banca": "Coloca um dos semi do lado lateral."
+      }
     },
     {
       "id": "b02",
@@ -82,7 +87,12 @@
         "fossa poplítea",
         "palavra trocada"
       ],
-      "referencia": "Banco ICTC — turmas 154 e 155 (gabarito oficial: E)"
+      "referencia": "Banco ICTC — turmas 154 e 155 (gabarito oficial: E)",
+      "duvidas": {
+        "erradas": "- **(a)** a artéria é a **mais profunda**.\n- **(b)** a veia é **superficial** à artéria.\n- **(c)** a disposição muda em relação ao trígono.\n- **(d)** o fibular comum vai **lateralmente**.",
+        "zero": "1. Ramos do isquiático: **tibial** e **fibular comum**.\n2. O fibular comum fica **lateral**, junto ao bíceps.\n3. Do superficial ao profundo: nervo tibial → veia → artéria.",
+        "banca": "Coloca a artéria como mais superficial."
+      }
     },
     {
       "id": "b03",
@@ -121,7 +131,12 @@
         "prova ICTC",
         "joelho"
       ],
-      "referencia": "Banco ICTC — turma 145"
+      "referencia": "Banco ICTC — turma 145",
+      "duvidas": {
+        "erradas": "- **Colateral fibular:** não se fixa no menisco lateral.\n- **Transverso:** une os meniscos.\n- **\"Meniscofemural lateral\":** não existe.\n- **Colateral tibial:** menisco **medial**.",
+        "zero": "1. Os **meniscofemorais** ligam o corno posterior do **menisco lateral** ao fêmur.\n2. O posterior é o de Wrisberg.",
+        "banca": "Troca colateral fibular ↔ meniscofemoral."
+      }
     },
     {
       "id": "b04",
@@ -160,7 +175,12 @@
         "prova ICTC",
         "joelho"
       ],
-      "referencia": "Banco ICTC — turma 147 (formulário corrigido: A)"
+      "referencia": "Banco ICTC — turma 147 (formulário corrigido: A)",
+      "duvidas": {
+        "erradas": "- **(b)** a fossa poplítea é posterior ao **joelho**.\n- **(c)** não são totalmente paralelas.\n- **(d)** rotação só com o joelho **fletido**.\n- **(e)** a fáscia é perfurada.",
+        "zero": "1. O isquiático costuma se dividir no **ápice da fossa poplítea**.\n2. Em tibial e fibular comum.",
+        "banca": "Coloca a fossa poplítea na perna."
+      }
     },
     {
       "id": "b05",
@@ -195,7 +215,12 @@
         "prova ICTC",
         "drenagem venosa"
       ],
-      "referencia": "Banco ICTC — turma 148"
+      "referencia": "Banco ICTC — turma 148",
+      "duvidas": {
+        "erradas": "Ilíaca externa, femoral profunda, femoral e safena magna não são o próximo passo.",
+        "zero": "1. Safena **parva** → **poplítea**.\n2. Depois femoral → ilíaca externa → ilíaca comum → cava.",
+        "banca": "Troca poplítea ↔ femoral."
+      }
     },
     {
       "id": "q01",
@@ -207,7 +232,11 @@
         "estação",
         "fossa poplítea"
       ],
-      "referencia": "Roteiro da prova prática"
+      "referencia": "Roteiro da prova prática",
+      "duvidas": {
+        "zero": "1. **Limites**: bíceps (superolateral), semimembranáceo e semitendíneo (superomedial), gastrocnêmio (inferiores).\n2. **Conteúdo** do superficial ao profundo: **nervo tibial, veia, artéria poplítea**.\n3. Fibular comum lateral; final da safena parva.\n4. **Aplicação**: pulso poplíteo.",
+        "banca": "Inverte a ordem superficial → profundo."
+      }
     }
   ],
   "flashcards": [

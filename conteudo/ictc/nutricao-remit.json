@@ -41,7 +41,12 @@
         "banco de questões",
         "REMIT"
       ],
-      "referencia": "Banco ICTC — turmas 147 e 154"
+      "referencia": "Banco ICTC — turmas 147 e 154",
+      "duvidas": {
+        "erradas": "Água corporal **aumenta**; gordura, peso e glicogênio **diminuem** no catabolismo.",
+        "zero": "1. No catabolismo o corpo quebra músculo para fazer glicose.\n2. A massa magra **cai**.\n3. ADH e aldosterona retêm água: a água corporal sobe.",
+        "banca": "Troca **aumento ↔ diminuição** da massa magra."
+      }
     },
     {
       "id": "b02",
@@ -75,7 +80,12 @@
         "banco de questões",
         "REMIT"
       ],
-      "referencia": "Banco ICTC (compilado da 2ª prova)"
+      "referencia": "Banco ICTC (compilado da 2ª prova)",
+      "duvidas": {
+        "erradas": "As outras incluem **músculo** ou **osso**, que não são os consumidores da glicose nova.",
+        "zero": "1. Alguns tecidos dependem de glicose.\n2. **SNC**, **ferida** (inflamação e fibroblastos em hipóxia) e **medula renal**.\n3. O músculo é **doador** de aminoácidos.",
+        "banca": "Coloca o músculo como consumidor."
+      }
     },
     {
       "id": "b03",
@@ -109,7 +119,12 @@
         "banco de questões",
         "REMIT"
       ],
-      "referencia": "Banco ICTC — turmas 147, 148 e 154"
+      "referencia": "Banco ICTC — turmas 147, 148 e 154",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; são corretas: edema por permeabilidade, medidas que otimizam a resposta, fase catabólica e ACTH → cortisol.",
+        "zero": "1. Citocinas são mensageiras da **inflamação**.\n2. Predominam na fase **catabólica**.\n3. Não na anabólica.",
+        "banca": "Troca **catabólica ↔ anabólica**."
+      }
     },
     {
       "id": "b04",
@@ -143,7 +158,12 @@
         "banco de questões",
         "REMIT"
       ],
-      "referencia": "Banco ICTC — turmas 147 e 148"
+      "referencia": "Banco ICTC — turmas 147 e 148",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; as outras descrevem bem a resposta ao trauma.",
+        "zero": "1. O **TNF-α** é a primeira citocina liberada.\n2. Ele **estimula** IL-1 e IL-6.\n3. Não inibe.",
+        "banca": "Troca **estimulador ↔ inibidor**."
+      }
     },
     {
       "id": "b05",
@@ -177,7 +197,12 @@
         "banco de questões",
         "nutrição"
       ],
-      "referencia": "Banco ICTC — turma 155"
+      "referencia": "Banco ICTC — turma 155",
+      "duvidas": {
+        "erradas": "- **Hiperfosfatemia / hipercalemia:** o contrário.\n- **Hipocalcemia / hiponatremia:** não são o marcador.",
+        "zero": "1. Após jejum longo, volta a glicose.\n2. A insulina sobe e leva **fosfato**, K e Mg para dentro da célula.\n3. Cai o fosfato: **hipofosfatemia**.",
+        "banca": "Troca **hipo ↔ hiper**fosfatemia."
+      }
     },
     {
       "id": "b06",
@@ -211,7 +236,12 @@
         "banco de questões",
         "nutrição"
       ],
-      "referencia": "Banco ICTC — turmas 154 e 155"
+      "referencia": "Banco ICTC — turmas 154 e 155",
+      "duvidas": {
+        "erradas": "A questão pede o **EXCETO**; as outras são verdadeiras sobre a realimentação.",
+        "zero": "1. O risco depende do **tempo de jejum**, não do peso.\n2. Obeso em jejum prolongado também faz a síndrome.",
+        "banca": "Diz que obesos estão protegidos."
+      }
     },
     {
       "id": "b07",
@@ -245,7 +275,12 @@
         "banco de questões",
         "nutrição"
       ],
-      "referencia": "Banco ICTC — turmas 151, 154, 155 e prova de 01/07/26"
+      "referencia": "Banco ICTC — turmas 151, 154, 155 e prova de 01/07/26",
+      "duvidas": {
+        "erradas": "Idade, sexo, altura e peso **entram** em Harris-Benedict.",
+        "zero": "1. Harris-Benedict usa **peso, altura, idade e sexo**.\n2. O IMC não entra (é derivado de peso e altura).",
+        "banca": "Inclui o IMC na fórmula."
+      }
     },
     {
       "id": "b08",
@@ -279,7 +314,12 @@
         "banco de questões",
         "nutrição parenteral"
       ],
-      "referencia": "Banco ICTC — turma 145"
+      "referencia": "Banco ICTC — turma 145",
+      "duvidas": {
+        "erradas": "- **Embolia:** rara.\n- **Acidose / hipercatabolismo / uremia:** não são complicações da punção.",
+        "zero": "1. A punção central (sobretudo subclávia) passa perto do pulmão.\n2. Complicação mecânica mais comum: **pneumotórax**.",
+        "banca": "Troca pneumotórax por embolia."
+      }
     }
   ],
   "flashcards": [

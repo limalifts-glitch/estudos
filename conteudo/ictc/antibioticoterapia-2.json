@@ -8,7 +8,7 @@
   "criadoEm": "2026-12-06",
   "roteiro": "**Antibioticoprofilaxia: o que mais cai**\n- Indicação depende do **risco** de infecção do sítio cirúrgico (ISC), da **gravidade** se ela ocorrer (ex.: cirurgia cardíaca, prótese) e da **eficácia** da profilaxia naquela cirurgia (ex.: hemorroidectomia: região muito vascularizada, profilaxia não muda o desfecho).\n- Cirurgia **limpa**: em geral **sem** profilaxia, **exceto**: > 70 anos, desnutrição, imunodepressão, urgência, **prótese/tela**, diabetes descompensado, obesidade mórbida, doença valvar, mais de 3 diagnósticos (ASA alto), **esplenectomia**, hérnia incisional volumosa ou multirrecidivada.\n- **Quando**: na **indução anestésica**, **30–60 min antes da incisão** (nível tecidual ativo no momento do corte). **Vancomicina e fluoroquinolonas: até 120 min antes** (infusão lenta).\n- **Droga**: 1ª geração, espectro dirigido à flora esperada: **cefazolina** (meia-vida ~2 h); cólon/anaeróbios: **cefazolina + metronidazol**. Poupar os de última geração; **evitar aminoglicosídeos** (OMS). Alergia a penicilina: vancomicina (ou clindamicina).\n- **Repique**: a cada **2 meias-vidas** (cefazolina: a cada ~4 h) ou se sangramento grande.\n- **Duração**: dose única/durante a cirurgia; **não ultrapassar 24 h**. Prolongar para \"proteger\" drenos, cateteres ou tubos **não** é recomendado. Prótese: no máximo 24–48 h.\n- **Erros comuns**: droga inadequada, **dose cedo demais**, **não repicar**, **prolongar** após a cirurgia.\n- **Fatores de risco de ISC**: extremos de idade, infecção à distância, desnutrição, obesidade, diabetes, irradiação, hipóxia, tabagismo, **hipotermia**; internação pré-operatória longa, **tricotomia na véspera**, uso prévio de antibiótico; contaminação intraoperatória, cirurgia longa, bisturi elétrico em excesso, próteses e drenos, **hemostasia deficiente**.\n- **Antibiótico curativo**: em infecção estabelecida; **controle do foco** (drenar, desbridar) + suporte + antibiótico (empírico de amplo espectro → ajustar pelo antibiograma). Suspender após **48–72 h sem febre, leucócitos < 12.000 sem desvio**, consciência normal. **Abscesso localizado drenado em paciente estável e cirurgia orificial proctológica não precisam de antibiótico.**\n- Interações: **sinergismo** β-lactâmico + aminoglicosídeo; **antagonismo** β-lactâmico (bactericida) + bacteriostático (tetraciclina, cloranfenicol). Toxicidade: aminoglicosídeo (nefro e ototoxicidade), cloranfenicol (aplasia medular).",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **24 h antes:** cedo demais.\n- **Após a incisão:** tarde.\n- **3 dias após:** não é profilaxia.", "zero": "1. A contaminação acontece na **incisão**.\n2. O antibiótico tem de estar no tecido nesse momento.\n3. Dar **na indução**, 30–60 min antes.", "banca": "Coloca a dose após a incisão."},
       "id": "q01",
       "tipo": "multipla",
       "enunciado": "Quando deve ser administrada a antibioticoprofilaxia cirúrgica?",
@@ -37,7 +37,7 @@
       "dificuldade": "facil",
       "referencia": "Concurso de residência (Hospital Mário Gatti, 2023)"
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** preferem-se **bactericidas**.\n- **(b)** toda exposição seleciona resistência.\n- **(c)** cobre a flora **mais provável**.", "zero": "1. A profilaxia precisa de nível tecidual no corte.\n2. Primeira dose **30 a 60 min** antes da incisão.", "banca": "Troca bactericida ↔ bacteriostático."},
       "id": "q02",
       "tipo": "multipla",
       "enunciado": "Sobre a antibioticoprofilaxia, assinale a correta:",
@@ -68,7 +68,7 @@
       "dificuldade": "facil",
       "referencia": "Concurso (Prefeitura de Ervália, 2019)"
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** evitar aminoglicosídeos.\n- **(b)** carbapenêmicos devem ser poupados.\n- **(c)** a rotina é **1ª geração**.", "zero": "1. Rotina: **cefazolina**.\n2. Dentro dos **60 min** antes da incisão.", "banca": "Coloca 3ª geração como rotina."},
       "id": "q03",
       "tipo": "multipla",
       "enunciado": "Sobre a antibioticoprofilaxia, assinale a correta:",
@@ -99,7 +99,7 @@
       "dificuldade": "facil",
       "referencia": "Concurso (Santa Casa de Rondonópolis, 2020)"
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** cefazolina também é até 60 min.\n- **(c)/(d)** não são as exceções.", "zero": "1. **Vancomicina** e **fluoroquinolonas** precisam de infusão lenta.\n2. Podem começar até **2 h** antes.", "banca": "Troca 2 h ↔ 30 min."},
       "id": "q04",
       "tipo": "multipla",
       "enunciado": "A profilaxia deve ser feita até 1 hora antes da incisão, EXCETO para:",
@@ -128,7 +128,7 @@
       "dificuldade": "medio",
       "referencia": "CESPE/Cebraspe, 2018"
     },
-    {
+    { "duvidas": {"erradas": "A questão pede a **INCORRETA**; as outras são recomendações corretas do CDC.", "zero": "1. A profilaxia **não passa de 24 h**.\n2. Prolongar aumenta resistência, *C. difficile* e custo.", "banca": "Estende para 48 h."},
       "id": "q05",
       "tipo": "multipla",
       "enunciado": "Sobre a antibioticoprofilaxia (recomendações do CDC), assinale a INCORRETA:",
@@ -157,7 +157,7 @@
       "dificuldade": "facil",
       "referencia": "Concurso (UFSC, 2009)"
     },
-    {
+    { "duvidas": {"erradas": "A questão pede o **EXCETO**; as outras estão corretas.", "zero": "1. O espectro é **dirigido** à flora do sítio.\n2. Amplo espectro não é a regra.", "banca": "Usa \"todos os patógenos possíveis\"."},
       "id": "q06",
       "tipo": "multipla",
       "enunciado": "Em relação à antibioticoprofilaxia, todas estão corretas, EXCETO:",
@@ -186,7 +186,7 @@
       "dificuldade": "facil",
       "referencia": "PSU-MG, 2012"
     },
-    {
+    { "duvidas": {"erradas": "A questão pede a **INCORRETA**; as outras são verdadeiras.", "zero": "1. Infecção de ferida: **abrir, drenar, curativo**.\n2. Antibiótico só com celulite extensa ou sinais sistêmicos.", "banca": "Diz que \"toda\" infecção de ferida exige antibiótico."},
       "id": "q07",
       "tipo": "multipla",
       "enunciado": "A respeito das infecções em cirurgia, é INCORRETO afirmar:",
@@ -215,7 +215,7 @@
       "dificuldade": "medio",
       "referencia": "Concurso (UFPE, 2009). Gabarito revisado: o material trazia \"A\" e \"C\", mas ambas são verdadeiras; a incorreta é B."
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** não em todas.\n- **(b)** é antes.\n- **(d)** dura **≤ 24 h**.", "zero": "1. A escolha depende da **região operada** e da flora provável.", "banca": "Estende a duração (72 h)."},
       "id": "q08",
       "tipo": "multipla",
       "enunciado": "Sobre a antibioticoprofilaxia, é correto afirmar:",
@@ -251,23 +251,23 @@
       "titulo": "Antibiótico curativo",
       "caso": "Sobre o uso **curativo** de antibióticos em cirurgia:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Certo.** **Controle do foco** + suporte + antibiótico.", "zero": "1. Pus precisa sair.\n2. Antibiótico sem drenagem falha.", "banca": "Diz que o antibiótico sozinho basta."},
           "tipo": "certo_errado",
           "enunciado": "O controle do foco (drenar abscesso, desbridar) é pilar do tratamento, junto com suporte e antibiótico.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Suspender após **48–72 h** sem febre, leucócitos < 12.000 sem desvio, consciência normal.", "zero": "1. Critérios de resolução permitem parar.", "banca": "Exige tempo fixo de 14 dias."},
           "tipo": "certo_errado",
           "enunciado": "Pode-se suspender o antibiótico após 48–72 h sem febre, com leucócitos < 12.000 sem desvio e consciência normal.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Abscesso localizado drenado em paciente estável **dispensa** antibiótico.", "zero": "1. A drenagem resolve.", "banca": "Usa **sempre**."},
           "tipo": "certo_errado",
           "enunciado": "Abscesso localizado drenado em paciente clinicamente estável sempre exige antibiótico.",
           "resposta": false,
           "explicacao": "A drenagem basta."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Na cirurgia orificial proctológica o antibiótico **não é obrigatório**.", "zero": "1. A região tem boa vascularização e drena bem.", "banca": "Diz que é obrigatório."},
           "tipo": "certo_errado",
           "enunciado": "Na cirurgia orificial proctológica, com ou sem pus, o antibiótico é obrigatório.",
           "resposta": false,
@@ -277,7 +277,7 @@
       "dificuldade": "medio",
       "referencia": "Resumo de antibioticoterapia (ICTC)"
     },
-    {
+    { "duvidas": {"erradas": "- **Penicilina + gentamicina / cefalosporina + aminoglicosídeo:** **sinergismo**.\n- **Cipro + aminoglicosídeo:** não é o exemplo clássico de antagonismo.", "zero": "1. β-lactâmico mata bactéria **que está crescendo**.\n2. Bacteriostático (tetraciclina) **para** o crescimento.\n3. Um atrapalha o outro: **antagonismo**.", "banca": "Troca sinergismo ↔ antagonismo."},
       "id": "q10",
       "tipo": "multipla",
       "enunciado": "Qual combinação é exemplo de **antagonismo** entre antibióticos?",
@@ -303,7 +303,7 @@
       "dificuldade": "medio",
       "referencia": "Resumo de antibioticoterapia (ICTC)"
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** Repique a cada **2 meias-vidas**: cefazolina (~2 h) → **4 h**.", "zero": "1. Cirurgia longa: o nível cai.\n2. Nova dose em 4 h.", "banca": "Troca 4 ↔ 8 h."},
       "id": "q11",
       "tipo": "certo_errado",
       "enunciado": "Em cirurgia de 6 horas com cefazolina, deve-se repicar a dose cerca de 4 horas após a primeira.",
@@ -312,7 +312,7 @@
       "dificuldade": "medio",
       "referencia": "Resumo de antibioticoterapia (ICTC)"
     },
-    {
+    { "duvidas": {"erradas": "**Errado.** Manter antibiótico pelo dreno **não** reduz infecção e seleciona resistência.", "zero": "1. A profilaxia é curta.\n2. Dreno não é indicação.", "banca": "Diz que manter é recomendado."},
       "id": "q12",
       "tipo": "certo_errado",
       "enunciado": "Manter o antibiótico profilático enquanto houver dreno reduz a infecção.",

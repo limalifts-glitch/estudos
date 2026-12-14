@@ -35,7 +35,12 @@
       "tags": [
         "aprofundamento",
         "ombro"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Veia cefálica, artéria toracoacromial e nervo peitoral lateral **perfuram** a fáscia clavipeitoral.",
+        "zero": "1. A fáscia clavipeitoral fica abaixo da clavícula.\n2. É perfurada por cefálica, toracoacromial e peitoral lateral.\n3. O **torácico longo** desce sobre o serrátil, longe dela.",
+        "banca": "Troca torácico longo ↔ peitoral lateral."
+      }
     },
     {
       "id": "q02",
@@ -64,7 +69,12 @@
       "tags": [
         "aprofundamento",
         "ombro"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "As outras trocam ou juntam a posição de nervo e artéria.",
+        "zero": "1. **Nervo** supraescapular passa **por baixo** do ligamento.\n2. **Artéria** passa **por cima**.\n3. Regra: \"o exército (artéria) passa sobre a ponte, a marinha (nervo) passa por baixo\".",
+        "banca": "Inverte nervo ↔ artéria."
+      }
     },
     {
       "id": "q03",
@@ -94,7 +104,12 @@
       "tags": [
         "aprofundamento",
         "nervos"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Túnel cubital:** o dorso também seria afetado.\n- **Túnel do carpo:** mediano.\n- **Supinador:** radial.",
+        "zero": "1. Interósseos fracos + 5º dedo dormente = **ulnar**.\n2. **Dorso normal**: o ramo dorsal (que sai antes do punho) foi poupado.\n3. Lesão no punho: **canal de Guyon**.",
+        "banca": "Troca Guyon ↔ túnel cubital."
+      }
     },
     {
       "id": "q04",
@@ -124,7 +139,12 @@
         "aprofundamento",
         "punho",
         "palavra trocada"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Profundo / mesmo que o túnel:** errado.\n- **Lateral ao escafoide:** não.",
+        "zero": "1. O retináculo dos flexores é o **teto** do túnel do carpo.\n2. E o **assoalho** do canal de Guyon.\n3. Guyon fica **superficial**.",
+        "banca": "Diz que Guyon é profundo ao retináculo."
+      }
     },
     {
       "id": "q05",
@@ -153,7 +173,12 @@
       "tags": [
         "aprofundamento",
         "mão"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Espaço tênar, tabaqueira e canal de Guyon não ligam as bainhas do 5º dedo e do polegar.",
+        "zero": "1. A bainha do 5º dedo continua na **bolsa ulnar**.\n2. A do polegar, na **bolsa radial**.\n3. Elas se comunicam no **espaço de Parona**.\n4. Abscesso em ferradura.",
+        "banca": "Coloca o espaço tênar como comunicação."
+      }
     },
     {
       "id": "q06",
@@ -182,7 +207,12 @@
       "tags": [
         "aprofundamento",
         "dorso"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "As outras citam limites de outras regiões.",
+        "zero": "1. **Trígono da ausculta**: latíssimo do dorso, trapézio e borda medial da escápula.\n2. Cruzar os braços o aumenta.",
+        "banca": "Troca trapézio ↔ romboide."
+      }
     },
     {
       "id": "q07",
@@ -211,7 +241,12 @@
       "tags": [
         "aprofundamento",
         "plexo"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Erb:** ombro para baixo e cabeça para o lado.\n- **Axilar / fascículo lateral:** outros quadros.",
+        "zero": "1. Braço puxado para **cima** estira as raízes **inferiores**.\n2. = **Klumpke** (C8–T1).\n3. Mão em **garra**.",
+        "banca": "Troca Klumpke ↔ Erb."
+      }
     },
     {
       "id": "q08",
@@ -240,7 +275,12 @@
       "tags": [
         "aprofundamento",
         "clínica"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Nervo axilar, artéria braquial e torácico longo não estão logo abaixo da subclávia nesse ponto.",
+        "zero": "1. Logo abaixo da subclávia fica a **cúpula da pleura**.\n2. Punção errada = **pneumotórax**.",
+        "banca": "Troca pleura por artéria."
+      }
     }
   ],
   "flashcards": [

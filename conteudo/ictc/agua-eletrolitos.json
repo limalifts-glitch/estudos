@@ -38,7 +38,12 @@
       "dificuldade": "medio",
       "tags": [
         "distúrbio ácido-base"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Acidose hiperclorêmica:** diarreia/fístula.\n- **Acidose com hipercalemia:** insuficiência renal.\n- **Alcalose respiratória:** hiperventilação.\n- **Hiponatremia com hipercalemia:** insuficiência adrenal.",
+        "zero": "1. Vomitar suco gástrico perde **H⁺ e Cl⁻**.\n2. = **alcalose metabólica hipoclorêmica**.\n3. A hipovolemia ativa aldosterona: o rim perde **K⁺**.",
+        "banca": "Troca alcalose ↔ acidose."
+      }
     },
     {
       "id": "q02",
@@ -70,7 +75,12 @@
       "dificuldade": "medio",
       "tags": [
         "sódio"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Edema cerebral:** é da correção rápida da **hiper**natremia.\n- **HSA / K / Ca:** não.",
+        "zero": "1. Na hiponatremia crônica o neurônio se adapta.\n2. Subir o Na rápido \"desidrata\" o neurônio.\n3. = **desmielinização osmótica** (mielinólise pontina).",
+        "banca": "Troca mielinólise ↔ edema cerebral."
+      }
     },
     {
       "id": "q03",
@@ -102,7 +112,12 @@
       "dificuldade": "medio",
       "tags": [
         "potássio"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Furosemida, resina, diálise e dieta **removem** K⁺, mas não protegem o coração agora.",
+        "zero": "1. K⁺ alto com ECG alterado: risco de arritmia.\n2. Primeiro **gluconato de cálcio**: estabiliza a membrana.\n3. Depois desloca K⁺ (insulina + glicose) e remove.",
+        "banca": "Coloca a remoção antes da proteção cardíaca."
+      }
     },
     {
       "id": "q04",
@@ -138,7 +153,12 @@
       "dificuldade": "medio",
       "tags": [
         "potássio"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **(a)** bolus pode parar o coração.\n- **(c)** glicose joga K⁺ para dentro da célula.\n- **(d)** entre 3,0 e 3,5, em geral oral.\n- **(e)** hipomagnesemia **impede** a correção.",
+        "zero": "1. KCl IV em veia periférica: **até 10 mEq/h**.\n2. Central com monitor: até 20.\n3. Diluir em soro fisiológico.",
+        "banca": "Troca 10 ↔ 40 mEq/h."
+      }
     },
     {
       "id": "q05",
@@ -150,25 +170,45 @@
           "tipo": "certo_errado",
           "enunciado": "A água corporal total corresponde a cerca de 60% do peso no homem e 50% na mulher.",
           "resposta": true,
-          "explicacao": "Mulheres têm mais tecido adiposo, pobre em água."
+          "explicacao": "Mulheres têm mais tecido adiposo, pobre em água.",
+          "duvidas": {
+            "erradas": "**Certo.** Água corporal ≈ **60%** do peso no homem e **50%** na mulher.",
+            "zero": "1. Mulher tem mais gordura, que tem pouca água.",
+            "banca": "Inverte homem ↔ mulher."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "As perdas insensíveis são de cerca de 15 mL/kg/dia e aumentam com a febre.",
           "resposta": true,
-          "explicacao": "~250 mL a mais por grau de febre."
+          "explicacao": "~250 mL a mais por grau de febre.",
+          "duvidas": {
+            "erradas": "**Certo.** Perdas insensíveis ≈ **15 mL/kg/dia**, aumentam com febre.",
+            "zero": "1. Pele e respiração.\n2. ~250 mL a mais por grau de febre.",
+            "banca": "Diz que a febre não altera."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A secreção pancreática é rica em bicarbonato; sua perda (fístula) tende a causar alcalose.",
           "resposta": false,
-          "explicacao": "Perder **bicarbonato** causa **acidose** metabólica."
+          "explicacao": "Perder **bicarbonato** causa **acidose** metabólica.",
+          "duvidas": {
+            "erradas": "**Errado.** Perder **bicarbonato** (fístula pancreática) causa **acidose**.",
+            "zero": "1. Bicarbonato é base.\n2. Perder base = acidose.",
+            "banca": "Troca acidose ↔ alcalose."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "No choque hipovolêmico, a frequência cardíaca e a diurese alteram-se antes da pressão arterial.",
           "resposta": true,
-          "explicacao": "A hipotensão é sinal **tardio** (perda > 30% da volemia)."
+          "explicacao": "A hipotensão é sinal **tardio** (perda > 30% da volemia).",
+          "duvidas": {
+            "erradas": "**Certo.** No choque, FC e diurese mudam **antes** da PA.",
+            "zero": "1. A PA cai só após perda > 30% da volemia.",
+            "banca": "Diz que a hipotensão é precoce."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -211,7 +251,12 @@
       "dificuldade": "medio",
       "tags": [
         "sódio"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **(a)** água destilada IV causa hemólise.\n- **(c)** NaCl 3% piora.\n- **(d)** falta água.\n- **(e)** correção rápida causa edema cerebral.",
+        "zero": "1. Hipernatremia = **falta de água livre**.\n2. Restaura a volemia.\n3. Corrige **devagar** com solução hipotônica (NaCl 0,45%).",
+        "banca": "Corrige rápido."
+      }
     }
   ],
   "flashcards": [

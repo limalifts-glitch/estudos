@@ -36,7 +36,12 @@
       "tags": [
         "aprofundamento",
         "hérnias"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Ligamento lacunar:** limite **medial**.\n- **Artéria / nervo:** mais laterais.",
+        "zero": "1. Massa abaixo e lateral ao tubérculo púbico = **hérnia femoral**.\n2. O anel femoral tem 3 limites rígidos e a **veia femoral** lateralmente.\n3. Por isso estrangula.",
+        "banca": "Troca lacunar (medial) ↔ veia (lateral)."
+      }
     },
     {
       "id": "q02",
@@ -66,7 +71,12 @@
         "aprofundamento",
         "trígono femoral",
         "palavra trocada"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **(a)** o nervo está **fora** da bainha.\n- **(c)/(d)** ordem trocada.",
+        "zero": "1. A bainha femoral contém, de lateral para medial: **artéria, veia, canal femoral**.\n2. O nervo fica fora (lacuna muscular).",
+        "banca": "Coloca o nervo dentro da bainha."
+      }
     },
     {
       "id": "q03",
@@ -95,7 +105,12 @@
       "tags": [
         "aprofundamento",
         "canal dos adutores"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Artéria e veia femorais **passam** pelo hiato.",
+        "zero": "1. Pelo hiato dos adutores passam artéria e veia (viram poplíteas).\n2. O **safeno** sai do canal antes e segue com a safena magna.",
+        "banca": "Diz que todos passam."
+      }
     },
     {
       "id": "q04",
@@ -124,7 +139,12 @@
       "tags": [
         "aprofundamento",
         "glútea"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Isquiático, glúteo superior e cutâneo femoral posterior saem pelo maior e não voltam.",
+        "zero": "1. O **pudendo** sai pelo forame maior.\n2. Contorna a espinha isquiática.\n3. Entra pelo forame **menor** no períneo.",
+        "banca": "Troca pudendo ↔ isquiático."
+      }
     },
     {
       "id": "q05",
@@ -154,7 +174,12 @@
         "aprofundamento",
         "tornozelo"
       ],
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "As outras ordens estão trocadas.",
+        "zero": "1. Túnel do tarso, de anterior para posterior.\n2. **T**ibial posterior, **D**FLD, **A**rtéria, **N**ervo, **H**FLH.\n3. \"Tom, Dick and Harry\".",
+        "banca": "Inverte a ordem."
+      }
     },
     {
       "id": "q06",
@@ -183,7 +208,12 @@
       "tags": [
         "aprofundamento",
         "canal dos adutores"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Vasto medial (parede lateral), adutor longo (assoalho), grácil (fora).",
+        "zero": "1. O **sartório** cobre o canal dos adutores.\n2. Por isso \"canal subsartorial\".",
+        "banca": "Troca sartório ↔ vasto medial."
+      }
     },
     {
       "id": "q07",
@@ -212,7 +242,12 @@
       "tags": [
         "aprofundamento",
         "períneo"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Obturatório, femoral e ilioinguinal não estão na fossa isquioanal.",
+        "zero": "1. Na parede lateral da fossa isquioanal fica o **canal de Alcock**.\n2. Por ele passa o **pudendo**.",
+        "banca": "Troca pudendo ↔ obturatório."
+      }
     },
     {
       "id": "q08",
@@ -241,7 +276,12 @@
       "tags": [
         "aprofundamento",
         "hérnias"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Femoral:** abaixo do inguinal.\n- **Direta:** Hesselbach.\n- **Spiegel:** linha semilunar.",
+        "zero": "1. Dor na face **medial** da coxa (Howship-Romberg).\n2. Idosa magra com obstrução.\n3. Comprime o **nervo obturatório**.\n4. = **hérnia obturatória**.",
+        "banca": "Troca obturatória ↔ femoral."
+      }
     }
   ],
   "flashcards": [

@@ -42,7 +42,12 @@
         "canal inguinal",
         "palavra trocada"
       ],
-      "referencia": "Banco ICTC — turma 145"
+      "referencia": "Banco ICTC — turma 145",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; as outras (tendão conjunto, ligamento lacunar, obliquidade, pilares) são verdadeiras.",
+        "zero": "1. Hérnia **direta**: trígono de **Hesselbach**, fossa **medial**.\n2. Hérnia **indireta**: anel **profundo**, fossa **lateral**.",
+        "banca": "Troca **direta ↔ indireta** e medial ↔ lateral."
+      }
     },
     {
       "id": "b02",
@@ -81,7 +86,12 @@
         "hérnias"
       ],
       "referencia": "Banco ICTC — turmas 147 e 148",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **Anel profundo / lateral aos epigástricos:** indireta.\n- **Abaixo do ligamento:** femoral.",
+        "zero": "1. Os **vasos epigástricos inferiores** separam os tipos.\n2. **Medial** a eles: **direta**.\n3. **Lateral**: indireta.",
+        "banca": "Troca medial ↔ lateral."
+      }
     },
     {
       "id": "b03",
@@ -118,7 +128,12 @@
         "imagem"
       ],
       "referencia": "Banco ICTC — turma 148",
-      "imagem": "img/topografica/q-tc-hernia-umbilical.jpg"
+      "imagem": "img/topografica/q-tc-hernia-umbilical.jpg",
+      "duvidas": {
+        "erradas": "- **Cálculos:** não estão na linha média da parede.\n- **Neoplasia / umbigo normal:** há alças atravessando a parede.",
+        "zero": "1. Saliência no umbigo que aumenta com esforço.\n2. Na TC, alças atravessam um defeito na linha média.\n3. = **hérnia umbilical**.",
+        "banca": "Confunde com cálculo urinário."
+      }
     },
     {
       "id": "q01",
@@ -151,7 +166,12 @@
       "dificuldade": "facil",
       "tags": [
         "hérnias"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **(b)** é o trígono **femoral**.\n- **(c)/(d)/(e)** não são os limites.",
+        "zero": "1. Hesselbach: borda lateral do **reto do abdome**.\n2. **Ligamento inguinal**.\n3. **Vasos epigástricos inferiores**.",
+        "banca": "Troca Hesselbach ↔ trígono femoral."
+      }
     }
   ],
   "flashcards": [

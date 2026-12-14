@@ -36,7 +36,12 @@
         "aprofundamento",
         "ombro"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "- **Deltoide:** sustenta depois dos 15°.\n- **Subescapular / redondo menor:** rotadores.",
+        "zero": "1. O **supraespinal** inicia a abdução (0–15°).\n2. O deltoide assume depois.\n3. Se não inicia mas sustenta: **supraespinal**.",
+        "banca": "Troca supraespinal ↔ deltoide."
+      }
     },
     {
       "id": "q02",
@@ -66,7 +71,12 @@
         "aprofundamento",
         "ombro"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Coracoacromial, coracoumeral e esternoclavicular não sustentam o ombro na clavícula.",
+        "zero": "1. O **coracoclavicular** pendura o ombro na clavícula.\n2. Rompido: o ombro cai.\n3. Define a gravidade.",
+        "banca": "Troca coracoclavicular ↔ acromioclavicular."
+      }
     },
     {
       "id": "q03",
@@ -96,7 +106,12 @@
         "aprofundamento",
         "ombro"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Superior, posterior e lateral têm reforço do manguito ou de ligamentos.",
+        "zero": "1. Embaixo da cápsula **não há manguito**.\n2. A cabeça sai pela parte **inferior**.\n3. Depois é puxada para a frente: \"luxação anterior\".",
+        "banca": "Diz que sai pela parte anterior."
+      }
     },
     {
       "id": "q04",
@@ -126,7 +141,12 @@
         "aprofundamento",
         "nervos"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "- **(a)** braquiorradial ainda flete.\n- **(c)** pronação é do mediano.\n- **(d)** punho caído é do radial.",
+        "zero": "1. O musculocutâneo inerva bíceps, braquial, coracobraquial.\n2. Sem ele: flexão e supinação **enfraquecidas**, não abolidas.\n3. Perde sensibilidade na face **lateral** do antebraço.",
+        "banca": "Diz que a flexão do cotovelo fica abolida."
+      }
     },
     {
       "id": "q05",
@@ -157,7 +177,12 @@
         "aprofundamento",
         "nervos"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "- **(a)** isso é lesão na axila.\n- **(c)** não é sempre totalmente poupado.\n- **(d)** o ulnar não inerva o tríceps.",
+        "zero": "1. Os ramos das cabeças **longa e lateral** saem antes do sulco.\n2. O tríceps só **enfraquece**.\n3. A marca é o **punho caído**.",
+        "banca": "Diz que o tríceps fica totalmente paralisado."
+      }
     },
     {
       "id": "q06",
@@ -188,7 +213,12 @@
         "aprofundamento",
         "nervos"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "- **Torácico longo:** escápula alada.\n- **Axilar / peitoral medial:** outras funções.",
+        "zero": "1. Fazer barra e usar muleta = **latíssimo do dorso**.\n2. Inervado pelo **toracodorsal**.",
+        "banca": "Troca toracodorsal ↔ torácico longo."
+      }
     },
     {
       "id": "q07",
@@ -218,7 +248,12 @@
         "aprofundamento",
         "vasos"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Artérias têm pressão alta; o nervo não aspira ar.",
+        "zero": "1. A **veia axilar** é grande, exposta e de pressão baixa.\n2. Se aberta, aspira ar: **embolia gasosa**.",
+        "banca": "Troca veia ↔ artéria."
+      }
     },
     {
       "id": "q08",
@@ -248,7 +283,12 @@
         "aprofundamento",
         "nervos"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "- **Torácico longo:** escápula alada.\n- **Supraescapular / axilar:** ombro.",
+        "zero": "1. Os **romboides** aproximam a escápula da coluna.\n2. Inervados pelo **dorsal da escápula**.\n3. Lesado: escápula afastada.",
+        "banca": "Troca dorsal da escápula ↔ torácico longo."
+      }
     },
     {
       "id": "q09",
@@ -260,31 +300,56 @@
           "tipo": "certo_errado",
           "enunciado": "A paralisia de Erb atinge C8–T1.",
           "resposta": false,
-          "explicacao": "Erb = **C5–C6**; Klumpke = **C8–T1**."
+          "explicacao": "Erb = **C5–C6**; Klumpke = **C8–T1**.",
+          "duvidas": {
+            "erradas": "**Errado.** Erb = **C5–C6**; Klumpke = C8–T1.",
+            "zero": "1. Erb: raízes superiores.\n2. Klumpke: inferiores.",
+            "banca": "Troca Erb ↔ Klumpke."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A cabeça CURTA do bíceps é a que rompe no sinal de Popeye.",
           "resposta": false,
-          "explicacao": "A **longa**, no tubérculo supraglenoidal."
+          "explicacao": "A **longa**, no tubérculo supraglenoidal.",
+          "duvidas": {
+            "erradas": "**Errado.** No sinal de Popeye rompe a cabeça **longa**.",
+            "zero": "1. A longa sai do tubérculo supraglenoidal e passa pelo sulco.\n2. É a que rompe.",
+            "banca": "Troca longa ↔ curta."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A compressão da artéria braquial no meio do braço é feita contra a face medial do úmero.",
           "resposta": true,
-          "explicacao": "Ela é medial ao úmero e só fica anterior perto do cotovelo."
+          "explicacao": "Ela é medial ao úmero e só fica anterior perto do cotovelo.",
+          "duvidas": {
+            "erradas": "**Certo.** No meio do braço comprime-se a braquial contra a face **medial** do úmero.",
+            "zero": "1. A braquial é medial ao úmero.\n2. Fica anterior só perto do cotovelo.",
+            "banca": "Troca medial ↔ lateral."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A ligadura da axilar é melhor tolerada DISTAL à subescapular.",
           "resposta": false,
-          "explicacao": "**Proximal** à subescapular, para a rede da escápula funcionar."
+          "explicacao": "**Proximal** à subescapular, para a rede da escápula funcionar.",
+          "duvidas": {
+            "erradas": "**Errado.** A ligadura é melhor **proximal** à subescapular.",
+            "zero": "1. Proximal: a rede da escápula leva sangue ao braço.\n2. Distal: não há colateral.",
+            "banca": "Troca proximal ↔ distal."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Na luxação do ombro, o nervo mais ameaçado é o axilar.",
           "resposta": true,
-          "explicacao": "Está junto do colo cirúrgico; testa-se a pele sobre a parte inferior do deltoide."
+          "explicacao": "Está junto do colo cirúrgico; testa-se a pele sobre a parte inferior do deltoide.",
+          "duvidas": {
+            "erradas": "**Certo.** Na luxação do ombro, o nervo mais ameaçado é o **axilar**.",
+            "zero": "1. Ele passa junto ao colo cirúrgico.\n2. Testa-se a pele sobre o deltoide.",
+            "banca": "Troca axilar ↔ radial."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -323,7 +388,12 @@
             }
           ],
           "explicacao": "Aumento do ângulo entre pescoço e ombro = plexo **superior**.",
-          "fixarOrdem": true
+          "fixarOrdem": true,
+          "duvidas": {
+            "erradas": "C6–C7, C7–C8 e C8–T1 não são o plexo superior.",
+            "zero": "1. Cabeça para um lado, ombro para baixo.\n2. Estira o plexo **superior**: **C5–C6** (Erb).\n3. Braço em adução e rotação medial (\"gorjeta de garçom\").",
+            "banca": "Troca C5–C6 ↔ C8–T1."
+          }
         },
         {
           "tipo": "multipla",
@@ -346,7 +416,12 @@
               "correta": false
             }
           ],
-          "explicacao": "Bicipital = C5–C6 (tricipital = C6–C8, principalmente C7)."
+          "explicacao": "Bicipital = C5–C6 (tricipital = C6–C8, principalmente C7).",
+          "duvidas": {
+            "erradas": "Tricipital (C7), patelar e aquileu não são de C5–C6.",
+            "zero": "1. **Bicipital** = C5–C6.\n2. Com Erb, ele some.",
+            "banca": "Troca bicipital ↔ tricipital."
+          }
         }
       ],
       "dificuldade": "medio",

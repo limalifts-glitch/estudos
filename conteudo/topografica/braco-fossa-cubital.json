@@ -41,7 +41,12 @@
         "prova ICTC",
         "cotovelo"
       ],
-      "referencia": "Banco ICTC — turma 129"
+      "referencia": "Banco ICTC — turma 129",
+      "duvidas": {
+        "erradas": "Supinador, extensor radial longo, extensor dos dedos e ancôneo **nascem** no epicôndilo lateral (ou vizinhança).",
+        "zero": "1. Epicôndilo **lateral**: extensores.\n2. Epicôndilo **medial**: flexores e **pronador redondo**.",
+        "banca": "Coloca o pronador redondo no lateral."
+      }
     },
     {
       "id": "b02",
@@ -81,7 +86,12 @@
         "irrigação",
         "palavra trocada"
       ],
-      "referencia": "Banco ICTC — turma 129; gabarito revisado (o compilado deixou \"?\")"
+      "referencia": "Banco ICTC — turma 129; gabarito revisado (o compilado deixou \"?\")",
+      "duvidas": {
+        "erradas": "- **(a)** a subclávia passa **atrás** do escaleno anterior e termina na borda **lateral** da 1ª costela.\n- **(b)** peitoral **menor** e redondo **maior**.\n- **(d)** a ulnar é a principal do arco **superficial**.\n- **(e)** ramos da ulnar/radial.",
+        "zero": "1. A **braquial** desce medial ao úmero.\n2. Pulsa no sulco bicipital medial.\n3. Na fossa cubital fica anterior e se divide em **radial e ulnar**.",
+        "banca": "Troca maior ↔ menor, superficial ↔ profundo."
+      }
     },
     {
       "id": "b03",
@@ -118,7 +128,12 @@
         "prova ICTC",
         "braço"
       ],
-      "referencia": "Banco ICTC — turma 129"
+      "referencia": "Banco ICTC — turma 129",
+      "duvidas": {
+        "erradas": "- **Musculocutâneo / axilar:** afastados.\n- **Ulnar:** vai para trás do epicôndilo medial.\n- **Radial:** compartimento posterior.",
+        "zero": "1. O **mediano** acompanha a braquial pelo braço todo.\n2. Na fossa cubital fica **medial** a ela (TAN: tendão, artéria, nervo).",
+        "banca": "Troca mediano ↔ ulnar."
+      }
     },
     {
       "id": "b04",
@@ -154,7 +169,12 @@
         "braço",
         "palavra trocada"
       ],
-      "referencia": "Banco ICTC — turmas 145, 147 e 151 (repetida)"
+      "referencia": "Banco ICTC — turmas 145, 147 e 151 (repetida)",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; as outras (radial na fratura média do úmero, radial lateral na fossa, ulnar fora do túnel, bainha do 5º dedo) são verdadeiras.",
+        "zero": "1. O mediano atravessa o compartimento **anterior** do braço.\n2. Sem inervar nada ali.",
+        "banca": "Troca **anterior ↔ posterior**."
+      }
     },
     {
       "id": "b05",
@@ -166,25 +186,45 @@
           "tipo": "certo_errado",
           "enunciado": "A veia intermédia do cotovelo é separada da artéria braquial pela aponeurose do músculo bíceps (aponeurose bicipital).",
           "resposta": true,
-          "explicacao": "Essa foi a alternativa correta: protege a artéria na punção venosa."
+          "explicacao": "Essa foi a alternativa correta: protege a artéria na punção venosa.",
+          "duvidas": {
+            "erradas": "**Certo.** A intermédia do cotovelo é separada da braquial pela **aponeurose bicipital**.",
+            "zero": "1. A aponeurose protege a artéria na punção venosa.",
+            "banca": "Diz que a veia está ao lado da artéria, sem proteção."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A veia cefálica corre pela face medial do antebraço e do braço.",
           "resposta": false,
-          "explicacao": "A cefálica é **lateral**; a basílica é **medial**."
+          "explicacao": "A cefálica é **lateral**; a basílica é **medial**.",
+          "duvidas": {
+            "erradas": "**Errado.** A cefálica é **lateral**; a basílica é **medial**.",
+            "zero": "1. Cefálica sobe pelo lado do polegar.\n2. Basílica pelo lado do dedo mínimo.",
+            "banca": "Troca cefálica ↔ basílica."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A veia intermédia do cotovelo passa posteriormente à artéria braquial na fossa cubital.",
           "resposta": false,
-          "explicacao": "É **superficial** (anterior) à aponeurose bicipital."
+          "explicacao": "É **superficial** (anterior) à aponeurose bicipital.",
+          "duvidas": {
+            "erradas": "**Errado.** A intermédia é **superficial** (anterior) à aponeurose bicipital.",
+            "zero": "1. Ela fica na tela subcutânea.\n2. A artéria é profunda.",
+            "banca": "Coloca a veia atrás da artéria."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A veia cefálica é conteúdo profundo da fossa cubital.",
           "resposta": false,
-          "explicacao": "É superficial; o conteúdo é TAN (tendão, artéria, nervo)."
+          "explicacao": "É superficial; o conteúdo é TAN (tendão, artéria, nervo).",
+          "duvidas": {
+            "erradas": "**Errado.** A cefálica é **superficial**; o conteúdo da fossa é tendão, artéria e nervo.",
+            "zero": "1. Conteúdo profundo: tendão do bíceps, artéria braquial, nervo mediano.",
+            "banca": "Inclui a cefálica no conteúdo."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -206,7 +246,11 @@
         "estação",
         "fossa cubital"
       ],
-      "referencia": "Roteiro da prova prática (estratégia: localizar → limites → conteúdo → aplicação)"
+      "referencia": "Roteiro da prova prática (estratégia: localizar → limites → conteúdo → aplicação)",
+      "duvidas": {
+        "zero": "1. **Onde**: depressão triangular na frente do cotovelo.\n2. **Limites**: linha entre os epicôndilos (superior), pronador redondo (medial), braquiorradial (lateral).\n3. **Conteúdo** (lateral → medial): **T**endão do bíceps, **A**rtéria braquial, **N**ervo mediano (TAN).\n4. **Aplicação**: punção venosa, PA, lesão do mediano na fratura supracondiliana.",
+        "banca": "Inverte a ordem do TAN ou troca pronador ↔ braquiorradial."
+      }
     }
   ],
   "flashcards": [

@@ -39,7 +39,12 @@
       "tags": [
         "estação",
         "pegadinha"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Supraespinal, infraespinal, redondo menor e subescapular **são** o manguito.",
+        "zero": "1. Manguito = **SITS**.\n2. Supraespinal, infraespinal, redondo menor, subescapular.\n3. O **deltoide** não faz parte.",
+        "banca": "Inclui o redondo **maior** ou o deltoide."
+      }
     },
     {
       "id": "q02",
@@ -72,7 +77,12 @@
       "tags": [
         "estação",
         "pegadinha"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Tendão do bíceps, braquial, mediano e radial (lateral) **são** conteúdo.",
+        "zero": "1. A **veia cefálica** é superficial (tela subcutânea).\n2. Não é conteúdo profundo da fossa.",
+        "banca": "Inclui uma veia superficial no conteúdo."
+      }
     },
     {
       "id": "q03",
@@ -105,7 +115,12 @@
       "tags": [
         "estação",
         "manguito"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Supraespinal (abdução), infraespinal e redondo menor (rotação lateral) e estabilização estão certos.",
+        "zero": "1. O **subescapular** fica na frente da escápula.\n2. Faz **rotação medial**.",
+        "banca": "Troca rotação medial ↔ lateral no subescapular."
+      }
     },
     {
       "id": "q04",
@@ -117,7 +132,11 @@
         "estação",
         "espaços do ombro"
       ],
-      "referencia": "Roteiro da prova prática"
+      "referencia": "Roteiro da prova prática",
+      "duvidas": {
+        "zero": "1. **Quadrangular**: redondo menor, redondo maior, cabeça longa do tríceps, úmero → **nervo axilar + circunflexa posterior do úmero**.\n2. **Triangular**: redondos e cabeça longa → **circunflexa da escápula**.\n3. **Intervalo triangular**: redondo maior, cabeça longa, úmero → **nervo radial + braquial profunda**.",
+        "banca": "Troca o conteúdo do quadrangular ↔ triangular."
+      }
     },
     {
       "id": "q05",
@@ -129,7 +148,11 @@
         "estação",
         "axila"
       ],
-      "referencia": "Roteiro da prova prática"
+      "referencia": "Roteiro da prova prática",
+      "duvidas": {
+        "zero": "1. **Definição**: espaço piramidal entre tórax e braço.\n2. **Paredes**: anterior (peitorais), posterior (subescapular, redondo maior, latíssimo), medial (serrátil), lateral (sulco intertubercular).\n3. **Conteúdo**: artéria e veia axilares, plexo braquial, linfonodos.\n4. **Aplicações**: bloqueio do plexo, esvaziamento axilar.",
+        "banca": "Coloca o peitoral menor na parede posterior."
+      }
     }
   ],
   "flashcards": [

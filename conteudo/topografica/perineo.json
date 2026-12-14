@@ -42,7 +42,12 @@
         "períneo"
       ],
       "referencia": "Banco ICTC — turma 147 (formulário corrigido: E)",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **(d)** as três afirmações estão **corretas**.",
+        "zero": "1. O **corpo do períneo** fica no centro, entre os túberes.\n2. Muitos músculos se prendem nele.\n3. Se rompe no parto: **prolapso**.\n4. As três afirmações estão certas.",
+        "banca": "Coloca uma das afirmações como falsa."
+      }
     },
     {
       "id": "b02",
@@ -54,25 +59,45 @@
           "tipo": "certo_errado",
           "enunciado": "O corpo do períneo é a sustentação final das vísceras pélvicas; sua ruptura no parto pode levar a prolapso de bexiga, útero e vagina.",
           "resposta": true,
-          "explicacao": "Correta."
+          "explicacao": "Correta.",
+          "duvidas": {
+            "erradas": "**Certo.** O corpo do períneo sustenta as vísceras; rompido no parto, leva a prolapso.",
+            "zero": "1. É o último ponto de apoio do assoalho.",
+            "banca": "Raramente trocado."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Os músculos do espaço superficial do períneo são o transverso superficial, o isquiocavernoso e o bulboesponjoso.",
           "resposta": true,
-          "explicacao": "Correta."
+          "explicacao": "Correta.",
+          "duvidas": {
+            "erradas": "**Certo.** Espaço superficial: transverso superficial, isquiocavernoso, bulboesponjoso.",
+            "zero": "1. Abaixo da membrana do períneo.",
+            "banca": "Troca superficial ↔ profundo."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Os músculos do espaço superficial do períneo são o transverso PROFUNDO e o esfíncter externo da uretra.",
           "resposta": false,
-          "explicacao": "Esses são do espaço **profundo** — troca que pode aparecer."
+          "explicacao": "Esses são do espaço **profundo** — troca que pode aparecer.",
+          "duvidas": {
+            "erradas": "**Errado.** Transverso **profundo** e esfíncter externo da uretra são do espaço **profundo**.",
+            "zero": "1. O espaço profundo fica acima da membrana do períneo.",
+            "banca": "É a troca superficial ↔ profundo."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A membrana do períneo separa os espaços superficial e profundo do trígono urogenital.",
           "resposta": true,
-          "explicacao": "Correta."
+          "explicacao": "Correta.",
+          "duvidas": {
+            "erradas": "**Certo.** A **membrana do períneo** separa os espaços superficial e profundo.",
+            "zero": "1. Ela é o \"chão\" do espaço profundo.",
+            "banca": "Atribui a separação ao diafragma pélvico."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",

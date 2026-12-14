@@ -36,7 +36,12 @@
         "aprofundamento",
         "trígono femoral"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "- **EIAS–tubérculo:** meio do **ligamento** (mais lateral).\n- **EIPS / trocanter:** atrás.",
+        "zero": "1. Pulso femoral: ponto **médio-inguinal**.\n2. Metade da distância **EIAS–sínfise púbica**.",
+        "banca": "Troca sínfise ↔ tubérculo púbico."
+      }
     },
     {
       "id": "q02",
@@ -66,7 +71,12 @@
         "aprofundamento",
         "vasos"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "- **Superficial / perfurante:** apesar do nome, não é.",
+        "zero": "1. A \"veia femoral superficial\" é a própria **veia femoral**.\n2. É **profunda**.\n3. Trombose nela = TVP.",
+        "banca": "Trata como veia superficial."
+      }
     },
     {
       "id": "q03",
@@ -96,7 +106,12 @@
         "aprofundamento",
         "vasos"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Circunflexa femoral medial, glútea inferior e 1ª perfurante **participam** da cruz.",
+        "zero": "1. A anastomose cruzada da coxa: glútea inferior, circunflexas medial e lateral, 1ª perfurante.\n2. A **pudenda externa** não participa.",
+        "banca": "Inclui a pudenda externa."
+      }
     },
     {
       "id": "q04",
@@ -126,7 +141,12 @@
         "aprofundamento",
         "glúteo"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Inferomedial, superomedial e inferolateral ficam perto do isquiático ou de vasos.",
+        "zero": "1. O isquiático passa na metade **inferomedial**.\n2. Injeção no **superolateral**, acima da linha EIPS–trocanter.",
+        "banca": "Indica o quadrante inferomedial."
+      }
     },
     {
       "id": "q05",
@@ -156,7 +176,12 @@
         "aprofundamento",
         "glúteo"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "- **Glúteo superior esquerdo:** a pelve cairia para a direita.\n- **Glúteo inferior / obturatório:** não seguram a pelve.",
+        "zero": "1. Apoio à direita.\n2. A pelve cai à esquerda.\n3. Os abdutores **direitos** falharam: **glúteo superior direito**.",
+        "banca": "Coloca a lesão no lado que cai."
+      }
     },
     {
       "id": "q06",
@@ -186,7 +211,12 @@
         "aprofundamento",
         "glúteo"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Tibial, cutâneo femoral posterior e glúteo superior não costumam perfurar o piriforme.",
+        "zero": "1. Em ~12% das pessoas o isquiático se divide alto.\n2. A divisão **fibular comum** atravessa o piriforme.",
+        "banca": "Troca fibular comum ↔ tibial."
+      }
     },
     {
       "id": "q07",
@@ -216,7 +246,12 @@
         "aprofundamento",
         "hérnias"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Inguinal reflexo, redondo e iliofemoral não formam a borda cortante do anel femoral.",
+        "zero": "1. O **ligamento lacunar** é o limite **medial** do anel femoral.\n2. Borda cortante e rígida.\n3. A hérnia estrangula contra ele.",
+        "banca": "Troca lacunar ↔ inguinal."
+      }
     },
     {
       "id": "q08",
@@ -246,7 +281,12 @@
         "aprofundamento",
         "trígono femoral"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "As outras ordens estão trocadas.",
+        "zero": "1. De lateral para medial: **N**ervo, **A**rtéria, **V**eia.\n2. O nervo fica fora da bainha.",
+        "banca": "Inverte."
+      }
     },
     {
       "id": "q09",
@@ -258,31 +298,56 @@
           "tipo": "certo_errado",
           "enunciado": "O hiato safeno fica superomedial ao tubérculo púbico.",
           "resposta": false,
-          "explicacao": "**Inferolateral**, cerca de 4 cm."
+          "explicacao": "**Inferolateral**, cerca de 4 cm.",
+          "duvidas": {
+            "erradas": "**Errado.** O hiato safeno fica **inferolateral** ao tubérculo púbico (~4 cm).",
+            "zero": "1. Abaixo e para fora do tubérculo.",
+            "banca": "Troca a direção."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A veia femoral é MEDIAL à artéria na base do trígono.",
           "resposta": true,
-          "explicacao": "Útil para punção: palpe a artéria e vá medial."
+          "explicacao": "Útil para punção: palpe a artéria e vá medial.",
+          "duvidas": {
+            "erradas": "**Certo.** A veia femoral é **medial** à artéria.",
+            "zero": "1. Palpe a artéria e vá medial para puncionar a veia.",
+            "banca": "Coloca a veia lateral."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A artéria obturatória acessória pode ser lesada na cirurgia da hérnia femoral.",
           "resposta": true,
-          "explicacao": "Presente em cerca de 20%."
+          "explicacao": "Presente em cerca de 20%.",
+          "duvidas": {
+            "erradas": "**Certo.** A **obturatória acessória** pode ser lesada na cirurgia da hérnia femoral.",
+            "zero": "1. Presente em ~20%.\n2. Passa perto do anel femoral (\"corona mortis\").",
+            "banca": "Diz que não existe risco."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A lesão do glúteo INFERIOR causa o sinal de Trendelenburg.",
           "resposta": false,
-          "explicacao": "É o glúteo **superior**."
+          "explicacao": "É o glúteo **superior**.",
+          "duvidas": {
+            "erradas": "**Errado.** Trendelenburg é do glúteo **superior**.",
+            "zero": "1. Superior: médio e mínimo (abdutores).\n2. Inferior: máximo.",
+            "banca": "Troca superior ↔ inferior."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Na luxação posterior do quadril o membro fica em rotação medial.",
           "resposta": true,
-          "explicacao": "Na fratura do colo, rotação **lateral**."
+          "explicacao": "Na fratura do colo, rotação **lateral**.",
+          "duvidas": {
+            "erradas": "**Certo.** Luxação posterior: rotação **medial**; fratura do colo: rotação **lateral**.",
+            "zero": "1. A cabeça vai para trás e gira o fêmur para dentro.",
+            "banca": "Troca medial ↔ lateral."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",

@@ -43,7 +43,12 @@
         "banco de questões",
         "internação"
       ],
-      "referencia": "Banco ICTC — turmas 129, 145 e 147 (repetida nas três)"
+      "referencia": "Banco ICTC — turmas 129, 145 e 147 (repetida nas três)",
+      "duvidas": {
+        "erradas": "- **Uma semana antes:** mais colonização e mais custo.\n- **Não interfere:** interfere, aumenta infecção do sítio cirúrgico.\n- **Menor custo:** é **maior**.\n- **Adaptação psicológica:** não justifica o risco.",
+        "zero": "1. Cada dia internado aumenta a colonização por germes do hospital.\n2. Isso aumenta a **infecção do sítio cirúrgico**.\n3. E o custo.\n4. Logo: internar com a **antecedência mínima** necessária.",
+        "banca": "Troca **mínima** por \"uma semana\" ou diz que \"não interfere\"."
+      }
     },
     {
       "id": "b02",
@@ -79,7 +84,12 @@
         "banco de questões",
         "jejum"
       ],
-      "referencia": "Banco ICTC — turmas 145 e 147"
+      "referencia": "Banco ICTC — turmas 145 e 147",
+      "duvidas": {
+        "erradas": "- **Atelectasia:** previne-se com analgesia e fisioterapia.\n- **Íleo / embolia / anorexia:** o jejum não previne.",
+        "zero": "1. Na indução anestésica os reflexos que protegem a via aérea somem.\n2. Se o estômago estiver cheio, o conteúdo pode ir para o pulmão.\n3. O jejum previne a **aspiração** (Mendelson).",
+        "banca": "Troca aspiração por atelectasia."
+      }
     },
     {
       "id": "b03",
@@ -118,7 +128,12 @@
         "jejum"
       ],
       "referencia": "Banco ICTC — turma 151 (lembrada) e prova de 01/07/26; gabarito revisado (prova sem gabarito oficial)",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **2 h:** só líquidos claros (suco com polpa não é).\n- **4 h:** leite materno.\n- **6 h:** refeição leve.\n- **12 h:** longo demais.",
+        "zero": "1. Vale o alimento que exige **mais** tempo.\n2. Sanduíche de **presunto** = carne/gordura.\n3. Carne e gordura = **8 h**.",
+        "banca": "Considera só o suco (2 h)."
+      }
     },
     {
       "id": "b04",
@@ -155,7 +170,12 @@
         "banco de questões",
         "diabetes"
       ],
-      "referencia": "Banco ICTC — turmas 145 e 147 (gabarito oficial dos formulários)"
+      "referencia": "Banco ICTC — turmas 145 e 147 (gabarito oficial dos formulários)",
+      "duvidas": {
+        "erradas": "- **Dose maior:** hipoglicemia em jejum.\n- **Só reduzir:** não é o gabarito da banca.\n- **Hipoglicemiante oral:** não funciona no DM1.\n- **Sem glicosado:** hipoglicemia.",
+        "zero": "1. Gabarito da banca: **suspender a insulina prolongada**.\n2. Controlar com **insulina rápida conforme a glicemia**.\n3. Fora da prova: diretrizes atuais preferem reduzir a basal, não suspender.",
+        "banca": "Oferece hipoglicemiante oral para DM1."
+      }
     },
     {
       "id": "q01",
@@ -191,7 +211,12 @@
       "dificuldade": "facil",
       "tags": [
         "risco cirúrgico"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Glasgow:** consciência.\n- **MELD / Child-Pugh:** fígado.\n- **Caprini:** tromboembolismo.",
+        "zero": "1. A **ASA** classifica o estado físico.\n2. I saudável; II doença leve; III doença grave; IV ameaça à vida; V moribundo; VI morte encefálica.\n3. \"E\" = emergência.",
+        "banca": "Troca ASA por Caprini."
+      }
     },
     {
       "id": "q02",
@@ -228,7 +253,12 @@
       "tags": [
         "infecção",
         "preparo"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **(a)** lâmina e véspera aumentam infecção.\n- **(c)** antibiótico **até 60 min** antes.\n- **(d)** o banho reduz bactérias.\n- **(e)** internação longa aumenta infecção.",
+        "zero": "1. Só tricotomize se **necessário**.\n2. **Logo antes** da cirurgia.\n3. Com **tricotomizador elétrico** (não lâmina).",
+        "banca": "Troca tricotomizador ↔ lâmina ou imediatamente antes ↔ véspera."
+      }
     },
     {
       "id": "q03",
@@ -240,25 +270,45 @@
           "tipo": "certo_errado",
           "enunciado": "Infecções à distância (ex.: urinária, dentária) devem ser tratadas antes de cirurgia eletiva.",
           "resposta": true,
-          "explicacao": "Infecção à distância é fator de risco do hospedeiro para infecção do sítio cirúrgico."
+          "explicacao": "Infecção à distância é fator de risco do hospedeiro para infecção do sítio cirúrgico.",
+          "duvidas": {
+            "erradas": "**Certo.** Infecções à distância devem ser tratadas antes da cirurgia eletiva.",
+            "zero": "1. Bactérias de outro foco podem chegar à ferida.",
+            "banca": "Diz que não precisa tratar."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Líquidos claros podem ser ingeridos até 2 h antes da anestesia.",
           "resposta": true,
-          "explicacao": "Água, chá e suco **sem polpa**: 2 h."
+          "explicacao": "Água, chá e suco **sem polpa**: 2 h.",
+          "duvidas": {
+            "erradas": "**Certo.** Líquidos claros até **2 h** antes.",
+            "zero": "1. Água, chá, suco sem polpa esvaziam rápido.",
+            "banca": "Troca 2 h por 6 h."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O jejum deve ser de no mínimo 12 h para qualquer alimento.",
           "resposta": false,
-          "explicacao": "Jejum prolongado é desnecessário e prejudicial; os tempos são 2/4/6/8 h conforme o alimento."
+          "explicacao": "Jejum prolongado é desnecessário e prejudicial; os tempos são 2/4/6/8 h conforme o alimento.",
+          "duvidas": {
+            "erradas": "**Errado.** Os tempos são **2/4/6/8 h** conforme o alimento; 12 h é desnecessário.",
+            "zero": "1. Jejum longo causa desidratação, hipoglicemia e desconforto.",
+            "banca": "Usa **12 h para tudo**."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A estratificação de risco de tromboembolismo deve ser feita no pré-operatório para planejar a profilaxia.",
           "resposta": true,
-          "explicacao": "Ex.: escore de Caprini."
+          "explicacao": "Ex.: escore de Caprini.",
+          "duvidas": {
+            "erradas": "**Certo.** O risco de TEV é estratificado no pré-operatório (ex.: Caprini).",
+            "zero": "1. Saber o risco define a profilaxia.",
+            "banca": "Diz que só se avalia no pós-operatório."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",

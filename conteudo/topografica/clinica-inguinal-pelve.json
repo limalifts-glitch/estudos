@@ -36,7 +36,12 @@
         "aprofundamento",
         "hérnias"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "- **Direta:** medial.\n- **Femoral / obturatória:** outros locais.",
+        "zero": "1. **Lateral** aos vasos epigástricos = **indireta**.\n2. Entra pelo anel profundo.",
+        "banca": "Troca lateral ↔ medial."
+      }
     },
     {
       "id": "q02",
@@ -66,7 +71,12 @@
         "aprofundamento",
         "hérnias"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Não confirma nenhuma das duas, e não exclui hérnia.",
+        "zero": "1. Direta e indireta podem sair pelo anel **superficial**.\n2. O impulso ali **não diferencia**.",
+        "banca": "Diz que confirma direta."
+      }
     },
     {
       "id": "q03",
@@ -98,7 +108,12 @@
         "aprofundamento",
         "canal inguinal"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "- **Ilioinguinal / ramo femoral:** aferência.\n- **Pudendo:** períneo.",
+        "zero": "1. O cremaster é motorizado pelo **ramo genital do genitofemoral** (L1–L2).\n2. É a eferência do reflexo.",
+        "banca": "Troca eferência ↔ aferência."
+      }
     },
     {
       "id": "q04",
@@ -128,7 +143,12 @@
         "aprofundamento",
         "períneo"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Escroto, pênis e parede abdominal **recebem** a urina.",
+        "zero": "1. A camada membranácea (Colles/Scarpa) se prende na **fáscia lata**.\n2. A urina não desce para a **coxa**.",
+        "banca": "Diz que a urina chega à coxa."
+      }
     },
     {
       "id": "q05",
@@ -158,7 +178,12 @@
         "aprofundamento",
         "períneo"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Superficial, isquioanal e subcutâneo da coxa não são o espaço da uretra membranácea.",
+        "zero": "1. A uretra **membranácea** atravessa o espaço **profundo** do períneo.\n2. Rompida, extravasa ali.",
+        "banca": "Troca profundo ↔ superficial."
+      }
     },
     {
       "id": "q06",
@@ -188,7 +213,12 @@
         "aprofundamento",
         "pelve"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Iliococcígeo e isquiococcígeo sofrem menos; obturador interno não é do levantador.",
+        "zero": "1. O **pubococcígeo** (com o puborretal) sustenta uretra, vagina e ânus.\n2. É o mais esticado no parto.",
+        "banca": "Troca pubococcígeo ↔ iliococcígeo."
+      }
     },
     {
       "id": "q07",
@@ -218,7 +248,12 @@
         "aprofundamento",
         "canal anal"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "- **Abaixo da linha:** dói (somática).\n- **Cava / retal inferior:** não explicam.",
+        "zero": "1. **Acima** da linha pectinada a inervação é **visceral**.\n2. Visceral não sente dor de corte.\n3. Hemorroida interna = indolor.",
+        "banca": "Troca acima ↔ abaixo da linha pectinada."
+      }
     },
     {
       "id": "q08",
@@ -248,7 +283,12 @@
         "aprofundamento",
         "pelve"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Túber, promontório e sínfise não são o ponto do nervo.",
+        "zero": "1. O pudendo passa junto à **espinha isquiática**.\n2. Ali se prende o sacroespinal.\n3. Bloqueio pela vagina, mirando a espinha.",
+        "banca": "Troca espinha ↔ túber."
+      }
     },
     {
       "id": "q09",
@@ -260,31 +300,56 @@
           "tipo": "certo_errado",
           "enunciado": "A hérnia direta passa LATERALMENTE aos vasos epigástricos inferiores.",
           "resposta": false,
-          "explicacao": "**Medialmente** (trígono inguinal)."
+          "explicacao": "**Medialmente** (trígono inguinal).",
+          "duvidas": {
+            "erradas": "**Errado.** A hérnia **direta** passa **medialmente** aos epigástricos.",
+            "zero": "1. Medial: direta.\n2. Lateral: indireta.",
+            "banca": "Troca medial ↔ lateral."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A hérnia inguinal indireta usa o trajeto do processo vaginal.",
           "resposta": true,
-          "explicacao": "Por isso é a hérnia congênita típica."
+          "explicacao": "Por isso é a hérnia congênita típica.",
+          "duvidas": {
+            "erradas": "**Certo.** A indireta segue o **processo vaginal**: é a congênita típica.",
+            "zero": "1. O processo vaginal não fechou.",
+            "banca": "Atribui o processo vaginal à direta."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A episiotomia MEDIOLATERAL é a que mais ameaça o esfíncter externo do ânus.",
           "resposta": false,
-          "explicacao": "É a **mediana**."
+          "explicacao": "É a **mediana**.",
+          "duvidas": {
+            "erradas": "**Errado.** A episiotomia **mediana** é a que mais ameaça o esfíncter anal.",
+            "zero": "1. A mediana corre direto para o ânus.\n2. A mediolateral desvia.",
+            "banca": "Troca mediana ↔ mediolateral."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O abscesso isquioanal pode passar para o outro lado por trás do canal anal.",
           "resposta": true,
-          "explicacao": "Forma o abscesso \"em ferradura\"."
+          "explicacao": "Forma o abscesso \"em ferradura\".",
+          "duvidas": {
+            "erradas": "**Certo.** O abscesso isquioanal pode cruzar por trás do canal anal: **ferradura**.",
+            "zero": "1. As fossas se comunicam atrás do ânus.",
+            "banca": "Diz que é sempre unilateral."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Abaixo da linha pectinada, a linfa vai aos inguinais superficiais.",
           "resposta": true,
-          "explicacao": "Acima: ilíacos internos."
+          "explicacao": "Acima: ilíacos internos.",
+          "duvidas": {
+            "erradas": "**Certo.** Abaixo da linha pectinada, linfa para os **inguinais superficiais**.",
+            "zero": "1. Acima: ilíacos internos.",
+            "banca": "Inverte."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",

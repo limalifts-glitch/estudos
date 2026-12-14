@@ -36,7 +36,12 @@
         "aprofundamento",
         "mediano"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "- **Túnel do carpo:** pouparia a palma.\n- **Ramo recorrente:** só motor.\n- **Interósseo anterior:** só motor.",
+        "zero": "1. O **ramo cutâneo palmar** sai **antes** do túnel.\n2. Se a palma também está dormente, a lesão é **acima do punho**.\n3. Ex.: síndrome do pronador.",
+        "banca": "Coloca a lesão no túnel do carpo mesmo com palma alterada."
+      }
     },
     {
       "id": "q02",
@@ -66,7 +71,12 @@
         "aprofundamento",
         "ulnar"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "- **Epicôndilo / túnel cubital / axila:** o ramo dorsal estaria lesado.",
+        "zero": "1. O **ramo dorsal** do ulnar sai acima do punho.\n2. Dorso normal = lesão **abaixo** dele.\n3. = **canal de Guyon**.",
+        "banca": "Troca Guyon ↔ túnel cubital."
+      }
     },
     {
       "id": "q03",
@@ -96,7 +106,12 @@
         "aprofundamento",
         "ulnar"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Cotovelo, axila e braço tiram também o flexor profundo medial: a garra fica menor.",
+        "zero": "1. Na lesão **baixa** (punho), o flexor profundo medial funciona.\n2. Ele flete as interfalângicas com força.\n3. A garra fica **mais evidente** (\"paradoxo ulnar\").",
+        "banca": "Diz que a lesão alta dá garra maior."
+      }
     },
     {
       "id": "q04",
@@ -126,7 +141,12 @@
         "aprofundamento",
         "radial"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "- **Anestesia do dorso:** ramo superficial.\n- **Não estender o cotovelo:** lesão alta.\n- **Oposição:** mediano.",
+        "zero": "1. O ramo **profundo** é motor.\n2. Não estende o polegar nem as metacarpofalângicas.\n3. Sem perda sensitiva.\n4. O punho estende com desvio radial.",
+        "banca": "Atribui perda sensitiva ao ramo profundo."
+      }
     },
     {
       "id": "q05",
@@ -156,7 +176,12 @@
         "aprofundamento",
         "mão"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Abdutor curto, oponente e cabeça superficial do flexor curto são do **ramo recorrente**.",
+        "zero": "1. O **adutor do polegar** é do **ulnar**.\n2. Continua funcionando.",
+        "banca": "Coloca o adutor no mediano."
+      }
     },
     {
       "id": "q06",
@@ -186,7 +211,12 @@
         "aprofundamento",
         "mão"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Bainha do 2º dedo, flexores do polegar e retináculo dos extensores não são acometidos.",
+        "zero": "1. Dupuytren = espessamento da **fáscia palmar**.\n2. Mais no 4º e 5º dedos.\n3. Os dedos ficam presos em flexão.",
+        "banca": "Atribui aos tendões flexores."
+      }
     },
     {
       "id": "q07",
@@ -216,7 +246,12 @@
         "aprofundamento",
         "mão"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "- **Gatilho:** trava ao fletir.\n- **Garra:** ulnar.\n- **Dupuytren:** fáscia.",
+        "zero": "1. Trauma na ponta do dedo.\n2. Arranca o tendão **extensor** da falange distal.\n3. A ponta fica caída: **dedo em martelo**.",
+        "banca": "Troca martelo ↔ gatilho."
+      }
     },
     {
       "id": "q08",
@@ -246,7 +281,12 @@
         "aprofundamento",
         "mão"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Metacarpais I, II e V não fixam esse septo.",
+        "zero": "1. O septo entre espaço **tenar** e **palmar médio** se prende no **III metacarpal**.",
+        "banca": "Troca III ↔ II."
+      }
     },
     {
       "id": "q09",
@@ -258,31 +298,56 @@
           "tipo": "certo_errado",
           "enunciado": "O nervo interósseo anterior é ramo do ULNAR.",
           "resposta": false,
-          "explicacao": "Do **mediano**."
+          "explicacao": "Do **mediano**.",
+          "duvidas": {
+            "erradas": "**Errado.** O interósseo anterior é ramo do **mediano**.",
+            "zero": "1. Interósseo anterior: mediano.\n2. Interósseo posterior: radial.",
+            "banca": "Troca mediano ↔ ulnar."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Na cirurgia do túnel do carpo, a incisão é voltada para o lado medial.",
           "resposta": true,
-          "explicacao": "Protege o ramo recorrente, que sai lateralmente."
+          "explicacao": "Protege o ramo recorrente, que sai lateralmente.",
+          "duvidas": {
+            "erradas": "**Certo.** A incisão do túnel do carpo é voltada para **medial**.",
+            "zero": "1. O ramo recorrente sai **lateralmente**.\n2. Indo medial, ele é protegido.",
+            "banca": "Diz para ir lateral."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Na infecção da palma, o edema mais visível costuma ser no dorso.",
           "resposta": true,
-          "explicacao": "A fáscia palmar é tensa; a tela do dorso é frouxa."
+          "explicacao": "A fáscia palmar é tensa; a tela do dorso é frouxa.",
+          "duvidas": {
+            "erradas": "**Certo.** Na infecção da palma, o edema aparece mais no **dorso**.",
+            "zero": "1. A palma é tensa.\n2. O dorso tem tela frouxa e incha.",
+            "banca": "Diz que o edema é só palmar."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A fratura do escafoide ameaça o polo DISTAL.",
           "resposta": false,
-          "explicacao": "O **proximal**: o sangue entra principalmente pela parte distal."
+          "explicacao": "O **proximal**: o sangue entra principalmente pela parte distal.",
+          "duvidas": {
+            "erradas": "**Errado.** Na fratura do escafoide, o polo ameaçado é o **proximal**.",
+            "zero": "1. O sangue entra pelo polo distal.\n2. O proximal fica sem irrigação: necrose.",
+            "banca": "Troca proximal ↔ distal."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O ramo superficial do radial é motor.",
           "resposta": false,
-          "explicacao": "É **sensitivo**; o profundo é o motor."
+          "explicacao": "É **sensitivo**; o profundo é o motor.",
+          "duvidas": {
+            "erradas": "**Errado.** O ramo **superficial** do radial é **sensitivo**.",
+            "zero": "1. Superficial: sensitivo.\n2. Profundo: motor.",
+            "banca": "Inverte."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",

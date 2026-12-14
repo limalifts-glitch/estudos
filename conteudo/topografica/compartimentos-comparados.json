@@ -38,7 +38,12 @@
         "aprofundamento",
         "braço"
       ],
-      "referencia": "Moore, 8ª ed.; Gray, 40ª ed."
+      "referencia": "Moore, 8ª ed.; Gray, 40ª ed.",
+      "duvidas": {
+        "erradas": "- **Anterior, medial e posterior:** coxa.\n- **Anterior, lateral e posterior:** perna.\n- **Médio:** não existe.",
+        "zero": "1. O braço tem **dois** compartimentos.\n2. **Anterior** e **posterior**, separados pelo úmero e pelos septos.",
+        "banca": "Dá três compartimentos ao braço."
+      }
     },
     {
       "id": "q02",
@@ -68,7 +73,12 @@
         "aprofundamento",
         "coxa"
       ],
-      "referencia": "Moore, 8ª ed.; Gray, 40ª ed."
+      "referencia": "Moore, 8ª ed.; Gray, 40ª ed.",
+      "duvidas": {
+        "erradas": "- **Braço:** dois.\n- **Antebraço:** anterior e posterior (ou lateral no Gray).\n- **Perna:** o terceiro é **lateral**.",
+        "zero": "1. A **coxa** tem anterior (femoral), **medial** (obturatório) e posterior (isquiático).",
+        "banca": "Troca coxa ↔ perna (medial × lateral)."
+      }
     },
     {
       "id": "q03",
@@ -98,7 +108,12 @@
         "aprofundamento",
         "antebraço"
       ],
-      "referencia": "Moore, 8ª ed.; Gray, 40ª ed."
+      "referencia": "Moore, 8ª ed.; Gray, 40ª ed.",
+      "duvidas": {
+        "erradas": "- **(a)** compartimento anterior.\n- **(c)** posterior profundo.\n- **(d)** ulnar.",
+        "zero": "1. O compartimento **lateral** do antebraço é o *mobile wad*.\n2. **Braquiorradial** e **extensores radiais longo e curto**.\n3. Inervação: radial.",
+        "banca": "Coloca flexores no compartimento lateral."
+      }
     },
     {
       "id": "q04",
@@ -128,7 +143,12 @@
         "aprofundamento",
         "coxa"
       ],
-      "referencia": "Moore, 8ª ed.; Gray, 40ª ed."
+      "referencia": "Moore, 8ª ed.; Gray, 40ª ed.",
+      "duvidas": {
+        "erradas": "Medial e posterior são **fracos**; não têm a mesma resistência.",
+        "zero": "1. O septo **lateral** liga o trato iliotibial à linha áspera.\n2. É o mais forte.",
+        "banca": "Diz que os três são iguais."
+      }
     },
     {
       "id": "q05",
@@ -158,7 +178,12 @@
         "aprofundamento",
         "perna"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Posterior superficial, lateral e posterior profundo têm mais espaço.",
+        "zero": "1. O **anterior** é cercado por tíbia, fíbula, membrana interóssea e fáscia rígida.\n2. É o mais confinado: mais síndrome compartimental.",
+        "banca": "Troca anterior ↔ lateral."
+      }
     },
     {
       "id": "q06",
@@ -188,7 +213,12 @@
         "aprofundamento",
         "perna"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Anterior, lateral e posterior são separados por outros septos ou pelo esqueleto.",
+        "zero": "1. O septo **transverso** separa o posterior **superficial** do **profundo**.",
+        "banca": "Diz que separa anterior de posterior."
+      }
     },
     {
       "id": "q07",
@@ -218,7 +248,12 @@
         "aprofundamento",
         "punho"
       ],
-      "referencia": "Moore, 8ª ed.; Gray, 40ª ed."
+      "referencia": "Moore, 8ª ed.; Gray, 40ª ed.",
+      "duvidas": {
+        "erradas": "- **Extensor longo do polegar:** 3º túnel.\n- **Radiais:** 2º.\n- **Extensor dos dedos e do indicador:** 4º.",
+        "zero": "1. De Quervain = **1º túnel**.\n2. **Abdutor longo** + **extensor curto** do polegar.",
+        "banca": "Troca longo ↔ curto."
+      }
     },
     {
       "id": "q08",
@@ -251,7 +286,12 @@
         "aprofundamento",
         "pé"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "- **(a)** medial.\n- **(c)** lateral.\n- **(d)** dorsal.",
+        "zero": "1. Compartimento **central** da planta: flexor curto dos dedos, quadrado plantar, lumbricais, adutor do hálux.\n2. Também os tendões longos e os vasos plantares laterais.",
+        "banca": "Coloca o abdutor do hálux no central."
+      }
     },
     {
       "id": "q09",
@@ -263,31 +303,56 @@
           "tipo": "certo_errado",
           "enunciado": "O compartimento medial da coxa é inervado principalmente pelo nervo obturatório.",
           "resposta": true,
-          "explicacao": "Exceções: pectíneo (femoral) e parte isquiotibial do adutor magno (tibial)."
+          "explicacao": "Exceções: pectíneo (femoral) e parte isquiotibial do adutor magno (tibial).",
+          "duvidas": {
+            "erradas": "**Certo.** Compartimento medial da coxa = **obturatório**.",
+            "zero": "1. Exceções: pectíneo (femoral) e parte do adutor magno (tibial).",
+            "banca": "Troca obturatório ↔ femoral."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O compartimento lateral da perna é inervado pelo fibular PROFUNDO.",
           "resposta": false,
-          "explicacao": "Pelo fibular **superficial**. O profundo é do anterior."
+          "explicacao": "Pelo fibular **superficial**. O profundo é do anterior.",
+          "duvidas": {
+            "erradas": "**Errado.** O lateral da perna é do fibular **superficial**.",
+            "zero": "1. Anterior: profundo.\n2. Lateral: superficial.",
+            "banca": "Troca superficial ↔ profundo."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O septo intermuscular medial do braço é perfurado pelo nervo ulnar.",
           "resposta": true,
-          "explicacao": "O radial perfura o **lateral**."
+          "explicacao": "O radial perfura o **lateral**.",
+          "duvidas": {
+            "erradas": "**Certo.** O **ulnar** perfura o septo **medial** do braço.",
+            "zero": "1. O radial perfura o lateral.",
+            "banca": "Troca medial ↔ lateral."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O compartimento posterior da coxa tem uma grande artéria própria.",
           "resposta": false,
-          "explicacao": "Quem irriga são as **perfurantes** da femoral profunda."
+          "explicacao": "Quem irriga são as **perfurantes** da femoral profunda.",
+          "duvidas": {
+            "erradas": "**Errado.** O posterior da coxa é irrigado pelas **perfurantes** da femoral profunda, não por uma artéria própria.",
+            "zero": "1. Não existe uma \"artéria posterior da coxa\".",
+            "banca": "Inventa uma artéria própria."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O adutor do polegar pertence ao compartimento TENAR.",
           "resposta": false,
-          "explicacao": "Tem compartimento próprio (**adutor**) e é inervado pelo **ulnar**."
+          "explicacao": "Tem compartimento próprio (**adutor**) e é inervado pelo **ulnar**.",
+          "duvidas": {
+            "erradas": "**Errado.** O adutor do polegar tem compartimento **próprio** e é do **ulnar**.",
+            "zero": "1. Tênar: abdutor curto, flexor curto, oponente (mediano).\n2. Adutor: separado, ulnar.",
+            "banca": "Coloca o adutor no tênar."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -309,7 +374,11 @@
         "coxa",
         "perna"
       ],
-      "referencia": "Moore, 8ª ed.; Gray, 40ª ed."
+      "referencia": "Moore, 8ª ed.; Gray, 40ª ed.",
+      "duvidas": {
+        "zero": "1. **Coxa**: anterior = femoral; medial = obturatório; posterior = isquiático.\n2. **Perna**: anterior = fibular profundo; lateral = fibular superficial; posterior = tibial.",
+        "banca": "Troca fibular superficial ↔ profundo."
+      }
     }
   ],
   "flashcards": [

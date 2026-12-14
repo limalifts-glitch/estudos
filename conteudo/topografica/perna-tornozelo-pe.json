@@ -42,7 +42,12 @@
         "artérias da perna"
       ],
       "referencia": "Banco ICTC — turma 129",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "Femoral, femoral profunda, poplítea e tibial anterior não são a origem direta.",
+        "zero": "1. A **fibular** nasce da **tibial posterior**.\n2. Logo abaixo do músculo poplíteo.",
+        "banca": "Troca tibial posterior ↔ tibial anterior."
+      }
     },
     {
       "id": "b02",
@@ -78,7 +83,12 @@
         "vasos da perna"
       ],
       "referencia": "Banco ICTC — turma 129",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **(a)/(b)/(c)/(e)** identificam A ou B errado.",
+        "zero": "1. **A** = **tibial anterior**: dá as maleolares anteriores e vira dorsal do pé.\n2. **B** = **safena magna**: nasce da veia dorsal do hálux + arco venoso dorsal.",
+        "banca": "Troca safena magna ↔ parva."
+      }
     },
     {
       "id": "b03",
@@ -118,7 +128,12 @@
         "pé",
         "palavra trocada"
       ],
-      "referencia": "Banco ICTC — turma 145"
+      "referencia": "Banco ICTC — turma 145",
+      "duvidas": {
+        "erradas": "- **(a)** talocrural é **gínglimo**.\n- **(c)** é a fáscia **plantar**.\n- **(d)** flexores curtos estão nos compartimentos medial e lateral.\n- **(e)** são da tibial **anterior**.",
+        "zero": "1. A pele, tela e fáscia do pé mudam conforme a região.\n2. Planta: grossa, para carga.\n3. Dorso: fina.",
+        "banca": "Troca gínglimo ↔ plana."
+      }
     },
     {
       "id": "b04",
@@ -155,7 +170,12 @@
         "palavra trocada"
       ],
       "referencia": "Banco ICTC — turma 147 (formulário corrigido: D)",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **(a)/(b)/(c)/(e)** consideram certa alguma afirmação falsa.",
+        "zero": "1. **I**: falso (no retropé não há interósseos).\n2. **II**: falso (são da **tibial anterior**).\n3. **III**: falso (o safeno inerva a face **medial**).\n4. Nenhuma correta.",
+        "banca": "Troca medial ↔ lateral no safeno."
+      }
     },
     {
       "id": "b05",
@@ -195,7 +215,12 @@
         "pé",
         "palavra trocada"
       ],
-      "referencia": "Banco ICTC — formulário de 2021 (gabarito marcado)"
+      "referencia": "Banco ICTC — formulário de 2021 (gabarito marcado)",
+      "duvidas": {
+        "erradas": "- **(a)** chama-se **trato** iliotibial.\n- **(b)** face **medial**.\n- **(c)** a ilíaca interna irriga também glúteos e períneo.\n- **(e)** safena **magna**.",
+        "zero": "1. A planta é adaptada à carga.\n2. Pele **espessa**, **sem pelos**, cheia de glândulas sudoríferas.",
+        "banca": "Troca magna ↔ parva no hiato safeno."
+      }
     },
     {
       "id": "b06",
@@ -231,7 +256,12 @@
         "prova ICTC",
         "pé diabético"
       ],
-      "referencia": "Banco ICTC — turma 151 (questão lembrada)"
+      "referencia": "Banco ICTC — turma 151 (questão lembrada)",
+      "duvidas": {
+        "erradas": "- **Atrás do maléolo medial:** tibial posterior.\n- **Atrás do lateral / fossa poplítea:** outros pulsos.\n- **Medial ao tibial anterior:** não é o pedioso.",
+        "zero": "1. Pedioso: no dorso do pé.\n2. **Lateral ao tendão do extensor longo do hálux**.",
+        "banca": "Coloca o pedioso medial ao extensor do hálux."
+      }
     },
     {
       "id": "b07",
@@ -266,7 +296,12 @@
         "prova ICTC",
         "pé"
       ],
-      "referencia": "Banco ICTC — turma 150 (questão lembrada)"
+      "referencia": "Banco ICTC — turma 150 (questão lembrada)",
+      "duvidas": {
+        "erradas": "Fibular longo, tibiais e extensor dos dedos não se inserem na base do 5º metatarso.",
+        "zero": "1. O **fibular curto** insere-se na base do 5º metatarso.\n2. Na torção em inversão, ele arranca um fragmento.\n3. = fratura-avulsão.",
+        "banca": "Troca fibular curto ↔ longo."
+      }
     }
   ],
   "flashcards": [

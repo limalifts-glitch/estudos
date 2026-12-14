@@ -40,7 +40,12 @@
         "banco de questões",
         "fases"
       ],
-      "referencia": "Banco ICTC — turma 155 e prova de 01/07/26"
+      "referencia": "Banco ICTC — turma 155 e prova de 01/07/26",
+      "duvidas": {
+        "erradas": "- **Maturação / remodelação:** colágeno organizando.\n- **Hemostasia / inflamatória:** antes da granulação.",
+        "zero": "1. **Tecido de granulação** = capilares novos + fibroblastos + matriz frouxa.\n2. = fase **proliferativa**.",
+        "banca": "Troca proliferativa ↔ inflamatória."
+      }
     },
     {
       "id": "b02",
@@ -74,7 +79,12 @@
         "banco de questões",
         "fatores"
       ],
-      "referencia": "Banco ICTC — turmas 154, 155 e prova de 01/07/26"
+      "referencia": "Banco ICTC — turmas 154, 155 e prova de 01/07/26",
+      "duvidas": {
+        "erradas": "Anemia, diabetes, obesidade e desnutrição atrapalham, mas menos que a infecção local.",
+        "zero": "1. A **infecção local** prolonga a inflamação.\n2. Destrói tecido e degrada colágeno.\n3. É o fator que mais prejudica.",
+        "banca": "Coloca desnutrição como o principal."
+      }
     },
     {
       "id": "b03",
@@ -108,7 +118,12 @@
         "banco de questões",
         "fatores"
       ],
-      "referencia": "Banco ICTC — turmas 154, 155 e prova de 01/07/26"
+      "referencia": "Banco ICTC — turmas 154, 155 e prova de 01/07/26",
+      "duvidas": {
+        "erradas": "- **A:** reverte o efeito do corticoide.\n- **B, D, E:** menos relacionadas.",
+        "zero": "1. A **vitamina C** é necessária para formar o **colágeno**.\n2. Hidroxila prolina e lisina.\n3. Sem ela: escorbuto, feridas que não fecham.",
+        "banca": "Troca C ↔ A."
+      }
     },
     {
       "id": "b04",
@@ -144,7 +159,12 @@
         "banco de questões",
         "tipos de fechamento"
       ],
-      "referencia": "Banco ICTC — turma 151 e aula de cicatrização"
+      "referencia": "Banco ICTC — turma 151 e aula de cicatrização",
+      "duvidas": {
+        "erradas": "- **Segunda:** ferida aberta, fecha por granulação.\n- **Terceira:** fechamento retardado.\n- **Atrófico / regeneração:** não são o termo.",
+        "zero": "1. Bordas **aproximadas** por sutura.\n2. Pouca reação.\n3. = **primeira intenção**.",
+        "banca": "Troca primeira ↔ segunda intenção."
+      }
     },
     {
       "id": "b05",
@@ -178,7 +198,12 @@
         "banco de questões",
         "células"
       ],
-      "referencia": "Banco ICTC — turma 151 (questão lembrada); gabarito revisado"
+      "referencia": "Banco ICTC — turma 151 (questão lembrada); gabarito revisado",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; são corretas: macrófagos e neutrófilos na inflamatória, fibroblastos na proliferativa e miofibroblastos na maturação.",
+        "zero": "1. Inflamatória: neutrófilos, depois **macrófagos**.\n2. Proliferativa: **fibroblastos**.\n3. Maturação: **miofibroblastos**.\n4. Linfócitos não predominam na maturação.",
+        "banca": "Coloca linfócitos como predominantes na maturação."
+      }
     },
     {
       "id": "b06",
@@ -208,7 +233,12 @@
         "banco de questões",
         "fases"
       ],
-      "referencia": "Questão da aula de cicatrização (ICTC); também cobrada na turma 151"
+      "referencia": "Questão da aula de cicatrização (ICTC); também cobrada na turma 151",
+      "duvidas": {
+        "erradas": "Fagócitos, neutrófilos e vasodilatação vêm **depois**.",
+        "zero": "1. O primeiro passo é a **hemostasia**.\n2. Vasoconstrição, plaquetas aderem.\n3. Forma-se o **trombo** de fibrina.",
+        "banca": "Coloca vasodilatação como primeiro evento."
+      }
     },
     {
       "id": "b07",
@@ -239,7 +269,12 @@
         "banco de questões",
         "células"
       ],
-      "referencia": "Questão da aula de cicatrização (ICTC)"
+      "referencia": "Questão da aula de cicatrização (ICTC)",
+      "duvidas": {
+        "erradas": "- **Linfócitos / monócitos:** não são os essenciais.\n- **Neutrófilos:** a ferida cicatriza mesmo sem eles.",
+        "zero": "1. O **macrófago** coordena tudo.\n2. Libera citocinas, chama fibroblastos, estimula vasos.\n3. Sem ele a cicatrização falha.",
+        "banca": "Coloca o neutrófilo como essencial."
+      }
     },
     {
       "id": "b08",
@@ -273,7 +308,12 @@
         "banco de questões",
         "colágeno"
       ],
-      "referencia": "Questão da aula de cicatrização (ICTC)"
+      "referencia": "Questão da aula de cicatrização (ICTC)",
+      "duvidas": {
+        "erradas": "Tipos II, VI, IX e XII não são os principais da cicatrização.",
+        "zero": "1. No início: colágeno **III**.\n2. Na maturação, troca para colágeno **I**.",
+        "banca": "Troca III ↔ II."
+      }
     },
     {
       "id": "b09",
@@ -303,7 +343,12 @@
         "banco de questões",
         "fases"
       ],
-      "referencia": "Questão da aula de cicatrização (ICTC)"
+      "referencia": "Questão da aula de cicatrização (ICTC)",
+      "duvidas": {
+        "erradas": "As outras trocam a ordem ou listam eventos, não fases.",
+        "zero": "1. **Inflamatória** → **proliferativa** → **maturação**.\n2. As fases se sobrepõem.",
+        "banca": "Inverte proliferativa e inflamatória."
+      }
     }
   ],
   "flashcards": [

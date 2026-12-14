@@ -8,7 +8,7 @@
   "criadoEm": "2026-12-08",
   "roteiro": "**Nutrição em cirurgia (aula da disciplina; ESPEN 2025, Schwartz e Sabiston)**\n\n**Por que importa:** perda de massa magra de **10% / 20% / 30% / 40%** → complicações e mortalidade de **10 / 30 / 50 / 100%**. Desnutrição → infecção, má cicatrização, **deiscência** de anastomose e ferida, fístulas, hérnias, maior tempo de internação e mortalidade. **Atelectasia não** é complicação associada ao estado nutricional.\n\n**Jejum e REMIT:** a insulina cai após **12–16 h** de jejum (glicogenólise → gliconeogênese → proteólise).\n| Fase | Características |\n|---|---|\n| **Ebb** (refluxo, inicial) | ↓ taxa metabólica, ↑ catecolaminas e glucagon, ↓ insulina, hiperglicemia |\n| **Flow** (fluxo) | **hipermetabolismo e catabolismo**, ↑ insulina (com resistência), perda proteica |\n\n**Risco nutricional grave (ESPEN):** perda de peso > 10–15% em 6 meses; IMC < 18,5; NRS 2002 > 5; SGA grau C; albumina < 3,0 g/dL (sem disfunção hepática/renal). **Sarcopenia** existe também no eutrófico e no obeso: IMC normal não exclui desnutrição.\n- **Escores nutricionais/sarcopenia:** NRS 2002, SGA (Avaliação Subjetiva Global), MNA, MUST, **área transversal do psoas** na TC. (ECOG e ASA **não** são escores nutricionais.)\n- **Albumina:** o avaliador laboratorial **mais consagrado**, meia-vida **21 dias**; hoje é vista como marcador de **risco metabólico/inflamação** e não de nutrição. Falseiam a albumina: inflamação/infecção, desidratação (hemoconcentração), hepatopatia crônica. Doença maligna, por si, não falseia.\n- Pré-albumina (2 dias) e **transferrina (8–9 dias)**: marcadores de curto prazo. Linfócitos < 1.500/mm³. Vitamina D < 20. **Glasgow Prognostic Score:** albumina + PCR.\n\n**Imunonutrição** (arginina, ômega-3, nucleotídeos): em cirurgia oncológica de grande porte, **5–7 dias antes e depois**.\n\n**Indicações de terapia nutricional perioperatória:** risco nutricional grave; cirurgia oncológica de grande porte; previsão de ingesta < 50% por mais de 5–7 dias; disfunção metabólica. Desnutrido moderado: **5–7 dias** de preparo; grave: **7–10 dias** (adiar a cirurgia se possível).\n\n**Vias**\n| Via | Quando |\n|---|---|\n| Oral | preferencial (avaliação fonoaudiológica após intubação prolongada) |\n| Enteral | TGI funcionante e oral insuficiente |\n| Parenteral | sem via enteral por ≥ 4–5 dias. **Central (NPT):** > 10 dias, osmolaridade > 900 mOsm/L. **Periférica (NPP):** até 15 dias, < 900 mOsm/L |\nContraindicações da parenteral: instabilidade hemodinâmica, distúrbio metabólico grave, TGI funcionante.\n\n**Necessidades diárias:** água **30 mL/kg** (35 em alguns textos); carboidrato 4–8 g/kg; proteína **1,5 g/kg**; lipídio 1 g/kg; Na e K **1–2 mEq/kg**; energia **20–25 kcal/kg (Schwartz)** ou **25–30 kcal/kg (Sabiston)**; glicose mínima **1–2 g/kg** (≈ 100–150 g/dia) para evitar cetose e poupar proteína. Gasto basal estimado por **Harris-Benedict**.\n\n**ERAS:** sólidos **6 h**; líquidos claros **2 h**; **maltodextrina 12,5% 200 mL até 2 h antes** (reduz resistência à insulina). Dieta precoce no pós-operatório **sem esperar ruídos hidroaéreos**: mesmo dia se não há anastomose, **1º dia** com anastomose; **sem sonda nasogástrica de rotina**.",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "Internação longa, mortalidade, deiscência e infecção **se associam** à desnutrição.", "zero": "1. Desnutrição prejudica cicatrização e imunidade.\n2. **Atelectasia** depende de dor, anestesia e imobilidade.", "banca": "Coloca atelectasia na lista da desnutrição."},
       "id": "q01",
       "tipo": "multipla",
       "enunciado": "Das complicações pós-operatórias abaixo, assinale a que **NÃO** está associada a pior estado nutricional:",
@@ -37,7 +37,7 @@
       "dificuldade": "facil",
       "referencia": "Aula de Nutrição em cirurgia (ICTC UFPE, 2026)"
     },
-    {
+    { "duvidas": {"erradas": "- **Linfócitos / pré-albumina:** usados, mas menos consagrados.\n- **Psoas:** é de **imagem**.", "zero": "1. A **albumina** é o marcador laboratorial clássico.\n2. Meia-vida de 21 dias.", "banca": "Coloca a área do psoas como laboratorial."},
       "id": "q02",
       "tipo": "multipla",
       "enunciado": "Dentre os parâmetros abaixo, assinale o mais **consagrado** avaliador laboratorial de risco cirúrgico nutricional:",
@@ -66,7 +66,7 @@
       "dificuldade": "facil",
       "referencia": "Aula de Nutrição em cirurgia (ICTC UFPE, 2026)"
     },
-    {
+    { "duvidas": {"erradas": "- **ECOG:** desempenho funcional oncológico.\n- **ASA:** risco anestésico.", "zero": "1. **Psoas** na TC mede sarcopenia.\n2. **NRS 2002** é triagem nutricional.\n3. Só a (d) tem os dois nutricionais.", "banca": "Mistura ECOG ou ASA nos escores nutricionais."},
       "id": "q03",
       "tipo": "multipla",
       "enunciado": "Assinale a alternativa que contém **apenas** escores de avaliação nutricional/sarcopenia:",
@@ -95,7 +95,7 @@
       "dificuldade": "medio",
       "referencia": "Aula de Nutrição em cirurgia (ICTC UFPE, 2026)"
     },
-    {
+    { "duvidas": {"erradas": "Inflamação, desidratação e hepatopatia **falseiam** a albumina.", "zero": "1. Inflamação: a albumina cai (fase aguda negativa).\n2. Desidratação: sobe (hemoconcentração).\n3. Hepatopatia: cai (síntese).\n4. **Doença maligna** não é citada como fator que falseia.", "banca": "Inclui desidratação como fator neutro."},
       "id": "q04",
       "tipo": "multipla",
       "enunciado": "Assinale a condição que **NÃO** costuma falsear a interpretação da albumina sérica como representativa do estado nutricional:",
@@ -124,7 +124,7 @@
       "dificuldade": "medio",
       "referencia": "Aula de Nutrição em cirurgia (ICTC UFPE, 2026)"
     },
-    {
+    { "duvidas": {"erradas": "- **IMC normal / albumina normal:** não excluem desnutrição.\n- **IMC baixo:** 24,4 é normal.\n- **Só pregas + albumina:** a perda de peso já basta.", "zero": "1. Perdeu 9 kg de 79 kg ≈ **11% em 3 meses**.\n2. Perda > 10% em 6 meses já é desnutrição.\n3. IMC e albumina podem estar normais.", "banca": "Usa IMC normal para negar desnutrição."},
       "id": "q05",
       "tipo": "multipla",
       "enunciado": "Homem de 70 anos, em pré-operatório de gastrectomia subtotal por câncer gástrico T2N1M0, com hiporexia e **perda de 9 kg em 3 meses**. Peso atual 70 kg, IMC 24,4, Hb 9,2, albumina 3,9 g/dL. Pode-se afirmar que:",
@@ -157,7 +157,7 @@
       "dificuldade": "medio",
       "referencia": "Aula de Nutrição em cirurgia (ICTC UFPE, 2026)"
     },
-    {
+    { "duvidas": {"erradas": "- **10–15:** pouco.\n- **30–35 / 40–45:** acima do basal.", "zero": "1. Metabolismo basal ≈ **20–30 kcal/kg/dia**.\n2. Schwartz 20–25; Sabiston 25–30.", "banca": "Troca a faixa."},
       "id": "q06",
       "tipo": "multipla",
       "enunciado": "Quantas calorias por dia são necessárias para manter o metabolismo basal em um adulto saudável?",
@@ -186,7 +186,7 @@
       "dificuldade": "facil",
       "referencia": "Aula de Nutrição em cirurgia (ICTC UFPE, 2026)"
     },
-    {
+    { "duvidas": {"erradas": "- **(b)** volume alto, glicose baixa e Mg sem indicação.\n- **(c)** sem K e com P sem indicação.\n- **(d)** glicose e eletrólitos insuficientes.", "zero": "1. Volume ≈ **30 mL/kg** (~2.100 mL).\n2. Na e K ≈ **1 mEq/kg** (70 mEq).\n3. Glicose suficiente para evitar cetose (~100–200 g).", "banca": "Coloca glicose de 10 g (insuficiente)."},
       "id": "q07",
       "tipo": "multipla",
       "enunciado": "Homem de 70 kg, IMC 20, ficará em jejum por mais de 24 horas aguardando exame. Qual a hidratação basal mais indicada em 24 h?",
@@ -215,7 +215,7 @@
       "dificuldade": "medio",
       "referencia": "Aula de Nutrição em cirurgia (ICTC UFPE, 2026)"
     },
-    {
+    { "duvidas": {"erradas": "6, 8 e 12 h são jejuns desnecessariamente longos para líquido claro.", "zero": "1. Maltodextrina é **líquido claro**.\n2. Pode até **2 h** antes (ERAS).\n3. Reduz resistência à insulina.", "banca": "Troca 2 ↔ 6 h."},
       "id": "q08",
       "tipo": "multipla",
       "enunciado": "Líquidos claros ricos em carboidratos são vantajosos no preparo de cirurgias eletivas. Até quanto tempo antes da cirurgia é segura a ingestão, em paciente eutrófico ASA I que fará cirurgia ortopédica?",
@@ -251,35 +251,35 @@
       "titulo": "Vias e indicações de terapia nutricional",
       "caso": "Julgue:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Certo.** Parenteral quando o TGI não pode ser usado por **4–5 dias ou mais**.", "zero": "1. Primeiro tenta-se a via enteral.\n2. Se impossível por dias, parenteral.", "banca": "Troca por 24 h."},
           "tipo": "certo_errado",
           "enunciado": "A nutrição parenteral está indicada quando não há possibilidade de uso do TGI por 4–5 dias ou mais.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Periférica: **< 900 mOsm/L** e até ~15 dias; acima disso, **central**.", "zero": "1. Veia periférica não aguenta solução muito concentrada.\n2. Flebite.", "banca": "Troca < ↔ >."},
           "tipo": "certo_errado",
           "enunciado": "A nutrição parenteral periférica pode ser usada com osmolaridade acima de 900 mOsm/L por até 30 dias.",
           "resposta": false,
           "explicacao": "Periférica: **< 900 mOsm/L, até ~15 dias**. Acima disso, via **central**."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Instabilidade hemodinâmica **contraindica** iniciar a parenteral.", "zero": "1. Primeiro estabiliza-se o paciente.", "banca": "Diz que é indicação."},
           "tipo": "certo_errado",
           "enunciado": "Instabilidade hemodinâmica contraindica o início da nutrição parenteral.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Desnutrido grave: **7–10 dias** de terapia antes da cirurgia eletiva.", "zero": "1. Grave: 7–10 dias.\n2. Moderado: 5–7.", "banca": "Troca os prazos."},
           "tipo": "certo_errado",
           "enunciado": "Paciente gravemente desnutrido deve receber 7–10 dias de terapia nutricional antes de cirurgia eletiva.",
           "resposta": true,
           "explicacao": "Moderado: 5–7 dias."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Dieta precoce **no 1º dia**, sem esperar ruídos hidroaéreos.", "zero": "1. ERAS: alimentar cedo.\n2. Sem SNG de rotina.", "banca": "Exige RHA antes de alimentar."},
           "tipo": "certo_errado",
           "enunciado": "Após cirurgia com anastomose intestinal, a dieta só deve ser iniciada após o retorno dos ruídos hidroaéreos.",
           "resposta": false,
           "explicacao": "Dieta precoce **no 1º dia**, sem esperar RHA; sem SNG de rotina."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Imunonutrição **5–7 dias** antes e depois de cirurgia oncológica de grande porte.", "zero": "1. Arginina, ômega-3 e nucleotídeos modulam a imunidade.", "banca": "Diz que só no pós-operatório."},
           "tipo": "certo_errado",
           "enunciado": "A imunonutrição (arginina, ômega-3, nucleotídeos) é indicada por 5–7 dias antes e depois de cirurgia oncológica de grande porte.",
           "resposta": true
@@ -288,7 +288,7 @@
       "dificuldade": "medio",
       "referencia": "Aula de Nutrição em cirurgia (ICTC UFPE, 2026)"
     },
-    {
+    { "duvidas": {"zero": "1. Risco **grave** (NRS 8, SGA C): adiar a cirurgia **7–10 dias**.\n2. Via **oral/enteral** preferida; parenteral só se impossível.\n3. ~25–30 kcal/kg e **1,5 g/kg** de proteína.\n4. Imunonutrição antes e depois.\n5. Cuidado com a **síndrome de realimentação**.", "banca": "Indica parenteral como primeira escolha."},
       "id": "q10",
       "tipo": "discursiva",
       "enunciado": "Paciente de 58 anos, 51 kg, com câncer de esôfago, NRS 2002 = 8 e SGA C, será submetido a esofagectomia. Descreva a conduta nutricional perioperatória.",

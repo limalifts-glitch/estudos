@@ -44,7 +44,12 @@
         "banco de questões",
         "TEV"
       ],
-      "referencia": "Banco ICTC — turmas 145 (\"heparinização\") e 147 (\"profilaxia farmacológica\")"
+      "referencia": "Banco ICTC — turmas 145 (\"heparinização\") e 147 (\"profilaxia farmacológica\")",
+      "duvidas": {
+        "erradas": "- **Decúbito prolongado / pernas fletidas:** pioram a estase.\n- **Menos hidratação:** hemoconcentra.\n- **Fisioterapia respiratória:** previne atelectasia.",
+        "zero": "1. Risco alto de TEV.\n2. **Heparina** (HNF ou HBPM).\n3. Mais medidas mecânicas e **deambulação precoce**.",
+        "banca": "Coloca fisioterapia respiratória como profilaxia de TEV."
+      }
     },
     {
       "id": "b02",
@@ -82,7 +87,12 @@
         "banco de questões",
         "complicações"
       ],
-      "referencia": "Banco ICTC — turma 147"
+      "referencia": "Banco ICTC — turma 147",
+      "duvidas": {
+        "erradas": "- **(a)** a dor **causa** atelectasia.\n- **(c)** pneumonia é das principais causas de morte.\n- **(d)** hiper-hidratação **piora** a retenção.\n- **(e)** desidratação causa IRA pré-renal.",
+        "zero": "1. Nas primeiras **48–72 h** há pico de catecolaminas, dor, anemia e hipóxia.\n2. É quando o **IAM perioperatório** é mais frequente.\n3. Muitas vezes silencioso.",
+        "banca": "Diz que a dor não influencia a atelectasia."
+      }
     },
     {
       "id": "q01",
@@ -118,7 +128,12 @@
       "dificuldade": "facil",
       "tags": [
         "febre"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Ferida:** 5º–7º dia.\n- **Urinária:** 3º–5º.\n- **TVP:** após o 5º.\n- **Deiscência:** 5º–7º.",
+        "zero": "1. Regra dos **5 W**.\n2. Febre em **24–48 h** = **Wind** (atelectasia).\n3. Conduta: fisioterapia, analgesia, deambulação.",
+        "banca": "Coloca infecção de ferida no 1º dia."
+      }
     },
     {
       "id": "q02",
@@ -151,7 +166,12 @@
       "dificuldade": "facil",
       "tags": [
         "atelectasia"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Analgesia, fisioterapia, deambulação e parar de fumar **previnem** atelectasia.",
+        "zero": "1. A dor faz o paciente respirar curto.\n2. Respiração curta = alvéolos colapsam.\n3. **Restringir a analgesia** piora.",
+        "banca": "Diz que analgesia deprime a respiração e deve ser evitada."
+      }
     },
     {
       "id": "q03",
@@ -163,25 +183,45 @@
           "tipo": "certo_errado",
           "enunciado": "Retenção urinária é mais frequente após cirurgias perineais e herniorrafias e com anestesia raquidiana.",
           "resposta": true,
-          "explicacao": "Dor, anestesia espinhal e opioides inibem a micção."
+          "explicacao": "Dor, anestesia espinhal e opioides inibem a micção.",
+          "duvidas": {
+            "erradas": "**Certo.** Retenção urinária é mais comum após cirurgia **perineal**, herniorrafia e **raquianestesia**.",
+            "zero": "1. Dor, anestesia espinhal e opioides inibem a micção.",
+            "banca": "Liga a retenção à anestesia geral."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O íleo paralítico pós-operatório costuma resolver primeiro no cólon e depois no intestino delgado.",
           "resposta": false,
-          "explicacao": "Ordem de retorno: **delgado** (horas) → estômago (24–48 h) → **cólon** (48–72 h, o último)."
+          "explicacao": "Ordem de retorno: **delgado** (horas) → estômago (24–48 h) → **cólon** (48–72 h, o último).",
+          "duvidas": {
+            "erradas": "**Errado.** O retorno é **delgado** (horas) → estômago (24–48 h) → **cólon** (48–72 h, o último).",
+            "zero": "1. O delgado volta primeiro.\n2. O cólon é o último.",
+            "banca": "Inverte a ordem."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Deiscência de ferida aparece tipicamente entre o 5º e o 8º dia, às vezes com saída de líquido serossanguinolento.",
           "resposta": true,
-          "explicacao": "Saída de líquido \"cor de água de carne\" é o sinal de alerta."
+          "explicacao": "Saída de líquido \"cor de água de carne\" é o sinal de alerta.",
+          "duvidas": {
+            "erradas": "**Certo.** Deiscência entre o **5º e o 8º dia**, com líquido serossanguinolento.",
+            "zero": "1. É quando a ferida ainda não tem força.\n2. Líquido \"água de carne\" é o aviso.",
+            "banca": "Troca o prazo."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Embolia pulmonar pode se manifestar com dispneia súbita, taquicardia e hipoxemia após o 5º dia.",
           "resposta": true,
-          "explicacao": "Walking: TVP/TEP costuma ser mais tardia."
+          "explicacao": "Walking: TVP/TEP costuma ser mais tardia.",
+          "duvidas": {
+            "erradas": "**Certo.** TEP: dispneia súbita, taquicardia e hipoxemia, em geral **após o 5º dia**.",
+            "zero": "1. Walking (W): trombose é mais tardia.",
+            "banca": "Coloca o TEP no 1º dia."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",

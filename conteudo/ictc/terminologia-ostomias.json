@@ -41,7 +41,12 @@
         "banco de questões",
         "ostomias"
       ],
-      "referencia": "Banco ICTC — turma 150 (lembrada)"
+      "referencia": "Banco ICTC — turma 150 (lembrada)",
+      "duvidas": {
+        "erradas": "- **Ileostomia / colostomia / cecostomia:** eliminação.\n- **Esofagostomia:** drena saliva.",
+        "zero": "1. Para alimentar, a sonda entra no **estômago** (ou jejuno).\n2. = **gastrostomia**.",
+        "banca": "Troca gastrostomia ↔ esofagostomia."
+      }
     },
     {
       "id": "b02",
@@ -75,7 +80,12 @@
         "banco de questões",
         "sufixos"
       ],
-      "referencia": "Banco ICTC — turmas 150 e 151 (lembradas)"
+      "referencia": "Banco ICTC — turmas 150 e 151 (lembradas)",
+      "duvidas": {
+        "erradas": "Segmentectomia, hepatectomia, gastrectomia e colectomia **retiram** parte do órgão.",
+        "zero": "1. **-ectomia** = retirada.\n2. **-ostomia** = abertura para o exterior.\n3. Gastrostomia não retira nada.",
+        "banca": "Confunde -ectomia com -ostomia."
+      }
     },
     {
       "id": "b03",
@@ -109,7 +119,12 @@
         "banco de questões",
         "incisões"
       ],
-      "referencia": "Banco ICTC — turmas 150 e 151 (lembradas)"
+      "referencia": "Banco ICTC — turmas 150 e 151 (lembradas)",
+      "duvidas": {
+        "erradas": "McBurney e Kocher (oblíquas), Pfannenstiel e Elliot-Babcock (transversas) **são** transversais ou oblíquas.",
+        "zero": "1. **Lennander** é paramediana.\n2. Paramedianas são **longitudinais**.",
+        "banca": "Coloca Kocher como longitudinal."
+      }
     },
     {
       "id": "b04",
@@ -121,25 +136,45 @@
           "tipo": "certo_errado",
           "enunciado": "É um procedimento rápido.",
           "resposta": true,
-          "explicacao": "Por isso é a via aérea cirúrgica de emergência."
+          "explicacao": "Por isso é a via aérea cirúrgica de emergência.",
+          "duvidas": {
+            "erradas": "**Certo.** A cricotireoidostomia é **rápida**.",
+            "zero": "1. Por isso é a via aérea cirúrgica de emergência.",
+            "banca": "Diz que é demorada."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A estenose (subglótica) é mínima, menor que a da traqueostomia.",
           "resposta": false,
-          "explicacao": "O risco de **estenose subglótica é maior** que na traqueostomia."
+          "explicacao": "O risco de **estenose subglótica é maior** que na traqueostomia.",
+          "duvidas": {
+            "erradas": "**Errado.** O risco de **estenose subglótica é maior** que na traqueostomia.",
+            "zero": "1. A abertura fica na região subglótica, mais estreita.",
+            "banca": "Diz que a estenose é mínima."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "É contraindicada em urgência e emergência.",
           "resposta": false,
-          "explicacao": "É justamente indicada na emergência (\"não intubo, não oxigeno\")."
+          "explicacao": "É justamente indicada na emergência (\"não intubo, não oxigeno\").",
+          "duvidas": {
+            "erradas": "**Errado.** É **indicada** na emergência (\"não intubo, não oxigeno\").",
+            "zero": "1. Quando não se consegue intubar nem ventilar.",
+            "banca": "Diz que é contraindicada na emergência."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Tem risco de estenose maior que a traqueostomia.",
           "resposta": true,
-          "explicacao": "Por isso é convertida em traqueostomia precocemente."
+          "explicacao": "Por isso é convertida em traqueostomia precocemente.",
+          "duvidas": {
+            "erradas": "**Certo.** Risco de estenose **maior** que a traqueostomia.",
+            "zero": "1. Por isso é convertida cedo em traqueostomia.",
+            "banca": "Inverte."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -182,7 +217,12 @@
       "tags": [
         "ostomias"
       ],
-      "referencia": "Baseada na questão lembrada da turma 150"
+      "referencia": "Baseada na questão lembrada da turma 150",
+      "duvidas": {
+        "erradas": "Banho com ou sem bolsa, esvaziar a 1/3–1/2, filtro de carvão e pele limpa e seca **são** cuidados corretos.",
+        "zero": "1. Estoma saudável: **vermelho vivo, úmido, brilhante**.\n2. Pálido ou escuro sugere **isquemia**.",
+        "banca": "Descreve o estoma saudável como pálido e seco."
+      }
     }
   ],
   "flashcards": [

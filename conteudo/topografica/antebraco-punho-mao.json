@@ -46,7 +46,12 @@
         "palavra trocada"
       ],
       "referencia": "Banco ICTC — turma 147 (formulário corrigido: D)",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **(a)** a artéria superficial ao retináculo, medial, é a **ulnar**.\n- **(b)** o ulnar passa **superficialmente** (Guyon).\n- **(c)** o dorso é do **ramo dorsal do ulnar**.",
+        "zero": "1. Corte no punho medial: lesa **artéria e nervo ulnares** no canal de Guyon.\n2. O **ramo dorsal** do ulnar sai acima do punho: dorso preservado.\n3. Os **interósseos** são do **ramo profundo do ulnar**: não segura o papel.",
+        "banca": "Troca **superficial ↔ profundo** ao retináculo."
+      }
     },
     {
       "id": "b02",
@@ -58,25 +63,45 @@
           "tipo": "certo_errado",
           "enunciado": "A artéria ulnar, que se encontra superficial ao retináculo dos flexores, foi lesionada e essa foi a razão do sangramento abundante.",
           "resposta": true,
-          "explicacao": "Correta."
+          "explicacao": "Correta.",
+          "duvidas": {
+            "erradas": "**Certo.** A **artéria ulnar**, superficial ao retináculo, explica o sangramento.",
+            "zero": "1. A ulnar passa pelo canal de Guyon, por cima do retináculo.",
+            "banca": "Troca ulnar ↔ radial."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A perda de sensibilidade palmar do 5º dedo e metade medial do 4º foi causada pelo corte do nervo ulnar quando ele cruzou SUPERFICIALMENTE o retináculo flexor.",
           "resposta": true,
-          "explicacao": "Correta (aqui a palavra veio certa)."
+          "explicacao": "Correta (aqui a palavra veio certa).",
+          "duvidas": {
+            "erradas": "**Certo.** O nervo ulnar cruza **superficialmente** o retináculo.",
+            "zero": "1. Canal de Guyon fica por cima do túnel do carpo.",
+            "banca": "Troca superficial ↔ profundo."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A sensação normal no dorso das falanges proximais do 5º e metade medial do 4º deve-se ao nervo radial, responsável por essa inervação, que foi poupado.",
           "resposta": false,
-          "explicacao": "É o **ramo dorsal do nervo ulnar** (o radial inerva o dorso lateral). Esta foi a resposta oficial."
+          "explicacao": "É o **ramo dorsal do nervo ulnar** (o radial inerva o dorso lateral). Esta foi a resposta oficial.",
+          "duvidas": {
+            "erradas": "**Errado.** O dorso medial é do **ramo dorsal do ulnar**, não do radial.",
+            "zero": "1. O ramo dorsal do ulnar sai ~5 cm acima do punho.\n2. Escapa do corte.\n3. O radial inerva o dorso lateral.",
+            "banca": "Atribui ao radial."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A incapacidade de segurar o papel deveu-se à paralisia do segundo interósseo palmar, suprido pelo nervo MEDIANO.",
           "resposta": false,
-          "explicacao": "Interósseos são do **ulnar** (ramo profundo). Também está errada — questão com duas respostas."
+          "explicacao": "Interósseos são do **ulnar** (ramo profundo). Também está errada — questão com duas respostas.",
+          "duvidas": {
+            "erradas": "**Errado.** Os interósseos são do **ulnar** (ramo profundo), não do mediano.",
+            "zero": "1. Mediano: músculos tenares e 2 lumbricais laterais.\n2. Ulnar: interósseos e o resto.",
+            "banca": "Troca ulnar ↔ mediano."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -122,7 +147,12 @@
         "prova ICTC",
         "túnel do carpo"
       ],
-      "referencia": "Banco ICTC — turmas 154 e 155 (gabarito oficial: B)"
+      "referencia": "Banco ICTC — turmas 154 e 155 (gabarito oficial: B)",
+      "duvidas": {
+        "erradas": "- **(a)** o mediano não inerva os **extensores**.\n- **(c)** o ligamento não fixa extensores.\n- **(d)** fletir não estende.\n- **(e)** os flexores longos são inervados **acima** do punho.",
+        "zero": "1. No túnel: **mediano + 9 tendões flexores**.\n2. Espaço fixo: inchaço dos tendões comprime o nervo.\n3. Dormência nos 3½ dedos laterais e fraqueza **tênar**.",
+        "banca": "Diz que o mediano inerva extensores."
+      }
     },
     {
       "id": "b04",
@@ -162,7 +192,12 @@
         "Allen",
         "palavra trocada"
       ],
-      "referencia": "Banco ICTC — turmas 154 e 155 (gabarito oficial: A)"
+      "referencia": "Banco ICTC — turmas 154 e 155 (gabarito oficial: A)",
+      "duvidas": {
+        "erradas": "- **(b)** a dorsal do pé fica **lateral ao extensor longo do hálux**.\n- **(c)** ausência de perfusão = colateral **insuficiente**.\n- **(d)** o pulso pedioso é essencial.\n- **(e)** Allen é **arterial**.",
+        "zero": "1. Comprime-se radial e ulnar.\n2. O paciente abre e fecha a mão (fica pálida).\n3. Solta-se a **ulnar**.\n4. Se a mão cora rápido, o arco palmar funciona.",
+        "banca": "Diz que Allen avalia circulação venosa."
+      }
     },
     {
       "id": "q01",
@@ -174,7 +209,11 @@
         "estação",
         "tabaqueira"
       ],
-      "referencia": "Roteiro da prova prática"
+      "referencia": "Roteiro da prova prática",
+      "duvidas": {
+        "zero": "1. **Onde**: face lateral do punho, com o polegar estendido.\n2. **Limites**: abdutor longo e extensor curto do polegar (anterior), extensor longo do polegar (posterior).\n3. **Assoalho**: escafoide e trapézio.\n4. **Conteúdo**: **artéria radial**.\n5. **Aplicação**: dor = **fratura de escafoide**.",
+        "banca": "Troca o osso do assoalho (escafoide ↔ semilunar)."
+      }
     },
     {
       "id": "q02",
@@ -206,7 +245,12 @@
       "dificuldade": "facil",
       "tags": [
         "tabaqueira"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Semilunar, pisiforme, hamato e capitato não formam o assoalho da tabaqueira.",
+        "zero": "1. Queda sobre a mão estendida.\n2. Dor na **tabaqueira anatômica**.\n3. = fratura do **escafoide**.\n4. Risco de **necrose avascular** do polo proximal.",
+        "banca": "Troca escafoide ↔ semilunar."
+      }
     }
   ],
   "flashcards": [

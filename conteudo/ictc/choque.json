@@ -41,7 +41,12 @@
         "sepse"
       ],
       "referencia": "Banco ICTC (compilado da 2ª prova); turmas 145 e 147",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "Temperatura, FC, FR e leucócitos **são** os 4 critérios de SIRS.",
+        "zero": "1. SIRS: temperatura alterada, **FC > 90**, **FR > 20**, leucócitos alterados.\n2. **Hipotensão não é critério**.",
+        "banca": "Inclui PA entre os critérios."
+      }
     },
     {
       "id": "b02",
@@ -75,7 +80,12 @@
         "banco de questões",
         "fisiopatologia"
       ],
-      "referencia": "Banco ICTC (compilado da 2ª prova); turmas 145, 147 e 155"
+      "referencia": "Banco ICTC (compilado da 2ª prova); turmas 145, 147 e 155",
+      "duvidas": {
+        "erradas": "Depressão miocárdica, demanda aumentada, microcirculação e menor oferta de O₂ **causam** hipóxia.",
+        "zero": "1. Hipóxia vem de pré-carga **baixa**, bomba ruim ou microcirculação.\n2. Pré-carga **elevada** não causa hipóxia.",
+        "banca": "Troca **redução ↔ elevação** da pré-carga."
+      }
     },
     {
       "id": "b03",
@@ -113,7 +123,12 @@
         "banco de questões",
         "tipos"
       ],
-      "referencia": "Banco ICTC (compilado da 2ª prova); turma 147"
+      "referencia": "Banco ICTC (compilado da 2ª prova); turma 147",
+      "duvidas": {
+        "erradas": "- **(a)** a pele é **fria**.\n- **(b)** \"sempre\" é exagero.\n- **(d)** a história é fundamental.\n- **(e)** a fase precoce do séptico é **quente**.",
+        "zero": "1. Arritmia pode **causar** choque e é sinal de coração doente.\n2. Direciona para choque **cardiogênico**.",
+        "banca": "Usa **sempre presentes**."
+      }
     },
     {
       "id": "b04",
@@ -147,7 +162,12 @@
         "banco de questões",
         "sepse"
       ],
-      "referencia": "Banco ICTC (compilado da 2ª prova); turmas 145, 147 e 155"
+      "referencia": "Banco ICTC (compilado da 2ª prova); turmas 145, 147 e 155",
+      "duvidas": {
+        "erradas": "Plaquetas baixas, D-dímero alto, lactato sem queda de bicarbonato e hemoculturas em ~50% **são** verdadeiros.",
+        "zero": "1. O **lactato** reflete hipoperfusão.\n2. É **bom marcador prognóstico**.\n3. Guia a ressuscitação.",
+        "banca": "Coloca um **\"não\"** no valor do lactato."
+      }
     },
     {
       "id": "b05",
@@ -185,7 +205,12 @@
         "banco de questões",
         "tipos"
       ],
-      "referencia": "Banco ICTC (compilado da 2ª prova); turma 147"
+      "referencia": "Banco ICTC (compilado da 2ª prova); turma 147",
+      "duvidas": {
+        "erradas": "- **(b)** cardiogênico: débito **baixo** e vasoconstrição.\n- **(c)** abscesso com toxemia é **séptico**.\n- **(d)** neurogênico: **perda** do tônus.\n- **(e)** fase tardia é hipodinâmica.",
+        "zero": "1. Hipovolêmico: perde volume (sangue, diarreia, desidratação).\n2. Cai a pré-carga.\n3. Cai o débito e o índice cardíaco.",
+        "banca": "Inverte débito alto ↔ baixo no cardiogênico."
+      }
     },
     {
       "id": "b06",
@@ -219,7 +244,12 @@
         "banco de questões",
         "hipovolêmico"
       ],
-      "referencia": "Banco ICTC (compilado da 2ª prova); turma 155"
+      "referencia": "Banco ICTC (compilado da 2ª prova); turma 155",
+      "duvidas": {
+        "erradas": "Queimaduras, diarreia, terceiro espaço e choque elétrico causam, mas são menos comuns.",
+        "zero": "1. A causa mais comum de choque hipovolêmico é a **hemorragia**.",
+        "banca": "Coloca diarreia como a mais comum."
+      }
     },
     {
       "id": "b07",
@@ -254,7 +284,12 @@
         "sepse"
       ],
       "referencia": "Banco ICTC (compilado da 2ª prova); gabarito revisado (erro de digitação corrigido)",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "Temperatura, pulso, FR e leucócitos **são** critérios.",
+        "zero": "1. **Pressão arterial não entra** na SIRS.\n2. Critérios: temperatura, FC > 90, FR > 20, leucócitos.",
+        "banca": "Inclui PA."
+      }
     },
     {
       "id": "b08",
@@ -288,7 +323,12 @@
         "banco de questões",
         "sepse"
       ],
-      "referencia": "Banco ICTC (compilado da 2ª prova); gabarito revisado"
+      "referencia": "Banco ICTC (compilado da 2ª prova); gabarito revisado",
+      "duvidas": {
+        "erradas": "Volume, controle da PA, contratilidade e controle da taquicardia **são** objetivos da ressuscitação.",
+        "zero": "1. Bicarbonato **não é rotina** no choque séptico.\n2. Só se pH < 7,15–7,2 com lesão renal.\n3. **pH 7,5 não é meta**.",
+        "banca": "Coloca o bicarbonato como meta de rotina."
+      }
     },
     {
       "id": "b09",
@@ -322,7 +362,12 @@
         "banco de questões",
         "sepse"
       ],
-      "referencia": "Banco ICTC (compilado da 2ª prova)"
+      "referencia": "Banco ICTC (compilado da 2ª prova)",
+      "duvidas": {
+        "erradas": "Imunodeficiência, próteses, cateter central e sonda **são** fatores de risco.",
+        "zero": "1. Dispositivos invasivos e imunossupressão abrem porta para infecção.\n2. O **uso de antimicrobianos** é tratamento (gabarito da banca).",
+        "banca": "Inclui um tratamento como fator de risco."
+      }
     },
     {
       "id": "b10",
@@ -356,7 +401,12 @@
         "banco de questões",
         "hemodinâmica"
       ],
-      "referencia": "Banco ICTC (compilado da 2ª prova)"
+      "referencia": "Banco ICTC (compilado da 2ª prova)",
+      "duvidas": {
+        "erradas": "- **(a)** a diferença A-V é **baixa**.\n- **(b)/(d)/(e)** DC baixo é do choque hipovolêmico ou cardiogênico.",
+        "zero": "1. Sepse dilata os vasos: **RVP baixa**.\n2. O coração compensa: **DC alto**.\n3. Os tecidos **não extraem** O₂: diferença A-V **baixa**.",
+        "banca": "Coloca diferença A-V alta no séptico."
+      }
     },
     {
       "id": "b11",
@@ -393,7 +443,12 @@
         "banco de questões",
         "definição"
       ],
-      "referencia": "Banco ICTC (compilado da 2ª prova)"
+      "referencia": "Banco ICTC (compilado da 2ª prova)",
+      "duvidas": {
+        "erradas": "- **DC baixo:** no séptico pode estar alto.\n- **RVP alta:** cai no séptico e neurogênico.\n- **Hipovolemia / hipotensão:** nem sempre.",
+        "zero": "1. Choque = **oferta de O₂ insuficiente** para a demanda.\n2. O comum a todos é a **perfusão inadequada**.",
+        "banca": "Define choque como hipotensão."
+      }
     },
     {
       "id": "b12",
@@ -427,7 +482,12 @@
         "banco de questões",
         "monitorização"
       ],
-      "referencia": "Banco ICTC (compilado da 2ª prova)"
+      "referencia": "Banco ICTC (compilado da 2ª prova)",
+      "duvidas": {
+        "erradas": "- **PVC:** mede pressão, não perfusão.\n- **PA:** cai tarde.\n- **Ht / turgor:** inespecíficos.",
+        "zero": "1. O rim é sensor de perfusão.\n2. **Diurese horária** ≥ 0,5 mL/kg/h.\n3. Lactato e enchimento capilar também ajudam.",
+        "banca": "Troca diurese por PVC."
+      }
     },
     {
       "id": "b13",
@@ -461,7 +521,12 @@
         "banco de questões",
         "bioquímica"
       ],
-      "referencia": "Banco ICTC (compilado da 2ª prova)"
+      "referencia": "Banco ICTC (compilado da 2ª prova)",
+      "duvidas": {
+        "erradas": "- **(a)/(d)** não há alcalose no choque.\n- **(c)** é **hiper**calemia.",
+        "zero": "1. Sem O₂, sem ATP.\n2. A bomba Na/K falha: K **sai** (hipercalemia), Na **entra** (hiponatremia).\n3. Anaerobiose: **lactato**.",
+        "banca": "Troca hipercalemia ↔ hipocalemia."
+      }
     },
     {
       "id": "b14",
@@ -495,7 +560,12 @@
         "banco de questões",
         "disfunções"
       ],
-      "referencia": "Banco ICTC (compilado da 2ª prova)"
+      "referencia": "Banco ICTC (compilado da 2ª prova)",
+      "duvidas": {
+        "erradas": "- **(a)** IRA começa **pré-renal**.\n- **(c)** há **vasoplegia**, não vasoespasmo.\n- **(d)/(e)** incompletas ou erradas.",
+        "zero": "1. SARA.\n2. IRA **pré-renal** inicialmente (hipoperfusão).\n3. Depressão miocárdica com **vasoplegia**.",
+        "banca": "Troca pré-renal ↔ pós-renal."
+      }
     },
     {
       "id": "b15",
@@ -530,7 +600,12 @@
         "banco de questões",
         "sepse"
       ],
-      "referencia": "Banco ICTC (compilado da 2ª prova)"
+      "referencia": "Banco ICTC (compilado da 2ª prova)",
+      "duvidas": {
+        "erradas": "- **(a)** esperar a cultura aumenta a mortalidade.\n- **(c)** empírico é obrigatório.\n- **(d)** primeiro volume.\n- **(e)** tópico não substitui sistêmico.",
+        "zero": "1. Colher culturas.\n2. **Antibiótico de amplo espectro na 1ª hora**.\n3. Volume adequado.\n4. Isso aumenta a sobrevida.",
+        "banca": "Manda esperar as culturas."
+      }
     },
     {
       "id": "b16",
@@ -568,7 +643,12 @@
         "banco de questões",
         "fisiopatologia"
       ],
-      "referencia": "Prova de 01/07/26 (Q1); gabarito revisado (sem gabarito oficial)"
+      "referencia": "Prova de 01/07/26 (Q1); gabarito revisado (sem gabarito oficial)",
+      "duvidas": {
+        "erradas": "- **(a)** depende do conteúdo **arterial** de O₂.\n- **(c)** o esfíncter pré-capilar **fecha**.\n- **(d)** no obstrutivo o problema é **enchimento**.\n- **(e)** no cardiogênico a contratilidade **cai**.",
+        "zero": "1. Pré-carga **baixa**: hipovolêmico (falta volume), distributivo (vasodilatação), obstrutivo (enchimento impedido).\n2. Pré-carga alta só no cardiogênico.",
+        "banca": "Troca arterial ↔ venoso no conteúdo de O₂."
+      }
     },
     {
       "id": "b17",
@@ -606,7 +686,12 @@
         "banco de questões",
         "tratamento"
       ],
-      "referencia": "Prova de 01/07/26 (Q2); gabarito revisado (sem gabarito oficial)"
+      "referencia": "Prova de 01/07/26 (Q2); gabarito revisado (sem gabarito oficial)",
+      "duvidas": {
+        "erradas": "- **(a)** hipotensão é **tardia**.\n- **(b)** no séptico precoce as extremidades são **quentes**.\n- **(c)** são preditores de **resposta a volume**.\n- **(d)** começa com cristaloide.",
+        "zero": "1. Surviving Sepsis: **antibiótico na 1ª hora**.\n2. Cristaloide 30 mL/kg.\n3. **Noradrenalina** como 1ª vasoativa (PAM ≥ 65).",
+        "banca": "Diz que hipotensão é sinal precoce."
+      }
     }
   ],
   "flashcards": [

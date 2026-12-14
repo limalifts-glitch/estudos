@@ -37,7 +37,12 @@
       "tags": [
         "aprofundamento",
         "nervos"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Axila:** perderia o tríceps.\n- **Supinador:** o punho ainda estenderia.\n- **Punho:** não causa punho caído.",
+        "zero": "1. Os ramos do **tríceps** saem **antes** do sulco.\n2. Lesão no **sulco do radial**: estende o cotovelo.\n3. Perde a extensão do punho.",
+        "banca": "Coloca a lesão na axila."
+      }
     },
     {
       "id": "q02",
@@ -66,7 +71,12 @@
       "tags": [
         "aprofundamento",
         "nervos"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Radial na axila:** perderia tudo e teria perda sensitiva.\n- **Mediano / ulnar:** outras funções.",
+        "zero": "1. Não estende os dedos.\n2. Estende o punho com desvio **radial** (o extensor radial longo é poupado).\n3. Sensibilidade normal.\n4. = **interósseo posterior** (motor).",
+        "banca": "Troca interósseo posterior ↔ radial alto."
+      }
     },
     {
       "id": "q03",
@@ -96,7 +106,12 @@
       "tags": [
         "aprofundamento",
         "nervos"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Ulnar:** garra do 4º e 5º em **repouso** (ao abrir).\n- **Radial / axilar:** outras funções.",
+        "zero": "1. Ao **fechar** a mão, 2º e 3º ficam esticados.\n2. Perderam os flexores laterais.\n3. = **mediano alto** (\"mão da bênção\").",
+        "banca": "Troca bênção ↔ garra ulnar."
+      }
     },
     {
       "id": "q04",
@@ -125,7 +140,12 @@
       "tags": [
         "aprofundamento",
         "nervos"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Palma do ulnar / radial:** não.\n- **Não comprime sensitivas:** comprime.",
+        "zero": "1. O **ramo cutâneo palmar** do mediano sai **antes** do túnel.\n2. Passa por cima do retináculo.\n3. Por isso a palma fica poupada.",
+        "banca": "Diz que a palma é do ulnar."
+      }
     },
     {
       "id": "q05",
@@ -156,7 +176,12 @@
         "aprofundamento",
         "quadril",
         "palavra trocada"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Colo do fêmur:** rotação **lateral**.\n- **Luxação anterior:** rotação lateral e abdução.\n- **Diáfise:** outro quadro.",
+        "zero": "1. Joelho bate no painel: o fêmur é empurrado para trás.\n2. **Luxação posterior** do quadril.\n3. Membro encurtado, **aduzido e rodado medialmente**.\n4. Risco ao isquiático.",
+        "banca": "Troca rotação medial ↔ lateral."
+      }
     },
     {
       "id": "q06",
@@ -185,7 +210,12 @@
       "tags": [
         "aprofundamento",
         "joelho"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Lateral fixo / pelo poplíteo:** o lateral é **móvel**.\n- **Medial móvel:** o medial é **fixo**.",
+        "zero": "1. O **menisco medial** é preso ao colateral tibial.\n2. Não consegue escapar na torção.\n3. Por isso lesa mais.",
+        "banca": "Troca fixo ↔ móvel."
+      }
     },
     {
       "id": "q07",
@@ -214,7 +244,12 @@
       "tags": [
         "aprofundamento",
         "joelho"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Femoral, tibial anterior e fibular não ficam presos atrás do joelho.",
+        "zero": "1. A **poplítea** fica presa entre o hiato dos adutores e o arco do sóleo.\n2. Colada à cápsula.\n3. Na luxação do joelho, pode romper.",
+        "banca": "Troca poplítea ↔ femoral."
+      }
     },
     {
       "id": "q08",
@@ -243,7 +278,12 @@
       "tags": [
         "aprofundamento",
         "vasos"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **(b)/(c)** distal à subescapular o braço fica isquêmico.\n- **(d)** não é qualquer ponto.",
+        "zero": "1. A rede anastomótica da escápula liga a subclávia à **subescapular**.\n2. Ligue a axilar **entre** o tronco tireocervical e a subescapular.\n3. O sangue contorna pela escápula.",
+        "banca": "Troca proximal ↔ distal à subescapular."
+      }
     },
     {
       "id": "q09",
@@ -272,7 +312,12 @@
       "tags": [
         "aprofundamento",
         "glútea"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Glúteo inferior:** dificuldade para levantar e subir escada.\n- **Isquiático / pudendo:** outros quadros.",
+        "zero": "1. A pelve cai do lado sem apoio: **Trendelenburg**.\n2. Abdutores fracos: **glúteo superior**.",
+        "banca": "Troca superior ↔ inferior."
+      }
     },
     {
       "id": "q10",
@@ -301,7 +346,12 @@
       "tags": [
         "aprofundamento",
         "tornozelo"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Deltóideo:** eversão.\n- **Calcaneofibular isolado:** raro.\n- **Mola:** arco plantar.",
+        "zero": "1. Entorse em **inversão** estica a face lateral.\n2. O primeiro a romper: **talofibular anterior**.",
+        "banca": "Troca inversão ↔ eversão."
+      }
     },
     {
       "id": "q11",
@@ -330,7 +380,12 @@
       "tags": [
         "aprofundamento",
         "nervos"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Sural:** acompanha a safena **parva**.\n- **Fibular superficial / tibial:** outras regiões.",
+        "zero": "1. A safena **magna** sobe pela face medial.\n2. Junto dela corre o **nervo safeno**.\n3. Lesão: parestesia **medial** da perna.",
+        "banca": "Troca safeno ↔ sural."
+      }
     }
   ],
   "flashcards": [

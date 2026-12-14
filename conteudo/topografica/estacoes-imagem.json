@@ -42,7 +42,12 @@
         "imagem"
       ],
       "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
-      "imagem": "img/topografica/estacao-01.jpg"
+      "imagem": "img/topografica/estacao-01.jpg",
+      "duvidas": {
+        "erradas": "Forames isquiáticos, canal pudendo e anel femoral ficam em outros pontos.",
+        "zero": "1. Abertura no alto da **membrana obturadora**.\n2. = **canal obturatório**.\n3. Passam o nervo e os vasos obturatórios.",
+        "banca": "Troca canal obturatório ↔ forame isquiático."
+      }
     },
     {
       "id": "b02",
@@ -79,7 +84,12 @@
         "imagem"
       ],
       "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
-      "imagem": "img/topografica/estacao-02.jpg"
+      "imagem": "img/topografica/estacao-02.jpg",
+      "duvidas": {
+        "erradas": "Femoral e obturatório são anteriores/mediais; femoral profunda é artéria; cutâneo posterior é fino e superficial.",
+        "zero": "1. Grande nervo na face posterior da coxa.\n2. = **isquiático**.\n3. Divide-se em tibial e fibular comum.",
+        "banca": "Troca isquiático ↔ cutâneo femoral posterior."
+      }
     },
     {
       "id": "b03",
@@ -116,7 +126,12 @@
         "imagem"
       ],
       "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
-      "imagem": "img/topografica/estacao-03.jpg"
+      "imagem": "img/topografica/estacao-03.jpg",
+      "duvidas": {
+        "erradas": "Flexor curto e abdutor do hálux são da 1ª camada; lumbricais e adutor, outras posições.",
+        "zero": "1. Músculo da **2ª camada** que se prende no tendão do flexor longo dos dedos.\n2. = **quadrado plantar**.",
+        "banca": "Troca quadrado plantar ↔ flexor curto dos dedos."
+      }
     },
     {
       "id": "b04",
@@ -153,7 +168,12 @@
         "imagem"
       ],
       "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
-      "imagem": "img/topografica/estacao-04.jpg"
+      "imagem": "img/topografica/estacao-04.jpg",
+      "duvidas": {
+        "erradas": "Tibial anterior fica acima do retináculo; arqueada é ramo; fibular e plantar medial estão em outros locais.",
+        "zero": "1. A **dorsal do pé** é a continuação da tibial anterior após o retináculo.\n2. Pulso lateral ao extensor longo do hálux.",
+        "banca": "Troca dorsal do pé ↔ tibial anterior."
+      }
     },
     {
       "id": "b05",
@@ -190,7 +210,12 @@
         "imagem"
       ],
       "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
-      "imagem": "img/topografica/estacao-05.jpg"
+      "imagem": "img/topografica/estacao-05.jpg",
+      "duvidas": {
+        "erradas": "Anel profundo, anel femoral, Hesselbach e canal obturatório ficam em outros pontos.",
+        "zero": "1. Abertura na aponeurose do **oblíquo externo**.\n2. Acima e lateral ao tubérculo púbico.\n3. = **anel inguinal superficial**.",
+        "banca": "Troca superficial ↔ profundo."
+      }
     },
     {
       "id": "b06",
@@ -227,7 +252,12 @@
         "imagem"
       ],
       "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
-      "imagem": "img/topografica/estacao-06.jpg"
+      "imagem": "img/topografica/estacao-06.jpg",
+      "duvidas": {
+        "erradas": "Retináculo dos extensores é dorsal; aponeurose palmar é distal; os ligamentos citados são menores.",
+        "zero": "1. Faixa transversal na frente do punho.\n2. = **retináculo dos flexores**.\n3. Teto do túnel do carpo.",
+        "banca": "Troca flexores ↔ extensores."
+      }
     },
     {
       "id": "b07",
@@ -264,7 +294,12 @@
         "imagem"
       ],
       "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
-      "imagem": "img/topografica/estacao-07.jpg"
+      "imagem": "img/topografica/estacao-07.jpg",
+      "duvidas": {
+        "erradas": "Ramo superficial é sensitivo; mediano, ulnar e musculocutâneo ficam em outras posições.",
+        "zero": "1. Na fossa cubital o radial se divide.\n2. O **ramo profundo** entra no supinador.\n3. Inerva o compartimento posterior.",
+        "banca": "Troca profundo ↔ superficial."
+      }
     },
     {
       "id": "b08",
@@ -301,7 +336,12 @@
         "imagem"
       ],
       "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
-      "imagem": "img/topografica/estacao-08.jpg"
+      "imagem": "img/topografica/estacao-08.jpg",
+      "duvidas": {
+        "erradas": "Parte orbital fica em volta da órbita; levantador, corrugador e prócero são outros músculos.",
+        "zero": "1. Músculo dentro das pálpebras.\n2. = **orbicular do olho, parte palpebral**.\n3. Fecha o olho suavemente (piscar). Nervo VII.",
+        "banca": "Troca palpebral ↔ orbital."
+      }
     },
     {
       "id": "b09",
@@ -338,7 +378,12 @@
         "imagem"
       ],
       "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
-      "imagem": "img/topografica/estacao-09.jpg"
+      "imagem": "img/topografica/estacao-09.jpg",
+      "duvidas": {
+        "erradas": "Corpo carotídeo é **quimiorreceptor**; carótida externa, jugular e tireóidea são outras estruturas.",
+        "zero": "1. Dilatação no início da **carótida interna**.\n2. = **seio carotídeo**.\n3. **Barorreceptor** (IX).",
+        "banca": "Troca seio (barorreceptor) ↔ corpo (quimiorreceptor)."
+      }
     },
     {
       "id": "b10",
@@ -375,7 +420,12 @@
         "imagem"
       ],
       "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
-      "imagem": "img/topografica/estacao-10.jpg"
+      "imagem": "img/topografica/estacao-10.jpg",
+      "duvidas": {
+        "erradas": "Cabeça lateral é menor; sóleo é profundo; plantar e semimembranáceo são outros músculos.",
+        "zero": "1. A cabeça **medial** do gastrocnêmio é maior e desce mais.\n2. Limita a fossa poplítea por baixo.",
+        "banca": "Troca medial ↔ lateral."
+      }
     },
     {
       "id": "b11",
@@ -412,7 +462,12 @@
         "imagem"
       ],
       "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
-      "imagem": "img/topografica/estacao-11.jpg"
+      "imagem": "img/topografica/estacao-11.jpg",
+      "duvidas": {
+        "erradas": "Lobo médio apaga a borda cardíaca; superior e língula ficam mais altos; esquerdo é do outro lado.",
+        "zero": "1. No perfil, o lobo **inferior** fica atrás da fissura oblíqua.\n2. No PA, o inferior apaga a **cúpula diafragmática**.\n3. O médio apagaria a borda direita do coração.",
+        "banca": "Troca lobo inferior ↔ médio."
+      }
     },
     {
       "id": "b12",
@@ -449,7 +504,12 @@
         "imagem"
       ],
       "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
-      "imagem": "img/topografica/estacao-12.jpg"
+      "imagem": "img/topografica/estacao-12.jpg",
+      "duvidas": {
+        "erradas": "Oblíquos e transversos são laterais; psoas é posterior; linha alba é a faixa no meio.",
+        "zero": "1. Músculos de cada lado da linha alba, na parede anterior.\n2. = **retos do abdome**.",
+        "banca": "Troca retos ↔ oblíquos."
+      }
     },
     {
       "id": "b13",
@@ -486,7 +546,12 @@
         "imagem"
       ],
       "referencia": "Prova prática de anatomia topográfica (compilado de provas de ICTC)",
-      "imagem": "img/topografica/estacao-13.jpg"
+      "imagem": "img/topografica/estacao-13.jpg",
+      "duvidas": {
+        "erradas": "Bulboesponjoso e isquiocavernoso têm outra direção; esfíncter e levantador ficam em outros locais.",
+        "zero": "1. Músculo que vai do túber isquiático ao **corpo do períneo**.\n2. Direção **transversal**.\n3. = **transverso superficial do períneo**.",
+        "banca": "Troca transverso superficial ↔ profundo."
+      }
     }
   ],
   "flashcards": [

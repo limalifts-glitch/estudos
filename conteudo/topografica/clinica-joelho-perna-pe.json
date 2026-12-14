@@ -36,7 +36,12 @@
         "aprofundamento",
         "joelho"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Estendido, rodado ou qualquer posição dificultam sentir a artéria profunda.",
+        "zero": "1. A poplítea é a estrutura **mais profunda** da fossa.\n2. **Fletir** o joelho relaxa a fáscia e os isquiotibiais.",
+        "banca": "Indica joelho estendido."
+      }
     },
     {
       "id": "q02",
@@ -66,7 +71,12 @@
         "aprofundamento",
         "pé"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "- **Medial ao tibial anterior / ao extensor do hálux:** não.\n- **Atrás do maléolo medial:** tibial posterior.",
+        "zero": "1. Pulso pedioso: **lateral ao extensor longo do hálux**.",
+        "banca": "Troca lateral ↔ medial."
+      }
     },
     {
       "id": "q03",
@@ -96,7 +106,12 @@
         "aprofundamento",
         "joelho"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "- **Fibular comum:** lateral, afastado.\n- **Safeno / sural:** sensitivos.",
+        "zero": "1. Massa pulsátil na fossa poplítea = aneurisma.\n2. O **tibial** fica junto e superficial à artéria.\n3. Comprimido: fraqueza da **flexão plantar**.",
+        "banca": "Troca tibial ↔ fibular comum."
+      }
     },
     {
       "id": "q04",
@@ -126,7 +141,12 @@
         "aprofundamento",
         "nervos"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Pé caído, perda da eversão e do dorso **acontecem** na lesão do fibular comum.",
+        "zero": "1. Fibular comum: dorsiflexão, eversão, dorso do pé.\n2. **Flexão plantar** é do **tibial**: preservada.",
+        "banca": "Inclui flexão plantar na lesão fibular."
+      }
     },
     {
       "id": "q05",
@@ -156,7 +176,12 @@
         "aprofundamento",
         "linfa"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Inguinais superficiais recebem a face **medial**; inguinais profundos e ilíacos vêm depois.",
+        "zero": "1. A linfa da face **lateral** do pé segue a safena **parva**.\n2. Chega primeiro aos **poplíteos**.",
+        "banca": "Troca lateral ↔ medial."
+      }
     },
     {
       "id": "q06",
@@ -186,7 +211,12 @@
         "aprofundamento",
         "joelho"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "As outras trocam ligamentos ou menisco.",
+        "zero": "1. Tríade infeliz: **LCA**, **colateral tibial** e **menisco medial**.\n2. O menisco medial é preso ao colateral tibial.",
+        "banca": "Troca menisco medial ↔ lateral."
+      }
     },
     {
       "id": "q07",
@@ -216,7 +246,12 @@
         "aprofundamento",
         "joelho"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "LCA, colateral tibial e fibular não seguram a tíbia contra o deslocamento posterior.",
+        "zero": "1. A tíbia é empurrada **para trás**.\n2. Quem impede isso é o **LCP**.",
+        "banca": "Troca LCP ↔ LCA."
+      }
     },
     {
       "id": "q08",
@@ -246,7 +281,12 @@
         "aprofundamento",
         "tornozelo"
       ],
-      "referencia": "Moore, 8ª ed."
+      "referencia": "Moore, 8ª ed.",
+      "duvidas": {
+        "erradas": "Aproximar da fíbula, relaxar o tibial anterior ou tensionar a aponeurose não ajudam.",
+        "zero": "1. A tibial posterior corre sob o **retináculo dos flexores**.\n2. **Inverter** o pé afrouxa o retináculo.\n3. Facilita sentir o pulso.",
+        "banca": "Indica eversão."
+      }
     },
     {
       "id": "q09",
@@ -258,31 +298,56 @@
           "tipo": "certo_errado",
           "enunciado": "O nervo sural dá sensibilidade à face MEDIAL do pé.",
           "resposta": false,
-          "explicacao": "À **lateral**. A medial é do **safeno**."
+          "explicacao": "À **lateral**. A medial é do **safeno**.",
+          "duvidas": {
+            "erradas": "**Errado.** O sural dá sensibilidade à face **lateral**; a medial é do **safeno**.",
+            "zero": "1. Sural acompanha a safena parva (lateral).\n2. Safeno acompanha a magna (medial).",
+            "banca": "Troca medial ↔ lateral."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O reflexo aquileu testa principalmente S1–S2.",
           "resposta": true,
-          "explicacao": "Nervo tibial; patelar = L2–L4."
+          "explicacao": "Nervo tibial; patelar = L2–L4.",
+          "duvidas": {
+            "erradas": "**Certo.** Aquileu = **S1–S2** (tibial).",
+            "zero": "1. Patelar = L2–L4.",
+            "banca": "Troca aquileu ↔ patelar."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Na perna do tenista rompe o ventre LATERAL do gastrocnêmio.",
           "resposta": false,
-          "explicacao": "O ventre **medial**."
+          "explicacao": "O ventre **medial**.",
+          "duvidas": {
+            "erradas": "**Errado.** Na perna do tenista rompe o ventre **medial** do gastrocnêmio.",
+            "zero": "1. O medial é o mais exigido no impulso.",
+            "banca": "Troca medial ↔ lateral."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A entorse por inversão lesa o ligamento talofibular anterior.",
           "resposta": true,
-          "explicacao": "A **eversão** forçada relaciona-se à fratura de Pott, pois o deltoide é forte."
+          "explicacao": "A **eversão** forçada relaciona-se à fratura de Pott, pois o deltoide é forte.",
+          "duvidas": {
+            "erradas": "**Certo.** Inversão lesa o **talofibular anterior**.",
+            "zero": "1. É o mais fraco do lado lateral.",
+            "banca": "Troca inversão ↔ eversão."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O fibular PROFUNDO inerva a pele entre o hálux e o 2º dedo.",
           "resposta": true,
-          "explicacao": "A maior parte do dorso é do fibular superficial."
+          "explicacao": "A maior parte do dorso é do fibular superficial.",
+          "duvidas": {
+            "erradas": "**Certo.** O fibular **profundo** inerva a pele entre o hálux e o 2º dedo.",
+            "zero": "1. O resto do dorso é do superficial.",
+            "banca": "Troca profundo ↔ superficial."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",

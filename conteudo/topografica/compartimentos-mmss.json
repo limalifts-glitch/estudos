@@ -35,7 +35,12 @@
       "tags": [
         "aprofundamento",
         "clínica"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Mão caída:** radial.\n- **Gatilho / Dupuytren:** outras causas.",
+        "zero": "1. Fratura supracondilar lesa ou comprime a **braquial**.\n2. Isquemia do compartimento **flexor**.\n3. Dor ao estender os dedos = síndrome compartimental.\n4. Sequela: **contratura de Volkmann**.",
+        "banca": "Troca Volkmann ↔ Dupuytren."
+      }
     },
     {
       "id": "q02",
@@ -64,7 +69,12 @@
       "tags": [
         "aprofundamento",
         "clínica"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Exclui:** não exclui.\n- **Venosa / contraindica:** errado.",
+        "zero": "1. A pressão que fecha os capilares é menor que a sistólica.\n2. O pulso pode continuar presente.\n3. **Perda do pulso é tardia**.",
+        "banca": "Diz que pulso palpável exclui."
+      }
     },
     {
       "id": "q03",
@@ -93,7 +103,12 @@
       "tags": [
         "aprofundamento",
         "antebraço"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Flexor radial do carpo, pronador redondo e flexor superficial são do **mediano**.",
+        "zero": "1. O ulnar inerva \"um e meio\" no antebraço.\n2. **Flexor ulnar do carpo** + metade medial do flexor profundo.",
+        "banca": "Coloca o flexor superficial no ulnar."
+      }
     },
     {
       "id": "q04",
@@ -122,7 +137,12 @@
       "tags": [
         "aprofundamento",
         "nervos"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Ulnar / radial:** outras funções.\n- **Mediano no túnel:** teria perda sensitiva.",
+        "zero": "1. Não flete a ponta do polegar e do indicador.\n2. Sem perda sensitiva.\n3. = **interósseo anterior** (ramo motor do mediano).",
+        "banca": "Troca interósseo anterior ↔ túnel do carpo."
+      }
     },
     {
       "id": "q05",
@@ -153,7 +173,12 @@
       "tags": [
         "aprofundamento",
         "braço"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Mediano / ulnar:** só atravessam.\n- **Radial:** posterior.",
+        "zero": "1. Compartimento anterior do braço: bíceps, braquial, coracobraquial.\n2. Inervados pelo **musculocutâneo**.",
+        "banca": "Troca musculocutâneo ↔ mediano."
+      }
     },
     {
       "id": "q06",
@@ -182,7 +207,12 @@
       "tags": [
         "aprofundamento",
         "antebraço"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Musculocutâneo, mediano e ulnar não inervam o braquiorradial.",
+        "zero": "1. O braquiorradial flete o cotovelo.\n2. Mas é do grupo **lateral** (extensores).\n3. Inervado pelo **radial**.",
+        "banca": "Coloca no musculocutâneo por ser flexor."
+      }
     },
     {
       "id": "q07",
@@ -212,7 +242,12 @@
       "tags": [
         "aprofundamento",
         "mão"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Adução:** ulnar.\n- **Extensão:** radial.\n- **Sensibilidade:** o ramo recorrente é motor.",
+        "zero": "1. O **ramo recorrente** do mediano é motor do tênar.\n2. É superficial na base do tênar.\n3. Lesado: perde **oposição**.",
+        "banca": "Troca oposição ↔ adução."
+      }
     },
     {
       "id": "q08",
@@ -224,31 +259,56 @@
           "tipo": "certo_errado",
           "enunciado": "O nervo ulnar perfura o septo intermuscular LATERAL do braço.",
           "resposta": false,
-          "explicacao": "O ulnar perfura o **medial**; o radial, o **lateral**."
+          "explicacao": "O ulnar perfura o **medial**; o radial, o **lateral**.",
+          "duvidas": {
+            "erradas": "**Errado.** O ulnar perfura o septo **medial**; o radial, o **lateral**.",
+            "zero": "1. Ulnar: lado medial.\n2. Radial: lado lateral.",
+            "banca": "Troca medial ↔ lateral."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A artéria braquial profunda acompanha o nervo radial no compartimento posterior.",
           "resposta": true,
-          "explicacao": "No sulco do radial."
+          "explicacao": "No sulco do radial.",
+          "duvidas": {
+            "erradas": "**Certo.** A **braquial profunda** acompanha o radial no compartimento posterior.",
+            "zero": "1. Os dois correm juntos no sulco do radial.",
+            "banca": "Troca braquial profunda ↔ colateral ulnar."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Os interósseos DORSAIS aduzem os dedos.",
           "resposta": false,
-          "explicacao": "Dorsais **ab**duzem; **p**almares **ad**uzem (PAD/DAB)."
+          "explicacao": "Dorsais **ab**duzem; **p**almares **ad**uzem (PAD/DAB).",
+          "duvidas": {
+            "erradas": "**Errado.** Dorsais **abduzem**; palmares **aduzem** (DAB/PAD).",
+            "zero": "1. DAB = dorsal abduz.\n2. PAD = palmar aduz.",
+            "banca": "Inverte."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O adutor do polegar é inervado pelo mediano.",
           "resposta": false,
-          "explicacao": "**Ulnar** (sinal de Froment)."
+          "explicacao": "**Ulnar** (sinal de Froment).",
+          "duvidas": {
+            "erradas": "**Errado.** O adutor do polegar é do **ulnar** (sinal de Froment).",
+            "zero": "1. Fraqueza do adutor: o paciente flete o polegar para segurar o papel (Froment).",
+            "banca": "Coloca no mediano."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A artéria interóssea comum é ramo da ulnar.",
           "resposta": true,
-          "explicacao": "Divide-se em anterior e posterior."
+          "explicacao": "Divide-se em anterior e posterior.",
+          "duvidas": {
+            "erradas": "**Certo.** A **interóssea comum** é ramo da **ulnar**.",
+            "zero": "1. Divide-se em anterior e posterior.",
+            "banca": "Coloca na radial."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",

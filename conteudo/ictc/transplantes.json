@@ -40,7 +40,12 @@
         "banco de questões",
         "morte encefálica"
       ],
-      "referencia": "Banco ICTC — turma 141"
+      "referencia": "Banco ICTC — turma 141",
+      "duvidas": {
+        "erradas": "4, 8 e 12 h não são o prazo; e a nova resolução **exige** tempo de observação.",
+        "zero": "1. Antes de abrir o protocolo de morte encefálica, trata-se e observa-se o paciente.\n2. Mínimo de **6 h**.\n3. **24 h** se a causa for hipóxico-isquêmica (pós-PCR).",
+        "banca": "Troca 6 ↔ 24 h."
+      }
     },
     {
       "id": "b02",
@@ -75,7 +80,12 @@
         "morte encefálica"
       ],
       "referencia": "Banco ICTC — turma 141",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "2, 4, 6 e 10 h não correspondem a nenhuma faixa acima de 2 anos.",
+        "zero": "1. 7 dias a 2 meses: **24 h**.\n2. 2 a 24 meses: **12 h**.\n3. **Acima de 2 anos: 1 h**.",
+        "banca": "Troca os intervalos entre as idades."
+      }
     },
     {
       "id": "b03",
@@ -111,7 +121,12 @@
         "banco de questões",
         "morte encefálica"
       ],
-      "referencia": "Banco ICTC — turma 141"
+      "referencia": "Banco ICTC — turma 141",
+      "duvidas": {
+        "erradas": "- **(b)** é **um** exame complementar.\n- **(c)** precisa também de clínica e apneia.\n- **(d)** não precisa ser neurologista.",
+        "zero": "1. **Dois** exames clínicos, por **dois** médicos diferentes.\n2. **Um** teste de apneia.\n3. **Um** exame complementar.",
+        "banca": "Troca \"um\" por \"dois\" complementares, ou exige neurologista."
+      }
     },
     {
       "id": "b04",
@@ -146,7 +161,12 @@
         "morte encefálica"
       ],
       "referencia": "Banco ICTC — turma 141",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "Cada alternativa de (a) a (d) descreve um médico que **pode** dar o diagnóstico.",
+        "zero": "1. Podem diagnosticar: neurologista, neurocirurgião, intensivista, emergencista, e generalista com experiência ou curso.\n2. Como **todos podem**, a resposta do \"exceto\" é \"todos podem\".\n3. Nenhum pode ser da equipe de transplante.",
+        "banca": "Exclui o generalista capacitado."
+      }
     },
     {
       "id": "b05",
@@ -180,7 +200,12 @@
         "banco de questões",
         "captação"
       ],
-      "referencia": "Banco ICTC — turmas 141, 145 e 147 (repetida)"
+      "referencia": "Banco ICTC — turmas 141, 145 e 147 (repetida)",
+      "duvidas": {
+        "erradas": "As outras ordens não seguem o tempo de isquemia.",
+        "zero": "1. Retira-se primeiro o que **tolera menos isquemia**.\n2. **Coração** (4–6 h) → **pulmão** (6–8 h) → **fígado** (12 h) → **pâncreas** → **rim** (24–36 h).",
+        "banca": "Coloca o rim antes do fígado."
+      }
     },
     {
       "id": "b06",
@@ -214,7 +239,12 @@
         "banco de questões",
         "captação"
       ],
-      "referencia": "Banco ICTC — turmas 145, 147 e 155"
+      "referencia": "Banco ICTC — turmas 145, 147 e 155",
+      "duvidas": {
+        "erradas": "Pulmões, rins, fígado e coração precisam de **circulação mantida**.",
+        "zero": "1. Após a parada, os órgãos sólidos sofrem isquemia.\n2. **Córneas** podem ser retiradas até **6 h** depois.",
+        "banca": "Troca córnea por rim."
+      }
     },
     {
       "id": "b07",
@@ -250,7 +280,12 @@
         "banco de questões",
         "doador"
       ],
-      "referencia": "Banco ICTC — turma 141"
+      "referencia": "Banco ICTC — turma 141",
+      "duvidas": {
+        "erradas": "- **(a)** tumor restrito ao SNC **não** contraindica.\n- **(c)** basocelular e hipernatremia não contraindicam.\n- **(d)/(e)** não são absolutas (HBV/HCV podem doar a receptores selecionados).",
+        "zero": "1. Contraindicações absolutas do doador: **sepse não controlada**, **neoplasia maligna** (exceto SNC, basocelular, in situ de colo), **HIV** e **HTLV**.",
+        "banca": "Inclui tumor primário do SNC ou basocelular como contraindicação."
+      }
     },
     {
       "id": "b08",
@@ -285,7 +320,12 @@
         "banco de questões",
         "doador"
       ],
-      "referencia": "Banco ICTC — turma 141"
+      "referencia": "Banco ICTC — turma 141",
+      "duvidas": {
+        "erradas": "Manter aquecido, diurese 0,5–4 mL/kg/h, vasoativas e FE > 45% **são** metas do doador.",
+        "zero": "1. Transfunde-se o doador com **Hb < 7–10 g/dL**.\n2. \"Hb < 20\" é um valor absurdo.",
+        "banca": "Troca o limiar de transfusão (10 → 20)."
+      }
     },
     {
       "id": "b09",
@@ -320,7 +360,12 @@
         "banco de questões",
         "fígado"
       ],
-      "referencia": "Banco ICTC — turma 141"
+      "referencia": "Banco ICTC — turma 141",
+      "duvidas": {
+        "erradas": "- **(a)** PELD não é de rim.\n- **(b)** acima de 12 anos é **MELD**.\n- **(d)/(e)** faixa ou órgão errados.",
+        "zero": "1. **PELD** = fígado, crianças **< 12 anos**.\n2. **MELD** = fígado, ≥ 12 anos.",
+        "banca": "Troca PELD ↔ MELD pela idade."
+      }
     },
     {
       "id": "b10",
@@ -355,7 +400,12 @@
         "banco de questões",
         "rim"
       ],
-      "referencia": "Banco ICTC — turma 141"
+      "referencia": "Banco ICTC — turma 141",
+      "duvidas": {
+        "erradas": "- **(a)** é o critério padrão.\n- **(c)** entre 50 e 59 precisa de **2** fatores.\n- **(d)/(e)** não definem o critério.",
+        "zero": "1. Doador de critério **expandido**:\n2. **≥ 60 anos**, ou\n3. **50–59 anos com 2 ou mais**: HAS, creatinina > 1,5, óbito por AVC.",
+        "banca": "Aceita 50–59 anos com só um fator."
+      }
     },
     {
       "id": "b11",
@@ -367,25 +417,45 @@
           "tipo": "certo_errado",
           "enunciado": "Três tumores de 5 a 7 cm estão dentro dos critérios.",
           "resposta": false,
-          "explicacao": "Fora de Milão."
+          "explicacao": "Fora de Milão.",
+          "duvidas": {
+            "erradas": "**Errado.** Três tumores de 5–7 cm estão **fora** de Milão.",
+            "zero": "1. Milão: 1 tumor ≤ 5 cm, **ou** até 3 tumores ≤ 3 cm cada.",
+            "banca": "Aumenta o tamanho permitido."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Até três tumores, cada um com até 3 cm, estão dentro dos critérios.",
           "resposta": true,
-          "explicacao": "É um dos dois braços de Milão."
+          "explicacao": "É um dos dois braços de Milão.",
+          "duvidas": {
+            "erradas": "**Certo.** Até **3** tumores de até **3 cm** cada.",
+            "zero": "1. É um dos dois braços de Milão.",
+            "banca": "Troca 3 cm por 5 cm."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Um tumor único de até 5 cm está dentro dos critérios.",
           "resposta": true,
-          "explicacao": "É o outro braço de Milão."
+          "explicacao": "É o outro braço de Milão.",
+          "duvidas": {
+            "erradas": "**Certo.** Tumor **único** de até **5 cm**.",
+            "zero": "1. É o outro braço de Milão.",
+            "banca": "Troca 5 por 7 cm."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Até quatro tumores menores que 1 cm estão dentro dos critérios.",
           "resposta": false,
-          "explicacao": "Milão permite no máximo 3 nódulos."
+          "explicacao": "Milão permite no máximo 3 nódulos.",
+          "duvidas": {
+            "erradas": "**Errado.** Milão permite no máximo **3** nódulos.",
+            "zero": "1. O número máximo é 3, não importa o tamanho.",
+            "banca": "Aumenta o número de nódulos."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -428,7 +498,12 @@
         "banco de questões",
         "fígado"
       ],
-      "referencia": "Banco ICTC — turmas 145 e 147"
+      "referencia": "Banco ICTC — turmas 145 e 147",
+      "duvidas": {
+        "erradas": "As outras incluem **transaminases**, **albumina** ou exames que não entram.",
+        "zero": "1. MELD-Na usa **creatinina, bilirrubina, INR e sódio**.\n2. Diálise ≥ 2×/semana conta como creatinina 4.",
+        "banca": "Inclui albumina (que é do Child-Pugh)."
+      }
     },
     {
       "id": "b13",
@@ -466,7 +541,12 @@
         "banco de questões",
         "morte encefálica"
       ],
-      "referencia": "Banco ICTC — turmas 145, 147, 154, 155 e prova de 01/07/26 (repetida em quase todas)"
+      "referencia": "Banco ICTC — turmas 145, 147, 154, 155 e prova de 01/07/26 (repetida em quase todas)",
+      "duvidas": {
+        "erradas": "As outras (causa desconhecida, hipotermia, depressores do SNC, hipotensão) **impedem** abrir o protocolo.",
+        "zero": "1. Para abrir o protocolo: causa **conhecida**, temperatura > 35 °C, sem depressores, PA adequada.\n2. Identificação e registro reforçam a segurança.",
+        "banca": "Coloca hipotermia como aceitável."
+      }
     },
     {
       "id": "b14",
@@ -500,7 +580,12 @@
         "banco de questões",
         "fígado"
       ],
-      "referencia": "Banco ICTC — turmas 145, 147, 148, 154, 155 e prova de 01/07/26"
+      "referencia": "Banco ICTC — turmas 145, 147, 148, 154, 155 e prova de 01/07/26",
+      "duvidas": {
+        "erradas": "Ductopenias, cisto de colédoco, Wilson e Alagille são menos frequentes.",
+        "zero": "1. A principal causa de transplante hepático na criança é a **atresia de vias biliares**.\n2. Geralmente após falha da cirurgia de Kasai.",
+        "banca": "Troca atresia por cisto de colédoco."
+      }
     }
   ],
   "flashcards": [

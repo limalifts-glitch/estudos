@@ -41,7 +41,12 @@
         "pneumoperitônio"
       ],
       "referencia": "Banco ICTC — turma 148",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; são corretas: Veress pela aponeurose, Hasson com cirurgia prévia e pressão de 12–15 mmHg.",
+        "zero": "1. Ao final, **retira-se o CO₂** da cavidade.\n2. CO₂ residual causa **dor no ombro** (irrita o frênico).\n3. E mais absorção de CO₂.",
+        "banca": "Diz que não precisa retirar o CO₂."
+      }
     },
     {
       "id": "b02",
@@ -76,7 +81,12 @@
         "pneumoperitônio"
       ],
       "referencia": "Banco ICTC — turmas 148, 151 e 154",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "Elevação do diafragma, menor retorno venoso e menor débito **ocorrem** no pneumoperitônio.",
+        "zero": "1. O peritônio **absorve** o CO₂.\n2. O CO₂ do sangue **sobe** (hipercapnia).\n3. Não diminui.",
+        "banca": "Troca **aumento ↔ diminuição** do CO₂."
+      }
     },
     {
       "id": "b03",
@@ -110,7 +120,12 @@
         "banco de questões",
         "benefícios"
       ],
-      "referencia": "Banco ICTC — turmas 148, 151, 154 e 155"
+      "referencia": "Banco ICTC — turmas 148, 151, 154 e 155",
+      "duvidas": {
+        "erradas": "Menor exposição, menos aderências, menos analgésico e necessidade de treinamento **são** características da cirurgia minimamente invasiva.",
+        "zero": "1. A antissepsia é feita na **mesma área** da cirurgia aberta.\n2. Pode ser preciso converter para laparotomia.",
+        "banca": "Diz que a antissepsia pode ser menor."
+      }
     },
     {
       "id": "b04",
@@ -145,7 +160,12 @@
         "fisiologia"
       ],
       "referencia": "Banco ICTC — turma 155",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **(a)** o retorno venoso **cai**.\n- **(c)** há **hiper**capnia.\n- **(d)** não explica a PA alta.",
+        "zero": "1. **Hipercapnia** ativa o simpático.\n2. **Pressão intra-abdominal** comprime vasos: resistência sobe, PA sobe.\n3. Empurra o diafragma: pressão de via aérea sobe.",
+        "banca": "Troca hipercapnia por hipocapnia."
+      }
     },
     {
       "id": "b05",
@@ -181,7 +201,12 @@
         "ergonomia"
       ],
       "referencia": "Banco ICTC — turma 155",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **(b)** a mesa se ajusta ao procedimento.\n- **(c)/(d)** trocartes e monitor **influenciam**.",
+        "zero": "1. Monitor **à frente**, na altura dos olhos ou um pouco abaixo.\n2. Reduz a extensão do pescoço.\n3. Triangulação dos trocartes.",
+        "banca": "Coloca o monitor acima dos olhos."
+      }
     }
   ],
   "flashcards": [

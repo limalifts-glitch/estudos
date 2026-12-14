@@ -41,7 +41,12 @@
         "prova ICTC",
         "piriforme"
       ],
-      "referencia": "Banco ICTC — turma 151 (questão lembrada); gabarito revisado (sem gabarito oficial)"
+      "referencia": "Banco ICTC — turma 151 (questão lembrada); gabarito revisado (sem gabarito oficial)",
+      "duvidas": {
+        "erradas": "Flexores plantares, compartimento anterior da perna, flexores da perna e extensores da coxa **dependem** do isquiático.",
+        "zero": "1. O isquiático inerva os **isquiotibiais** e **toda a perna e o pé**.\n2. Os **flexores da coxa** (iliopsoas, reto femoral, sartório) são do **femoral**.\n3. Esses não são afetados.",
+        "banca": "Inclui os isquiotibiais como poupados."
+      }
     },
     {
       "id": "b02",
@@ -53,19 +58,34 @@
           "tipo": "certo_errado",
           "enunciado": "Lesão do nervo glúteo inferior afeta os músculos glúteo médio e mínimo.",
           "resposta": false,
-          "explicacao": "Glúteo **inferior** → glúteo **máximo**. Médio e mínimo são do glúteo **superior**."
+          "explicacao": "Glúteo **inferior** → glúteo **máximo**. Médio e mínimo são do glúteo **superior**.",
+          "duvidas": {
+            "erradas": "**Errado.** O glúteo **inferior** inerva o glúteo **máximo**; médio e mínimo são do glúteo **superior**.",
+            "zero": "1. Superior: médio e mínimo (abdutores).\n2. Inferior: máximo (extensor).",
+            "banca": "Troca superior ↔ inferior."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A fratura do colo do fêmur pode lesar as artérias circunflexas que irrigam a cabeça do fêmur e causar necrose.",
           "resposta": true,
-          "explicacao": "Principalmente a **circunflexa femoral medial**. (A lembrança da prova escreveu \"cabeça do úmero\" — erro de transcrição.)"
+          "explicacao": "Principalmente a **circunflexa femoral medial**. (A lembrança da prova escreveu \"cabeça do úmero\" — erro de transcrição.)",
+          "duvidas": {
+            "erradas": "**Certo.** Fratura do colo pode lesar as **circunflexas** (sobretudo a **medial**) e causar necrose da cabeça.",
+            "zero": "1. A cabeça do fêmur depende das circunflexas.\n2. O colo fraturado as rompe.",
+            "banca": "Troca medial ↔ lateral."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A veia safena parva desemboca na veia femoral.",
           "resposta": false,
-          "explicacao": "A safena **parva** desemboca na **poplítea**; a **magna** é que desemboca na femoral."
+          "explicacao": "A safena **parva** desemboca na **poplítea**; a **magna** é que desemboca na femoral.",
+          "duvidas": {
+            "erradas": "**Errado.** A safena **parva** desemboca na **poplítea**; a **magna**, na femoral.",
+            "zero": "1. Parva: atrás do maléolo lateral → poplítea.\n2. Magna: na frente do maléolo medial → femoral.",
+            "banca": "Troca parva ↔ magna."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -108,7 +128,12 @@
       "dificuldade": "dificil",
       "tags": [
         "Trendelenburg"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Glúteo superior esquerdo:** a pelve cairia para a direita.\n- **Glúteo inferior / isquiático / femoral:** não seguram a pelve.",
+        "zero": "1. Em pé sobre a perna **direita**.\n2. Os abdutores do lado de **apoio** seguram a pelve.\n3. A pelve cai do lado **sem apoio** (esquerdo).\n4. Fracos os abdutores **direitos** = **glúteo superior direito** (Trendelenburg).",
+        "banca": "Coloca a lesão do lado que cai."
+      }
     },
     {
       "id": "q02",
@@ -120,7 +145,11 @@
         "estação",
         "glútea"
       ],
-      "referencia": "Roteiro da prova prática"
+      "referencia": "Roteiro da prova prática",
+      "duvidas": {
+        "zero": "1. **Referência**: músculo **piriforme**.\n2. **Nervo**: **isquiático**, saindo abaixo do piriforme.\n3. **Aplicações**: síndrome do piriforme; injeção IM no **quadrante superolateral**; lesão do glúteo superior → **Trendelenburg**.",
+        "banca": "Indica injeção no quadrante inferomedial."
+      }
     }
   ],
   "flashcards": [
