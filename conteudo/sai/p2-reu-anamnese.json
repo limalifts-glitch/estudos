@@ -39,7 +39,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 145"
+      "referencia": "Prova P2 de SAI 145",
+      "duvidas": {
+        "erradas": "- **Hálux valgo:** deformidade, sem crises.\n- **Psoriásica:** pele e unhas.\n- **Oligoarticular:** 2 a 4 articulações.\n- **Artralgia migratória:** não é o padrão.",
+        "zero": "1. Uma articulação: **mono**.\n2. Crises com intervalos sem sintomas: **intermitente**.\n3. 1ª MTF (podagra): gota.",
+        "banca": "Troca **intermitente ↔ migratória**."
+      }
     },
     {
       "id": "b02",
@@ -75,7 +80,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 2022"
+      "referencia": "Prova P2 de SAI 2022",
+      "duvidas": {
+        "erradas": "- **(b)** gota começa **mono**articular.\n- **(c)** pescoço de cisne é da **AR**.\n- **(d)** gota é mais comum em **homens**.\n- **(e)** não há dado para cravar 20 minutos.",
+        "zero": "1. Ácido úrico alto + artrite = gota.\n2. A gota vem em **crises** com intervalos livres.\n3. Padrão **intermitente**.",
+        "banca": "Diz que gota é mais comum em mulheres."
+      }
     },
     {
       "id": "b03",
@@ -109,7 +119,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Provas P2 de SAI 154 e 156"
+      "referencia": "Provas P2 de SAI 154 e 156",
+      "duvidas": {
+        "erradas": "- **Gota:** mono, intermitente.\n- **OA:** mecânica.\n- **AR migratória / febre reumática:** padrões trocados.",
+        "zero": "1. Punhos e MCF, **simétrica**, rigidez longa.\n2. = **artrite reumatoide**.\n3. Padrão **aditivo**: novas articulações somam-se.",
+        "banca": "Troca **aditivo ↔ migratório**."
+      }
     },
     {
       "id": "b04",
@@ -140,7 +155,12 @@
         "banco de questões",
         "palavra trocada"
       ],
-      "referencia": "Prova P2 de SAI 157"
+      "referencia": "Prova P2 de SAI 157",
+      "duvidas": {
+        "erradas": "- **(b)** 50 min é rigidez de doença inflamatória.\n- **(c)** a dor da OA **piora** com o uso.\n- **(d)** poliartrite simétrica com rigidez longa é AR.",
+        "zero": "1. OA = desgaste.\n2. Dor **mecânica** (piora com o uso).\n3. Rigidez **curta** (< 30 min).",
+        "banca": "Muda só o tempo da rigidez."
+      }
     },
     {
       "id": "b05",
@@ -174,7 +194,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 155"
+      "referencia": "Prova P2 de SAI 155",
+      "duvidas": {
+        "erradas": "- **AR:** valgo e mãos.\n- **Gota / espondilite / fibromialgia:** não dão varo.",
+        "zero": "1. A OA do joelho gasta mais o compartimento **medial**.\n2. O joelho entorta para fora: **geno varo**.",
+        "banca": "Troca OA por AR."
+      }
     },
     {
       "id": "b06",
@@ -210,7 +235,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 154"
+      "referencia": "Prova P2 de SAI 154",
+      "duvidas": {
+        "erradas": "- **Esquiador:** espondilite.\n- **Pescoço de cisne:** AR.\n- **Cozen:** epicondilite.\n- **Psoríase:** artrite psoriásica.",
+        "zero": "1. Crepitação = superfícies gastas: **OA**.\n2. Na OA das mãos: nódulos de **Heberden** (IFD) e Bouchard (IFP).",
+        "banca": "Liga crepitação a doença inflamatória."
+      }
     },
     {
       "id": "b07",
@@ -244,7 +274,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 151"
+      "referencia": "Prova P2 de SAI 151",
+      "duvidas": {
+        "erradas": "- **AR:** poliarticular.\n- **Epicondilite:** não é artrite.",
+        "zero": "1. Monoartrites clássicas: **séptica** e **gota**.\n2. AR é poli.",
+        "banca": "Coloca a AR entre as monoartrites."
+      }
     },
     {
       "id": "b08",
@@ -279,7 +314,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 146"
+      "referencia": "Prova P2 de SAI 146",
+      "duvidas": {
+        "erradas": "- **(a)** gota não é migratória nem mais comum em mulheres.\n- **(b)** crepitação sugere **OA**.\n- **(c)** rigidez de 20 min não é sistêmica.\n- **(e)** também defensável, mas não foi o gabarito.",
+        "zero": "1. Dor mecânica progressiva, rigidez curta: **OA**.\n2. O exame do joelho inclui **inspeção estática** em pé e deitada.\n3. Esse foi o gabarito oficial.",
+        "banca": "Liga crepitação a doença inflamatória."
+      }
     }
   ],
   "flashcards": []

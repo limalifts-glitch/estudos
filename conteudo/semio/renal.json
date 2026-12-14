@@ -34,7 +34,12 @@
       "dificuldade": "facil",
       "tags": [
         "micção"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Poliúria:** volume total aumentado (aqui são só 750 mL/dia).\n- **Nictúria:** urinar à noite.\n- **Anúria:** < 100 mL/dia.",
+        "zero": "1. 15 vezes × 50 mL = 750 mL/dia: volume normal.\n2. Muitas vezes, pouco volume = **polaciúria**.",
+        "banca": "Troca **polaciúria ↔ poliúria**."
+      }
     },
     {
       "id": "q02",
@@ -62,7 +67,12 @@
       "dificuldade": "facil",
       "tags": [
         "volume"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Oligúria:** < 400 mL/dia.\n- **Retenção:** bexiga **cheia** que não esvazia.\n- **Disúria:** dor ao urinar.",
+        "zero": "1. Oligúria < 400 mL/dia.\n2. **Anúria < 100 mL/dia**.\n3. 80 mL = anúria.",
+        "banca": "Troca os cortes 400 ↔ 100."
+      }
     },
     {
       "id": "q03",
@@ -90,7 +100,12 @@
       "dificuldade": "facil",
       "tags": [
         "dor"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Escápula direita:** vesícula.\n- **Em faixa para o dorso:** pâncreas.\n- **Suprapúbica:** bexiga.",
+        "zero": "1. O cálculo distende a pelve e o ureter.\n2. A dor começa no **ângulo costovertebral**.\n3. Desce pela fossa ilíaca até a **virilha** e os genitais.",
+        "banca": "Troca a irradiação da cólica renal pela da biliar."
+      }
     },
     {
       "id": "q04",
@@ -118,7 +133,12 @@
       "dificuldade": "facil",
       "tags": [
         "síndromes"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Nefrótica:** urina espumosa, sem hematúria nem HAS em regra.\n- **DRC:** curso lento.\n- **Cistite:** disúria, sem edema.",
+        "zero": "1. Faringite estreptocócica.\n2. Semanas depois: **hematúria**, **HAS** e **edema**.\n3. = síndrome **nefrítica** (GN pós-estreptocócica).",
+        "banca": "Troca **nefrítica ↔ nefrótica**."
+      }
     },
     {
       "id": "q05",
@@ -146,7 +166,12 @@
       "dificuldade": "facil",
       "tags": [
         "síndromes"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Nefrítica:** hematúria e HAS.\n- **LRA:** queda súbita da função.\n- **Cirrose:** não dá 6 g de proteinúria.",
+        "zero": "1. Proteinúria **> 3,5 g/dia**.\n2. Albumina baixa.\n3. Edema e urina espumosa.\n4. = **nefrótica**.",
+        "banca": "Coloca HAS e hematúria como marca da nefrótica."
+      }
     },
     {
       "id": "q06",
@@ -174,7 +199,12 @@
       "dificuldade": "medio",
       "tags": [
         "micção"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Esforço:** perda ao tossir, sem bexigoma.\n- **Cistite:** disúria.\n- **Poliúria:** grande volume.",
+        "zero": "1. Próstata grande obstrui a saída.\n2. A bexiga enche (massa suprapúbica maciça).\n3. A pressão dentro dela supera a uretra: a urina **transborda** gota a gota.\n4. = incontinência **paradoxal**.",
+        "banca": "Chama de incontinência de esforço."
+      }
     },
     {
       "id": "q07",
@@ -202,7 +232,12 @@
       "dificuldade": "facil",
       "tags": [
         "exame"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Bimanual:** Guyon, Israel.\n- **Ponto cístico:** Murphy.\n- **Ausculta:** sopro renal.",
+        "zero": "1. **Giordano** = **punho-percussão** da região lombar.\n2. Dor = rim inflamado ou distendido (pielonefrite, litíase).",
+        "banca": "Troca **Giordano ↔ Guyon**."
+      }
     },
     {
       "id": "q08",
@@ -230,7 +265,12 @@
       "dificuldade": "medio",
       "tags": [
         "exame"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Decúbito lateral:** é a manobra de **Israel**.\n- **Duas mãos nas costas / de pé:** não é Guyon.",
+        "zero": "1. Paciente em decúbito dorsal.\n2. Uma mão na **região lombar** empurra o rim para a frente.\n3. A outra, à frente, sob o rebordo, palpa.\n4. A mão que palpa é a do **mesmo lado** do rim.",
+        "banca": "Troca **Guyon ↔ Israel**."
+      }
     },
     {
       "id": "q09",
@@ -258,7 +298,12 @@
       "dificuldade": "facil",
       "tags": [
         "urina"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Hematúria / mioglobinúria:** urina vermelha ou escura por pigmento do corpo.\n- **Pseudomonas:** não deixa a urina laranja.",
+        "zero": "1. A **rifampicina** cora líquidos corporais de laranja.\n2. Urina, lágrima, suor.\n3. É esperado no tratamento da TB.",
+        "banca": "Atribui a cor a hematúria."
+      }
     },
     {
       "id": "q10",
@@ -286,7 +331,12 @@
       "dificuldade": "facil",
       "tags": [
         "urina"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Piúria:** pus.\n- **Proteinúria:** espuma.\n- **Cristalúria:** cristais.",
+        "zero": "1. A filária obstrui os linfáticos.\n2. Forma-se fístula linfático-urinária.\n3. A linfa (gordura) sai na urina: **quilúria** (leitosa).",
+        "banca": "Troca **quilúria ↔ piúria**."
+      }
     },
     {
       "id": "q11",
@@ -298,37 +348,67 @@
           "tipo": "certo_errado",
           "enunciado": "Nictúria pode ser sinal precoce da perda de concentração na doença renal crônica.",
           "resposta": true,
-          "explicacao": "Também IC, HPB, diabetes, hepatopatia."
+          "explicacao": "Também IC, HPB, diabetes, hepatopatia.",
+          "duvidas": {
+            "erradas": "**Certo.** Nictúria pode ser sinal precoce de perda da concentração (DRC).",
+            "zero": "1. O rim doente perde a capacidade de concentrar.\n2. Urina mais à noite.",
+            "banca": "Diz que nictúria é sempre de próstata."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A lesão renal aguda é redução abrupta da função, potencialmente reversível.",
           "resposta": true,
-          "explicacao": "Em até 48 h."
+          "explicacao": "Em até 48 h.",
+          "duvidas": {
+            "erradas": "**Certo.** LRA = queda **abrupta** da função, potencialmente **reversível**.",
+            "zero": "1. Aguda: horas a dias (até 48 h).\n2. Pode voltar ao normal.\n3. DRC é progressiva e irreversível.",
+            "banca": "Troca reversível ↔ irreversível."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Jato fraco em menino pode indicar válvula de uretra posterior ou fimose.",
           "resposta": true,
-          "explicacao": "No idoso: próstata."
+          "explicacao": "No idoso: próstata.",
+          "duvidas": {
+            "erradas": "**Certo.** Jato fraco no menino: **válvula de uretra posterior** ou **fimose**.",
+            "zero": "1. Algo obstrui a saída.\n2. No menino: válvula congênita ou fimose.\n3. No idoso: próstata.",
+            "banca": "Coloca a válvula em idosos."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Oligúria é diurese menor que 100 mL/dia.",
           "resposta": false,
-          "explicacao": "**< 400**; < 100 é anúria."
+          "explicacao": "**< 400**; < 100 é anúria.",
+          "duvidas": {
+            "erradas": "**Errado.** Oligúria é **< 400 mL/dia**; < 100 é anúria.",
+            "zero": "1. Oligúria: < 400.\n2. Anúria: < 100.",
+            "banca": "Troca os cortes."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A escopolamina (anticolinérgico) pode causar retenção urinária no idoso.",
           "resposta": true,
-          "explicacao": "Inibe o detrusor."
+          "explicacao": "Inibe o detrusor.",
+          "duvidas": {
+            "erradas": "**Certo.** Anticolinérgicos (escopolamina) podem causar retenção no idoso.",
+            "zero": "1. O detrusor contrai pela acetilcolina.\n2. Anticolinérgico o relaxa.\n3. A bexiga não esvazia.",
+            "banca": "Troca retenção por incontinência."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "As glomerulopatias mínimas podem não ter sinais clínicos.",
           "resposta": true,
-          "explicacao": "Só alterações na urina."
+          "explicacao": "Só alterações na urina.",
+          "duvidas": {
+            "erradas": "**Certo.** Glomerulopatias mínimas podem não ter sinais clínicos.",
+            "zero": "1. Só aparecem no exame de urina (proteinúria, hematúria).",
+            "banca": "Diz que sempre há edema."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",

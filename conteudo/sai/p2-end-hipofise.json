@@ -35,7 +35,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 145"
+      "referencia": "Prova P2 de SAI 145",
+      "duvidas": {
+        "erradas": "Estrias violáceas, fraqueza proximal e lua cheia **são** do Cushing.",
+        "zero": "1. O cortisol leva gordura para o tronco.\n2. Membros finos.\n3. Obesidade **centrípeta**.",
+        "banca": "Troca **centrípeta ↔ periférica**."
+      }
     },
     {
       "id": "b02",
@@ -65,7 +70,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Provas P2 de SAI 154 e 156"
+      "referencia": "Provas P2 de SAI 154 e 156",
+      "duvidas": {
+        "erradas": "- **Mixedematosa:** hipotireoidismo.\n- **Acromegálica:** GH.\n- **Hipocrática:** doença grave terminal.",
+        "zero": "1. Face **em lua cheia**, pletora, rubor.\n2. Obesidade centrípeta.\n3. = fácies **cushingoide**.",
+        "banca": "Troca cushingoide ↔ mixedematosa."
+      }
     },
     {
       "id": "b03",
@@ -100,7 +110,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 146"
+      "referencia": "Prova P2 de SAI 146",
+      "duvidas": {
+        "erradas": "- **(b)** esfigmo = **Trousseau**, **hipo**calcemia.\n- **(c)** Pemberton = pletora ao elevar os braços.\n- **(d)** é Cushing.\n- **(e)** é raquitismo.",
+        "zero": "1. Acromegalia: GH em excesso no adulto.\n2. **Prognatismo**, dentes afastados, fronte larga.",
+        "banca": "Troca hipo ↔ hipercalcemia."
+      }
     },
     {
       "id": "b04",
@@ -134,7 +149,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 147"
+      "referencia": "Prova P2 de SAI 147",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; as outras são efeitos do macroadenoma.",
+        "zero": "1. Adenoma ≥ 1 cm = macroadenoma.\n2. Comprime: **cefaleia** e **alteração visual**.",
+        "banca": "Nega o efeito de massa."
+      }
     },
     {
       "id": "b05",
@@ -168,7 +188,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 2022"
+      "referencia": "Prova P2 de SAI 2022",
+      "duvidas": {
+        "erradas": "- **Taquicardia, protrusão ocular, mixedema pré-tibial:** tireoide.\n- **Hipotensão postural:** adrenal.",
+        "zero": "1. Prolactina estimula a produção de leite.\n2. Prolactinoma: **galactorreia**.\n3. Na mulher, amenorreia e infertilidade; no homem, libido baixa.",
+        "banca": "Coloca sinal de tireoide no prolactinoma."
+      }
     },
     {
       "id": "b06",
@@ -194,7 +219,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 151"
+      "referencia": "Prova P2 de SAI 151",
+      "duvidas": {
+        "erradas": "- **(b)** micro **< 1 cm**.\n- **(c)** Chvostek e Trousseau = **hipo**calcemia.",
+        "zero": "1. Acromegalia aumenta tecidos moles e ossos.\n2. **Macroglossia**, artralgia, fraqueza.",
+        "banca": "Troca micro ↔ macro (corte de 1 cm)."
+      }
     }
   ],
   "flashcards": []

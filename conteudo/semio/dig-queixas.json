@@ -39,7 +39,12 @@
         "prova semiologia",
         "diarreia"
       ],
-      "referencia": "Prova de semiologia (gabarito oficial)"
+      "referencia": "Prova de semiologia (gabarito oficial)",
+      "duvidas": {
+        "erradas": "- **Disenteria:** muco, sangue e tenesmo.\n- **Má absorção de carboidratos:** fezes ácidas, explosivas, com gases.\n- **Invasiva:** sangue e febre.",
+        "zero": "1. Gordura não digerida deixa as fezes **brilhantes e pegajosas**.\n2. Gordura é menos densa: as fezes **boiam**.\n3. Isso é **esteatorreia**.\n4. Causa: má absorção do delgado ou insuficiência pancreática.",
+        "banca": "Troca **esteatorreia ↔ disenteria**."
+      }
     },
     {
       "id": "b02",
@@ -72,7 +77,12 @@
         "prova semiologia",
         "diarreia"
       ],
-      "referencia": "Prova de semiologia (gabarito oficial) — turma 146"
+      "referencia": "Prova de semiologia (gabarito oficial) — turma 146",
+      "duvidas": {
+        "erradas": "- **Alta inflamatória:** a alta tem **grande volume** e não dá tenesmo.\n- **Malabsortiva:** grande volume, esteatorreia, sem sangue.\n- **Funcional:** não acorda à noite nem sangra.",
+        "zero": "1. **Pequeno volume, muitas vezes, tenesmo** = diarreia **baixa** (cólon/reto).\n2. **Muco, sangue, despertar noturno** = **inflamatória** (orgânica).\n3. Juntando: baixa inflamatória.",
+        "banca": "Troca **alta ↔ baixa** (volume) ou inflamatória ↔ funcional."
+      }
     },
     {
       "id": "b03",
@@ -105,7 +115,12 @@
         "prova semiologia",
         "esôfago"
       ],
-      "referencia": "Prova de semiologia (gabarito oficial)"
+      "referencia": "Prova de semiologia (gabarito oficial)",
+      "duvidas": {
+        "erradas": "- **Regurgitação:** volta de conteúdo.\n- **Odinofagia:** dor ao engolir.\n- **Disfagia:** dificuldade de engolir.",
+        "zero": "1. Sensação de bolo na garganta o tempo todo.\n2. **Não atrapalha engolir**.\n3. Isso é **globo faríngeo**.",
+        "banca": "Tira o \"não atrapalha engolir\" para virar disfagia."
+      }
     },
     {
       "id": "b04",
@@ -140,7 +155,12 @@
         "prova semiologia",
         "esôfago"
       ],
-      "referencia": "Prova de semiologia (gabarito oficial) — turma 147"
+      "referencia": "Prova de semiologia (gabarito oficial) — turma 147",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; são corretas: regurgitação logo após comer, vômito de comida antiga na obstrução pilórica, volta sem esforço e risco de aspiração à noite.",
+        "zero": "1. Regurgitação = conteúdo volta **sem náusea e sem esforço**.\n2. Ele pode vir do esôfago ou do **estômago**.\n3. Se vem do estômago, é **ácido**.",
+        "banca": "Diz que a regurgitação \"não tem conteúdo ácido\"."
+      }
     },
     {
       "id": "b05",
@@ -178,7 +198,12 @@
         "prova semiologia",
         "dor"
       ],
-      "referencia": "Prova de semiologia (gabarito oficial) — repetida com o enunciado invertido (\"dor alta que irradia para a omoplata direita: qual órgão?\")"
+      "referencia": "Prova de semiologia (gabarito oficial) — repetida com o enunciado invertido (\"dor alta que irradia para a omoplata direita: qual órgão?\")",
+      "duvidas": {
+        "erradas": "- **Pâncreas:** irradia para o **dorso**, em faixa.\n- **Diafragma:** para o **ombro**.\n- **Duodeno:** não para o xifoide.\n- **Ureter:** da lombar para **virilha e genitais**.",
+        "zero": "1. Dor referida segue a inervação.\n2. A vesícula irradia para a **ponta da escápula direita**.",
+        "banca": "Troca o destino da irradiação entre os órgãos."
+      }
     },
     {
       "id": "b06",
@@ -209,7 +234,12 @@
         "banco de questões",
         "esôfago"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "- **Hemorragia, disfagia, odinofagia:** são **sinais de alarme**, não o sintoma principal.",
+        "zero": "1. O refluxo leva ácido ao esôfago.\n2. O ácido queima: **pirose** (azia).\n3. É o sintoma mais frequente.",
+        "banca": "Troca **pirose** por **disfagia**."
+      }
     },
     {
       "id": "b07",
@@ -240,7 +270,12 @@
         "sangramento"
       ],
       "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "As outras combinações trocam os pares; só **1a 2b 3c** liga cada sinal à causa certa.",
+        "zero": "1. **Hematoquezia** = sangue vivo, baixo: **divertículo**.\n2. **Melena** = fezes pretas, alto: **varizes**.\n3. **Pirose** = azia: **refluxo**.",
+        "banca": "Troca **melena ↔ hematoquezia**."
+      }
     },
     {
       "id": "b08",
@@ -275,7 +310,12 @@
         "sangramento"
       ],
       "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "Estômago, bulbo, íleo e jejuno distal não são o limite; o limite é o **ângulo de Treitz**.",
+        "zero": "1. Hemorragia digestiva **alta** = acima do Treitz.\n2. Hematêmese só acontece em sangramento alto.\n3. Por isso vai da boca até o **ângulo duodenojejunal**.",
+        "banca": "Troca **Treitz** por **piloro**."
+      }
     },
     {
       "id": "b09",
@@ -306,7 +346,12 @@
         "banco de questões",
         "sangramento"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado (aparece 4 vezes no banco)"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado (aparece 4 vezes no banco)",
+      "duvidas": {
+        "erradas": "- **Gastrite / Mallory-Weiss:** menos frequentes.\n- **Varizes:** é a **2ª** causa (1ª no cirrótico).",
+        "zero": "1. HDA na população geral: **úlcera péptica** em 1º.\n2. Varizes em 2º.\n3. No cirrótico, as varizes passam à frente.",
+        "banca": "Troca a ordem **úlcera ↔ varizes**."
+      }
     },
     {
       "id": "b10",
@@ -318,25 +363,45 @@
           "tipo": "certo_errado",
           "enunciado": "Hematêmese e melena são manifestações de hemorragia digestiva alta.",
           "resposta": true,
-          "explicacao": "Acima do Treitz."
+          "explicacao": "Acima do Treitz.",
+          "duvidas": {
+            "erradas": "**Certo.** Hematêmese e melena são de HDA (acima do Treitz).",
+            "zero": "1. Sangue que sai pela boca ou fica preto passou pelo estômago.\n2. Logo, origem alta.",
+            "banca": "Coloca hematoquezia na lista da HDA."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Hemoptise é manifestação de hemorragia digestiva alta.",
           "resposta": false,
-          "explicacao": "Hemoptise vem da via **respiratória**."
+          "explicacao": "Hemoptise vem da via **respiratória**.",
+          "duvidas": {
+            "erradas": "**Errado.** Hemoptise vem da via **respiratória**.",
+            "zero": "1. Hemoptise = tossir sangue.\n2. Hematêmese = vomitar sangue.",
+            "banca": "Troca **hemoptise ↔ hematêmese**."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Doença diverticular, angiodisplasia e hemorroidas são causas de hematoquezia.",
           "resposta": true,
-          "explicacao": "As três."
+          "explicacao": "As três.",
+          "duvidas": {
+            "erradas": "**Certo.** Divertículo, angiodisplasia e hemorroida causam hematoquezia.",
+            "zero": "1. As três sangram no cólon ou no ânus.\n2. Sangue vivo pelo reto.",
+            "banca": "Inclui varizes de esôfago na lista."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O risco de sangramento por AINE não aumenta no idoso.",
           "resposta": false,
-          "explicacao": "Aumenta; idade, H. pylori e uso contínuo são fatores de risco."
+          "explicacao": "Aumenta; idade, H. pylori e uso contínuo são fatores de risco.",
+          "duvidas": {
+            "erradas": "**Errado.** O risco **aumenta** no idoso.",
+            "zero": "1. Fatores de risco para sangrar com AINE: idade, H. pylori, uso contínuo, anticoagulante.",
+            "banca": "Coloca um **\"não\"**."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -376,7 +441,12 @@
         "dor"
       ],
       "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "As alternativas com só dois itens deixam de fora uma causa real.",
+        "zero": "1. As duas principais: **H. pylori** e **AINE**.\n2. A predisposição genética também contribui.\n3. Logo, I, II e III.",
+        "banca": "Tira a predisposição genética."
+      }
     },
     {
       "id": "b12",
@@ -407,7 +477,12 @@
         "diarreia"
       ],
       "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **Intestino irritável:** funcional; pode ter muco, mas **sem pus nem sangue**.",
+        "zero": "1. Muco + pus + sangue = mucosa inflamada ou invadida.\n2. **Amebíase** invade.\n3. **Retocolite** inflama.\n4. Intestino irritável não lesa a mucosa.",
+        "banca": "Inclui o intestino irritável."
+      }
     },
     {
       "id": "b13",
@@ -443,7 +518,12 @@
         "banco de questões",
         "diarreia"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "- **Shigelose, amebíase:** invasivas.\n- **Lactose:** osmótica (melhora com jejum).\n- **Irritável:** funcional.",
+        "zero": "1. Diarreia **secretora** = o intestino secreta água ativamente.\n2. A toxina do **cólera** faz isso.\n3. Fezes em água de arroz.\n4. **Não melhora com jejum**.",
+        "banca": "Troca **secretora ↔ osmótica** (o jejum separa as duas)."
+      }
     },
     {
       "id": "b14",
@@ -477,7 +557,12 @@
         "banco de questões",
         "diarreia"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "Doença inflamatória, colite colagenosa, celíaca e pancreatite crônica existem, mas são menos frequentes.",
+        "zero": "1. A causa mais comum de diarreia crônica é **funcional**.\n2. **Síndrome do intestino irritável**.\n3. Sangue, febre, perda de peso ou despertar noturno sugerem causa orgânica.",
+        "banca": "Coloca doença inflamatória como a mais comum."
+      }
     },
     {
       "id": "b15",
@@ -511,7 +596,12 @@
         "banco de questões",
         "exame"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "- **Cólica, diarreia:** inespecíficas.\n- **Melena:** o toque ajuda, mas não é obrigatório pelo sintoma.\n- **Blumberg:** sinal de peritonite.",
+        "zero": "1. **Tenesmo** = vontade de evacuar que não passa.\n2. Indica doença no **reto**.\n3. O toque examina o reto: obrigatório.",
+        "banca": "Troca **tenesmo** por **melena**."
+      }
     },
     {
       "id": "b16",
@@ -545,7 +635,12 @@
         "banco de questões",
         "esôfago"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "- **Hérnia hiatal obrigatória:** é frequente, **não** obrigatória.\n- **Dor periumbilical, colecistite, ECG alterado:** não são do refluxo.",
+        "zero": "1. O esôfago passa atrás do coração.\n2. A dor esofágica pode imitar **angina**.\n3. Por isso o refluxo entra no diferencial da dor torácica.",
+        "banca": "Usa **obrigatoriamente** com a hérnia hiatal."
+      }
     },
     {
       "id": "q01",
@@ -576,7 +671,12 @@
               "comentario": "Daria sólidos e líquidos desde o início."
             }
           ],
-          "explicacao": "Sólidos → pastosos → líquidos = **obstrução progressiva**."
+          "explicacao": "Sólidos → pastosos → líquidos = **obstrução progressiva**.",
+          "duvidas": {
+            "erradas": "- **Orofaríngea:** engasgo e regurgitação nasal.\n- **Globo:** não atrapalha engolir.\n- **Dismotilidade:** sólidos e líquidos desde o início.",
+            "zero": "1. Começou com sólidos, depois pastosos, hoje só líquidos.\n2. É um obstáculo que vai fechando.\n3. **Disfagia esofágica obstrutiva progressiva**.",
+            "banca": "Troca **obstrutiva** (sólidos primeiro) por **motora** (sólidos e líquidos juntos)."
+          }
         },
         {
           "tipo": "multipla",
@@ -599,7 +699,12 @@
               "correta": false
             }
           ],
-          "explicacao": "Refluxo crônico → Barrett → **adenocarcinoma**; tabagismo soma risco. Endoscopia."
+          "explicacao": "Refluxo crônico → Barrett → **adenocarcinoma**; tabagismo soma risco. Endoscopia.",
+          "duvidas": {
+            "erradas": "- **Espasmo:** dor e disfagia intermitente.\n- **Esofagite leve:** não explica a progressão.\n- **Miastenia:** disfagia orofaríngea flutuante.",
+            "zero": "1. 20 anos de refluxo podem levar a **Barrett**.\n2. Barrett pode virar **adenocarcinoma**.\n3. Tabagismo soma risco.\n4. Disfagia progressiva: fazer **endoscopia**.",
+            "banca": "Oferece esofagite leve para um quadro progressivo."
+          }
         }
       ],
       "dificuldade": "medio",
@@ -636,7 +741,12 @@
               "correta": false
             }
           ],
-          "explicacao": "Dói com o estômago vazio, melhora ao comer e acorda à noite (*clocking*), com **ritmo e período**."
+          "explicacao": "Dói com o estômago vazio, melhora ao comer e acorda à noite (*clocking*), com **ritmo e período**.",
+          "duvidas": {
+            "erradas": "- **Úlcera gástrica:** costuma **piorar** ao comer.\n- **Pancreatite crônica / cólica biliar:** não têm esse ritmo.",
+            "zero": "1. Dói com o estômago vazio.\n2. **Melhora ao comer** e volta horas depois.\n3. Acorda de madrugada.\n4. Em períodos (meses bons e ruins).\n5. Isso é **úlcera duodenal**.",
+            "banca": "Troca **duodenal ↔ gástrica**."
+          }
         },
         {
           "tipo": "multipla",
@@ -659,7 +769,12 @@
               "correta": false
             }
           ],
-          "explicacao": "**Dorso** = penetração para o pâncreas; **vômitos alimentares + empachamento** = estase por estenose pilórica."
+          "explicacao": "**Dorso** = penetração para o pâncreas; **vômitos alimentares + empachamento** = estase por estenose pilórica.",
+          "duvidas": {
+            "erradas": "- **Piora funcional:** não explica dorso e vômitos.\n- **Colecistite / apendicite:** outro local.",
+            "zero": "1. Dor que passa para o **dorso** = úlcera penetrando posteriormente (pâncreas).\n2. **Vômitos alimentares e empachamento** = estômago não esvazia.\n3. Estenose pilórica.",
+            "banca": "Troca penetração por perfuração (que dá abdome em tábua)."
+          }
         }
       ],
       "dificuldade": "medio",
@@ -695,7 +810,12 @@
               "correta": false
             }
           ],
-          "explicacao": "Anos de duração; **grande volume e restos alimentares** = alta."
+          "explicacao": "Anos de duração; **grande volume e restos alimentares** = alta.",
+          "duvidas": {
+            "erradas": "- **Aguda:** dura anos, é crônica.\n- **Baixa:** a baixa tem pequeno volume e tenesmo.",
+            "zero": "1. Mais de 4 semanas = **crônica**.\n2. **Grande volume**, gases e restos alimentares = **alta** (delgado).",
+            "banca": "Troca **alta ↔ baixa**."
+          }
         },
         {
           "tipo": "multipla",
@@ -718,7 +838,12 @@
               "correta": false
             }
           ],
-          "explicacao": "Cólica + **vômito fecaloide** = obstrução; procure **ondas peristálticas visíveis** e ruídos \"de luta\"."
+          "explicacao": "Cólica + **vômito fecaloide** = obstrução; procure **ondas peristálticas visíveis** e ruídos \"de luta\".",
+          "duvidas": {
+            "erradas": "- **Gastrite, refluxo, colecistite:** não dão vômito fecaloide.",
+            "zero": "1. Cólica forte + vômitos **escuros e fétidos** (fecaloides).\n2. O conteúdo não passa: **semioclusão**.\n3. Procure ondas peristálticas e ruídos de luta.",
+            "banca": "Chama o vômito fecaloide de bilioso de gastrite."
+          }
         }
       ],
       "dificuldade": "medio",

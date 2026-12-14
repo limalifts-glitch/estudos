@@ -38,7 +38,12 @@
         "Cushing",
         "palavra trocada"
       ],
-      "referencia": "Prova de semiologia (gabarito oficial)"
+      "referencia": "Prova de semiologia (gabarito oficial)",
+      "duvidas": {
+        "erradas": "Estrias violáceas, fraqueza proximal e fácies em lua cheia **são** do Cushing.",
+        "zero": "1. O cortisol redistribui a gordura.\n2. Acumula no tronco, face e nuca.\n3. Os membros ficam **finos**.\n4. Obesidade **centrípeta**, não periférica.",
+        "banca": "Troca **centrípeta ↔ periférica**."
+      }
     },
     {
       "id": "b02",
@@ -73,7 +78,12 @@
         "prova semiologia",
         "hipófise"
       ],
-      "referencia": "Prova de semiologia (gabarito oficial)"
+      "referencia": "Prova de semiologia (gabarito oficial)",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; são corretas: amenorreia por falta de LH/FSH, hemianopsia por compressão do quiasma, diabetes insípido e diplopia.",
+        "zero": "1. 2,7 cm = **macroadenoma** (≥ 1 cm).\n2. Ele comprime o que está em volta.\n3. Dá **cefaleia** e, comprimindo o quiasma, **alteração visual**.",
+        "banca": "Diz que os sintomas de massa **não** podem ser do adenoma."
+      }
     },
     {
       "id": "b03",
@@ -113,7 +123,12 @@
         "acromegalia",
         "palavra trocada"
       ],
-      "referencia": "Prova de semiologia (gabarito oficial)"
+      "referencia": "Prova de semiologia (gabarito oficial)",
+      "duvidas": {
+        "erradas": "- **(b)** com esfigmo é o **Trousseau**, e indica **hipo**calcemia.\n- **(c)** Pemberton é **pletora ao elevar os braços** (bócio mergulhante).\n- **(d)** são de **Cushing**.\n- **(e)** são do raquitismo.",
+        "zero": "1. GH em excesso no adulto = **acromegalia**.\n2. O osso cresce na face: **prognatismo**.\n3. Os dentes se afastam.\n4. A fronte alarga.",
+        "banca": "Troca **Chvostek ↔ Trousseau** ou **hipo ↔ hipercalcemia**."
+      }
     },
     {
       "id": "b04",
@@ -125,25 +140,45 @@
           "tipo": "certo_errado",
           "enunciado": "Fronte olímpica e nariz em sela.",
           "resposta": true,
-          "explicacao": "Deficiência de GH."
+          "explicacao": "Deficiência de GH.",
+          "duvidas": {
+            "erradas": "**Certo.** Fronte olímpica e nariz em sela são da **deficiência de GH**.",
+            "zero": "1. Sem GH, a face fica infantil.\n2. Fronte proeminente e nariz em sela.",
+            "banca": "Atribui à acondroplasia."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Obesidade centrípeta, pele e cabelos finos, proporção MMSS/MMII mantida.",
           "resposta": true,
-          "explicacao": "Deficiência de GH."
+          "explicacao": "Deficiência de GH.",
+          "duvidas": {
+            "erradas": "**Certo.** Obesidade centrípeta, pele e cabelos finos, **proporções mantidas** = deficiência de GH.",
+            "zero": "1. Na deficiência de GH a baixa estatura é **proporcionada**.\n2. Há gordura central e pele fina.",
+            "banca": "Troca proporcionada por desproporcionada."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Baixa estatura desproporcionada com encurtamento rizomélico.",
           "resposta": false,
-          "explicacao": "**Acondroplasia.**"
+          "explicacao": "**Acondroplasia.**",
+          "duvidas": {
+            "erradas": "**Errado.** Baixa estatura **desproporcionada rizomélica** é **acondroplasia**.",
+            "zero": "1. Rizomélico = encurta a raiz do membro (braço, coxa).\n2. Isso é displasia óssea: acondroplasia.",
+            "banca": "Atribui à deficiência de GH."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Mãos pequenas em tridente e macrocefalia relativa.",
           "resposta": false,
-          "explicacao": "**Acondroplasia.**"
+          "explicacao": "**Acondroplasia.**",
+          "duvidas": {
+            "erradas": "**Errado.** Mão em **tridente** e macrocefalia relativa são da **acondroplasia**.",
+            "zero": "1. Tridente = dedos separados em três grupos.\n2. Típico da acondroplasia.",
+            "banca": "Atribui à deficiência de GH."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -185,7 +220,12 @@
         "palavra trocada"
       ],
       "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **I:** o corte do **homem** é 94 cm (elevado) e 102 cm (muito elevado); 80 é o da mulher.",
+        "zero": "1. Cintura: mulher **80** (elevado) e **88** (muito elevado).\n2. Homem **94** e **102**.\n3. Idoso (Lipschitz): IMC **> 27** = excesso de peso.\n4. Logo, II e III.",
+        "banca": "Troca os cortes de **homem ↔ mulher**."
+      }
     },
     {
       "id": "b06",
@@ -219,7 +259,12 @@
         "banco de questões",
         "Cushing"
       ],
-      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
+      "duvidas": {
+        "erradas": "GH, testosterona, estrogênio e progesterona não explicam o conjunto.",
+        "zero": "1. Face **redonda** e vermelha (pletora).\n2. Hirsutismo.\n3. = excesso de **glicocorticoides** (Cushing).",
+        "banca": "Atribui o hirsutismo só à testosterona."
+      }
     },
     {
       "id": "b07",
@@ -249,7 +294,12 @@
         "banco de questões",
         "obesidade"
       ],
-      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
+      "duvidas": {
+        "erradas": "- **Normal:** 18,5–24,9.\n- **Sobrepeso:** 25–29,9.\n- **Emagrecido:** < 18,5.",
+        "zero": "1. IMC ≥ 30 = **obesidade**.\n2. 30–34,9 = classe I.",
+        "banca": "Chama 32 de sobrepeso."
+      }
     },
     {
       "id": "b08",
@@ -280,7 +330,12 @@
         "obesidade"
       ],
       "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida (3 versões no banco)",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "As alternativas com dois itens deixam de fora um componente verdadeiro.",
+        "zero": "1. Síndrome metabólica = **resistência insulínica** no centro.\n2. Com **obesidade central**, **dislipidemia**, HAS e glicemia alta.\n3. I, II e III.",
+        "banca": "Tira um componente."
+      }
     },
     {
       "id": "q01",
@@ -309,7 +364,12 @@
       "dificuldade": "facil",
       "tags": [
         "obesidade"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Umbigo:** não é o ponto da aula.\n- **Trocânter:** é a medida do **quadril**.\n- **Mamilos:** tórax.",
+        "zero": "1. Ache a última costela e a crista ilíaca.\n2. Meça a **menor circunferência** entre elas.\n3. O quadril se mede no **trocânter**.",
+        "banca": "Troca cintura ↔ quadril."
+      }
     },
     {
       "id": "q02",
@@ -338,7 +398,12 @@
               "correta": false
             }
           ],
-          "explicacao": "Déficit de GH, TSH, ACTH e gonadotrofinas."
+          "explicacao": "Déficit de GH, TSH, ACTH e gonadotrofinas.",
+          "duvidas": {
+            "erradas": "- **Acondroplasia:** genética, desproporcionada.\n- **Cushing:** excesso de cortisol.\n- **Puberdade precoce:** o contrário.",
+            "zero": "1. A cirurgia do craniofaringioma lesou a hipófise.\n2. Falta **tudo**: GH (não cresce), TSH e ACTH (repõe), gonadotrofinas (sem puberdade).\n3. = **pan-hipopituitarismo**.",
+            "banca": "Atribui a baixa estatura a causa genética."
+          }
         },
         {
           "tipo": "multipla",
@@ -361,7 +426,12 @@
               "correta": false
             }
           ],
-          "explicacao": "Epífises abertas: no caso da aula, cresceu 15 cm com GH."
+          "explicacao": "Epífises abertas: no caso da aula, cresceu 15 cm com GH.",
+          "duvidas": {
+            "erradas": "- **Sem potencial:** idade óssea atrasada = epífises **abertas**.\n- **Familiar:** não explica a parada após cirurgia.\n- **Puberdade completa:** não há puberdade.",
+            "zero": "1. Idade óssea de 12 anos num rapaz de 19.\n2. As placas de crescimento ainda estão **abertas**.\n3. Com GH, ele ainda pode crescer.",
+            "banca": "Diz que idade óssea atrasada indica fim do crescimento."
+          }
         },
         {
           "tipo": "multipla",
@@ -384,7 +454,12 @@
               "correta": false
             }
           ],
-          "explicacao": "Faz parte do estadiamento puberal."
+          "explicacao": "Faz parte do estadiamento puberal.",
+          "duvidas": {
+            "erradas": "- **Paquímetro / estesiômetro / goniômetro:** medem outras coisas.",
+            "zero": "1. O volume testicular é comparado com contas ovais.\n2. Isso é o **orquidômetro de Prader**.",
+            "banca": "Troca o instrumento."
+          }
         }
       ],
       "dificuldade": "medio",

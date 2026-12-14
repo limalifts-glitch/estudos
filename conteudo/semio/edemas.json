@@ -18,31 +18,56 @@
           "tipo": "certo_errado",
           "enunciado": "O edema duro, inelástico e assimétrico de áreas endêmicas de filariose é o linfedema.",
           "resposta": true,
-          "explicacao": "Oficial: verdadeiro."
+          "explicacao": "Oficial: verdadeiro.",
+          "duvidas": {
+            "erradas": "**Certo.** Edema duro, inelástico, assimétrico em área de filariose = **linfedema**.",
+            "zero": "1. A filária obstrui os linfáticos.\n2. Proteína acumula no interstício.\n3. O tecido fibrosa: edema duro, sem cacifo.",
+            "banca": "Troca linfedema por edema venoso."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Trombose do tronco braquiocefálico direito por cateter de hemodiálise: colaterais do tipo cefálica, com fluxo para a cava superior VIA CAVA INFERIOR.",
           "resposta": false,
-          "explicacao": "Oficial: falso. No bloqueio do **braquiocefálico** o fluxo chega à própria cava superior por colaterais; passar pela cava inferior é da obstrução da **cava superior**."
+          "explicacao": "Oficial: falso. No bloqueio do **braquiocefálico** o fluxo chega à própria cava superior por colaterais; passar pela cava inferior é da obstrução da **cava superior**.",
+          "duvidas": {
+            "erradas": "**Errado** pelo gabarito oficial. Os materiais divergem na explicação do caminho das colaterais; o ponto cobrado é que a frase está falsa.",
+            "zero": "1. Obstruída uma veia, o sangue procura colaterais.\n2. O desvio pelo sistema da cava inferior é o típico da obstrução da **própria cava superior**.\n3. No braquiocefálico unilateral, o sangue também pode cruzar para o lado oposto.",
+            "banca": "Mistura o padrão de obstrução da cava superior com o do tronco braquiocefálico."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Na insuficiência cardíaca pode haver edema bilateral simétrico, ascite e derrame pleural.",
           "resposta": true,
-          "explicacao": "Oficial: verdadeiro."
+          "explicacao": "Oficial: verdadeiro.",
+          "duvidas": {
+            "erradas": "**Certo.** IC pode dar edema bilateral simétrico, ascite e derrame pleural.",
+            "zero": "1. A pressão venosa sobe.\n2. A água sai dos vasos em todo lugar que é baixo: pernas, abdome, pleura.",
+            "banca": "Diz que o edema da IC é unilateral."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "As viroses no idoso cursam mais com febre contínua e de longa duração.",
           "resposta": false,
-          "explicacao": "Oficial: falso. O idoso pode ter febre **baixa ou ausente**."
+          "explicacao": "Oficial: falso. O idoso pode ter febre **baixa ou ausente**.",
+          "duvidas": {
+            "erradas": "**Errado.** No idoso a febre pode ser **baixa ou ausente**.",
+            "zero": "1. O idoso responde menos à infecção.\n2. Febre pode nem aparecer.\n3. Confusão ou queda podem ser o único sinal.",
+            "banca": "Diz que o idoso tem febre mais alta e longa."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A febre RECORRENTE é muito frequente na malária, como a febre terçã em dias alternados.",
           "resposta": false,
-          "explicacao": "Oficial: falso. A malária dá febre **intermitente**; recorrente (dias de apirexia) é de borreliose e Hodgkin."
+          "explicacao": "Oficial: falso. A malária dá febre **intermitente**; recorrente (dias de apirexia) é de borreliose e Hodgkin.",
+          "duvidas": {
+            "erradas": "**Errado.** A malária dá febre **intermitente**; recorrente (dias sem febre) é de borreliose e Hodgkin.",
+            "zero": "1. **Intermitente**: febre que vai a normal no mesmo ciclo (malária, terçã).\n2. **Recorrente**: dias ou semanas de febre e de apirexia (borreliose, Hodgkin).",
+            "banca": "Troca **intermitente ↔ recorrente**."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -81,7 +106,12 @@
       "dificuldade": "facil",
       "tags": [
         "localizado"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Linfedema:** crônico, indolor.\n- **IC / anlodipino:** bilaterais.",
+        "zero": "1. **Unilateral**, **agudo**, **doloroso**.\n2. Panturrilha empastada.\n3. = **TVP** até prova em contrário.",
+        "banca": "Coloca edema unilateral como de causa sistêmica."
+      }
     },
     {
       "id": "q02",
@@ -109,7 +139,12 @@
       "dificuldade": "facil",
       "tags": [
         "localizado"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **TVP / insuficiência venosa / nefrótico:** não espessam a pele assim.",
+        "zero": "1. Tente pinçar a pele da base do 2º artelho.\n2. Se não consegue (pele espessa), **Stemmer positivo**.\n3. = **linfedema**.",
+        "banca": "Troca linfedema por TVP."
+      }
     },
     {
       "id": "q03",
@@ -137,7 +172,12 @@
       "dificuldade": "medio",
       "tags": [
         "fisiopatologia"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **(a)** retenção primária de sódio é do **overfilling** (nefrítica).\n- **(c)/(d)** outros mecanismos.",
+        "zero": "1. A albumina cai.\n2. A pressão oncótica cai: água sai do vaso.\n3. O vaso fica \"vazio\" (hipovolemia).\n4. O corpo ativa SRAA e ADH e retém sal e água.\n5. = **underfilling**.",
+        "banca": "Troca **underfilling (nefrótica) ↔ overfilling (nefrítica)**."
+      }
     },
     {
       "id": "q04",
@@ -166,7 +206,12 @@
       "dificuldade": "medio",
       "tags": [
         "drogas"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Aldosterona / hipoalbuminemia:** não são o mecanismo do anlodipino.\n- **Bradicinina:** é do **IECA** (angioedema).",
+        "zero": "1. O anlodipino dilata a **arteríola** (antes do capilar).\n2. Não dilata a vênula na mesma proporção.\n3. A pressão no capilar sobe.\n4. Edema de tornozelo.",
+        "banca": "Atribui o edema do anlodipino à bradicinina."
+      }
     },
     {
       "id": "q05",
@@ -194,7 +239,12 @@
       "dificuldade": "facil",
       "tags": [
         "generalizado"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Periorbitário:** renal.\n- **MMSS:** cava superior.\n- **Anasarca:** fase avançada.",
+        "zero": "1. Na cirrose a pressão sobe na **porta**.\n2. Há vasodilatação esplâncnica.\n3. O líquido aparece primeiro no abdome: **ascite**.",
+        "banca": "Coloca edema de membros como o primeiro."
+      }
     },
     {
       "id": "q06",
@@ -226,7 +276,12 @@
       ],
       "referencia": "Figura da aula de edemas",
       "imagem": "img/semio/ede-godet.jpg",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **1+:** 2 mm.\n- **2+:** 4 mm.\n- **4+:** 8 mm.",
+        "zero": "1. Escala de cacifo: 2, 4, 6, 8 mm.\n2. **6 mm = 3+**.",
+        "banca": "Desloca um grau."
+      }
     },
     {
       "id": "q07",
@@ -254,7 +309,12 @@
       "dificuldade": "facil",
       "tags": [
         "localizado"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Histaminérgico:** alergia (com urticária).\n- **Hipoalbuminemia / linfático:** crônicos.",
+        "zero": "1. O IECA bloqueia a enzima que também degrada **bradicinina**.\n2. Bradicinina acumula e vaza vasos.\n3. Edema súbito de lábios e língua (**angioedema**).",
+        "banca": "Troca **bradicinina ↔ histamina**."
+      }
     },
     {
       "id": "q08",
@@ -282,7 +342,12 @@
       "dificuldade": "facil",
       "tags": [
         "exame"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Tornozelos:** em quem anda.\n- **Mãos / face:** não são declives no acamado.",
+        "zero": "1. O edema vai para as partes mais baixas (gravidade).\n2. No acamado, a parte mais baixa é a **região sacral**.",
+        "banca": "Coloca tornozelo para o acamado."
+      }
     },
     {
       "id": "q09",
@@ -310,7 +375,12 @@
       "dificuldade": "medio",
       "tags": [
         "especiais"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Vasogênico:** quebra da barreira (tumor, abscesso).\n- **Intersticial:** hidrocefalia.\n- **Linfático:** não se aplica ao cérebro.",
+        "zero": "1. Sódio baixo = sangue diluído.\n2. A água entra nas células por osmose.\n3. As células incham: edema **citotóxico**.",
+        "banca": "Troca **citotóxico ↔ vasogênico**."
+      }
     },
     {
       "id": "q10",
@@ -339,7 +409,12 @@
               "correta": false
             }
           ],
-          "explicacao": "Procure os sinais que **acompanham** o edema."
+          "explicacao": "Procure os sinais que **acompanham** o edema.",
+          "duvidas": {
+            "erradas": "- **(b)** A e B trocados.\n- **(c)** tudo trocado.\n- **(d)** B é nefrótico (urina espumosa, albumina baixa), não nefrítico; C não é mixedema.",
+            "zero": "1. **A**: ortopneia, turgência jugular, B3 = **cardíaco**.\n2. **B**: palpebral matinal, urina espumosa, albumina baixa = **nefrótico**.\n3. **C**: ascite, aranhas, ginecomastia = **hepático**.",
+            "banca": "Troca **nefrótico ↔ nefrítico**."
+          }
         },
         {
           "tipo": "multipla",
@@ -362,7 +437,12 @@
               "correta": false
             }
           ],
-          "explicacao": "Hiperaldosteronismo secundário."
+          "explicacao": "Hiperaldosteronismo secundário.",
+          "duvidas": {
+            "erradas": "- **Tiazídico, manitol, acetazolamida:** não agem no hiperaldosteronismo.",
+            "zero": "1. Na cirrose há **hiperaldosteronismo secundário**.\n2. A **espironolactona** bloqueia a aldosterona.\n3. É o diurético de base na ascite.",
+            "banca": "Troca espironolactona por tiazídico."
+          }
         }
       ],
       "dificuldade": "medio",

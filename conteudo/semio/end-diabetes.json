@@ -46,7 +46,12 @@
         "pé diabético",
         "palavra trocada"
       ],
-      "referencia": "Prova de semiologia (gabarito oficial)"
+      "referencia": "Prova de semiologia (gabarito oficial)",
+      "duvidas": {
+        "erradas": "- **(b)** o diapasão avalia **vibração**.\n- **(c)** as queixas são **neuropáticas**.\n- **(d)** arco alto e dedos em garra são do **pé neuropático**.\n- **(e)** o pé neuropático é **quente**.",
+        "zero": "1. Formigamento e queimação piores à noite = **neuropatia**.\n2. O **monofilamento de 10 g** testa a sensibilidade **protetora**.\n3. Quem não sente o monofilamento tem risco de úlcera.",
+        "banca": "Troca **vibratória ↔ dolorosa** no diapasão ou neuropático ↔ vascular."
+      }
     },
     {
       "id": "b02",
@@ -77,7 +82,12 @@
         "DM1"
       ],
       "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "As alternativas com dois itens deixam de fora um traço do DM1.",
+        "zero": "1. DM1 = falta **absoluta** de insulina.\n2. Emagrece (o corpo queima gordura e músculo).\n3. Faz **cetose** com facilidade.\n4. Começa **cedo** (criança, jovem).",
+        "banca": "Tira um dos três itens."
+      }
     },
     {
       "id": "b03",
@@ -107,7 +117,12 @@
         "banco de questões",
         "cetoacidose"
       ],
-      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
+      "duvidas": {
+        "erradas": "- **Hiperglicemia / hiperosmolalidade:** não mudam o padrão respiratório.\n- **Hipoxemia:** não é o caso.",
+        "zero": "1. Corpos cetônicos acidificam o sangue.\n2. O pulmão compensa eliminando CO₂.\n3. Respiração **rápida e profunda**: Kussmaul.\n4. A causa é a **acidose**.",
+        "banca": "Atribui a Kussmaul à hiperglicemia."
+      }
     },
     {
       "id": "b04",
@@ -137,7 +152,12 @@
         "banco de questões",
         "DM2"
       ],
-      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
+      "duvidas": {
+        "erradas": "- **Açúcar:** não é o mecanismo.\n- **Deficiência completa:** é do DM1.\n- **Glucagon:** participa, mas não é o principal.",
+        "zero": "1. No DM2 há insulina, mas ela não funciona bem.\n2. = **resistência insulínica**.\n3. Com o tempo a célula β cansa.",
+        "banca": "Coloca deficiência **completa** de insulina no DM2."
+      }
     },
     {
       "id": "b05",
@@ -167,7 +187,12 @@
         "banco de questões",
         "DM2"
       ],
-      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
+      "duvidas": {
+        "erradas": "- **(a)** no DM1 a deficiência é **absoluta** e o início é abrupto.\n- **(b)** cetoacidose é do **DM1**.\n- **(d)** DM1 surge **cedo**.",
+        "zero": "1. O DM2 fica anos sem sintomas.\n2. Quando é descoberto, pode já ter retinopatia, nefropatia ou neuropatia.\n3. Por isso rastreia-se complicação **ao diagnóstico**.",
+        "banca": "Troca as características de DM1 ↔ DM2."
+      }
     },
     {
       "id": "b06",
@@ -197,7 +222,12 @@
         "banco de questões",
         "neuropatia"
       ],
-      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida (2 versões)"
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida (2 versões)",
+      "duvidas": {
+        "erradas": "Térmica, tátil e dolorosa também se perdem, mas a banca cobra a **vibratória** como precoce.",
+        "zero": "1. A neuropatia começa nos pés (fibras longas).\n2. Uma das primeiras perdas no exame é a **vibratória** (diapasão).",
+        "banca": "Troca **vibratória** por dolorosa."
+      }
     },
     {
       "id": "b07",
@@ -227,7 +257,12 @@
         "banco de questões",
         "neuropatia"
       ],
-      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
+      "duvidas": {
+        "erradas": "- **Visceral:** autonômica (gastroparesia, hipotensão).\n- **Macro/microvasculopatia:** não tiram a sensibilidade do pé.",
+        "zero": "1. O chinelo cai e ele não sente.\n2. Perdeu sensibilidade e propriocepção do pé.\n3. = **neuropatia periférica**.",
+        "banca": "Liga o achado à vasculopatia."
+      }
     },
     {
       "id": "b08",
@@ -258,7 +293,12 @@
         "DM1"
       ],
       "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **II:** oftalmopatia (retinopatia) já na apresentação é do **DM2**.",
+        "zero": "1. DM1: cetoacidose (I) e início cedo (III).\n2. DM2: complicações podem existir ao diagnóstico.\n3. Logo, I e III.",
+        "banca": "Atribui ao DM1 a retinopatia ao diagnóstico."
+      }
     },
     {
       "id": "b09",
@@ -292,7 +332,12 @@
         "banco de questões",
         "cetoacidose"
       ],
-      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
+      "duvidas": {
+        "erradas": "As outras colocam algum contrarregulador **baixo** ou a insulina normal.",
+        "zero": "1. Falta insulina.\n2. Os hormônios contrarreguladores sobem: **glucagon, GH, catecolaminas, cortisol**.\n3. Lipólise e cetogênese.",
+        "banca": "Coloca o glucagon baixo."
+      }
     },
     {
       "id": "b10",
@@ -326,7 +371,12 @@
         "banco de questões",
         "complicações"
       ],
-      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; são corretas: albuminúria normal na fase II, polineuropatia simétrica distal como a mais comum, amputações em diabéticos e doença macrovascular como 1ª causa de morte.",
+        "zero": "1. A retinopatia **proliferativa** é mais comum no **DM1**.\n2. No DM2 predomina a maculopatia.",
+        "banca": "Iguala a frequência da proliferativa entre DM1 e DM2."
+      }
     },
     {
       "id": "b11",
@@ -357,7 +407,12 @@
         "banco de questões",
         "DM1"
       ],
-      "referencia": "Banco de endócrino; gabarito revisado (questão adaptada)"
+      "referencia": "Banco de endócrino; gabarito revisado (questão adaptada)",
+      "duvidas": {
+        "erradas": "- **Coma hiperosmolar:** típico do **DM2**.\n- **Hipernatremia / hipofosfatemia:** não são a complicação característica.",
+        "zero": "1. Sem insulina, o corpo queima gordura.\n2. Formam-se cetonas: **cetoacidose**.\n3. É a complicação hiperglicêmica do DM1.\n4. Em quem usa insulina, a complicação aguda mais frequente é a hipoglicemia.",
+        "banca": "Troca **cetoacidose (DM1) ↔ hiperosmolar (DM2)**."
+      }
     },
     {
       "id": "q01",
@@ -385,7 +440,12 @@
       "dificuldade": "facil",
       "tags": [
         "pé diabético"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Isquêmico:** frio, pálido, pulsos fracos.\n- **Neuroisquêmico:** mistura.\n- **Normal:** não tem calos e garra.",
+        "zero": "1. A neuropatia autonômica abre shunts: pé **quente** e seco.\n2. Pulsos **amplos**.\n3. Perda motora: dedos em **garra** e calos.\n4. = **pé neuropático**.",
+        "banca": "Troca **quente ↔ frio** (neuropático × isquêmico)."
+      }
     },
     {
       "id": "q02",
@@ -416,7 +476,12 @@
         "imagem"
       ],
       "referencia": "Figura da aula de endócrino",
-      "imagem": "img/semio/end-charcot.jpg"
+      "imagem": "img/semio/end-charcot.jpg",
+      "duvidas": {
+        "erradas": "- **Gota:** crise dolorosa.\n- **Artrite séptica:** dor e febre.\n- **Fascite:** dor plantar sem deformidade.",
+        "zero": "1. Sem dor, o pé sofre microtraumas sem perceber.\n2. Os ossos do arco colapsam.\n3. Deformidade **indolor** do mediopé.\n4. = **pé de Charcot** (osteoartropatia neuropática).",
+        "banca": "Diz que o pé de Charcot é **vascular**."
+      }
     }
   ],
   "flashcards": [

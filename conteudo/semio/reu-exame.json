@@ -37,7 +37,12 @@
         "imagem"
       ],
       "referencia": "Figura da aula de reumatologia",
-      "imagem": "img/semio/reu-mao-b.jpg"
+      "imagem": "img/semio/reu-mao-b.jpg",
+      "duvidas": {
+        "erradas": "- **Botoeira:** o **inverso** (flexão da IFP, hiperextensão da IFD).\n- **Heberden:** nódulo da OA.\n- **Martelo:** flexão isolada da IFD.",
+        "zero": "1. IFP **hiperestendida**.\n2. IFD **fletida**.\n3. Lembra o pescoço de um cisne.\n4. Típico da AR.",
+        "banca": "Troca **cisne ↔ botoeira**."
+      }
     },
     {
       "id": "q02",
@@ -68,7 +73,12 @@
         "imagem"
       ],
       "referencia": "Figura da aula de reumatologia",
-      "imagem": "img/semio/reu-mao-c.jpg"
+      "imagem": "img/semio/reu-mao-c.jpg",
+      "duvidas": {
+        "erradas": "- **AR:** edema mole de MCF e IFP, não nódulos duros.\n- **Gota tofácea:** tofos amarelados.\n- **Psoriásica:** dactilite, unhas.",
+        "zero": "1. Nódulos **duros** nas interfalângicas = osteófitos.\n2. **Heberden** (IFD) e **Bouchard** (IFP).\n3. = **osteoartrite**.",
+        "banca": "Troca **Heberden (IFD) ↔ Bouchard (IFP)**."
+      }
     },
     {
       "id": "q03",
@@ -99,7 +109,12 @@
         "imagem"
       ],
       "referencia": "Figura da aula de reumatologia",
-      "imagem": "img/semio/reu-halux-agudo.jpg"
+      "imagem": "img/semio/reu-halux-agudo.jpg",
+      "duvidas": {
+        "erradas": "- **Celulite:** sem relação com álcool e carne.\n- **Hálux valgo:** deformidade crônica.\n- **Psoriásica:** sem gatilho alimentar.",
+        "zero": "1. Carne e cerveja sobem o ácido úrico.\n2. Cristais na **1ª MTF**.\n3. Dor súbita e intensa: **podagra** (gota).",
+        "banca": "Troca gota por celulite."
+      }
     },
     {
       "id": "q04",
@@ -130,7 +145,12 @@
         "imagem"
       ],
       "referencia": "Figura da aula de reumatologia",
-      "imagem": "img/semio/reu-joelhos.jpg"
+      "imagem": "img/semio/reu-joelhos.jpg",
+      "duvidas": {
+        "erradas": "- **Anti-inflamatório / fisioterapia / RX em 30 dias:** atrasam o diagnóstico de infecção.",
+        "zero": "1. Monoartrite aguda **com febre**.\n2. Pensar em **artrite séptica**.\n3. **Puncionar** a articulação logo.",
+        "banca": "Oferece tratar como gota sem puncionar."
+      }
     },
     {
       "id": "q05",
@@ -161,7 +181,12 @@
         "imagem"
       ],
       "referencia": "Figura da aula de reumatologia",
-      "imagem": "img/semio/reu-pe-placas.jpg"
+      "imagem": "img/semio/reu-pe-placas.jpg",
+      "duvidas": {
+        "erradas": "- **AR / LES / gota:** não dão placas e unhas psoriáticas.",
+        "zero": "1. Placas descamativas + unhas alteradas = **psoríase**.\n2. Com artrite = **artrite psoriásica**.\n3. Sempre olhe pele e unhas.",
+        "banca": "Troca psoriásica por AR."
+      }
     },
     {
       "id": "q06",
@@ -192,7 +217,12 @@
         "imagem"
       ],
       "referencia": "Figura da aula de reumatologia",
-      "imagem": "img/semio/reu-palmas.jpg"
+      "imagem": "img/semio/reu-palmas.jpg",
+      "duvidas": {
+        "erradas": "- **Ulnar:** atrofia hipotenar e interósseos.\n- **Radial:** mão caída.\n- **De Quervain:** dor no punho, sem atrofia.",
+        "zero": "1. A eminência **tênar** é inervada pelo **mediano**.\n2. Compressão crônica no túnel do carpo: atrofia tênar.\n3. Confirme com **Phalen** e **Tinel**.",
+        "banca": "Troca **mediano (tênar) ↔ ulnar (hipotênar)**."
+      }
     },
     {
       "id": "q07",
@@ -220,7 +250,12 @@
       "dificuldade": "facil",
       "tags": [
         "manobras"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Túnel do carpo:** Phalen/Tinel.\n- **Epicondilite:** Cozen.\n- **Impacto:** Neer/Hawkins.",
+        "zero": "1. Polegar fechado na mão, desvio ulnar do punho.\n2. Dor no lado radial = **De Quervain**.\n3. Tendões: abdutor longo e extensor curto do polegar.",
+        "banca": "Troca Finkelstein ↔ Phalen."
+      }
     },
     {
       "id": "q08",
@@ -248,7 +283,12 @@
       "dificuldade": "facil",
       "tags": [
         "manobras"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Medial:** flexão resistida.\n- **Túnel do carpo / impacto:** outros testes.",
+        "zero": "1. Os **extensores** do punho nascem no epicôndilo **lateral**.\n2. Estender contra resistência os traciona.\n3. Dor = **epicondilite lateral** (Cozen).",
+        "banca": "Troca **lateral ↔ medial**."
+      }
     },
     {
       "id": "q09",
@@ -276,7 +316,12 @@
       "dificuldade": "medio",
       "tags": [
         "mobilidade"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Articulação / osso:** a passiva também estaria reduzida.\n- **Pele:** não explica.",
+        "zero": "1. **Passiva** (o examinador move) testa só a articulação.\n2. Se a passiva é normal, a articulação está boa.\n3. A falha está em quem move: **músculo, tendão ou nervo**.",
+        "banca": "Inverte ativa ↔ passiva."
+      }
     },
     {
       "id": "q10",
@@ -304,7 +349,12 @@
       "dificuldade": "medio",
       "tags": [
         "radicular"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **L4:** patelar alterado, face medial da perna.\n- **S1:** aquileu, andar na ponta dos pés.\n- **L2:** coxa.",
+        "zero": "1. **L5**: dorsiflexão (andar nos calcanhares).\n2. Sensibilidade do **dorso do pé**.\n3. Não tem reflexo próprio.",
+        "banca": "Troca **L5 (calcanhares) ↔ S1 (pontas)**."
+      }
     },
     {
       "id": "q11",
@@ -333,7 +383,12 @@
       "tags": [
         "radicular"
       ],
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **C5:** bicipital, ombro.\n- **C6:** braquiorradial, polegar.\n- **C8:** dedo mínimo.",
+        "zero": "1. **C7**: reflexo **tricipital**.\n2. Sensibilidade do **dedo médio**.",
+        "banca": "Troca **C6 ↔ C7**."
+      }
     }
   ],
   "flashcards": [

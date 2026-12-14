@@ -37,7 +37,12 @@
         "prova semiologia",
         "sinais"
       ],
-      "referencia": "Prova de semiologia (gabarito oficial)"
+      "referencia": "Prova de semiologia (gabarito oficial)",
+      "duvidas": {
+        "erradas": "- **Blumberg:** irritação peritoneal, inespecífico.\n- **Mathieu / hepatimetria:** avaliam o fígado, não a vesícula.",
+        "zero": "1. Dor que irradia para a ponta da escápula direita = **vesícula**.\n2. 12 h de dor = suspeita de **colecistite**.\n3. **Murphy**: comprimir o ponto cístico e pedir inspiração profunda; a dor interrompe a inspiração.",
+        "banca": "Troca **Murphy ↔ Blumberg**."
+      }
     },
     {
       "id": "b02",
@@ -73,7 +78,12 @@
         "prova semiologia",
         "abdome agudo"
       ],
-      "referencia": "Prova de semiologia (gabarito oficial) — turma 147"
+      "referencia": "Prova de semiologia (gabarito oficial) — turma 147",
+      "duvidas": {
+        "erradas": "- **Ectópica:** dor pélvica, sangue não dá tábua nem timpanismo hepático.\n- **Colecistite / apendicite:** inflamatórias, instalação gradual.\n- **Pancreatite:** sem tábua e sem ar livre.",
+        "zero": "1. Dor **súbita e intensa** = perfuração.\n2. Suco gástrico na cavidade = **abdome em tábua**.\n3. Ar livre sobe e some a macicez do fígado (**Jobert**).\n4. Úlcera perfurada.",
+        "banca": "Troca a **macicez** hepática por timpanismo em outro local, ou súbita por gradual."
+      }
     },
     {
       "id": "b03",
@@ -107,7 +117,12 @@
         "prova semiologia",
         "abdome agudo"
       ],
-      "referencia": "Prova de semiologia (gabarito oficial) — turma 146"
+      "referencia": "Prova de semiologia (gabarito oficial) — turma 146",
+      "duvidas": {
+        "erradas": "- **Ectópica rota:** sangue irrita **menos**.\n- **Trombose mesentérica:** dor **desproporcional** ao exame.\n- **Apendicite perfurada:** irrita, mas menos que o suco gástrico.",
+        "zero": "1. O suco gástrico é ácido.\n2. Na perfuração ele causa peritonite **química** imediata.\n3. É a irritação peritoneal mais intensa.",
+        "banca": "Coloca a isquemia mesentérica como a mais irritativa."
+      }
     },
     {
       "id": "b04",
@@ -138,7 +153,12 @@
         "banco de questões",
         "sinais"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado (aparece 5 vezes)"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado (aparece 5 vezes)",
+      "duvidas": {
+        "erradas": "- **Pielonefrite:** Giordano.\n- **Pancreatite:** Cullen, Grey-Turner.\n- **Ascite:** piparote, macicez móvel.",
+        "zero": "1. **Murphy**: comprimir o ponto cístico.\n2. Pedir inspiração profunda.\n3. A vesícula inflamada desce e bate na mão: o paciente para de inspirar.\n4. = **colecistite**.",
+        "banca": "Troca Murphy ↔ Giordano."
+      }
     },
     {
       "id": "b05",
@@ -168,7 +188,12 @@
         "banco de questões",
         "sinais"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "- **Obstrução, pancreatite, isquemia:** podem não ter peritonite franca, sobretudo no início.",
+        "zero": "1. Blumberg = dor à **descompressão** brusca.\n2. Indica **peritônio inflamado**.\n3. A perfuração gástrica dá a peritonite mais típica.",
+        "banca": "Diz que Blumberg é específico de apendicite."
+      }
     },
     {
       "id": "b06",
@@ -203,7 +228,12 @@
         "sinais"
       ],
       "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "As outras sequências trocam os pares.",
+        "zero": "1. **Murphy** → colecistite.\n2. **Blumberg** → peritonite.\n3. **Obturador** (e psoas) → irritação muscular perto do apêndice (psoíte).",
+        "banca": "Troca **Murphy ↔ Blumberg**."
+      }
     },
     {
       "id": "b07",
@@ -240,7 +270,12 @@
         "banco de questões",
         "sinais"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "- **Extensão do quadril:** psoas.\n- **Tosse:** sinal de Dunphy.\n- **Rotação interna:** obturador.\n- **Punho-percussão:** Giordano.",
+        "zero": "1. Comprime-se a fossa ilíaca **esquerda**.\n2. O gás é empurrado para o ceco.\n3. O ceco inflamado distende: dói à **direita**.\n4. = **Rovsing**.",
+        "banca": "Inverte os lados (palpar a direita e doer a esquerda)."
+      }
     },
     {
       "id": "b08",
@@ -270,7 +305,12 @@
         "banco de questões",
         "apendicite"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "- **Obturador:** rotação interna.\n- **Gordon:** reflexo neurológico.\n- **Romberg:** equilíbrio.",
+        "zero": "1. Dor que começa no umbigo e **migra** para a FID = apendicite.\n2. Dor ao **soltar** a mão = **Blumberg**.",
+        "banca": "Chama a descompressão de Rovsing."
+      }
     },
     {
       "id": "b09",
@@ -305,7 +345,12 @@
         "apendicite"
       ],
       "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **I:** a descompressão **não foi pesquisada** no texto.\n- **III:** Kehr é dor no **ombro esquerdo** (baço).",
+        "zero": "1. Palpar a esquerda e doer a direita = **Rovsing** (II).\n2. Quadro de apendicite; psoas e obturador ajudam (IV).\n3. Logo, II e IV.",
+        "banca": "Marca Blumberg sem ele ter sido descrito."
+      }
     },
     {
       "id": "b10",
@@ -340,7 +385,12 @@
         "banco de questões",
         "abdome agudo"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "- **Pancreatite / colecistite / gastrite:** andar superior.\n- **Apendicite:** fossa ilíaca **direita**.",
+        "zero": "1. Idoso, febre, leucocitose.\n2. Dor à descompressão na fossa ilíaca **esquerda**.\n3. O sigmoide tem divertículos: **diverticulite**.",
+        "banca": "Troca **esquerda ↔ direita** (diverticulite × apendicite)."
+      }
     },
     {
       "id": "b11",
@@ -371,7 +421,12 @@
         "banco de questões",
         "ausculta"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "- **Diarreia:** ruídos aumentados, não metálicos.\n- **Apendicite / peritonite:** ruídos **diminuídos**.",
+        "zero": "1. A alça tenta vencer o obstáculo.\n2. Ar e líquido sob pressão fazem som **metálico**.\n3. = **obstrução** (fase inicial).",
+        "banca": "Liga ruídos metálicos à peritonite."
+      }
     },
     {
       "id": "b12",
@@ -401,7 +456,12 @@
         "banco de questões",
         "abdome agudo"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "Contratura, dor à descompressão e abdome em tábua **são** da peritonite.",
+        "zero": "1. A peritonite paralisa o intestino (**íleo paralítico**).\n2. Os ruídos **diminuem ou somem**.\n3. Peristaltismo aumentado não combina.",
+        "banca": "Coloca peristaltismo **aumentado** na peritonite."
+      }
     },
     {
       "id": "b13",
@@ -431,7 +491,12 @@
         "banco de questões",
         "sinais"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "- **Homans:** TVP.\n- **Janeway / Osler:** endocardite.",
+        "zero": "1. Pancreatite hemorrágica: sangue retroperitoneal.\n2. Chega ao **umbigo**: **Cullen**.\n3. Chega aos **flancos**: **Grey-Turner**.",
+        "banca": "Troca **Cullen ↔ Grey-Turner**."
+      }
     },
     {
       "id": "b14",
@@ -462,7 +527,12 @@
         "banco de questões",
         "abdome agudo"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "- **Colecistite:** hipocôndrio direito, Murphy.\n- **Gastroenterite:** cólica e diarreia.\n- **Cólica ureteral:** paciente **inquieto**.",
+        "zero": "1. Álcool + comida em excesso.\n2. Dor **em faixa** para o dorso, intensa e contínua.\n3. Posição fetal ou de prece.\n4. = **pancreatite aguda**.",
+        "banca": "Troca a posição antálgica (inquieto = cólica renal)."
+      }
     },
     {
       "id": "b15",
@@ -497,7 +567,12 @@
         "abdome agudo"
       ],
       "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "As outras sequências trocam os achados entre os quadros.",
+        "zero": "1. **Perfuração:** rigidez e **timpanismo sobre o fígado**.\n2. **Peritonite:** Blumberg, rigidez, RHA ausentes.\n3. **Obstrução:** distensão e **peristaltismo visível**.\n4. **Íleo:** distensão silenciosa e indolor.\n5. **Sangramento:** choque, palidez, melena.",
+        "banca": "Troca obstrução (peristaltismo visível) ↔ íleo (silêncio)."
+      }
     },
     {
       "id": "b16",
@@ -527,7 +602,12 @@
         "banco de questões",
         "palpação"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "- **Tumor de cólon / rim, volvo:** não são pulsáteis e expansivos.",
+        "zero": "1. Massa que **pulsa e expande** em todas as direções.\n2. Linha média, homem de 60 anos.\n3. = **aneurisma de aorta**.",
+        "banca": "Confunde pulsação transmitida (massa sobre a aorta) com aneurisma."
+      }
     },
     {
       "id": "b17",
@@ -561,7 +641,12 @@
         "banco de questões",
         "dor"
       ],
-      "referencia": "Banco de gastro"
+      "referencia": "Banco de gastro",
+      "duvidas": {
+        "erradas": "- **Colelitíase / diverticulose / pancreatite crônica:** não têm sopro nem medo de comer.\n- **Úlcera perfurada:** quadro agudo.",
+        "zero": "1. Dor que vem **30 min após comer**.\n2. O paciente passa a ter **medo de comer** (sitofobia).\n3. Emagrece.\n4. Cardiopata com **sopro abdominal**.\n5. = **angina abdominal** (isquemia mesentérica crônica).",
+        "banca": "Troca isquemia **crônica** (pós-prandial) por aguda."
+      }
     },
     {
       "id": "b18",
@@ -595,7 +680,12 @@
         "banco de questões",
         "dor"
       ],
-      "referencia": "Banco de gastro"
+      "referencia": "Banco de gastro",
+      "duvidas": {
+        "erradas": "- **Colelitíase / diverticulose / isquemia / perfuração:** não explicam esteatorreia + diabetes.",
+        "zero": "1. Álcool destrói o pâncreas aos poucos.\n2. Perde a parte **exócrina**: esteatorreia.\n3. Perde a parte **endócrina**: diabetes.\n4. = **pancreatite crônica**.",
+        "banca": "Troca pancreatite crônica por aguda."
+      }
     },
     {
       "id": "b19",
@@ -629,7 +719,12 @@
         "banco de questões",
         "pâncreas"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "Ascite pancreática, obstrução do colédoco, trombose da veia esplênica e úlcera **são** complicações.",
+        "zero": "1. O pâncreas inflamado afeta o que está perto: colédoco, veia esplênica, duodeno.\n2. Pode vazar suco (ascite).\n3. O pericárdio não é vizinho habitual.",
+        "banca": "Inclui derrame pericárdico como complicação habitual."
+      }
     },
     {
       "id": "q01",
@@ -661,7 +756,12 @@
         "apendicite"
       ],
       "referencia": "Figura da aula de digestivo",
-      "imagem": "img/semio/dig-obturador-psoas.jpg"
+      "imagem": "img/semio/dig-obturador-psoas.jpg",
+      "duvidas": {
+        "erradas": "- **Colecistite / pielonefrite:** outros sinais.\n- **Psoas:** é com **extensão** da coxa (retrocecal).",
+        "zero": "1. Flexão da coxa + **rotação interna** = manobra do **obturador**.\n2. Dor sugere apêndice **pélvico** irritando o obturador interno.\n3. Psoas = extensão da coxa (apêndice retrocecal).",
+        "banca": "Troca **obturador (rotação interna) ↔ psoas (extensão)**."
+      }
     },
     {
       "id": "q02",
@@ -690,7 +790,12 @@
               "correta": false
             }
           ],
-          "explicacao": "Dor **gradual** (horas) = inflamatório."
+          "explicacao": "Dor **gradual** (horas) = inflamatório.",
+          "duvidas": {
+            "erradas": "- **Perfurativo:** dor súbita, tábua.\n- **Vascular:** dor desproporcional.\n- **Hemorrágico:** sinais de choque.",
+            "zero": "1. Dor que se instala em **horas**, gradual.\n2. Esse padrão é **inflamatório**.",
+            "banca": "Troca gradual (inflamatório) por súbita (perfurativo)."
+          }
         },
         {
           "tipo": "multipla",
@@ -713,7 +818,12 @@
               "correta": false
             }
           ],
-          "explicacao": "Dor que migra e localiza na FID + anorexia + **Blumberg e Rovsing**. O corrimento obriga a considerar doença inflamatória pélvica: faça **toque vaginal** e **β-hCG**."
+          "explicacao": "Dor que migra e localiza na FID + anorexia + **Blumberg e Rovsing**. O corrimento obriga a considerar doença inflamatória pélvica: faça **toque vaginal** e **β-hCG**.",
+          "duvidas": {
+            "erradas": "- **Úlcera perfurada:** súbita, epigástrica, tábua.\n- **Cólica renal:** lombar, inquieto.\n- **Pancreatite:** dor em faixa.",
+            "zero": "1. Dor vaga que localiza na **FID**.\n2. Anorexia.\n3. **Blumberg e Rovsing** positivos.\n4. = **apendicite**.\n5. O corrimento obriga a pensar em DIP: toque vaginal e β-hCG.",
+            "banca": "Ignora o corrimento ou troca apendicite por DIP sem examinar."
+          }
         }
       ],
       "dificuldade": "medio",

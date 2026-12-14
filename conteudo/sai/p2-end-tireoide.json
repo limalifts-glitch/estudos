@@ -35,7 +35,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 145"
+      "referencia": "Prova P2 de SAI 145",
+      "duvidas": {
+        "erradas": "- **Tinel / Phalen:** túnel do carpo.\n- **Radial:** não pesquisa cálcio.",
+        "zero": "1. Tireoidectomia pode retirar as paratireoides.\n2. Hipocalcemia: formigamento e câimbras.\n3. **Trousseau** (manguito) e **Chvostek** (percussão do facial).",
+        "banca": "Troca Trousseau ↔ Tinel."
+      }
     },
     {
       "id": "b02",
@@ -71,7 +76,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 2021"
+      "referencia": "Prova P2 de SAI 2021",
+      "duvidas": {
+        "erradas": "- **(b)** percutir o facial é **Chvostek**.\n- **(c)** perda de peso e calor = **hiper**.\n- **(d)** linfonodo tem valor.\n- **(e)** Chvostek = **hipo**calcemia.",
+        "zero": "1. Paratireoides retiradas.\n2. Hipocalcemia.\n3. **Chvostek** positivo.",
+        "banca": "Troca hipo ↔ hipercalcemia."
+      }
     },
     {
       "id": "b03",
@@ -83,31 +93,56 @@
           "tipo": "certo_errado",
           "enunciado": "O tremor fino do hipertireoidismo é perceptível com os braços estendidos.",
           "resposta": true,
-          "explicacao": "Gabarito da questão."
+          "explicacao": "Gabarito da questão.",
+          "duvidas": {
+            "erradas": "**Certo.** O tremor fino do hiper se vê com os **braços estendidos**.",
+            "zero": "1. Estenda os braços e os dedos.\n2. Ponha uma folha de papel sobre a mão: o tremor fica visível.",
+            "banca": "Troca tremor fino por grosseiro."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A retração palpebral é caracterizada pelo retardo da pálpebra em acompanhar o movimento ocular.",
           "resposta": false,
-          "explicacao": "Mistura dois sinais: **retração** = pálpebra alta, olhar \"assustado\"; **retardo** ao olhar para baixo = **lid-lag (Graefe)**. Era a alternativa errada."
+          "explicacao": "Mistura dois sinais: **retração** = pálpebra alta, olhar \"assustado\"; **retardo** ao olhar para baixo = **lid-lag (Graefe)**. Era a alternativa errada.",
+          "duvidas": {
+            "erradas": "**Errado.** Mistura dois sinais: **retração** = pálpebra alta (olhar assustado); **retardo** ao olhar para baixo = **lid-lag** (Graefe).",
+            "zero": "1. Retração palpebral: a pálpebra superior fica alta, mostra a esclera.\n2. Lid-lag: ao olhar para baixo, a pálpebra demora a acompanhar.\n3. São sinais diferentes.",
+            "banca": "Junta retração e lid-lag como se fossem o mesmo."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Onicólise (unha de Plummer) é o afastamento da unha do leito.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** Onicólise (unha de Plummer) = unha descolando do leito.",
+            "zero": "1. No hipertireoidismo a unha se solta do leito, começando pela ponta.",
+            "banca": "Liga a unha de Plummer ao hipotireoidismo."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Sopro no leito tireoidiano reflete o aumento da vascularização (Graves).",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** Sopro tireoidiano = **hipervascularização** (Graves).",
+            "zero": "1. A tireoide estimulada recebe muito sangue.\n2. O fluxo turbulento faz sopro.",
+            "banca": "Atribui o sopro ao bócio nodular."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O sinal de Pemberton surge ao elevar os membros superiores, com pletora facial por compressão.",
           "resposta": true,
-          "explicacao": "Bócio mergulhante comprimindo a entrada do tórax."
+          "explicacao": "Bócio mergulhante comprimindo a entrada do tórax.",
+          "duvidas": {
+            "erradas": "**Certo.** Pemberton: pletora facial ao **elevar os braços** (bócio mergulhante).",
+            "zero": "1. Braços para cima estreitam a entrada do tórax.\n2. O bócio comprime as veias.\n3. A face fica vermelha.",
+            "banca": "Troca Pemberton por Chvostek."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",

@@ -34,7 +34,12 @@
       "dificuldade": "facil",
       "tags": [
         "dor"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Mecânica:** rigidez **curta** (< 30 min), piora com o uso.\n- **Neuropática:** queimação, choque.\n- **Referida:** dor de outro órgão.",
+        "zero": "1. Inflamação deixa a articulação rígida após o repouso.\n2. Rigidez matinal **> 60 min** que melhora com o movimento = **inflamatória**.\n3. < 30 min = não inflamatória.",
+        "banca": "Troca os tempos (30 ↔ 60 min)."
+      }
     },
     {
       "id": "q02",
@@ -62,7 +67,12 @@
       "dificuldade": "facil",
       "tags": [
         "padrão"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Mono:** 1.\n- **Poli:** 5 ou mais.\n- **Axial:** coluna e sacroilíacas.",
+        "zero": "1. **Mono** = 1 articulação.\n2. **Oligo** = 2 a 4.\n3. **Poli** = 5 ou mais.",
+        "banca": "Desloca o corte de oligo ↔ poli."
+      }
     },
     {
       "id": "q03",
@@ -90,7 +100,12 @@
       "dificuldade": "facil",
       "tags": [
         "padrão"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Aditivo:** novas articulações se somam às antigas (AR).\n- **Intermitente:** crises com intervalos livres (gota).\n- **Simétrico:** dos dois lados.",
+        "zero": "1. A artrite sai de uma articulação e vai para outra.\n2. A anterior melhora.\n3. = padrão **migratório** (febre reumática).",
+        "banca": "Troca **migratório ↔ aditivo**."
+      }
     },
     {
       "id": "q04",
@@ -118,7 +133,12 @@
       "dificuldade": "facil",
       "tags": [
         "lombalgia"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Mecânica:** melhora com repouso.\n- **Hérnia:** dor radicular.\n- **Fibromialgia:** dor difusa.",
+        "zero": "1. Jovem, início insidioso, > 3 meses.\n2. Acorda de madrugada.\n3. **Melhora com exercício**, não com repouso.\n4. Dor alternante nas nádegas.\n5. = lombalgia **inflamatória** (espondiloartrite).",
+        "banca": "Troca melhora com exercício ↔ com repouso."
+      }
     },
     {
       "id": "q05",
@@ -147,7 +167,12 @@
       "tags": [
         "lombalgia"
       ],
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **2 de 4:** é o critério de **Rudwaleit**.\n- **3 de 5 / 5 de 5:** não são os cortes.",
+        "zero": "1. ASAS tem 5 itens.\n2. **4 de 5** = lombalgia inflamatória.\n3. Calin também 4/5; Rudwaleit 2/4.",
+        "banca": "Troca ASAS ↔ Rudwaleit."
+      }
     },
     {
       "id": "q06",
@@ -175,7 +200,12 @@
       "dificuldade": "facil",
       "tags": [
         "fibromialgia"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Os outros mudam o número de pontos ou a pressão.",
+        "zero": "1. Critério clássico (ACR 1990).\n2. Pressionar 18 pontos com **4 kg/cm²**.\n3. Dor em **11 ou mais** = fibromialgia.",
+        "banca": "Troca **11 ↔ 8** pontos ou **4 ↔ 2** kg."
+      }
     },
     {
       "id": "q07",
@@ -203,7 +233,12 @@
       "dificuldade": "facil",
       "tags": [
         "exame"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "As outras inventam significados para a sigla.",
+        "zero": "1. GALS = *Gait, Arms, Legs, Spine*.\n2. **Marcha, braços, pernas e coluna**.\n3. Triagem rápida do aparelho locomotor.",
+        "banca": "Muda as palavras da sigla."
+      }
     },
     {
       "id": "q08",
@@ -215,31 +250,56 @@
           "tipo": "certo_errado",
           "enunciado": "Artralgia é dor articular com sinais inflamatórios.",
           "resposta": false,
-          "explicacao": "Isso é **artrite**; artralgia é só dor."
+          "explicacao": "Isso é **artrite**; artralgia é só dor.",
+          "duvidas": {
+            "erradas": "**Errado.** Dor **com** sinais inflamatórios é **artrite**; artralgia é só dor.",
+            "zero": "1. Artralgia = dor na articulação.\n2. Artrite = dor + calor, rubor, edema.",
+            "banca": "Troca **artralgia ↔ artrite**."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O tabagismo está associado à artrite reumatoide.",
           "resposta": true,
-          "explicacao": "Também a pior evolução."
+          "explicacao": "Também a pior evolução.",
+          "duvidas": {
+            "erradas": "**Certo.** Tabagismo se associa à **AR** e a pior evolução.",
+            "zero": "1. O fumo favorece a autoimunidade (anti-CCP).\n2. Piora a doença.",
+            "banca": "Liga o tabagismo à gota."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Baixa condição social é fator de pior prognóstico nas doenças reumáticas.",
           "resposta": true,
-          "explicacao": "Está na aula."
+          "explicacao": "Está na aula.",
+          "duvidas": {
+            "erradas": "**Certo.** Baixa condição social piora o prognóstico.",
+            "zero": "1. Menos acesso a tratamento e reabilitação.",
+            "banca": "Raramente trocado."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A dor da osteoartrite piora com o repouso e melhora com o uso.",
           "resposta": false,
-          "explicacao": "É **mecânica**: piora com o uso."
+          "explicacao": "É **mecânica**: piora com o uso.",
+          "duvidas": {
+            "erradas": "**Errado.** A dor da OA é **mecânica**: piora com o uso e melhora com repouso.",
+            "zero": "1. Cartilagem gasta dói ao ser usada.\n2. Repouso alivia.",
+            "banca": "Inverte uso ↔ repouso."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Epicondilite medial é a do golfista e a lateral, a do tenista.",
           "resposta": true,
-          "explicacao": "Rizartrose e tenossinovite: artesãos."
+          "explicacao": "Rizartrose e tenossinovite: artesãos.",
+          "duvidas": {
+            "erradas": "**Certo.** Epicondilite **medial** = golfista; **lateral** = tenista.",
+            "zero": "1. Lateral: extensores (backhand do tênis).\n2. Medial: flexores (golfe).",
+            "banca": "Troca medial ↔ lateral."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",

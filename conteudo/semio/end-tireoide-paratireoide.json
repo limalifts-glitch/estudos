@@ -39,7 +39,12 @@
         "prova semiologia",
         "hipocalcemia"
       ],
-      "referencia": "Prova de semiologia (gabarito oficial)"
+      "referencia": "Prova de semiologia (gabarito oficial)",
+      "duvidas": {
+        "erradas": "- **Tinel / reza invertida (Phalen):** túnel do carpo.\n- **Percussão do radial:** não pesquisa cálcio.",
+        "zero": "1. Na tireoidectomia as **paratireoides** podem ser retiradas ou lesadas.\n2. Sem PTH, o cálcio cai: **hipocalcemia**.\n3. Formigamento e câimbras.\n4. **Trousseau**: manguito inflado provoca espasmo da mão.",
+        "banca": "Troca **Trousseau ↔ Tinel**."
+      }
     },
     {
       "id": "b02",
@@ -77,7 +82,12 @@
         "hipocalcemia",
         "palavra trocada"
       ],
-      "referencia": "Prova de semiologia (gabarito oficial)"
+      "referencia": "Prova de semiologia (gabarito oficial)",
+      "duvidas": {
+        "erradas": "- **(b)** percussão do facial é **Chvostek**.\n- **(c)** perda de peso e calor são de **hiper**tireoidismo.\n- **(d)** linfonodos têm valor no câncer de tireoide.\n- **(e)** Chvostek indica **hipo**calcemia.",
+        "zero": "1. As paratireoides saíram junto.\n2. O cálcio cai.\n3. Formigamento em mãos e boca.\n4. **Chvostek**: percutir o facial faz o canto da boca contrair.",
+        "banca": "Troca **Chvostek ↔ Trousseau** e **hipo ↔ hiper**calcemia."
+      }
     },
     {
       "id": "b03",
@@ -89,31 +99,56 @@
           "tipo": "certo_errado",
           "enunciado": "No DM tipo 1, 100% dos pacientes são sintomáticos.",
           "resposta": true,
-          "explicacao": "A aula diz \"sintomas clássicos sempre presentes\"."
+          "explicacao": "A aula diz \"sintomas clássicos sempre presentes\".",
+          "duvidas": {
+            "erradas": "**Certo** (para a banca). A aula diz que no DM1 os sintomas clássicos estão sempre presentes.",
+            "zero": "1. No DM1 a insulina acaba.\n2. A glicemia sobe muito: poliúria, polidipsia, emagrecimento.\n3. Quase todos abrem com sintomas ou cetoacidose.",
+            "banca": "Coloca o DM2 no lugar (este pode ser assintomático)."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Bradicardia, psicose e tremor são sintomas característicos do hipotireoidismo primário.",
           "resposta": true,
-          "explicacao": "Gabarito oficial: **verdadeiro**. Atenção: bradicardia e psicose (\"loucura mixedematosa\") sim; **tremor** é bem mais típico do **hiper**. Marque como a banca."
+          "explicacao": "Gabarito oficial: **verdadeiro**. Atenção: bradicardia e psicose (\"loucura mixedematosa\") sim; **tremor** é bem mais típico do **hiper**. Marque como a banca.",
+          "duvidas": {
+            "erradas": "**Certo** pelo gabarito oficial. Bradicardia e psicose (\"loucura mixedematosa\") são do hipo; **tremor** é mais típico do **hiper**. Marque como a banca.",
+            "zero": "1. Hipotireoidismo deixa tudo lento: bradicardia.\n2. Pode haver psicose mixedematosa.\n3. O tremor fino clássico é do hipertireoidismo.",
+            "banca": "A troca esperada seria **bradicardia ↔ taquicardia**."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A pesquisa de retinopatia deve começar logo após o diagnóstico de DM tipo 2.",
           "resposta": true,
-          "explicacao": "No DM1, após ~5 anos."
+          "explicacao": "No DM1, após ~5 anos.",
+          "duvidas": {
+            "erradas": "**Certo.** No **DM2** a retinopatia é pesquisada **ao diagnóstico**; no DM1, após ~5 anos.",
+            "zero": "1. O DM2 fica anos sem diagnóstico.\n2. Pode já ter lesão ao ser descoberto.\n3. Por isso o fundo de olho é feito logo.",
+            "banca": "Troca **DM2 ↔ DM1** no momento do rastreio."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O sinal de Trousseau corresponde ao hipoparatireoidismo.",
           "resposta": true,
-          "explicacao": "Hipocalcemia."
+          "explicacao": "Hipocalcemia.",
+          "duvidas": {
+            "erradas": "**Certo.** Trousseau indica **hipocalcemia**, como no hipoparatireoidismo.",
+            "zero": "1. Sem PTH, o cálcio cai.\n2. O nervo fica excitável.\n3. O manguito provoca espasmo do carpo.",
+            "banca": "Liga Trousseau ao **hiper**paratireoidismo."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Nas lesões hipofisárias volumosas pode haver hemianopsia bitemporal.",
           "resposta": true,
-          "explicacao": "Compressão do quiasma."
+          "explicacao": "Compressão do quiasma.",
+          "duvidas": {
+            "erradas": "**Certo.** Lesão hipofisária grande comprime o **quiasma**: **hemianopsia bitemporal**.",
+            "zero": "1. O quiasma fica logo acima da hipófise.\n2. As fibras que cruzam no meio enxergam os campos temporais.\n3. Comprimidas: perde-se a visão dos dois lados de fora.",
+            "banca": "Troca **bitemporal ↔ homônima**."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -147,7 +182,12 @@
         "tireoide"
       ],
       "referencia": "Questão de prova (formulário corrigido)",
-      "imagem": "img/semio/end-unha.jpg"
+      "imagem": "img/semio/end-unha.jpg",
+      "duvidas": {
+        "erradas": "- **Hipotireoidismo:** dá o oposto (lentidão, pele seca, sem tremor).",
+        "zero": "1. Unhas de **Plummer** (onicólise), **tremor fino** e **lid-lag** (pálpebra atrasa ao olhar para baixo).\n2. São sinais de excesso de hormônio tireoidiano.\n3. = **hipertireoidismo**.",
+        "banca": "Troca **hiper ↔ hipo**."
+      }
     },
     {
       "id": "b05",
@@ -178,7 +218,12 @@
         "banco de questões",
         "Graves"
       ],
-      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
+      "duvidas": {
+        "erradas": "- **Bócio nodular tóxico:** doença de **Plummer**.\n- **Adenoma / adenocarcinoma:** não são Graves.",
+        "zero": "1. Graves é autoimune: o anticorpo estimula a tireoide toda.\n2. Ela cresce por igual: **bócio difuso**.\n3. Tríade: bócio difuso tóxico, oftalmopatia, mixedema pré-tibial.",
+        "banca": "Troca **difuso ↔ nodular** (Graves × Plummer)."
+      }
     },
     {
       "id": "b06",
@@ -212,7 +257,12 @@
         "banco de questões",
         "Graves"
       ],
-      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
+      "duvidas": {
+        "erradas": "Sopro tireoidiano, exoftalmia, unhas de Plummer e mixedema pré-tibial **são** de Graves.",
+        "zero": "1. Graves: tireoide hipervascularizada (sopro), olhos (exoftalmia), pele (mixedema pré-tibial), unhas.\n2. **Raynaud** é de colagenose (esclerodermia).",
+        "banca": "Inclui Raynaud entre os sinais."
+      }
     },
     {
       "id": "b07",
@@ -246,7 +296,12 @@
         "banco de questões",
         "Plummer"
       ],
-      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
+      "duvidas": {
+        "erradas": "Bócio, taquicardia, hipermetabolismo e agitação **existem** na doença de Plummer.",
+        "zero": "1. **Plummer** = bócio **nodular** tóxico: hipertireoidismo por nódulo.\n2. Não é autoimune.\n3. **Exoftalmia** é autoimune: só em **Graves**.",
+        "banca": "Coloca exoftalmia na doença de Plummer."
+      }
     },
     {
       "id": "b08",
@@ -281,7 +336,12 @@
         "exame"
       ],
       "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida (3 versões)",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "As outras trocam a posição, o número de mãos ou omitem a deglutição.",
+        "zero": "1. Paciente **sentado**.\n2. Examinador **atrás**, com as **duas mãos**.\n3. Pede-se para **engolir**: a tireoide sobe e passa sob os dedos.",
+        "banca": "Tira a deglutição da técnica."
+      }
     },
     {
       "id": "b09",
@@ -311,7 +371,12 @@
         "banco de questões",
         "hipotireoidismo"
       ],
-      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
+      "duvidas": {
+        "erradas": "- **Aguda / rápida:** o mixedema deixa a voz **grave** e a fala **lenta**.",
+        "zero": "1. No hipotireoidismo, glicosaminoglicanos infiltram as pregas vocais.\n2. A voz fica **grave e rouca**.\n3. Tudo fica lento, inclusive a fala.",
+        "banca": "Troca **lenta ↔ rápida**."
+      }
     },
     {
       "id": "b10",
@@ -345,7 +410,12 @@
         "banco de questões",
         "hipotireoidismo"
       ],
-      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida; duas versões unificadas"
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida; duas versões unificadas",
+      "duvidas": {
+        "erradas": "- **Cegueira:** não tem relação.\n- **Sinal de hiper:** é do hipo (e da hanseníase).\n- **Hipertricose auricular:** pelo a mais, não a menos.",
+        "zero": "1. **Madarose** = perda de pelos das sobrancelhas (ou cílios).\n2. No hipotireoidismo, cai o **terço lateral** da sobrancelha.\n3. Também ocorre na hanseníase.",
+        "banca": "Liga madarose ao **hiper**tireoidismo."
+      }
     },
     {
       "id": "b11",
@@ -379,7 +449,12 @@
         "banco de questões",
         "hipotireoidismo"
       ],
-      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
+      "duvidas": {
+        "erradas": "Ausência de reflexos, bradicardia e diarreia não são o que a macroglossia sugere.",
+        "zero": "1. Língua grande = infiltração.\n2. No **mixedema** (hipotireoidismo) há infiltração dos tecidos.\n3. Também na acromegalia e na amiloidose.",
+        "banca": "Liga macroglossia ao hipertireoidismo."
+      }
     },
     {
       "id": "b12",
@@ -414,7 +489,12 @@
         "hipotireoidismo",
         "palavra trocada"
       ],
-      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
+      "duvidas": {
+        "erradas": "Letargia, inapetência, pele seca e ganho de peso **são** do hipotireoidismo.",
+        "zero": "1. Hipotireoidismo: metabolismo lento.\n2. Produz menos calor.\n3. O paciente sente **frio**.",
+        "banca": "Troca **frio ↔ calor**."
+      }
     },
     {
       "id": "b13",
@@ -448,7 +528,12 @@
         "banco de questões",
         "hipocalcemia"
       ],
-      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida"
+      "referencia": "Banco de endócrino (respostas de IA no arquivo); conferida",
+      "duvidas": {
+        "erradas": "- **Potássio / sódio / acidose:** não explicam parestesia perioral, câimbra e laringoespasmo após tireoidectomia.",
+        "zero": "1. Tireoidectomia pode retirar as paratireoides.\n2. Cai o cálcio.\n3. Músculo e nervo ficam excitáveis: parestesia, câimbra, **laringoespasmo**.\n4. = **hipocalcemia**.",
+        "banca": "Troca **hipocalcemia ↔ hipopotassemia**."
+      }
     },
     {
       "id": "q01",
@@ -476,7 +561,12 @@
       "dificuldade": "facil",
       "tags": [
         "bócio"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Chvostek / Trousseau:** hipocalcemia.\n- **Plummer:** unha do hipertireoidismo.",
+        "zero": "1. Bócio que desce para o tórax (mergulhante).\n2. Ao elevar os braços, a entrada do tórax estreita.\n3. As veias do pescoço são comprimidas: face **pletórica**.\n4. = sinal de **Pemberton**.",
+        "banca": "Troca Pemberton por Chvostek."
+      }
     },
     {
       "id": "q02",
@@ -505,7 +595,12 @@
               "correta": false
             }
           ],
-          "explicacao": "Peso ↓ com apetite ↑ = hiper."
+          "explicacao": "Peso ↓ com apetite ↑ = hiper.",
+          "duvidas": {
+            "erradas": "- **(a)** está invertido.\n- **(c)** B é hipo.\n- **(d)** não é diabetes nem Cushing.",
+            "zero": "1. **A**: calor, sudorese, **perde peso comendo mais**, tremor = **hiper**.\n2. **B**: lentidão, ganho de peso, pele fria, edema periorbitário = **hipo**.",
+            "banca": "Inverte hiper ↔ hipo."
+          }
         },
         {
           "tipo": "multipla",
@@ -528,7 +623,12 @@
               "correta": false
             }
           ],
-          "explicacao": "Acúmulo de **glicosaminoglicanos**."
+          "explicacao": "Acúmulo de **glicosaminoglicanos**.",
+          "duvidas": {
+            "erradas": "- **Mole e depressível:** é o edema comum (cacifo).\n- **Inflamatório / filariose:** outras causas.",
+            "zero": "1. No hipotireoidismo acumulam **glicosaminoglicanos** na pele.\n2. Eles prendem água em gel.\n3. O edema **não deixa cacifo**: mixedema.",
+            "banca": "Diz que o mixedema é depressível."
+          }
         }
       ],
       "dificuldade": "medio",

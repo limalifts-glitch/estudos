@@ -35,7 +35,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Provas P2 de SAI 145 e 2022"
+      "referencia": "Provas P2 de SAI 145 e 2022",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; as outras descrevem a técnica correta.",
+        "zero": "1. A mão em garra (Mathieu) é feita com o paciente em **decúbito dorsal**.\n2. Examinador à direita, voltado para os pés.\n3. Decúbito lateral esquerdo **não** ajuda.",
+        "banca": "Troca **dorsal** por **lateral esquerdo**."
+      }
     },
     {
       "id": "b02",
@@ -65,7 +70,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 146"
+      "referencia": "Prova P2 de SAI 146",
+      "duvidas": {
+        "erradas": "Lombar, periumbilical e coxa estão fora do território da cava superior.",
+        "zero": "1. Aranha vascular = excesso de estrógeno.\n2. Território da **veia cava superior**: face, pescoço, tórax, **ombros**, braços.",
+        "banca": "Coloca a aranha em membros inferiores ou abdome."
+      }
     },
     {
       "id": "b03",
@@ -99,7 +109,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 145"
+      "referencia": "Prova P2 de SAI 145",
+      "duvidas": {
+        "erradas": "Asterixis, ascite, eritema palmar e ginecomastia **são** estigmas.",
+        "zero": "1. Estigmas: encefalopatia, hipertensão portal, hiperestrogenismo.\n2. **Cianose** é cardiopulmonar.",
+        "banca": "Coloca cianose como estigma."
+      }
     },
     {
       "id": "b04",
@@ -129,7 +144,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Provas P2 de SAI 154 e 155"
+      "referencia": "Provas P2 de SAI 154 e 155",
+      "duvidas": {
+        "erradas": "- **Ascite:** hipertensão portal e albumina baixa.\n- **Leuconíquia:** albumina baixa.\n- **Asterixis:** encefalopatia.",
+        "zero": "1. O fígado depura estrógeno.\n2. Fígado doente: estrógeno sobra.\n3. **Aranhas vasculares**, eritema palmar, ginecomastia, atrofia testicular.",
+        "banca": "Liga leuconíquia ao estrógeno."
+      }
     },
     {
       "id": "b05",
@@ -162,7 +182,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Provas P2 de SAI 154 e 155"
+      "referencia": "Provas P2 de SAI 154 e 155",
+      "duvidas": {
+        "erradas": "- **Piparote:** só volumosa.\n- **Skoda:** ascite × cisto.\n- **Rechaço:** ascite volumosa.",
+        "zero": "1. Ascite pequena a média: o líquido muda de lugar com o decúbito.\n2. A macicez **muda** ao virar o paciente.\n3. = **macicez móvel**.",
+        "banca": "Coloca o piparote para ascite pequena."
+      }
     },
     {
       "id": "b06",
@@ -197,7 +222,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Provas P2 de SAI 147 e 2022"
+      "referencia": "Provas P2 de SAI 147 e 2022",
+      "duvidas": {
+        "erradas": "- **(a)** rechaço é para ascite volumosa.\n- **(c)** epigástrio **timpânico**.\n- **(d)** a macicez móvel é a indicada na pequena a média.",
+        "zero": "1. Ascite: líquido nos flancos, macicez nos flancos (concavidade para **cima**).\n2. Cisto: massa central (concavidade para **baixo**).\n3. **Skoda** diferencia os dois.",
+        "banca": "Diz que o epigástrio é maciço."
+      }
     },
     {
       "id": "b07",
@@ -227,7 +257,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 157"
+      "referencia": "Prova P2 de SAI 157",
+      "duvidas": {
+        "erradas": "- **(a)** fígado rebaixado é palpável sem estar aumentado.\n- **(c)** a USG não é obrigatória.\n- **(d)** rechaço é para ascite.",
+        "zero": "1. No enfisema o pulmão empurra o fígado para baixo.\n2. A borda passa do rebordo, mas o fígado é normal.\n3. O que define tamanho é a **altura**: **hepatimetria** (limite superior + borda inferior).",
+        "banca": "Diz que borda palpável = hepatomegalia."
+      }
     },
     {
       "id": "b08",
@@ -257,7 +292,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 157 (adaptada)"
+      "referencia": "Prova P2 de SAI 157 (adaptada)",
+      "duvidas": {
+        "erradas": "- **Ascite volumosa:** flancos **maciços**, centro timpânico.\n- **Obesidade / meteorismo:** não dão macicez central.",
+        "zero": "1. Na ascite o líquido vai para os flancos.\n2. Aqui é o contrário: **centro maciço**, flancos timpânicos.\n3. Uma massa central empurra as alças para os lados.\n4. = **cisto ovariano gigante** (piparote dá falso-positivo).",
+        "banca": "Inverte a posição da macicez."
+      }
     }
   ],
   "flashcards": []

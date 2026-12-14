@@ -35,7 +35,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 145"
+      "referencia": "Prova P2 de SAI 145",
+      "duvidas": {
+        "erradas": "- **Blumberg:** irritação peritoneal.\n- **Mathieu / hepatimetria:** fígado.",
+        "zero": "1. Irradiação para a escápula direita = **vesícula**.\n2. **Murphy**: compressão do ponto cístico na inspiração.",
+        "banca": "Troca Murphy ↔ Blumberg."
+      }
     },
     {
       "id": "b02",
@@ -65,7 +70,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 146"
+      "referencia": "Prova P2 de SAI 146",
+      "duvidas": {
+        "erradas": "- **Ectópica:** sangue irrita menos.\n- **Trombose mesentérica:** dor desproporcional ao exame.\n- **Apendicite perfurada:** menos que o suco gástrico.",
+        "zero": "1. Suco gástrico = peritonite **química**.\n2. Dá o **abdome em tábua**.\n3. Idoso e sangue irritam menos.",
+        "banca": "Coloca a idosa com isquemia como a de maior irritação."
+      }
     },
     {
       "id": "b03",
@@ -99,7 +109,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 147"
+      "referencia": "Prova P2 de SAI 147",
+      "duvidas": {
+        "erradas": "- **Ectópica, colecistite, apendicite, pancreatite:** não dão pneumoperitônio súbito com tábua.",
+        "zero": "1. Dor súbita + tábua = perfuração.\n2. O ar livre ocupa o espaço sobre o fígado.\n3. Some a macicez hepática (**Jobert**).",
+        "banca": "Troca súbita por gradual."
+      }
     },
     {
       "id": "b04",
@@ -133,7 +148,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Provas P2 de SAI 147 e 2022"
+      "referencia": "Provas P2 de SAI 147 e 2022",
+      "duvidas": {
+        "erradas": "- **Pâncreas:** dorso em faixa.\n- **Diafragma:** ombro.\n- **Ureter:** virilha e genitais.",
+        "zero": "1. Vesícula → ponta da **escápula direita**.\n2. Diafragma → ombro.\n3. Pâncreas → dorso.",
+        "banca": "Troca os destinos da irradiação."
+      }
     },
     {
       "id": "b05",
@@ -163,7 +183,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 156"
+      "referencia": "Prova P2 de SAI 156",
+      "duvidas": {
+        "erradas": "- **À esquerda / decúbito lateral / atrás:** não é a posição da aula.",
+        "zero": "1. Paciente em decúbito dorsal.\n2. Braços e pernas **estendidos e relaxados** (como pede a aula).\n3. Examinador à **direita**.",
+        "banca": "Troca o lado do examinador."
+      }
     },
     {
       "id": "b06",
@@ -197,7 +222,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 151"
+      "referencia": "Prova P2 de SAI 151",
+      "duvidas": {
+        "erradas": "- **(a)** Blumberg **não** é específico.\n- **(b)** Rovsing não substitui Blumberg.\n- **(d)/(e)** Murphy e Traube são outras coisas.",
+        "zero": "1. Blumberg = peritônio irritado, de qualquer causa.\n2. Para pensar em apendicite, somam-se **psoas** e **obturador**.",
+        "banca": "Diz que Blumberg é **específico** de apendicite."
+      }
     }
   ],
   "flashcards": []

@@ -17,43 +17,78 @@
           "tipo": "certo_errado",
           "enunciado": "O edema duro, inelástico, assimétrico, em área endêmica de filariose, é linfedema.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** Edema duro, inelástico e assimétrico em área de filariose = **linfedema**.",
+            "zero": "1. Obstrução linfática.\n2. Proteína acumula e fibrosa.\n3. Edema duro.",
+            "banca": "Troca por edema venoso."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Na trombose do tronco braquiocefálico direito por cateter, a circulação colateral drena para a cava superior via cava inferior.",
           "resposta": false,
-          "explicacao": "O fluxo vai do tórax para o **abdome** (rumo à cava **inferior**)."
+          "explicacao": "O fluxo vai do tórax para o **abdome** (rumo à cava **inferior**).",
+          "duvidas": {
+            "erradas": "**Errado** pelo gabarito. Os materiais divergem na explicação do caminho exato das colaterais; o ponto cobrado é que a frase está falsa.",
+            "zero": "1. Obstruída a veia, o sangue busca colaterais.\n2. Na trombose do braquiocefálico as colaterais aparecem no tórax.\n3. Memorize: a frase da prova foi considerada falsa.",
+            "banca": "Inverte o sentido do fluxo colateral."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Na insuficiência cardíaca pode haver edema periférico bilateral e simétrico, ascite e derrame pleural.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** IC pode dar edema bilateral, ascite e derrame pleural.",
+            "zero": "1. Pressão venosa alta em todo o corpo.",
+            "banca": "Diz que o edema da IC é unilateral."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O edema nefrogênico é periorbitário e matinal.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** Edema **nefrogênico** é **periorbitário e matinal**.",
+            "zero": "1. Deitado a noite toda, o líquido vai para o tecido frouxo da face.\n2. De manhã: pálpebras inchadas.",
+            "banca": "Diz que o edema renal é vespertino em membros inferiores (isso é cardíaco)."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Na ascite da cirrose podem coexistir ginecomastia, eritema palmar e telangiectasias.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** Na cirrose com ascite coexistem ginecomastia, eritema palmar e telangiectasias.",
+            "zero": "1. Hipertensão portal: ascite.\n2. Hiperestrogenismo: ginecomastia, eritema, aranhas.",
+            "banca": "Raramente trocado."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Na obstrução do tronco braquiocefálico direito, há colaterais nos dois hemitórax com fluxo para o membro superior contralateral.",
           "resposta": false,
-          "explicacao": "O fluxo vai para baixo (sistema da cava inferior)."
+          "explicacao": "O fluxo vai para baixo (sistema da cava inferior).",
+          "duvidas": {
+            "erradas": "**Errado** pelo gabarito. Colaterais com fluxo para o membro superior contralateral não é o padrão cobrado.",
+            "zero": "1. O sangue obstruído busca colaterais na parede do tórax.\n2. A frase sobre o membro contralateral foi considerada falsa.",
+            "banca": "Muda o destino do fluxo colateral."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A febre recorrente é muito frequente na malária, e febre em dias alternados é a febre terçã.",
           "resposta": false,
-          "explicacao": "O gabarito deu **F** nas duas provas: terçã é febre **intermitente** em dias alternados; \"recorrente\" é outro padrão (borrelioses)."
+          "explicacao": "O gabarito deu **F** nas duas provas: terçã é febre **intermitente** em dias alternados; \"recorrente\" é outro padrão (borrelioses).",
+          "duvidas": {
+            "erradas": "**Errado.** Terçã é febre **intermitente** em dias alternados; recorrente é outro padrão (borrelioses).",
+            "zero": "1. Intermitente: sobe e volta a normal (malária).\n2. Recorrente: dias de febre e dias sem febre (borreliose, Hodgkin).",
+            "banca": "Troca intermitente ↔ recorrente."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -93,7 +128,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 2022"
+      "referencia": "Prova P2 de SAI 2022",
+      "duvidas": {
+        "erradas": "- **(a)** sem recanalização o fluxo é **tórax → abdome**.\n- **(b)** a veia umbilical recanalizada não fica endurecida.\n- **(d)** Mönckeberg calcifica a média **sem estreitar** a luz.",
+        "zero": "1. Na arteriosclerose a parede da artéria endurece.\n2. Fica irregular e tortuosa.\n3. Palpa-se uma artéria em \"traqueia de passarinho\".",
+        "banca": "Diz que Mönckeberg estreita a luz."
+      }
     },
     {
       "id": "b03",
@@ -123,7 +163,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 151"
+      "referencia": "Prova P2 de SAI 151",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; são corretas: intensidade variável, definição de remitente e de recorrente.",
+        "zero": "1. Obstrução da **cava superior**: o sangue de cima não desce pela cava.\n2. Ele desce pela parede do tórax até o sistema da cava **inferior**.\n3. O fluxo é **descendente** (tórax → abdome).",
+        "banca": "Inverte o sentido para **ascendente**."
+      }
     }
   ],
   "flashcards": []

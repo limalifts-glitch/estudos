@@ -36,7 +36,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Questões antigas (3ª prova, turma 144)"
+      "referencia": "Questões antigas (3ª prova, turma 144)",
+      "duvidas": {
+        "erradas": "- **Homans:** TVP.\n- **Janeway / Osler:** endocardite.",
+        "zero": "1. Pancreatite necro-hemorrágica: sangue retroperitoneal.\n2. No **umbigo**: **Cullen**.\n3. Nos flancos: Grey-Turner.",
+        "banca": "Troca **Cullen ↔ Grey-Turner**."
+      }
     },
     {
       "id": "b02",
@@ -66,7 +71,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Questões antigas (3ª prova, turma 144)"
+      "referencia": "Questões antigas (3ª prova, turma 144)",
+      "duvidas": {
+        "erradas": "As outras trocam um sinal (cianose), o lado (esquerdo) ou a doença (colecistite, pancreatite).",
+        "zero": "1. Dor no hipocôndrio direito.\n2. **Icterícia**.\n3. **Febre com calafrios**.\n4. = **colangite** (tríade de Charcot).",
+        "banca": "Liga a tríade à colecistite."
+      }
     },
     {
       "id": "b03",
@@ -96,7 +106,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Questões antigas (3ª prova, turma 144)"
+      "referencia": "Questões antigas (3ª prova, turma 144)",
+      "duvidas": {
+        "erradas": "- **Gástrica:** não dá colestase com vesícula palpável.\n- **Metástases:** fígado nodular, não vesícula distendida.\n- **Colecistite:** dolorosa e febril.",
+        "zero": "1. Icterícia progressiva, prurido, emagrecimento.\n2. Vesícula palpável **indolor**.\n3. Obstrução **abaixo do cístico**.\n4. = tumor da **cabeça do pâncreas** ou da via biliar distal.",
+        "banca": "Coloca coledocolitíase como causa."
+      }
     },
     {
       "id": "b04",
@@ -127,7 +142,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Questões antigas (3ª prova, turma 144)"
+      "referencia": "Questões antigas (3ª prova, turma 144)",
+      "duvidas": {
+        "erradas": "- **Varizes:** 2ª causa.\n- **Mallory-Weiss / neoplasia:** menos comuns.",
+        "zero": "1. 1ª causa de HDA: **úlcera péptica**.\n2. 2ª: varizes (1ª no cirrótico).",
+        "banca": "Troca a ordem."
+      }
     },
     {
       "id": "b05",
@@ -157,7 +177,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Questões antigas (3ª prova, turma 144)"
+      "referencia": "Questões antigas (3ª prova, turma 144)",
+      "duvidas": {
+        "erradas": "- **Colecistite:** hipocôndrio direito.\n- **Gastroenterite:** cólica e diarreia.\n- **Cólica ureteral:** inquieto.",
+        "zero": "1. Álcool + comida gordurosa.\n2. Dor **em faixa**, contínua.\n3. Posição fetal.\n4. Defesa **sem** contratura (pâncreas é retroperitoneal).\n5. = **pancreatite aguda**.",
+        "banca": "Coloca contratura (tábua) na pancreatite."
+      }
     },
     {
       "id": "b06",
@@ -187,7 +212,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Questões antigas (3ª prova, turma 144)"
+      "referencia": "Questões antigas (3ª prova, turma 144)",
+      "duvidas": {
+        "erradas": "- **Colelitíase / diverticulose / pancreatite crônica:** sem sopro nem relação tão clara com a digestão.",
+        "zero": "1. Aterosclerose das mesentéricas.\n2. A digestão pede mais sangue: dor **30 min após comer**.\n3. Medo de comer, emagrecimento, sopro.\n4. = **angina abdominal**.",
+        "banca": "Troca crônica por aguda."
+      }
     },
     {
       "id": "b07",
@@ -217,7 +247,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Questões antigas (3ª prova, turma 144)"
+      "referencia": "Questões antigas (3ª prova, turma 144)",
+      "duvidas": {
+        "erradas": "- **Úlcera perfurada:** aguda.\n- **Isquemia:** dor pós-prandial com sopro.\n- **Colelitíase:** cólica biliar.",
+        "zero": "1. Alcoolista.\n2. Dor episódica + **esteatorreia** (exócrino) + **diabetes** (endócrino).\n3. = **pancreatite crônica**.",
+        "banca": "Troca crônica por aguda."
+      }
     },
     {
       "id": "b08",
@@ -247,7 +282,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Questões antigas (3ª prova, turma 144)"
+      "referencia": "Questões antigas (3ª prova, turma 144)",
+      "duvidas": {
+        "erradas": "- **Diarreia:** RHA aumentados, não metálicos.\n- **Íleo / peritonite:** RHA **ausentes**.",
+        "zero": "1. A alça luta contra o obstáculo.\n2. Sons **metálicos**.\n3. = obstrução mecânica.",
+        "banca": "Liga sons metálicos ao íleo paralítico."
+      }
     },
     {
       "id": "b09",
@@ -279,7 +319,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Questões antigas (3ª prova, turma 144)"
+      "referencia": "Questões antigas (3ª prova, turma 144)",
+      "duvidas": {
+        "erradas": "- **Shigelose / amebíase:** invasivas.\n- **Lactose:** osmótica.",
+        "zero": "1. A toxina colérica faz o intestino **secretar**.\n2. Persiste **em jejum**.\n3. Fezes em água de arroz.",
+        "banca": "Troca secretora ↔ osmótica."
+      }
     },
     {
       "id": "b10",
@@ -309,7 +354,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Questões antigas (3ª prova, turma 144)"
+      "referencia": "Questões antigas (3ª prova, turma 144)",
+      "duvidas": {
+        "erradas": "Doença inflamatória, colite colagenosa e celíaca são menos frequentes.",
+        "zero": "1. A mais comum é a **funcional**.\n2. **Intestino irritável**: sem sangue, sem despertar noturno, sem emagrecimento.",
+        "banca": "Coloca doença inflamatória como a mais frequente."
+      }
     },
     {
       "id": "b11",
@@ -339,7 +389,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Questões antigas (3ª prova, turma 144)"
+      "referencia": "Questões antigas (3ª prova, turma 144)",
+      "duvidas": {
+        "erradas": "- **Hemólise:** sem prurido nem colúria.\n- **Toda bilirrubina:** não causa prurido.\n- **Carotenemia:** sem icterícia de esclera.",
+        "zero": "1. Colestase: sais biliares na pele.\n2. Sais biliares coçam.\n3. Prurido = **colestase**.",
+        "banca": "Atribui o prurido à bilirrubina."
+      }
     },
     {
       "id": "b12",
@@ -373,7 +428,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Questões antigas (3ª prova, turma 144)"
+      "referencia": "Questões antigas (3ª prova, turma 144)",
+      "duvidas": {
+        "erradas": "Estômago, bulbo, íleo e jejuno distal não são o limite.",
+        "zero": "1. HDA = acima do **ângulo de Treitz**.\n2. Hematêmese só ocorre em HDA.",
+        "banca": "Troca Treitz por piloro."
+      }
     },
     {
       "id": "b13",
@@ -385,31 +445,56 @@
           "tipo": "certo_errado",
           "enunciado": "Úlcera perfurada: rigidez, RHA diminuídos e timpanismo supra-hepático.",
           "resposta": true,
-          "explicacao": "Pneumoperitônio."
+          "explicacao": "Pneumoperitônio.",
+          "duvidas": {
+            "erradas": "**Certo.** Perfuração: rigidez, RHA diminuídos e **timpanismo sobre o fígado** (pneumoperitônio).",
+            "zero": "1. Ar livre sobe e fica sobre o fígado.\n2. Some a macicez hepática.",
+            "banca": "Troca timpanismo por macicez."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Obstrução intestinal: distensão intensa, peristaltismo visível, dor difusa sem Blumberg.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** Obstrução: distensão, **peristaltismo visível**, dor difusa sem Blumberg.",
+            "zero": "1. O intestino luta: ondas visíveis.\n2. Sem peritonite no início: sem Blumberg.",
+            "banca": "Coloca Blumberg na obstrução inicial."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Íleo paralítico: distensão, RHA aumentados e dor localizada.",
           "resposta": false,
-          "explicacao": "RHA **ausentes**, sem dor localizada."
+          "explicacao": "RHA **ausentes**, sem dor localizada.",
+          "duvidas": {
+            "erradas": "**Errado.** No íleo paralítico os RHA estão **ausentes** e não há dor localizada.",
+            "zero": "1. Íleo = intestino parado.\n2. Sem movimento, sem ruído.\n3. Distensão silenciosa e indolor.",
+            "banca": "Coloca RHA **aumentados** no íleo."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Sangramento digestivo grave: choque, palidez e melena.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** Sangramento grave: choque, palidez e melena.",
+            "zero": "1. Perda de sangue = choque e palidez.\n2. Sangue digerido = melena.",
+            "banca": "Raramente trocado."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Peritonite: RHA ausentes, dor à tosse, Blumberg, rigidez ou defesa.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** Peritonite: RHA ausentes, dor à tosse, Blumberg, rigidez ou defesa.",
+            "zero": "1. Peritônio inflamado dói a qualquer movimento.\n2. O intestino para (RHA ausentes).",
+            "banca": "Coloca RHA aumentados."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",

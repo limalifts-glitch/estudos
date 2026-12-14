@@ -39,7 +39,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 146"
+      "referencia": "Prova P2 de SAI 146",
+      "duvidas": {
+        "erradas": "- **(b)** diapasão = **vibratória**.\n- **(c)** as queixas são **neuropáticas**.\n- **(d)** deformidades = **neuropatia**.\n- **(e)** o neuropático é **quente**.",
+        "zero": "1. Queixas noturnas de formigamento = neuropatia.\n2. Monofilamento de 10 g = sensibilidade **protetora**.\n3. Quem não sente tem risco de úlcera.",
+        "banca": "Troca neuropático ↔ vascular."
+      }
     },
     {
       "id": "b02",
@@ -73,7 +78,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 155"
+      "referencia": "Prova P2 de SAI 155",
+      "duvidas": {
+        "erradas": "- **(a)** pele fria e pulso fraco = **vascular**.\n- **(b)/(d)** Trousseau e Chvostek = **hipocalcemia**.\n- **(e)** Charcot é **neuropático**.",
+        "zero": "1. Pés sem pelos, tendões retraídos.\n2. Sensibilidade dolorosa e vibratória diminuída **em bota**.\n3. = **polineuropatia diabética**.",
+        "banca": "Troca o achado vascular pelo neuropático."
+      }
     },
     {
       "id": "b03",
@@ -103,7 +113,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Questões antigas (3ª prova, turma 144)"
+      "referencia": "Questões antigas (3ª prova, turma 144)",
+      "duvidas": {
+        "erradas": "- **Visceral:** autonômica.\n- **Macro/microvasculopatia:** não tiram a sensibilidade.",
+        "zero": "1. Perder o chinelo sem perceber.\n2. = perda da sensibilidade protetora e da propriocepção.\n3. **Neuropatia periférica**.",
+        "banca": "Liga à vasculopatia."
+      }
     },
     {
       "id": "b04",
@@ -115,25 +130,45 @@
           "tipo": "certo_errado",
           "enunciado": "No DM1, praticamente todos os pacientes são sintomáticos.",
           "resposta": true,
-          "explicacao": "O gabarito deu V (\"100%\"); na prática, quase todos abrem com sintomas ou cetoacidose."
+          "explicacao": "O gabarito deu V (\"100%\"); na prática, quase todos abrem com sintomas ou cetoacidose.",
+          "duvidas": {
+            "erradas": "**Certo** (para a banca). No DM1 praticamente todos abrem com sintomas ou cetoacidose.",
+            "zero": "1. Falta absoluta de insulina = sintomas intensos.",
+            "banca": "Coloca o DM2 no lugar."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A pesquisa de retinopatia deve começar logo no diagnóstico do DM2.",
           "resposta": true,
-          "explicacao": "O DM2 já pode ter lesões ao diagnóstico. No DM1, após 5 anos."
+          "explicacao": "O DM2 já pode ter lesões ao diagnóstico. No DM1, após 5 anos.",
+          "duvidas": {
+            "erradas": "**Certo.** No DM2 a retinopatia é pesquisada **ao diagnóstico**; no DM1, após 5 anos.",
+            "zero": "1. O DM2 é descoberto tarde.\n2. Pode já ter lesão.",
+            "banca": "Troca DM2 ↔ DM1."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O sinal de Trousseau corresponde ao hipoparatireoidismo.",
           "resposta": true,
-          "explicacao": "Hipocalcemia."
+          "explicacao": "Hipocalcemia.",
+          "duvidas": {
+            "erradas": "**Certo.** Trousseau = **hipocalcemia** (hipoparatireoidismo).",
+            "zero": "1. Sem PTH, o cálcio cai.\n2. O manguito provoca espasmo do carpo.",
+            "banca": "Liga ao hiperparatireoidismo."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Lesões hipofisárias grandes podem dar hemianopsia bitemporal.",
           "resposta": true,
-          "explicacao": "Compressão do quiasma."
+          "explicacao": "Compressão do quiasma.",
+          "duvidas": {
+            "erradas": "**Certo.** Lesões grandes da hipófise comprimem o quiasma: **hemianopsia bitemporal**.",
+            "zero": "1. O quiasma fica acima da hipófise.\n2. As fibras que cruzam levam os campos temporais.",
+            "banca": "Troca bitemporal ↔ homônima."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",

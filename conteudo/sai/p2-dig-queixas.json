@@ -35,7 +35,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 145"
+      "referencia": "Prova P2 de SAI 145",
+      "duvidas": {
+        "erradas": "- **Disenteria:** muco, sangue e tenesmo.\n- **Carboidratos:** fezes ácidas, explosivas.\n- **Invasiva:** sangue e febre.",
+        "zero": "1. Fezes brilhantes e pegajosas que **boiam** = gordura.\n2. **Esteatorreia**.\n3. Má absorção ou pancreatite crônica.",
+        "banca": "Troca **esteatorreia ↔ disenteria**."
+      }
     },
     {
       "id": "b02",
@@ -65,7 +70,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Provas P2 de SAI 146 e 157"
+      "referencia": "Provas P2 de SAI 146 e 157",
+      "duvidas": {
+        "erradas": "- **Regurgitação:** volta de conteúdo.\n- **Odinofagia:** dor ao engolir.\n- **Disfagia:** dificuldade de engolir.",
+        "zero": "1. Bolo na garganta o tempo todo.\n2. **Não atrapalha engolir**.\n3. **Globo faríngeo**.",
+        "banca": "Tira o \"não atrapalha engolir\"."
+      }
     },
     {
       "id": "b03",
@@ -96,7 +106,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 146"
+      "referencia": "Prova P2 de SAI 146",
+      "duvidas": {
+        "erradas": "- **Alta:** grande volume.\n- **Malabsortiva:** grande volume, sem sangue.\n- **Funcional:** não acorda nem sangra.",
+        "zero": "1. Pequeno volume + muitas vezes + tenesmo = **baixa**.\n2. Sangue + despertar noturno = **inflamatória**.",
+        "banca": "Troca **alta ↔ baixa**."
+      }
     },
     {
       "id": "b04",
@@ -130,7 +145,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 147"
+      "referencia": "Prova P2 de SAI 147",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; as outras são verdadeiras sobre regurgitação e vômito.",
+        "zero": "1. O conteúdo regurgitado pode vir do estômago.\n2. O refluxo gastroesofágico é **ácido**.\n3. O que define regurgitação é a ausência de esforço.",
+        "banca": "Diz que a regurgitação não é ácida."
+      }
     },
     {
       "id": "b05",
@@ -160,7 +180,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Provas P2 de SAI 154 e 155"
+      "referencia": "Provas P2 de SAI 154 e 155",
+      "duvidas": {
+        "erradas": "- **Cor / horário:** não distinguem.\n- **Ácido no vômito:** a regurgitação também pode ser ácida.",
+        "zero": "1. Vômito tem **náusea** e **esforço** (contração abdominal).\n2. Regurgitação **não tem** nenhum dos dois.",
+        "banca": "Usa a presença de ácido como diferença."
+      }
     },
     {
       "id": "b06",
@@ -190,7 +215,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Provas P2 de SAI 154, 155, 156"
+      "referencia": "Provas P2 de SAI 154, 155, 156",
+      "duvidas": {
+        "erradas": "- **(a)** hematoquezia vem mais do cólon **esquerdo** e do reto.\n- **(c)** melena também pode vir do **cólon direito** com trânsito lento.\n- **(d)** melena é **preta e fétida**.",
+        "zero": "1. HDA tão volumosa que o sangue chega vivo ao reto = sangramento maciço.\n2. Hematêmese **e** enterorragia juntas = instabilidade.\n3. Mau prognóstico.",
+        "banca": "Usa **apenas** acima do Treitz para a melena."
+      }
     }
   ],
   "flashcards": []

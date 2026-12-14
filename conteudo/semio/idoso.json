@@ -35,13 +35,23 @@
               "correta": false
             }
           ],
-          "explicacao": "No idoso, infecção costuma vir **sem febre** e com quadro inespecífico (confusão, anorexia, queda). Taquicardia, hipotensão e taquipneia sugerem **sepse**. Caiu nas P2 154, 156 e 157."
+          "explicacao": "No idoso, infecção costuma vir **sem febre** e com quadro inespecífico (confusão, anorexia, queda). Taquicardia, hipotensão e taquipneia sugerem **sepse**. Caiu nas P2 154, 156 e 157.",
+          "duvidas": {
+            "erradas": "- **Depressão / Alzheimer:** não dão taquicardia, hipotensão e taquipneia em 2 dias.\n- **IC:** teria congestão (estertores, edema).",
+            "zero": "1. Idosa com confusão, anorexia e sonolência **agudas**.\n2. Sem febre.\n3. Taquicardia, hipotensão, taquipneia: **sepse**.\n4. No idoso a infecção vem sem febre.",
+            "banca": "Exige febre para pensar em infecção."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A ausência de febre torna a infecção improvável nessa idade.",
           "resposta": false,
-          "explicacao": "A resposta febril é **atenuada** no idoso."
+          "explicacao": "A resposta febril é **atenuada** no idoso.",
+          "duvidas": {
+            "erradas": "**Errado.** No idoso a resposta febril é **atenuada**.",
+            "zero": "1. O idoso faz menos febre.\n2. Ausência de febre não exclui infecção.",
+            "banca": "Diz que sem febre a infecção é improvável."
+          }
         }
       ],
       "dificuldade": "facil",
@@ -85,7 +95,12 @@
         "prova SAI",
         "quedas"
       ],
-      "referencia": "Prova P2 de SAI 155 (gabarito revisado)"
+      "referencia": "Prova P2 de SAI 155 (gabarito revisado)",
+      "duvidas": {
+        "erradas": "- **(a)** ele anda: não há imobilidade.\n- **(b)** deixa de fora os **remédios**.\n- **(d)** há iatrogenia.\n- **(e)** a queda é multifatorial.",
+        "zero": "1. Dois benzodiazepínicos, hipoglicemiante e diurético = **iatrogenia**.\n2. Marcha instável = **instabilidade postural**.\n3. Esquecimentos = **insuficiência cognitiva**.",
+        "banca": "Tira a iatrogenia da lista."
+      }
     },
     {
       "id": "q03",
@@ -97,31 +112,56 @@
           "tipo": "certo_errado",
           "enunciado": "A capacidade funcional prévia é o dado de maior relevância no prognóstico do idoso.",
           "resposta": true,
-          "explicacao": "Vale mais que a idade cronológica."
+          "explicacao": "Vale mais que a idade cronológica.",
+          "duvidas": {
+            "erradas": "**Certo.** A **capacidade funcional** prévia é o que mais pesa no prognóstico.",
+            "zero": "1. Saber o que o idoso fazia antes diz mais que a idade.",
+            "banca": "Troca funcionalidade por idade cronológica."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A automedicação deve ser estimulada para diminuir idas ao hospital e o risco de quedas.",
           "resposta": false,
-          "explicacao": "Automedicação gera **iatrogenia** e quedas."
+          "explicacao": "Automedicação gera **iatrogenia** e quedas.",
+          "duvidas": {
+            "erradas": "**Errado.** Automedicação gera **iatrogenia** e quedas.",
+            "zero": "1. Remédio sem orientação interage e acumula.\n2. Aumenta quedas e internações.",
+            "banca": "Diz que deve ser estimulada."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Viroses no idoso cursam mais com febre contínua e de longa duração.",
           "resposta": false,
-          "explicacao": "A febre é atenuada ou ausente."
+          "explicacao": "A febre é atenuada ou ausente.",
+          "duvidas": {
+            "erradas": "**Errado.** A febre no idoso é **atenuada ou ausente**.",
+            "zero": "1. Resposta imune mais fraca.\n2. Menos febre.",
+            "banca": "Diz que a febre é mais longa."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A febre é um dos sinais mais importantes na investigação de infecção no idoso.",
           "resposta": false,
-          "explicacao": "Muitas vezes falta; valorize confusão, anorexia, queda."
+          "explicacao": "Muitas vezes falta; valorize confusão, anorexia, queda.",
+          "duvidas": {
+            "erradas": "**Errado.** A febre muitas vezes **falta**; valorize confusão, anorexia e queda.",
+            "zero": "1. Infecção no idoso é atípica.\n2. Confusão aguda pode ser o único sinal.",
+            "banca": "Coloca a febre como sinal principal."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Solidão e depressão são sinais de alerta na avaliação geriátrica ampla.",
           "resposta": true,
-          "explicacao": "Fazem parte da avaliação social e do humor."
+          "explicacao": "Fazem parte da avaliação social e do humor.",
+          "duvidas": {
+            "erradas": "**Certo.** Solidão e depressão são sinais de alerta.",
+            "zero": "1. Fazem parte da avaliação social e do humor.",
+            "banca": "Raramente trocado."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -142,31 +182,56 @@
           "tipo": "certo_errado",
           "enunciado": "A polifarmácia deve ser estimulada para tratar as várias comorbidades.",
           "resposta": false,
-          "explicacao": "Polifarmácia = iatrogenia."
+          "explicacao": "Polifarmácia = iatrogenia.",
+          "duvidas": {
+            "erradas": "**Errado.** Polifarmácia = **iatrogenia**.",
+            "zero": "1. Mais remédios = mais interações e efeitos adversos.",
+            "banca": "Diz que deve ser estimulada."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A população idosa que mais cresce é a de mais de 80 anos.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** A faixa que mais cresce é a de **mais de 80 anos**.",
+            "zero": "1. Os \"muito idosos\" são o grupo que mais cresce.",
+            "banca": "Troca por 60–70 anos."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Idoso com febre por infecção urinária e calafrios: o término mais provável da febre é em lise.",
           "resposta": false,
-          "explicacao": "Febre com calafrios (bacteriana) costuma terminar em **crise** (queda abrupta), não em lise (gradual)."
+          "explicacao": "Febre com calafrios (bacteriana) costuma terminar em **crise** (queda abrupta), não em lise (gradual).",
+          "duvidas": {
+            "erradas": "**Errado.** Febre bacteriana com calafrios costuma terminar em **crise** (queda abrupta).",
+            "zero": "1. **Crise** = a febre cai de repente.\n2. **Lise** = cai aos poucos.\n3. Bacteriana com calafrio, tratada: crise.",
+            "banca": "Troca **crise ↔ lise**."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A angina no idoso costuma ter apresentação típica.",
           "resposta": false,
-          "explicacao": "É **atípica** (dispneia, fadiga, confusão)."
+          "explicacao": "É **atípica** (dispneia, fadiga, confusão).",
+          "duvidas": {
+            "erradas": "**Errado.** A angina no idoso é **atípica** (dispneia, fadiga, confusão).",
+            "zero": "1. O idoso sente menos a dor típica.\n2. A isquemia aparece como cansaço ou falta de ar.",
+            "banca": "Diz que é típica."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Idoso bem-sucedido é o que tem menos sinais de senilidade.",
           "resposta": true,
-          "explicacao": "Mais senescência, menos doença."
+          "explicacao": "Mais senescência, menos doença.",
+          "duvidas": {
+            "erradas": "**Certo.** Envelhecimento bem-sucedido = menos senilidade (doença).",
+            "zero": "1. Senescência = envelhecer normal.\n2. Senilidade = envelhecer com doença.\n3. Bem-sucedido: muita senescência, pouca senilidade.",
+            "banca": "Troca senescência ↔ senilidade."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -187,31 +252,56 @@
           "tipo": "certo_errado",
           "enunciado": "Idoso saudável é aquele com mais características de senilidade e menos de senescência.",
           "resposta": false,
-          "explicacao": "É o contrário."
+          "explicacao": "É o contrário.",
+          "duvidas": {
+            "erradas": "**Errado.** É o contrário: mais **senescência**, menos **senilidade**.",
+            "zero": "1. Senescência = normal.\n2. Senilidade = doença.",
+            "banca": "Troca senescência ↔ senilidade."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A depressão é pouco comum no idoso e, quando presente, é típica.",
           "resposta": false,
-          "explicacao": "É **comum** e muitas vezes **atípica**."
+          "explicacao": "É **comum** e muitas vezes **atípica**.",
+          "duvidas": {
+            "erradas": "**Errado.** A depressão é **comum** no idoso e muitas vezes **atípica**.",
+            "zero": "1. Aparece como queixas físicas, apatia, perda de memória.",
+            "banca": "Diz que é rara e típica."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Com o envelhecimento aumenta a água intracelular.",
           "resposta": false,
-          "explicacao": "A água corporal total (sobretudo a intracelular) **diminui**."
+          "explicacao": "A água corporal total (sobretudo a intracelular) **diminui**.",
+          "duvidas": {
+            "erradas": "**Errado.** A água corporal (sobretudo intracelular) **diminui** com a idade.",
+            "zero": "1. Menos músculo, mais gordura.\n2. Menos água no corpo.\n3. Desidrata mais fácil.",
+            "banca": "Diz que aumenta."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Quadros infecciosos no idoso geralmente cursam com febre.",
           "resposta": false,
-          "explicacao": "Frequentemente sem febre."
+          "explicacao": "Frequentemente sem febre.",
+          "duvidas": {
+            "erradas": "**Errado.** Infecção no idoso **frequentemente não dá febre**.",
+            "zero": "1. Resposta febril atenuada.",
+            "banca": "Diz que geralmente há febre."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A iatrogenia é um dos \"Is\" e um dos maiores problemas da geriatria.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** **Iatrogenia** é um dos \"Is\" e um dos maiores problemas.",
+            "zero": "1. Is: instabilidade, imobilidade, incontinência, insuficiência cognitiva, **iatrogenia**.",
+            "banca": "Tira a iatrogenia dos Is."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -232,49 +322,89 @@
           "tipo": "certo_errado",
           "enunciado": "No Brasil, é idoso quem tem 60 anos ou mais.",
           "resposta": true,
-          "explicacao": "Estatuto do Idoso."
+          "explicacao": "Estatuto do Idoso.",
+          "duvidas": {
+            "erradas": "**Certo.** No Brasil, idoso = **60 anos ou mais** (Estatuto).",
+            "zero": "1. Países em desenvolvimento: 60.\n2. Desenvolvidos: 65.",
+            "banca": "Troca 60 ↔ 65."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "As características da senescência têm pior prognóstico que as da senilidade.",
           "resposta": false,
-          "explicacao": "Senilidade (doença) é que piora o prognóstico."
+          "explicacao": "Senilidade (doença) é que piora o prognóstico.",
+          "duvidas": {
+            "erradas": "**Errado.** É a **senilidade** (doença) que piora o prognóstico.",
+            "zero": "1. Senescência é o envelhecer normal.\n2. Não piora o prognóstico.",
+            "banca": "Inverte."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A doença arterial coronária se apresenta de forma típica nessa faixa etária.",
           "resposta": false,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Errado.** A coronariopatia no idoso é **atípica**.",
+            "zero": "1. Dispneia, fadiga, confusão no lugar da dor típica.",
+            "banca": "Diz que é típica."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Quanto maior a idade cronológica, pior o prognóstico.",
           "resposta": false,
-          "explicacao": "O que pesa é a **funcionalidade**."
+          "explicacao": "O que pesa é a **funcionalidade**.",
+          "duvidas": {
+            "erradas": "**Errado.** O que pesa é a **funcionalidade**, não a idade cronológica.",
+            "zero": "1. Dois idosos da mesma idade podem ter prognósticos opostos.\n2. Depende do que conseguem fazer.",
+            "banca": "Diz que a idade cronológica define o prognóstico."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "HAS sistólica isolada é frequente no idoso.",
           "resposta": true,
-          "explicacao": "Rigidez arterial."
+          "explicacao": "Rigidez arterial.",
+          "duvidas": {
+            "erradas": "**Certo.** HAS **sistólica isolada** é frequente no idoso.",
+            "zero": "1. As artérias endurecem.\n2. A sistólica sobe e a diastólica cai.",
+            "banca": "Troca sistólica ↔ diastólica."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A calcificação das cúspides aórticas pode causar estenose aórtica no idoso.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** Calcificação das cúspides pode causar **estenose aórtica**.",
+            "zero": "1. A valva calcifica com a idade.\n2. Abre menos: estenose.",
+            "banca": "Troca estenose por insuficiência."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A faixa de idosos que mais cresce é a de 60 a 70 anos.",
           "resposta": false,
-          "explicacao": "É a de **mais de 80**."
+          "explicacao": "É a de **mais de 80**.",
+          "duvidas": {
+            "erradas": "**Errado.** A faixa que mais cresce é a de **mais de 80 anos**.",
+            "zero": "1. Os muito idosos são o grupo de maior crescimento.",
+            "banca": "Troca por 60–70."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Incontinência urinária é um dos \"Is\" da geriatria.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** **Incontinência urinária** é um dos \"Is\".",
+            "zero": "1. Is: instabilidade, imobilidade, incontinência, insuficiência cognitiva, iatrogenia.",
+            "banca": "Tira a incontinência da lista."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",

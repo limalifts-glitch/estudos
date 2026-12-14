@@ -39,7 +39,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 145"
+      "referencia": "Prova P2 de SAI 145",
+      "duvidas": {
+        "erradas": "- **Oligúria / anúria:** o rim produz urina; ela é que não sai.\n- **Polaciúria / disúria / tenesmo:** não descrevem bexiga cheia que transborda.",
+        "zero": "1. Jato fino e fraco = obstrução da saída.\n2. \"Barriga vai explodir\" = **retenção**.\n3. Molha a roupa = bexiga cheia **transborda** (incontinência **paradoxal**).\n4. Típico de HPB.",
+        "banca": "Troca retenção por oligúria."
+      }
     },
     {
       "id": "b02",
@@ -51,31 +56,56 @@
           "tipo": "certo_errado",
           "enunciado": "A doença renal crônica é a principal causa de hipertensão arterial secundária.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** A DRC é a **principal** causa de HAS secundária.",
+            "zero": "1. Rim doente retém sal e ativa o SRAA.\n2. A PA sobe.",
+            "banca": "Diz que é causa rara."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A incontinência urinária em homens é causada por cistouretroceles.",
           "resposta": false,
-          "explicacao": "Cistouretrocele é da **mulher**."
+          "explicacao": "Cistouretrocele é da **mulher**.",
+          "duvidas": {
+            "erradas": "**Errado.** Cistouretrocele é da **mulher**.",
+            "zero": "1. Cistouretrocele = bexiga e uretra descendo pela parede vaginal.\n2. Não existe no homem.",
+            "banca": "Atribui ao homem uma causa feminina."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A ativação do sistema renina-angiotensina-aldosterona normaliza a pressão na DRC.",
           "resposta": false,
-          "explicacao": "Ela **eleva** a pressão."
+          "explicacao": "Ela **eleva** a pressão.",
+          "duvidas": {
+            "erradas": "**Errado.** O SRAA **eleva** a pressão.",
+            "zero": "1. Angiotensina II contrai vasos.\n2. Aldosterona retém sódio.\n3. Ambos sobem a PA.",
+            "banca": "Diz que o SRAA normaliza a PA."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Polaciúria pode ocorrer na hiperplasia prostática.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** HPB pode dar polaciúria.",
+            "zero": "1. A bexiga não esvazia por completo.\n2. Enche rápido de novo.\n3. O paciente urina muitas vezes.",
+            "banca": "Raramente trocado."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A dor lombar renal decorre da distensão da cápsula renal.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** A dor lombar renal vem da **distensão da cápsula**.",
+            "zero": "1. O parênquima renal não dói.\n2. A cápsula esticada (inflamação, obstrução) dói.",
+            "banca": "Atribui a dor ao parênquima."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -119,7 +149,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 146"
+      "referencia": "Prova P2 de SAI 146",
+      "duvidas": {
+        "erradas": "- **(a)** HAS isolada **pode** ser manifestação renal.\n- **(c)** queda da oncótica é da **nefrótica**.\n- **(d)** nefrótica tem **hipo**albuminemia.\n- **(e)** proteinúria > 3 g é da **nefrótica**.",
+        "zero": "1. **LRA** = queda da função renal em até **48 h**.\n2. É aguda e potencialmente reversível.",
+        "banca": "Troca as características de nefrítica ↔ nefrótica."
+      }
     },
     {
       "id": "b04",
@@ -154,7 +189,12 @@
         "banco de questões"
       ],
       "referencia": "Prova P2 de SAI 147",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "As outras sequências trocam os pares.",
+        "zero": "1. Tumor de bexiga irrita: **polaciúria** (I).\n2. Glicose puxa água: **poliúria** (II).\n3. Proteinúria nefrótica: **edema** (IV).\n4. Rabdomiólise: **urina escura** (III).\n5. Trombose arterial renal: **anúria** (VI).\n6. DRC: **HAS** (V).",
+        "banca": "Troca polaciúria ↔ poliúria."
+      }
     },
     {
       "id": "b05",
@@ -188,7 +228,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 2022"
+      "referencia": "Prova P2 de SAI 2022",
+      "duvidas": {
+        "erradas": "A questão pede a **ERRADA**; as outras definem corretamente LRA, nefrítica, HAS e nefrótica.",
+        "zero": "1. Alterações urinárias assintomáticas: proteinúria **não nefrótica** (< 3 g/dia) e/ou hematúria.\n2. O gabarito oficial marcou a alternativa (d) como a errada.\n3. Questão confusa: memorize o gabarito.",
+        "banca": "Mexe no limite de proteinúria entre síndromes."
+      }
     },
     {
       "id": "b06",
@@ -223,7 +268,12 @@
         "banco de questões"
       ],
       "referencia": "Prova P2 de SAI 2022",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "As outras sequências erram ao chamar punho-percussão de Guyon, negar valor à ausculta ou dizer que tumor renal não é palpável.",
+        "zero": "1. I: rim normal em geral não é palpável (V).\n2. II: perguntar HAS, DM e AINE (V).\n3. III: punho-percussão é **Giordano**, não Guyon (F).\n4. IV: ausculta acha **sopro** de estenose (F).\n5. V: tumor renal **pode** ser palpável (F).",
+        "banca": "Troca **Giordano ↔ Guyon**."
+      }
     },
     {
       "id": "b07",
@@ -257,7 +307,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 155"
+      "referencia": "Prova P2 de SAI 155",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; são corretas: HAS como síndrome nefrológica, válvula de uretra alterando o jato, microalbuminúria como alteração mínima e oligúria < 400 mL.",
+        "zero": "1. Cólica **nefrética** vem do **ureter/rim**.\n2. O cálculo obstrui e distende a via a montante.\n3. Não é dor vesical nem de uretra.",
+        "banca": "Coloca a origem da cólica na **bexiga**."
+      }
     },
     {
       "id": "b08",
@@ -295,7 +350,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 155"
+      "referencia": "Prova P2 de SAI 155",
+      "duvidas": {
+        "erradas": "- **(a)** nefrótica é > 3–3,5 g.\n- **(b)** válvula de uretra é **congênita**, de meninos.\n- **(c)** DRC é a **principal** causa de HAS secundária.\n- **(e)** perda progressiva e irreversível é **DRC**.",
+        "zero": "1. ADH concentra a urina.\n2. Sem ADH (diabetes insipidus central), a urina sai diluída e em grande volume.\n3. = **poliúria**.",
+        "banca": "Troca LRA ↔ DRC."
+      }
     },
     {
       "id": "b09",
@@ -325,7 +385,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Provas P2 de SAI 154, 156 e 157"
+      "referencia": "Provas P2 de SAI 154, 156 e 157",
+      "duvidas": {
+        "erradas": "- **Aneurisma sempre:** não; pode ser estenose.\n- **Nefrótica / pielonefrite:** não dão sopro.",
+        "zero": "1. Hipertenso com **sopro abdominal**.\n2. Fluxo turbulento numa artéria renal estreitada.\n3. = **estenose de artéria renal** (HAS renovascular).",
+        "banca": "Diz que a ausculta do abdome não tem valor na semiologia renal."
+      }
     }
   ],
   "flashcards": [

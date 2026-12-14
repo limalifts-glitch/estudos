@@ -39,7 +39,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 145"
+      "referencia": "Prova P2 de SAI 145",
+      "duvidas": {
+        "erradas": "- **(a)** extensão resistida dói no cotovelo **lateral** (e não é o caso).\n- **(b)** De Quervain dá dor no polegar, sem parestesia de 3 dedos.\n- **(d)** reflexos ajudam a excluir radiculopatia.\n- **(e)** não se associa.",
+        "zero": "1. Parestesia do 1º ao 3º dedo e metade do 4º = território do **mediano**.\n2. Digitadora, melhora nos fins de semana.\n3. = **túnel do carpo**.\n4. **Phalen**: punhos fletidos a 90° com os dorsos encostados.",
+        "banca": "Troca Phalen ↔ Finkelstein."
+      }
     },
     {
       "id": "b02",
@@ -74,7 +79,12 @@
         "banco de questões",
         "palavra trocada"
       ],
-      "referencia": "Provas P2 de SAI 147 e 2022"
+      "referencia": "Provas P2 de SAI 147 e 2022",
+      "duvidas": {
+        "erradas": "As outras trocam a ordem das curvaturas.",
+        "zero": "1. Cervical: **lordose**.\n2. Torácica: **cifose**.\n3. Lombar: **lordose**.\n4. Leia a ordem pedida no enunciado.",
+        "banca": "Muda a ordem das regiões no enunciado."
+      }
     },
     {
       "id": "b03",
@@ -105,7 +115,12 @@
         "banco de questões",
         "palavra trocada"
       ],
-      "referencia": "Prova P2 de SAI 156"
+      "referencia": "Prova P2 de SAI 156",
+      "duvidas": {
+        "erradas": "- **(a)** troca **longo ↔ curto**.\n- **(c)/(d)** outros tendões.",
+        "zero": "1. De Quervain = 1º compartimento extensor.\n2. **Abdutor longo** e **extensor curto** do polegar.",
+        "banca": "Troca longo ↔ curto."
+      }
     },
     {
       "id": "b04",
@@ -139,7 +154,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 155"
+      "referencia": "Prova P2 de SAI 155",
+      "duvidas": {
+        "erradas": "- **(a)/(b)** incompletas.\n- **(d)** desvios são do **punho**.\n- **(e)** prono-supinação é do **antebraço**.",
+        "zero": "1. O ombro é esferoide: move em todos os planos.\n2. Abdução, adução, rotação interna e externa, **flexão e extensão**.",
+        "banca": "Inclui movimento de outra articulação."
+      }
     },
     {
       "id": "b05",
@@ -169,7 +189,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Provas P2 de SAI 151 e 157"
+      "referencia": "Provas P2 de SAI 151 e 157",
+      "duvidas": {
+        "erradas": "- **(a)** joelho não abduz nem aduz.\n- **(b)** cotovelo não abduz nem aduz.\n- **(c)** lombar não faz circundução.",
+        "zero": "1. Punho é condilar (biaxial).\n2. Flexão, extensão, **desvio ulnar e radial**.",
+        "banca": "Dá abdução ao joelho ou ao cotovelo."
+      }
     }
   ],
   "flashcards": []

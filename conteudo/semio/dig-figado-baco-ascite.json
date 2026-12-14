@@ -37,7 +37,12 @@
         "prova semiologia",
         "fígado"
       ],
-      "referencia": "Prova de semiologia (gabarito oficial)"
+      "referencia": "Prova de semiologia (gabarito oficial)",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; são corretas: coordenar com a inspiração, decúbito dorsal com membros relaxados e rechaço na ascite tensa.",
+        "zero": "1. O fígado é palpado em **decúbito dorsal**.\n2. A mão em garra (Mathieu) é feita com o examinador à direita, voltado para os pés.\n3. A palpação acompanha a **inspiração profunda**, quando o fígado desce.\n4. Decúbito lateral esquerdo **não** ajuda.",
+        "banca": "Troca o decúbito **dorsal** por **lateral esquerdo**."
+      }
     },
     {
       "id": "b02",
@@ -72,7 +77,12 @@
         "prova semiologia",
         "hepatopatia"
       ],
-      "referencia": "Prova de semiologia (gabarito oficial)"
+      "referencia": "Prova de semiologia (gabarito oficial)",
+      "duvidas": {
+        "erradas": "Asterixis, ascite, eritema palmar e ginecomastia **são** estigmas de hepatopatia crônica.",
+        "zero": "1. Estigmas da cirrose: encefalopatia (asterixis), hipertensão portal (ascite), hiperestrogenismo (eritema, ginecomastia).\n2. **Cianose** é de causa cardíaca ou pulmonar.\n3. Exceção rara: síndrome hepatopulmonar.",
+        "banca": "Coloca cianose entre os estigmas."
+      }
     },
     {
       "id": "b03",
@@ -105,7 +115,12 @@
         "imagem"
       ],
       "referencia": "Prova de semiologia (gabarito oficial)",
-      "imagem": "img/semio/q-aranha.jpg"
+      "imagem": "img/semio/q-aranha.jpg",
+      "duvidas": {
+        "erradas": "Periumbilical, lombar e coxa estão fora do território da cava superior.",
+        "zero": "1. A **aranha vascular** vem do excesso de estrógeno.\n2. Aparece no território da **veia cava superior**.\n3. Face, pescoço, **ombros**, tórax alto e braços.",
+        "banca": "Coloca a aranha no abdome ou nos membros inferiores."
+      }
     },
     {
       "id": "b04",
@@ -143,7 +158,12 @@
         "prova semiologia",
         "ascite"
       ],
-      "referencia": "Prova de semiologia (gabarito oficial) — turma 147"
+      "referencia": "Prova de semiologia (gabarito oficial) — turma 147",
+      "duvidas": {
+        "erradas": "- **(a)** rechaço é para ascite **tensa**.\n- **(b)** não é a resposta pedida.\n- **(c)** o epigástrio é **timpânico** (alças boiam).\n- **(d)** a macicez móvel é a indicada para volume pequeno a médio.",
+        "zero": "1. Ascite: líquido nos flancos, alças boiando no centro.\n2. Cisto gigante: massa no centro, alças empurradas para os flancos.\n3. Os **semicírculos de Skoda** mostram de que lado é a macicez.\n4. Diferenciam ascite de cisto.",
+        "banca": "Diz que o epigástrio é **maciço** na ascite volumosa."
+      }
     },
     {
       "id": "b05",
@@ -179,7 +199,12 @@
         "prova semiologia",
         "ascite"
       ],
-      "referencia": "Prova de semiologia (gabarito oficial)"
+      "referencia": "Prova de semiologia (gabarito oficial)",
+      "duvidas": {
+        "erradas": "- **Rechaço:** palpa víscera em ascite tensa.\n- **Macicez móvel:** detecta ascite média.\n- **Blumberg:** peritonite.\n- **Piparote:** dá **falso-positivo** em cisto.",
+        "zero": "1. Mulher jovem, abdome enorme: ascite ou cisto?\n2. **Skoda**: percutir em semicírculos a partir do centro.\n3. Ascite: macicez nos **flancos** (concavidade para cima).\n4. Cisto: macicez **central** (concavidade para baixo).",
+        "banca": "Coloca o piparote como manobra que diferencia."
+      }
     },
     {
       "id": "b06",
@@ -210,7 +235,12 @@
         "prova semiologia",
         "ascite"
       ],
-      "referencia": "Questão de prova (compilado)"
+      "referencia": "Questão de prova (compilado)",
+      "duvidas": {
+        "erradas": "- **Skoda:** diferencia ascite de cisto.\n- **Rechaço:** ascite tensa.\n- **Encerrar:** o piparote negativo não exclui ascite.",
+        "zero": "1. O piparote só detecta ascite **volumosa**.\n2. Se negativo, ainda pode haver ascite média.\n3. Use a **macicez móvel**.",
+        "banca": "Diz que piparote negativo exclui ascite."
+      }
     },
     {
       "id": "b07",
@@ -244,7 +274,12 @@
         "banco de questões",
         "baço"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; são corretas: manobras mais superficiais que as do rim, palpação pela esquerda, Traube maciço na esplenomegalia e começar baixo para não perder o baço.",
+        "zero": "1. O baço normal fica sob as costelas.\n2. Ele **não** é palpável.\n3. Palpável = esplenomegalia.",
+        "banca": "Diz que o baço normal é palpável alguns centímetros abaixo do rebordo."
+      }
     },
     {
       "id": "b08",
@@ -274,7 +309,12 @@
         "banco de questões",
         "baço"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado (3 versões no banco)"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado (3 versões no banco)",
+      "duvidas": {
+        "erradas": "Dorsal, lateral esquerdo e ventral não são a posição de Schuster.",
+        "zero": "1. Para palpar o **baço** (à esquerda), deita-se o paciente sobre o lado **direito**.\n2. O baço cai para a frente.\n3. Isso é a posição de **Schuster**.",
+        "banca": "Troca **direito ↔ esquerdo**."
+      }
     },
     {
       "id": "b09",
@@ -308,7 +348,12 @@
         "banco de questões",
         "baço"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "- **Hepatomegalia:** à direita.\n- **Ascite pequena:** não ocupa o Traube.\n- **Hipertrofia do VE / retenção urinária:** outros locais.",
+        "zero": "1. O **espaço de Traube** fica no hipocôndrio esquerdo, sobre o estômago.\n2. Normal: **timpânico**.\n3. Maciço: **esplenomegalia** (ou estômago cheio, derrame pleural esquerdo).",
+        "banca": "Coloca hepatomegalia como causa de Traube maciço."
+      }
     },
     {
       "id": "b10",
@@ -342,7 +387,12 @@
         "banco de questões",
         "fígado"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "6 cm é pouco; 15, 20 e 22 cm são hepatomegalia.",
+        "zero": "1. Hepatimetria: percutir o limite superior e achar a borda inferior.\n2. Na linha hemiclavicular, o normal é **10 a 12 cm**.",
+        "banca": "Troca o valor normal por um de hepatomegalia."
+      }
     },
     {
       "id": "b11",
@@ -373,7 +423,12 @@
         "banco de questões",
         "fígado"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "- **Cirrose:** fígado pequeno ou nodular fino, não grandes nódulos pétreos.\n- **Congesto:** **liso e doloroso**.",
+        "zero": "1. Fígado **aumentado** com **nódulos grandes e pétreos**.\n2. Indolor.\n3. Pensa-se em **metástases** (fígado neoplásico).",
+        "banca": "Troca neoplásico por cirrose macronodular."
+      }
     },
     {
       "id": "b12",
@@ -404,7 +459,12 @@
         "banco de questões",
         "via biliar"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado (aparece 5 vezes)"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado (aparece 5 vezes)",
+      "duvidas": {
+        "erradas": "- **Coledocolitíase / cístico / colecistite:** a vesícula com cálculos é **fibrosada** e não distende.",
+        "zero": "1. Obstrução lenta e progressiva **abaixo do cístico**.\n2. A bile acumula e a vesícula **distende** sem dor.\n3. Icterícia + vesícula palpável indolor = **Courvoisier-Terrier**.\n4. Pensa-se em tumor da cabeça do pâncreas.",
+        "banca": "Troca neoplasia por **coledocolitíase**."
+      }
     },
     {
       "id": "b13",
@@ -438,7 +498,12 @@
         "banco de questões",
         "via biliar"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "As outras trocam um elemento (cianose, hipocôndrio esquerdo, dor epigástrica) ou a doença (colecistite, pancreatite).",
+        "zero": "1. **Charcot**: dor no hipocôndrio direito + **icterícia** + **febre com calafrios**.\n2. = **colangite**.\n3. + hipotensão e confusão = **pêntade de Reynolds**.",
+        "banca": "Liga Charcot a **colecistite** (que não tem icterícia)."
+      }
     },
     {
       "id": "b14",
@@ -472,7 +537,12 @@
         "banco de questões",
         "via biliar"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "- **Apendicite:** FID.\n- **Colangite / coledocolitíase:** teriam **icterícia**.\n- **Pancreatite:** dor em faixa.",
+        "zero": "1. Mulher, obesa, cólicas biliares prévias.\n2. Dor no hipocôndrio direito **há horas**, febre, vômitos.\n3. **Murphy** positivo, sem icterícia.\n4. = **colecistite aguda**.",
+        "banca": "Acrescenta icterícia para puxar para colangite."
+      }
     },
     {
       "id": "b15",
@@ -502,7 +572,12 @@
         "banco de questões",
         "icterícia"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "- **Hemólise:** bilirrubina indireta, sem prurido.\n- **Toda icterícia:** não; a bilirrubina não dá prurido.\n- **Carotenemia:** pele amarela sem icterícia de esclera.",
+        "zero": "1. Na colestase, a bile não sai.\n2. Os **sais biliares** se acumulam na pele.\n3. Eles causam **prurido**.",
+        "banca": "Atribui o prurido à bilirrubina."
+      }
     },
     {
       "id": "b16",
@@ -536,7 +611,12 @@
         "banco de questões",
         "hepatopatia"
       ],
-      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado"
+      "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
+      "duvidas": {
+        "erradas": "Eritema palmar, ginecomastia, aranhas e edema com ascite **são** da cirrose.",
+        "zero": "1. Edema de membros superiores, turgência jugular e circulação colateral descendente no tórax.\n2. Isso é obstrução da **veia cava superior**.\n3. Não é da cirrose.",
+        "banca": "Mistura sinais de cava superior com os de cirrose."
+      }
     },
     {
       "id": "b17",
@@ -571,7 +651,12 @@
         "hepatopatia"
       ],
       "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "Cada item isolado é verdadeiro; por isso a resposta é \"todos\".",
+        "zero": "1. Hipertensão porta abre anastomoses porto-sistêmicas.\n2. **Umbigo**: cabeça de medusa.\n3. **Esôfago**: varizes.\n4. **Reto**: hemorroidas.",
+        "banca": "Separa os sítios como se não tivessem relação."
+      }
     },
     {
       "id": "b18",
@@ -602,7 +687,12 @@
         "hepatopatia"
       ],
       "referencia": "Banco de gastro (sem gabarito no arquivo); gabarito revisado",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "As alternativas com dois itens deixam de fora sinais verdadeiros.",
+        "zero": "1. I: hipogonadismo e alteração lipídica da hepatopatia.\n2. II: encefalopatia (flapping, disgrafia).\n3. III: hidrotórax (mais à direita) e sinais do alcoolista.\n4. Todos.",
+        "banca": "Tira o item III por ter sinais \"de alcoolista\"."
+      }
     },
     {
       "id": "q01",
@@ -633,7 +723,12 @@
         "hepatopatia"
       ],
       "referencia": "Figura da aula de digestivo",
-      "imagem": "img/semio/dig-circulacao-colateral.jpg"
+      "imagem": "img/semio/dig-circulacao-colateral.jpg",
+      "duvidas": {
+        "erradas": "- **(a)** na portal o fluxo **desce** abaixo do umbigo.\n- **(c)** na cava inferior o fluxo **sobe**.\n- **(d)** dá para diferenciar pelo exame.",
+        "zero": "1. Esvazie a veia com dois dedos e solte um.\n2. Veja de que lado ela enche.\n3. **Portal**: o fluxo sai do umbigo (sobe acima, desce abaixo).\n4. **Cava inferior**: sobe também abaixo do umbigo.",
+        "banca": "Troca o sentido abaixo do umbigo entre as duas."
+      }
     },
     {
       "id": "q02",
@@ -662,7 +757,12 @@
               "correta": false
             }
           ],
-          "explicacao": "Leuconíquia também ocorre na síndrome nefrótica."
+          "explicacao": "Leuconíquia também ocorre na síndrome nefrótica.",
+          "duvidas": {
+            "erradas": "- **Hiperestrogenismo:** ginecomastia, aranhas.\n- **Encefalopatia:** asterixis.\n- **Plaquetopenia:** sangramento.",
+            "zero": "1. O fígado produz albumina.\n2. Na cirrose ela cai.\n3. Unhas brancas (**leuconíquia**) e edema.",
+            "banca": "Atribui a leuconíquia ao hiperestrogenismo."
+          }
         },
         {
           "tipo": "multipla",
@@ -685,7 +785,12 @@
               "correta": false
             }
           ],
-          "explicacao": "O fígado depura menos estrógenos."
+          "explicacao": "O fígado depura menos estrógenos.",
+          "duvidas": {
+            "erradas": "- **Hipoalbuminemia:** edema, leuconíquia.\n- **Hipertensão portal:** ascite, esplenomegalia.\n- **Colestase:** prurido.",
+            "zero": "1. O fígado doente depura menos estrógeno.\n2. Excesso de estrógeno: ginecomastia, **aranhas**, **eritema palmar**.",
+            "banca": "Atribui as aranhas à hipertensão portal."
+          }
         },
         {
           "tipo": "multipla",
@@ -708,7 +813,12 @@
               "correta": false
             }
           ],
-          "explicacao": "E a hematêmese, para **varizes esofágicas**."
+          "explicacao": "E a hematêmese, para **varizes esofágicas**.",
+          "duvidas": {
+            "erradas": "- **IC:** daria turgência jugular.\n- **Cava superior:** edema de membros superiores.\n- **Nefrótica:** edema, sem esplenomegalia.",
+            "zero": "1. Sangue que não passa pelo fígado.\n2. Baço cresce, abrem-se colaterais, forma-se ascite.\n3. = **hipertensão portal**.\n4. A hematêmese sugere **varizes esofágicas**.",
+            "banca": "Confunde com insuficiência cardíaca."
+          }
         }
       ],
       "dificuldade": "medio",
@@ -744,7 +854,12 @@
               "correta": false
             }
           ],
-          "explicacao": "FA e GGT muito altas, transaminases pouco alteradas, predomínio de **bilirrubina direta**."
+          "explicacao": "FA e GGT muito altas, transaminases pouco alteradas, predomínio de **bilirrubina direta**.",
+          "duvidas": {
+            "erradas": "- **Hepatocelular:** transaminases muito altas.\n- **Hemolítico:** bilirrubina indireta.\n- **Misto por cirrose:** não explica FA tão alta.",
+            "zero": "1. **FA e GGT muito altas**.\n2. Transaminases pouco alteradas.\n3. Bilirrubina **direta** predominante.\n4. = **colestático**.",
+            "banca": "Troca o padrão colestático pelo hepatocelular."
+          }
         },
         {
           "tipo": "multipla",
@@ -768,7 +883,12 @@
               "comentario": "Obstrução alta: a vesícula não distende."
             }
           ],
-          "explicacao": "**Courvoisier-Terrier**; a vesícula palpável indica obstrução **abaixo** do ducto cístico."
+          "explicacao": "**Courvoisier-Terrier**; a vesícula palpável indica obstrução **abaixo** do ducto cístico.",
+          "duvidas": {
+            "erradas": "- **Colecistite:** dor e febre.\n- **Hepatite:** transaminases altas.\n- **Colangiocarcinoma do hepático:** obstrução **alta**; a vesícula não distende.",
+            "zero": "1. Icterícia **sem dor**, prurido, acolia, perda de peso.\n2. **Vesícula palpável indolor** (Courvoisier-Terrier).\n3. A obstrução está **abaixo do cístico**.\n4. = **tumor da cabeça do pâncreas**.",
+            "banca": "Coloca a obstrução **acima** do cístico (a vesícula não distenderia)."
+          }
         }
       ],
       "dificuldade": "medio",
