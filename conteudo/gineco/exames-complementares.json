@@ -36,7 +36,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Compilado de provas P2 de SAI; P2 155"
+      "referencia": "Compilado de provas P2 de SAI; P2 155",
+      "duvidas": {
+        "erradas": "- **Vulvoscopia:** o SUA é sangramento **uterino**.\n- **Colposcopia:** não é rastreamento; é indicada após citologia alterada.\n- **Ressonância:** não é o exame inicial; é cara e reservada para casos específicos.",
+        "zero": "1. Sangramento uterino anormal com exame normal: precisa olhar o **útero**.\n2. O primeiro exame é a **USG endovaginal**.\n3. Ela é barata, acessível e avalia endométrio, miomas e pólipos.\n4. Obesidade é fator de risco para doença endometrial: mais um motivo.",
+        "banca": "Troca **USG endovaginal** por **colposcopia** ou por **ressonância** como primeiro exame."
+      }
     },
     {
       "id": "b02",
@@ -66,7 +71,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Compilado de provas P2 de SAI (2022)"
+      "referencia": "Compilado de provas P2 de SAI (2022)",
+      "duvidas": {
+        "erradas": "A questão pede a **FALSA**; são verdadeiras: sem lubrificante na coleta, USG abdominal com bexiga cheia ou vaginal com bexiga vazia, e colposcopia com aparelho óptico após o espéculo.",
+        "zero": "1. Há duas recomendações de mamografia.\n2. **SBM/CBR:** anual a partir dos **40**.\n3. **Ministério da Saúde:** a cada **2 anos dos 50 aos 69**.\n4. A alternativa juntou as duas numa regra que não existe.",
+        "banca": "Mistura as recomendações: troca **bienal ↔ anual** ou **50–69 ↔ 40**."
+      }
     },
     {
       "id": "q01",
@@ -101,7 +111,12 @@
         "BI-RADS",
         "palavra trocada"
       ],
-      "referencia": "Prova P2 de SAI 154"
+      "referencia": "Prova P2 de SAI 154",
+      "duvidas": {
+        "erradas": "A questão pede a **FALSA**; são verdadeiras: endovaginal com bexiga vazia, histeroscopia no sangramento pós-menopausa, BI-RADS 0 incompleto e USG útil em mama densa.",
+        "zero": "1. BI-RADS classifica a mamografia.\n2. **0** = incompleto; **1** normal; **2** benigno.\n3. **3** = provavelmente benigno (**< 2%**), controle em 6 meses.\n4. **4** = suspeito; **5** = altamente suspeito (**> 95%**); **6** = câncer comprovado.",
+        "banca": "Troca **3 ↔ 5** (ou < 2% ↔ > 95%)."
+      }
     },
     {
       "id": "q02",
@@ -132,7 +147,12 @@
         "colposcopia",
         "palavra trocada"
       ],
-      "referencia": "Prova P2 de SAI 154"
+      "referencia": "Prova P2 de SAI 154",
+      "duvidas": {
+        "erradas": "- **Dissolve as proteínas:** é o contrário, ele **coagula** (pegadinha da P2 154).\n- **Cora o glicogênio:** isso é o **lugol**.\n- **Hemostasia:** é a pasta de **Monsel**.",
+        "zero": "1. O ácido acético **coagula** as proteínas do núcleo.\n2. Células com muitos núcleos (atípicas) ficam opacas.\n3. A área fica **acetobranca**.\n4. Isso guia a biópsia.",
+        "banca": "Troca **coagula ↔ dissolve** e **ácido acético ↔ lugol**."
+      }
     },
     {
       "id": "q03",
@@ -163,7 +183,12 @@
         "citologia",
         "palavra trocada"
       ],
-      "referencia": "Prova P2 de SAI 154"
+      "referencia": "Prova P2 de SAI 154",
+      "duvidas": {
+        "erradas": "- **Núcleo volumoso e citoplasma basófilo:** parabasais.\n- **Aglomeradas com citoplasma basófilo:** intermediárias.\n- **Halo perinuclear:** **coilócito**, sinal de HPV.",
+        "zero": "1. O epitélio escamoso amadurece da base para a superfície.\n2. Na base (parabasais) o núcleo é grande.\n3. Na superfície a célula está madura: **núcleo picnótico** (pequeno, escuro).\n4. O citoplasma fica **eosinófilo** (rosado).",
+        "banca": "Troca a descrição das **superficiais** pela das **intermediárias** (foi a da P2 154)."
+      }
     },
     {
       "id": "q04",
@@ -193,7 +218,12 @@
         "prova SAI",
         "citologia"
       ],
-      "referencia": "Prova P2 de SAI 157"
+      "referencia": "Prova P2 de SAI 157",
+      "duvidas": {
+        "erradas": "- **Parada 10 s:** não colhe a circunferência.\n- **Girar 90°:** colhe só uma parte do colo.\n- **Escova endocervical:** colhe o **canal**, não a ectocérvice; as duas são usadas.",
+        "zero": "1. A espátula de **Ayre** colhe a **ectocérvice**.\n2. Encaixa-se a ponta no orifício externo.\n3. Gira-se **360°** para colher toda a volta.\n4. Depois a **escova** colhe o canal endocervical.",
+        "banca": "Troca **360°** por **180°** ou **90°**, ou espátula ↔ escova."
+      }
     },
     {
       "id": "q05",
@@ -222,7 +252,12 @@
       "tags": [
         "citologia"
       ],
-      "referencia": "Aula de exames complementares em ginecologia"
+      "referencia": "Aula de exames complementares em ginecologia",
+      "duvidas": {
+        "erradas": "- **Citomegalovírus:** inclusão em \"olho de coruja\".\n- **Herpes:** núcleo em vidro fosco e multinucleação.\n- **Candida:** hifas e esporos, não halo.",
+        "zero": "1. O HPV altera a célula escamosa.\n2. Forma um **halo claro** em volta do núcleo.\n3. Essa célula é o **coilócito**.\n4. Coilocitose = **HPV**.",
+        "banca": "Troca **HPV ↔ herpes ↔ CMV** entre os achados citológicos."
+      }
     },
     {
       "id": "q06",
@@ -251,7 +286,12 @@
       "tags": [
         "colposcopia"
       ],
-      "referencia": "Aula de exames complementares em ginecologia"
+      "referencia": "Aula de exames complementares em ginecologia",
+      "duvidas": {
+        "erradas": "- **Marrom com lugol:** é o **normal** (Schiller negativo).\n- **Acetobranca:** é achado do ácido acético.\n- **Sangramento ao toque:** não é o teste de Schiller.",
+        "zero": "1. O teste de Schiller usa **lugol** (iodo).\n2. O iodo cora o **glicogênio** do epitélio escamoso normal: marrom.\n3. Epitélio alterado tem pouco glicogênio: **não cora** (iodo-negativo).\n4. Não corar = Schiller **positivo** = suspeito.",
+        "banca": "Inverte o sentido: \"Schiller positivo = área que cora\" (errado)."
+      }
     },
     {
       "id": "q07",
@@ -280,7 +320,12 @@
       "tags": [
         "colposcopia"
       ],
-      "referencia": "Aula de exames complementares em ginecologia"
+      "referencia": "Aula de exames complementares em ginecologia",
+      "duvidas": {
+        "erradas": "Mosaico, pontilhado e vasos atípicos **são** achados anormais (sugerem lesão).",
+        "zero": "1. A colposcopia separa achados normais e anormais.\n2. **Normais:** epitélio escamoso, **epitélio colunar**, zona de transformação normal.\n3. **Anormais:** acetobranco, mosaico, pontilhado, vasos atípicos.",
+        "banca": "Coloca **epitélio colunar** ou ectopia como achado anormal."
+      }
     },
     {
       "id": "q08",
@@ -309,7 +354,12 @@
       "tags": [
         "colposcopia"
       ],
-      "referencia": "Aula de exames complementares em ginecologia"
+      "referencia": "Aula de exames complementares em ginecologia",
+      "duvidas": {
+        "erradas": "- **Epitélio acetobranco:** é achado, não torna o exame insatisfatório.\n- **Ectopia:** é visível e normal.\n- **Schiller negativo:** é normal.",
+        "zero": "1. As lesões começam na **junção escamocolunar (JEC)**.\n2. Se a JEC não aparece (está dentro do canal), não dá para avaliar.\n3. Esse exame é **insatisfatório** (ou \"JEC não visível\").\n4. Inflamação, atrofia ou colo não visível também atrapalham.",
+        "banca": "Troca **JEC não visível** por **JEC visível**, ou coloca ectopia como motivo."
+      }
     },
     {
       "id": "q09",
@@ -338,7 +388,12 @@
       "tags": [
         "USG"
       ],
-      "referencia": "Aula de exames complementares em ginecologia"
+      "referencia": "Aula de exames complementares em ginecologia",
+      "duvidas": {
+        "erradas": "- **Vazia:** é na **endovaginal**.\n- **Sondada/indiferente:** não; a bexiga cheia é necessária.",
+        "zero": "1. O ultrassom não atravessa bem gás das alças.\n2. A bexiga **cheia** empurra as alças e vira uma \"janela\" de líquido.\n3. Por ela se vê útero e ovários pela via **abdominal**.\n4. Na endovaginal a sonda já está perto: bexiga **vazia**.",
+        "banca": "Inverte **cheia ↔ vazia** entre transabdominal e endovaginal."
+      }
     },
     {
       "id": "q10",
@@ -367,7 +422,12 @@
       "tags": [
         "USG"
       ],
-      "referencia": "Aula de exames complementares em ginecologia"
+      "referencia": "Aula de exames complementares em ginecologia",
+      "duvidas": {
+        "erradas": "- **Cisto folicular:** anecoico, liso, sem septos.\n- **Endometrioma:** cápsula espessa e conteúdo espesso (\"vidro fosco\").\n- **Cistadenoma seroso:** cístico, paredes finas.",
+        "zero": "1. O **teratoma** tem tecidos dos três folhetos: gordura, cabelo, **osso e dentes**.\n2. Osso e dente fazem **sombra acústica**.\n3. A sombra esconde o resto da lesão: vê-se só a \"**ponta do iceberg**\".",
+        "banca": "Troca **teratoma ↔ endometrioma** nas descrições ecográficas."
+      }
     },
     {
       "id": "q11",
@@ -379,37 +439,67 @@
           "tipo": "certo_errado",
           "enunciado": "Para a citologia, pede-se abstinência sexual de 24 h e evitar cremes e duchas por 72 h.",
           "resposta": true,
-          "explicacao": "Como na aula."
+          "explicacao": "Como na aula.",
+          "duvidas": {
+            "erradas": "**Certo.** Para a citologia: **24 h** sem relação e **72 h** sem cremes ou duchas.",
+            "zero": "1. Esperma, cremes e duchas alteram o material.\n2. A citologia pode ficar insatisfatória.\n3. Por isso: abstinência de 24 h e nada intravaginal por 72 h.",
+            "banca": "Troca os prazos (24 h ↔ 72 h)."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Bacilos de Döderlein são Gram-negativos e alcalinizam a vagina.",
           "resposta": false,
-          "explicacao": "São **Gram-positivos** e **acidificam** (ácido lático)."
+          "explicacao": "São **Gram-positivos** e **acidificam** (ácido lático).",
+          "duvidas": {
+            "erradas": "**Errado.** Os bacilos de Döderlein são **Gram-positivos** e **acidificam** a vagina (ácido lático).",
+            "zero": "1. Döderlein = lactobacilos da flora normal.\n2. São Gram-**positivos**.\n3. Produzem **ácido lático**: pH vaginal ácido (< 4,5).\n4. O pH ácido protege contra infecções.",
+            "banca": "Troca **Gram-positivo ↔ negativo** e **acidificam ↔ alcalinizam**."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Clue cells sugerem vaginose por Gardnerella.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** *Clue cells* (células-chave) sugerem **vaginose bacteriana** por *Gardnerella*.",
+            "zero": "1. Na vaginose, cocobacilos cobrem as células escamosas.\n2. As bordas ficam borradas: são as **clue cells**.\n3. Junto: odor de peixe (teste das aminas) e pH > 4,5.",
+            "banca": "Troca **Gardnerella** por **tricomonas** ou **cândida**."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O teste de Collins usa azul de toluidina para realçar áreas com mais alteração nuclear.",
           "resposta": true,
-          "explicacao": "Usado na vulvoscopia."
+          "explicacao": "Usado na vulvoscopia.",
+          "duvidas": {
+            "erradas": "**Certo.** O teste de **Collins** usa **azul de toluidina**, que cora áreas com mais núcleos; é usado na vulvoscopia.",
+            "zero": "1. O azul de toluidina se liga ao DNA.\n2. Áreas com mais atividade nuclear ficam azuis.\n3. Isso orienta a biópsia da **vulva**.",
+            "banca": "Troca **Collins ↔ Schiller** ou **toluidina ↔ lugol**."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A histeroscopia é indicada no sangramento pós-menopausa e na infertilidade.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** A histeroscopia é indicada no **sangramento pós-menopausa** e na **infertilidade**.",
+            "zero": "1. A histeroscopia olha **dentro** da cavidade uterina.\n2. Vê pólipos, miomas submucosos, sinéquias e lesões do endométrio.\n3. Serve tanto para sangramento quanto para investigar infertilidade.",
+            "banca": "Troca **histeroscopia ↔ colposcopia** na indicação."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Cistos teca-luteínicos são múltiplos, bilaterais e associados à mola hidatiforme.",
           "resposta": true,
-          "explicacao": "Excesso de hCG."
+          "explicacao": "Excesso de hCG.",
+          "duvidas": {
+            "erradas": "**Certo.** Cistos **teca-luteínicos** são múltiplos e bilaterais, pelo excesso de **hCG** (mola).",
+            "zero": "1. hCG estimula as células da teca.\n2. Na mola hidatiforme o hCG fica muito alto.\n3. Os dois ovários formam **vários cistos**.\n4. Regridem quando o hCG cai.",
+            "banca": "Troca **bilaterais ↔ unilaterais** ou **mola ↔ endometriose**."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",

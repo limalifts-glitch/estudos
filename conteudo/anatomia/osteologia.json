@@ -6,7 +6,7 @@
   "fonte": "Pacote de exemplo — generalidades de anatomia (M1)",
   "criadoEm": "2026-11-27",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **Vértebra:** é **irregular**, não plana.\n- **Carpo:** ossos **curtos**.\n- **Úmero:** **longo**.\n- **Esterno:** **plano**.", "zero": "1. Classificação pela forma: longo, curto, plano, irregular, sesamoide, pneumático.\n2. **Sesamoide** se forma dentro de um tendão.\n3. A **patela** nasce no tendão do quadríceps.\n4. Por isso patela = sesamoide.", "banca": "Troca a classe de um osso: carpo \"longo\", vértebra \"plana\", esterno \"irregular\"."},
       "id": "q01",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -21,7 +21,7 @@
       ],
       "explicacao": "| Tipo | Exemplos |\n|---|---|\n| Longo | fêmur, úmero, falanges |\n| Curto | carpo, tarso |\n| Plano | parietal, esterno, escápula |\n| Irregular | vértebras, esfenoide |\n| Sesamoide | patela |\n| Pneumático | frontal, maxila, esfenoide, etmoide |"
     },
-    {
+    { "duvidas": {"erradas": "- **Cartilagem articular:** reveste a superfície da articulação, não faz crescer em comprimento.\n- **Periósteo:** faz o crescimento em **espessura** (aposição).\n- **Cavidade medular:** guarda a medula.", "zero": "1. Entre diáfise e epífise há uma faixa de cartilagem: a **lâmina epifisial**.\n2. Ela fica produzindo cartilagem que vira osso.\n3. Isso alonga o osso.\n4. No fim do crescimento ela ossifica e vira a **linha epifisial**.", "banca": "Troca **comprimento ↔ espessura** (periósteo × lâmina epifisial) ou **lâmina ↔ linha** epifisial."},
       "id": "q02",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -35,7 +35,7 @@
       ],
       "explicacao": "A lâmina epifisial fica na metáfise, entre a diáfise e a epífise. Quando o crescimento termina, ela se ossifica e deixa a **linha epifisial**."
     },
-    {
+    { "duvidas": {"erradas": "- **Endocondral:** molde de cartilagem; é a dos ossos longos e da base do crânio.\n- **Heterotópica:** osso fora do lugar, patológico.\n- **Aposição sobre fibrocartilagem:** não é forma de ossificação da calvária.", "zero": "1. Há dois jeitos de formar osso.\n2. **Intramembranosa:** o mesênquima vira osso direto.\n3. **Endocondral:** primeiro cartilagem, depois osso.\n4. A **calvária**, parte da clavícula e a mandíbula são intramembranosas.", "banca": "Troca **intramembranosa ↔ endocondral**, ou calvária ↔ **base** do crânio (que é endocondral)."},
       "id": "q03",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -49,7 +49,7 @@
       ],
       "explicacao": "**Intramembranosa:** o mesênquima se diferencia direto em osso (calvária, parte da clavícula e da mandíbula).\n**Endocondral:** um molde de cartilagem hialina é substituído por osso (ossos longos)."
     },
-    {
+    { "duvidas": {"erradas": "**Errado.** As superfícies articulares têm **cartilagem articular**, não periósteo.", "zero": "1. O periósteo é a capa externa do osso.\n2. Ele cobre quase tudo.\n3. Exceção: onde o osso articula.\n4. Ali há **cartilagem hialina** para deslizar.", "banca": "A pegadinha é **\"toda\"** e **\"inclusive as articulares\"**; tire a exceção e a frase fica errada."},
       "id": "q04",
       "tipo": "certo_errado",
       "dificuldade": "facil",
@@ -58,7 +58,7 @@
       "resposta": false,
       "explicacao": "As superfícies articulares são cobertas por **cartilagem articular (hialina)**, não por periósteo."
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** No adulto a medula vermelha fica no **esqueleto axial** e nas epífises proximais do úmero e do fêmur.", "zero": "1. Na criança quase toda medula é vermelha (faz sangue).\n2. Com a idade, a diáfise dos ossos longos vira **medula amarela** (gordura).\n3. Sobra vermelha nos ossos do tronco: vértebras, esterno, costelas, quadril, crânio.\n4. E nas pontas proximais de úmero e fêmur.", "banca": "Troca **axial ↔ apendicular** ou **vermelha ↔ amarela** (\"no adulto, a diáfise tem medula vermelha\")."},
       "id": "q05",
       "tipo": "certo_errado",
       "dificuldade": "medio",
@@ -67,7 +67,7 @@
       "resposta": true,
       "explicacao": "Na criança quase toda a medula é vermelha. Com a idade, a diáfise dos ossos longos passa a ter **medula amarela** (tecido adiposo)."
     },
-    {
+    { "duvidas": {"erradas": "Sustentação/proteção, hematopoese, reserva de cálcio e fósforo e alavanca para músculos **são** funções do esqueleto. Hormônio tireoidiano é da **tireoide**.", "zero": "1. Funções do esqueleto: **sustentar e proteger**.\n2. **Mover** (alavanca dos músculos).\n3. **Fazer sangue** (medula vermelha).\n4. **Guardar minerais** (cálcio e fósforo).", "banca": "Coloca uma função de outro órgão (produzir hormônio tireoidiano, insulina) entre as funções do osso."},
       "id": "q06",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -83,7 +83,7 @@
       "fixarOrdem": true,
       "explicacao": "Funções do esqueleto: sustentação, proteção, movimento (alavancas), hematopoese e reserva mineral."
     },
-    {
+    { "duvidas": {"erradas": "- **Fêmur:** longo.\n- **Patela:** sesamoide.\n- **Escafoide:** curto.\n- **Costela:** plano.", "zero": "1. Osso **pneumático** tem cavidade com ar.\n2. Essas cavidades são os **seios paranasais**.\n3. Seios: frontal, maxilar, esfenoidal, etmoidal.\n4. Logo: frontal, **maxila**, esfenoide e etmoide.", "banca": "Troca a **maxila** por um osso sem seio (mandíbula, zigomático, parietal)."},
       "id": "q07",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -106,7 +106,7 @@
       "dificuldade": "medio",
       "caso": "Menino de 10 anos cai de bicicleta e sofre uma fratura na extremidade distal do fêmur. A radiografia mostra que o traço da fratura atravessa a faixa radiotransparente entre a epífise e a diáfise.",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "- **Linha epifisial:** é o resto ossificado no **adulto**, não aparece transparente.\n- **Cavidade medular/cartilagem articular:** não ficam entre epífise e diáfise.", "zero": "1. Na criança, entre epífise e diáfise há cartilagem de crescimento.\n2. Cartilagem não tem cálcio: aparece **escura** (radiotransparente) no RX.\n3. Essa faixa é a **lâmina epifisial**.\n4. Fratura nela pode encurtar ou entortar o membro.", "banca": "Troca **lâmina** (criança, cartilagem) por **linha** epifisial (adulto, osso)."},
           "tipo": "multipla",
           "enunciado": "A faixa radiotransparente atingida corresponde a:",
           "alternativas": [
@@ -117,13 +117,13 @@
           ],
           "explicacao": "Lesões da placa de crescimento podem levar a **encurtamento ou deformidade angular** do membro, por isso exigem acompanhamento."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** A camada interna do periósteo tem células **osteogênicas** e forma o calo ósseo.", "zero": "1. O periósteo tem duas camadas: fibrosa (fora) e osteogênica (dentro).\n2. A osteogênica forma osso novo.\n3. Na fratura ela produz o **calo**.\n4. Na criança o periósteo é grosso, então consolida rápido.", "banca": "Troca **camada osteogênica ↔ fibrosa**, ou diz que o periósteo \"não participa\" da consolidação."},
           "tipo": "certo_errado",
           "enunciado": "O periósteo, rico em vasos e células osteogênicas, tem papel importante na consolidação da fratura.",
           "resposta": true,
           "explicacao": "A camada interna (osteogênica/celular) do periósteo forma o calo ósseo. Na criança o periósteo é espesso, o que favorece uma consolidação rápida."
         },
-        {
+        { "duvidas": {"erradas": "- **Esponjoso:** predomina nas **epífises**.\n- **Cartilaginoso/membranoso:** não são tipos de osso maduro da diáfise.", "zero": "1. Osso tem duas arquiteturas: compacta e esponjosa.\n2. A **diáfise** é um tubo que precisa resistir a flexão: **compacta**.\n3. As **epífises** distribuem carga: **esponjosas**.", "banca": "Troca **diáfise ↔ epífise** na associação com compacto e esponjoso."},
           "tipo": "multipla",
           "enunciado": "Na diáfise do fêmur predomina o tecido ósseo do tipo:",
           "alternativas": [
@@ -135,7 +135,7 @@
         }
       ]
     },
-    {
+    { "duvidas": {"erradas": "Clavícula, escápula e osso do quadril são dos **cíngulos**, logo **apendiculares**. A patela é do membro inferior.", "zero": "1. Esqueleto **axial** = o eixo: crânio, hioide, coluna, costelas, **esterno**.\n2. **Apendicular** = membros + cíngulos.\n3. Cíngulos: escapular (clavícula, escápula) e pélvico (quadril).", "banca": "Põe um osso do **cíngulo** (clavícula, escápula, quadril) como axial."},
       "id": "q09",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -150,7 +150,7 @@
       ],
       "explicacao": "**Axial:** crânio, hioide, coluna vertebral, costelas e esterno.\n**Apendicular:** ossos dos membros **e dos cíngulos** (escapular e pélvico)."
     },
-    {
+    { "duvidas": {"zero": "1. **Diáfise:** o corpo, de osso compacto, com a cavidade medular.\n2. **Epífises:** as pontas, de osso esponjoso, com cartilagem articular.\n3. **Metáfise:** a transição; tem a **lâmina epifisial** (crescimento em comprimento).\n4. **Periósteo** por fora (espessura e reparo) e **endósteo** por dentro.\n5. **Forame nutrício:** entrada da artéria nutrícia.", "banca": "Troca a função: lâmina epifisial \"cresce em espessura\" (é comprimento) ou periósteo \"reveste as superfícies articulares\" (não reveste)."},
       "id": "q10",
       "tipo": "discursiva",
       "dificuldade": "medio",

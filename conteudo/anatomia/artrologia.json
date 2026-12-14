@@ -6,7 +6,7 @@
   "fonte": "Pacote de exemplo — generalidades de anatomia (M1)",
   "criadoEm": "2026-11-27",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **Sutura:** fibrosa, do crânio.\n- **Sincondrose:** cartilagem **hialina** (lâmina epifisial, 1ª esternocostal).\n- **Sinovial plana:** tem cavidade e líquido sinovial.", "zero": "1. Articulações cartilagíneas têm cartilagem entre os ossos.\n2. **Sincondrose:** hialina, quase sempre temporária.\n3. **Sínfise:** **fibrocartilagem**, na linha média.\n4. Exemplos de sínfise: **púbica** e discos intervertebrais.", "banca": "Troca **sínfise ↔ sincondrose** ou **fibrocartilagem ↔ hialina**."},
       "id": "q01",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -20,7 +20,7 @@
       ],
       "explicacao": "Articulações cartilagíneas:\n- **Sincondrose (primária):** cartilagem hialina, geralmente temporária\n- **Sínfise (secundária):** fibrocartilagem, na linha mediana (sínfise púbica, discos intervertebrais)"
     },
-    {
+    { "duvidas": {"erradas": "- **Sutura:** entre ossos do crânio.\n- **Sindesmose:** ligamento ou membrana entre ossos (tibiofibular distal).\n- **Sincondrose:** é cartilagínea.", "zero": "1. As fibrosas são três: sutura, sindesmose e gonfose.\n2. **Gonfose** = \"prego\": o dente encaixado no alvéolo.\n3. Quem une é o **ligamento periodontal**.", "banca": "Troca **gonfose ↔ sindesmose**."},
       "id": "q02",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -34,7 +34,7 @@
       ],
       "explicacao": "As três articulações **fibrosas** são sutura (crânio), sindesmose (ligamento ou membrana entre ossos) e gonfose (dente no alvéolo, unido pelo ligamento periodontal)."
     },
-    {
+    { "duvidas": {"erradas": "- **Umeroulnar:** gínglimo.\n- **Atlantoaxial mediana:** trocoide.\n- **Glenoumeral:** esferoide.\n- **Acromioclavicular:** plana.", "zero": "1. Articulação **selar** tem superfícies em forma de sela, côncavo-convexas.\n2. Ela é biaxial.\n3. O exemplo clássico é a **carpometacarpal do polegar**.\n4. É ela que permite a **oposição** do polegar.", "banca": "Troca selar por **condilar** (radiocarpal) ou põe a carpometacarpal do polegar como \"esferoide\"."},
       "id": "q03",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -48,7 +48,7 @@
         { "texto": "Acromioclavicular", "correta": false, "comentario": "A acromioclavicular é plana." }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **Não axial:** é a plana (só desliza).\n- **Uniaxial:** gínglimo e trocoide.\n- **Biaxial:** condilar e selar.", "zero": "1. Conte os eixos pelo formato.\n2. Plana: 0. Gínglimo e trocoide: 1.\n3. Condilar e selar: 2.\n4. **Esferoide** (bola no copo): **3**, como ombro e quadril.", "banca": "Troca o número de eixos (\"esferoide é biaxial\") ou o exemplo (\"quadril é condilar\")."},
       "id": "q04",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -62,7 +62,7 @@
       ],
       "explicacao": "| Tipo | Eixos | Exemplo |\n|---|---|---|\n| Plana | não axial | acromioclavicular |\n| Gínglimo | 1 | umeroulnar, interfalângicas |\n| Trocoide | 1 | atlantoaxial mediana, radioulnar proximal |\n| Condilar (elipsóidea) | 2 | radiocarpal, metacarpofalângicas |\n| Selar | 2 | carpometacarpal do polegar |\n| Esferoide | 3 | ombro, quadril |"
     },
-    {
+    { "duvidas": {"erradas": "**Errado.** A membrana sinovial reveste o que **não** tem cartilagem; a cartilagem fica livre, banhada pelo líquido.", "zero": "1. A cápsula tem duas camadas: fibrosa por fora, **sinovial** por dentro.\n2. A sinovial produz o líquido sinovial.\n3. Ela forra a cavidade, mas **para na borda da cartilagem**.\n4. A cartilagem é lubrificada pelo líquido, não coberta pela membrana.", "banca": "Troca **sem ↔ com** cartilagem."},
       "id": "q05",
       "tipo": "certo_errado",
       "dificuldade": "medio",
@@ -71,7 +71,7 @@
       "resposta": false,
       "explicacao": "A membrana sinovial reveste a face interna da cápsula e as superfícies intra-articulares **sem** cartilagem. A cartilagem articular fica livre, em contato com o líquido sinovial."
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** A cartilagem articular é **avascular** e se nutre por **difusão** do líquido sinovial.", "zero": "1. A cartilagem articular não tem vasos nem pericôndrio.\n2. Ela recebe nutrientes do **líquido sinovial**.\n3. Por isso **regenera mal**.", "banca": "Troca **avascular** por \"muito vascularizada\" ou diz que se nutre pelo **pericôndrio** (a articular não tem)."},
       "id": "q06",
       "tipo": "certo_errado",
       "dificuldade": "medio",
@@ -80,7 +80,7 @@
       "resposta": true,
       "explicacao": "Por ser avascular e não ter pericôndrio, a cartilagem articular tem **baixa capacidade de regeneração**."
     },
-    {
+    { "duvidas": {"erradas": "- **Gínglimo:** dobradiça (flexão/extensão).\n- **Selar:** carpometacarpal do polegar.\n- **Condilar:** é a **atlantoccipital** (\"sim\").", "zero": "1. Girar a cabeça para dizer \"não\" é uma rotação.\n2. Rotação em torno de um pino = **trocoide (pivô)**.\n3. O pino é o **dente do áxis**, dentro do anel do atlas.\n4. O \"sim\" é na atlantoccipital, que é condilar.", "banca": "Troca **atlantoaxial ↔ atlantoccipital** ou **\"não\" ↔ \"sim\"**."},
       "id": "q07",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -101,7 +101,7 @@
       "dificuldade": "medio",
       "caso": "Jogador de futebol de 19 anos faz uma torção do joelho com o pé fixo no chão. Horas depois o joelho está inchado e dolorido. O exame mostra derrame articular, e a ressonância evidencia uma lesão em estrutura fibrocartilagínea em forma de \"C\" entre o fêmur e a tíbia.",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "- **Cartilagem articular:** hialina, reveste os ossos, sem forma de C.\n- **Bolsa sinovial:** saco de líquido fora da articulação.\n- **Lábio:** existe no ombro e no quadril, não no joelho.", "zero": "1. Entre fêmur e tíbia há duas peças de fibrocartilagem em forma de **C**.\n2. São os **meniscos**.\n3. Eles amortecem e encaixam melhor os ossos.\n4. Torção com o pé fixo é o mecanismo típico de lesão.", "banca": "Troca **menisco** por **lábio** ou por cartilagem articular."},
           "tipo": "multipla",
           "enunciado": "A estrutura lesionada é:",
           "alternativas": [
@@ -111,7 +111,7 @@
             { "texto": "Lábio (labrum)", "correta": false, "comentario": "Os lábios existem no ombro (glenoidal) e no quadril (do acetábulo)." }
           ]
         },
-        {
+        { "duvidas": {"erradas": "- **Entre periósteo e osso / cavidade medular:** não são espaços da articulação.\n- **Subcutâneo:** seria edema de partes moles, não derrame articular.", "zero": "1. Derrame articular = líquido **dentro da articulação**.\n2. O espaço dentro da cápsula é a **cavidade articular**.\n3. No trauma ela enche de líquido sinovial ou sangue (hemartrose).", "banca": "Troca **cavidade articular** por outro espaço, ou hemartrose por \"líquido sinovial normal\"."},
           "tipo": "multipla",
           "enunciado": "O derrame articular representa acúmulo de líquido em qual espaço?",
           "alternativas": [
@@ -122,14 +122,14 @@
           ],
           "explicacao": "O líquido sinovial é produzido pela membrana sinovial e ocupa a cavidade articular. No trauma pode haver aumento de líquido ou sangue (hemartrose)."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Discos, meniscos, lábios e bolsas são **estruturas acessórias** das sinoviais.", "zero": "1. Toda sinovial tem cartilagem, cápsula e cavidade.\n2. Algumas têm peças a mais: as **acessórias**.\n3. São discos, meniscos, lábios e bolsas.", "banca": "Diz que essas estruturas estão em **toda** articulação sinovial (são só em algumas)."},
           "tipo": "certo_errado",
           "enunciado": "Discos, meniscos, lábios articulares e bolsas são exemplos de estruturas acessórias das articulações sinoviais.",
           "resposta": true
         }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **Anfiartrose:** pouco móvel (sínfise púbica).\n- **Diartrose:** muito móvel (sinoviais).\n- **Sindesmose:** é classificação **estrutural**, não funcional.", "zero": "1. Classificação pela mobilidade: sinartrose, anfiartrose, diartrose.\n2. **Sin** = junto, imóvel.\n3. Sutura do adulto não mexe: **sinartrose**.", "banca": "Troca **sinartrose ↔ anfiartrose** ou mistura classificação estrutural com funcional."},
       "id": "q09",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -142,7 +142,7 @@
         { "texto": "Sindesmose", "correta": false, "comentario": "Sindesmose é uma classificação estrutural, não funcional." }
       ]
     },
-    {
+    { "duvidas": {"zero": "1. **Superfícies articulares** com **cartilagem hialina**.\n2. **Cápsula**: fibrosa por fora, **sinovial** por dentro.\n3. **Cavidade** com **líquido sinovial**.\n4. Ligamentos de reforço; discos, meniscos e bolsas só em algumas.", "banca": "Coloca menisco ou disco como elemento de **toda** sinovial, ou troca hialina por fibrocartilagem na superfície articular."},
       "id": "q10",
       "tipo": "discursiva",
       "dificuldade": "medio",

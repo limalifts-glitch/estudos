@@ -52,7 +52,7 @@ export function respostasProntas(q) {
   const itens = PERGUNTAS.filter(([k]) => typeof d[k] === 'string' && d[k].trim());
   if (!itens.length) return '';
   return `<div class="prontas-q"><div class="rot">Tira-dúvidas</div>${itens.map(([k, t]) => `
-    <details class="pronta"><summary><span>${t}</span></summary><div class="roteiro-txt">${md(d[k])}</div></details>`).join('')}</div>`;
+    <details class="pronta"><summary><span>${k === 'erradas' && q.tipo === 'certo_errado' ? (q.resposta ? 'Por que está certo?' : 'Por que está errado?') : t}</span></summary><div class="roteiro-txt">${md(d[k])}</div></details>`).join('')}</div>`;
 }
 
 // Tela "Tira-dúvidas" do app: botão para o chat + perguntas frequentes já respondidas (fechadas; abrem ao tocar).

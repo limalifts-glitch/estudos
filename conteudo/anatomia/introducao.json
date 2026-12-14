@@ -6,7 +6,7 @@
   "fonte": "Pacote de exemplo — generalidades de anatomia (M1)",
   "criadoEm": "2026-11-27",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **Palmas para trás:** isso é pronação; na posição anatômica as palmas olham para a **frente**.\n- **Decúbito dorsal:** é deitado; a posição anatômica é **em pé**.\n- **Olhar para baixo e pés afastados:** o olhar fica no **horizonte** e os pés juntos, apontando para a frente.", "zero": "1. Para descrever o corpo, todos usam a mesma posição de referência.\n2. Ela é: **em pé, olhando para a frente, braços ao lado do corpo, palmas para a frente, pés juntos para a frente**.\n3. Termos como anterior, medial e proximal valem para essa posição.\n4. Valem **mesmo com o paciente deitado**.", "banca": "Troca **palmas anteriormente** por **posteriormente**, ou **em pé** por **deitado**. Se a palma não está para a frente, não é posição anatômica."},
       "id": "q01",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -21,7 +21,7 @@
       "explicacao": "Todas as descrições (anterior, medial, proximal...) pressupõem a posição anatômica, **mesmo que o paciente esteja deitado**.",
       "referencia": "Moore — Anatomia Orientada para a Clínica, Introdução"
     },
-    {
+    { "duvidas": {"erradas": "- **Sagital mediano:** divide em **direita e esquerda**.\n- **Transversal:** divide em **superior e inferior**.\n- **Paramediano:** também é sagital, só que fora da linha média (direita/esquerda desiguais).", "zero": "1. Imagine uma lâmina passando pelo corpo.\n2. **Sagital** corta de frente para trás: separa direita de esquerda.\n3. **Frontal (coronal)** corta de um ombro ao outro: separa **frente de trás**.\n4. **Transversal** corta na horizontal: separa cima de baixo.", "banca": "A troca clássica é **frontal ↔ sagital**: \"o plano sagital divide em anterior e posterior\" está errado."},
       "id": "q02",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -35,7 +35,7 @@
       ],
       "explicacao": "| Plano | Divide em |\n|---|---|\n| Sagital (mediano) | direita / esquerda |\n| Frontal (coronal) | anterior / posterior |\n| Transversal (horizontal) | superior / inferior |"
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** O sagital **mediano** passa exatamente pela linha média e dá **metades** iguais direita e esquerda.", "zero": "1. Plano sagital = vertical, de frente para trás.\n2. O que passa na linha média é o **mediano**: metades iguais.\n3. Os paralelos a ele são **paramedianos**: partes desiguais.", "banca": "Troca **mediano** por **paramediano** (\"o paramediano divide em metades iguais\", errado) ou **direita/esquerda** por **anterior/posterior**."},
       "id": "q03",
       "tipo": "certo_errado",
       "dificuldade": "facil",
@@ -44,7 +44,7 @@
       "resposta": true,
       "explicacao": "Planos sagitais paralelos a ele (paramedianos) dividem o corpo em partes direita e esquerda **desiguais**."
     },
-    {
+    { "duvidas": {"erradas": "- **Proximal:** seria mais perto do ombro; o punho está mais longe.\n- **Medial/profundo:** não descrevem distância ao longo do membro.", "zero": "1. Nos membros, a referência é a **raiz** (ombro ou quadril).\n2. **Proximal** = mais perto da raiz.\n3. **Distal** = mais longe.\n4. Do ombro para a mão: braço → cotovelo → antebraço → **punho**: o punho é distal ao cotovelo.", "banca": "Inverte **proximal ↔ distal** (\"o cotovelo é distal ao punho\")."},
       "id": "q04",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -58,7 +58,7 @@
       ],
       "explicacao": "Nos membros, **proximal** = mais perto da raiz do membro (ombro/quadril) e **distal** = mais longe. O punho está mais longe do ombro que o cotovelo."
     },
-    {
+    { "duvidas": {"erradas": "**Errado.** Com as palmas para a frente, o polegar fica **lateral** e o dedo mínimo, **medial**.", "zero": "1. Ponha-se na posição anatômica: palmas para a frente.\n2. Medial = mais perto da linha média do corpo.\n3. O dedo mínimo fica junto à coxa: **medial**.\n4. O polegar fica para fora: **lateral** (lado do rádio).", "banca": "Troca **lateral ↔ medial**. Truque: na posição anatômica, polegar = rádio = **lateral**."},
       "id": "q05",
       "tipo": "certo_errado",
       "dificuldade": "medio",
@@ -67,7 +67,7 @@
       "resposta": false,
       "explicacao": "Com as palmas voltadas para a frente, o polegar fica **lateral** (lado radial) e o dedo mínimo **medial** (lado ulnar)."
     },
-    {
+    { "duvidas": {"erradas": "- **Frontal + anteroposterior:** é abdução/adução.\n- **Transversal + longitudinal:** é rotação.\n- **Sagital + longitudinal:** o eixo tem de ser **perpendicular** ao plano; o longitudinal está dentro do sagital.", "zero": "1. Todo movimento acontece **num plano** e gira **em torno de um eixo**.\n2. O eixo é sempre **perpendicular** ao plano.\n3. Flexão do cotovelo: o antebraço sobe para a frente, no plano **sagital**.\n4. O eixo perpendicular ao sagital é o **laterolateral**.", "banca": "Troca o eixo mantendo o plano (\"sagital, eixo anteroposterior\"). Lembre os pares: sagital–laterolateral, frontal–anteroposterior, transversal–longitudinal."},
       "id": "q06",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -89,7 +89,7 @@
       "dificuldade": "medio",
       "caso": "Paciente de 22 anos chega ao pronto-socorro com um corte na face anterior do antebraço direito, cerca de 3 cm acima do punho, **do lado do polegar**. Ele está deitado de costas na maca. O médico solicita uma tomografia do antebraço.",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "- **Medial (ulnar):** é o lado do dedo mínimo.\n- **Posterior/proximal:** não descrevem o lado do polegar.", "zero": "1. Antebraço na posição anatômica: palma para a frente.\n2. O **rádio** fica do lado do polegar, por fora.\n3. Por fora = **lateral**.\n4. Por isso, no antebraço, lateral = **radial** e medial = **ulnar**.", "banca": "Troca **lateral (radial)** por **medial (ulnar)**."},
           "tipo": "multipla",
           "enunciado": "Na descrição anatômica, o \"lado do polegar\" do antebraço corresponde à margem:",
           "alternativas": [
@@ -100,13 +100,13 @@
           ],
           "explicacao": "Na posição anatômica o rádio é lateral e a ulna é medial; por isso se usa *radial* e *ulnar* como sinônimos de lateral e medial no antebraço."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Deitado de costas = decúbito **dorsal** (supino).", "zero": "1. Decúbito = deitado.\n2. O nome diz qual face toca a maca.\n3. **Dorsal** (supino): de costas.\n4. **Ventral** (prono): de barriga para baixo.", "banca": "Troca **dorsal ↔ ventral** ou **supino ↔ prono**."},
           "tipo": "certo_errado",
           "enunciado": "O paciente está em decúbito dorsal.",
           "resposta": true,
           "explicacao": "Decúbito **dorsal** (supino) = deitado de costas. Decúbito **ventral** (prono) = de barriga para baixo."
         },
-        {
+        { "duvidas": {"erradas": "- **Sagital/frontal:** são cortes verticais; o axial é horizontal.\n- **Oblíquo:** não é o padrão da tomografia.", "zero": "1. Axial = perpendicular ao eixo longitudinal do corpo.\n2. Perpendicular ao eixo longitudinal = **horizontal**.\n3. Horizontal = plano **transversal**.\n4. Por convenção, o corte é visto **dos pés** do paciente.", "banca": "Troca **transversal** por **frontal (coronal)**, ou \"vistos de baixo\" por \"vistos de cima\"."},
           "tipo": "multipla",
           "enunciado": "Os cortes \"axiais\" da tomografia correspondem a qual plano anatômico?",
           "alternativas": [
@@ -119,7 +119,7 @@
         }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **Longilíneo:** é o oposto: pescoço longo, tórax estreito, membros longos.\n- **Mediolíneo:** intermediário.\n- **Normolíneo assimétrico:** não existe como biótipo.", "zero": "1. Biótipo descreve a proporção do corpo.\n2. **Brevilíneo:** \"breve\" = curto e largo.\n3. **Longilíneo:** longo e estreito.\n4. **Mediolíneo:** meio-termo.", "banca": "Troca **brevilíneo ↔ longilíneo**: pescoço curto e tórax largo é sempre brevilíneo."},
       "id": "q08",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -133,7 +133,7 @@
       ],
       "explicacao": "Biótipo é um dos **fatores gerais de variação anatômica**, junto com idade, sexo, etnia e evolução."
     },
-    {
+    { "duvidas": {"erradas": "- **Variação:** diferença **sem** prejuízo funcional.\n- **Monstruosidade:** anomalia **grave**, que deforma muito (muitas vezes incompatível com a vida).\n- **Normal estatístico:** o mais frequente.", "zero": "1. **Normal** = o mais comum.\n2. **Variação** = diferente, mas funciona bem.\n3. **Anomalia** = diferente **e com prejuízo** funcional.\n4. **Monstruosidade** = anomalia muito acentuada.", "banca": "Troca **com ↔ sem** prejuízo funcional entre anomalia e variação."},
       "id": "q09",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -147,7 +147,7 @@
       ],
       "explicacao": "**Normal** é o mais frequente; **variação** é uma diferença sem prejuízo funcional; **anomalia** é uma diferença com prejuízo funcional; **monstruosidade** é uma anomalia grave."
     },
-    {
+    { "duvidas": {"zero": "1. **Ipsi** = mesmo; **contra** = oposto.\n2. **Ipsilateral:** do mesmo lado (mão direita e pé direito).\n3. **Contralateral:** do lado oposto.\n4. Exemplo clínico: AVC no hemisfério **esquerdo** → fraqueza à **direita** (contralateral), porque a via motora cruza.", "banca": "Troca **contralateral ↔ ipsilateral** no exemplo do AVC (\"lesão cerebral esquerda causa fraqueza ipsilateral\", errado)."},
       "id": "q10",
       "tipo": "discursiva",
       "dificuldade": "facil",

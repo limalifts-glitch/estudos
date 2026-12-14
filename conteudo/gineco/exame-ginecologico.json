@@ -39,7 +39,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Compilado de provas P2 de SAI (145)"
+      "referencia": "Compilado de provas P2 de SAI (145)",
+      "duvidas": {
+        "erradas": "- **Sem terceira pessoa:** errado; a presença de enfermeira ou acompanhante é **recomendada**.\n- **Sequência das mamas:** a expressão não vem antes da palpação, e os linfonodos se palpam **sentada**.\n- **Exame a fresco:** está trocado; **SF 0,9% → tricomonas**, **KOH 10% → cândida**.",
+        "zero": "1. A **inspeção estática** da vulva é só olhar, sem mexer.\n2. Observa-se pilosidade, trofismo e a pele.\n3. Procura-se corrimento, escoriação, tumor, úlcera, vesícula e cicatriz no introito.\n4. Só depois vêm a dinâmica (Valsalva), o especular e o toque.",
+        "banca": "A troca preferida é **SF ↔ KOH** no exame a fresco. Também troca \"recomendada\" por \"dispensável\" a terceira pessoa."
+      }
     },
     {
       "id": "b02",
@@ -74,7 +79,12 @@
         "banco de questões"
       ],
       "referencia": "Compilado de provas P2 de SAI",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; as outras estão certas: queixa nas palavras da paciente, lista das queixas mais frequentes, antecedentes ginecológicos (menarca, ciclos, DUM, preventivos) e a relação médico-paciente.",
+        "zero": "1. A anamnese tem partes fixas.\n2. **ISDA** = interrogatório sobre os **outros aparelhos** (sintomas atuais).\n3. Doenças prévias e remédios em uso vão em **antecedentes pessoais**.\n4. Misturar as duas partes é o erro.",
+        "banca": "Troca **antecedentes pessoais ↔ ISDA** como lugar das doenças prévias e dos medicamentos."
+      }
     },
     {
       "id": "b03",
@@ -104,7 +114,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Compilado de provas P2 de SAI (146)"
+      "referencia": "Compilado de provas P2 de SAI (146)",
+      "duvidas": {
+        "erradas": "- **Separar os grandes lábios e pressionar os pequenos:** separa-se os **pequenos** lábios.\n- **Pressionar a uretra:** a uretra é sensível e deve ser **evitada**.\n- **Evitar a fúrcula e pressionar a parede anterior:** é o contrário; o apoio é na fúrcula (posterior).",
+        "zero": "1. Separe os **pequenos lábios** com os dedos.\n2. A região da **uretra** (anterior) dói: não apoie ali.\n3. Apoie o espéculo na **fúrcula** (parte posterior), que tolera pressão.\n4. Introduza e abra para ver colo e vagina.",
+        "banca": "Troca **fúrcula ↔ uretra** como ponto de apoio, ou **pequenos ↔ grandes** lábios."
+      }
     },
     {
       "id": "b04",
@@ -137,7 +152,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Compilado de provas P2 de SAI (147)"
+      "referencia": "Compilado de provas P2 de SAI (147)",
+      "duvidas": {
+        "erradas": "- **Bartholin confirmado no especular:** confirma-se pela **palpação**.\n- **Ovários fáceis após a menopausa:** eles **atrofiam**; ficam ainda menos palpáveis.\n- **Uterossacros no especular:** avaliados pelo **toque**.",
+        "zero": "1. O **especular** mostra superfícies: vagina e colo.\n2. O **toque** sente estruturas: útero, anexos, ligamentos.\n3. No toque **bimanual** uma mão na vagina e outra no abdome prendem o útero entre elas.\n4. Assim se avalia **volume**, posição, consistência e mobilidade.",
+        "banca": "Troca **toque ↔ especular** como exame que avalia uma estrutura, ou \"menos\" por \"mais\" palpáveis na menopausa."
+      }
     },
     {
       "id": "b06",
@@ -168,7 +188,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Compilado de provas P2 de SAI (2021)"
+      "referencia": "Compilado de provas P2 de SAI (2021)",
+      "duvidas": {
+        "erradas": "- **Velpeau e Bloodgood no mesmo dia:** não há essa proibição.\n- **Expressão só com queixa de descarga:** a regra da questão é inventada; não é por ser dolorosa que se omite.\n- **Volume uterino no especular:** volume é avaliado no **toque**.",
+        "zero": "1. No exame vaginal se observa a vagina em repouso e com esforço.\n2. Com **Valsalva**, um prolapso (bexiga, útero, reto) desce e aparece.\n3. Por isso prolapsos podem ser vistos se existirem.",
+        "banca": "Troca **toque** por **especular** na avaliação do volume uterino."
+      }
     },
     {
       "id": "b07",
@@ -199,7 +224,12 @@
         "banco de questões"
       ],
       "referencia": "Compilado de provas P2 de SAI; P2 155",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; são corretas: mamas sentada e depois deitada, USG complementando um toque inconclusivo na obesa e Valsalva para incontinência e prolapso.",
+        "zero": "1. Obesidade dificulta sentir o útero pela parede abdominal: atrapalha o **toque bimanual**.\n2. O **especular** é por via vaginal e continua possível.\n3. Por isso, na obesa, o toque pode ser complementado por **USG**.",
+        "banca": "Troca **toque ↔ especular** como o exame prejudicado pela obesidade."
+      }
     },
     {
       "id": "b08",
@@ -231,7 +261,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Compilado de provas P2 de SAI"
+      "referencia": "Compilado de provas P2 de SAI",
+      "duvidas": {
+        "erradas": "- **Distúrbio menstrual:** genérico, não é dispareunia.\n- **Hemorragia no coito:** é **sinusorragia**.\n- **Dor na menstruação:** é **dismenorreia**.",
+        "zero": "1. **Dispareunia** = dor na relação sexual.\n2. **Sinusorragia** = sangramento na relação.\n3. **Dismenorreia** = cólica menstrual.\n4. **Disquezia** = dor para evacuar; **disúria** = dor para urinar.",
+        "banca": "Troca a definição entre os termos com \"dis-\": dispareunia ↔ dismenorreia, sinusorragia ↔ dispareunia."
+      }
     },
     {
       "id": "b09",
@@ -263,7 +298,12 @@
         "banco de questões"
       ],
       "referencia": "Compilado de provas P2 de SAI (145)",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **(a)** SUA é sangramento **uterino**, menarca não é aparecimento de pelos e IST não é infecção sistêmica.\n- **(b)** dismenorreia não é dificuldade para menstruar.\n- **(c)** menopausa e menarca estão **invertidas**.",
+        "zero": "1. **SUA** = sangramento uterino anormal.\n2. **Dismenorreia** = dor/cólica menstrual.\n3. **Menarca** = **primeira** menstruação.\n4. **Menopausa** = **última**, confirmada após **12 meses** sem menstruar.\n5. **IST** = infecção sexualmente transmissível.",
+        "banca": "Inverte **menarca ↔ menopausa** (primeira × última)."
+      }
     },
     {
       "id": "b10",
@@ -293,7 +333,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Compilado de provas P2 de SAI"
+      "referencia": "Compilado de provas P2 de SAI",
+      "duvidas": {
+        "erradas": "- **Especular avalia posição e volume do útero:** isso é do **toque**.\n- **Ovários sempre palpáveis:** muitas vezes não são, mesmo em exame bem feito.\n- **Inspeção do abdome diagnostica massa anexial:** inspeção não diagnostica; no máximo sugere.",
+        "zero": "1. Especular: **vê** vagina e colo.\n2. Toque bimanual: **sente** útero e anexos.\n3. Logo, os órgãos pélvicos são avaliados no toque bimanual.",
+        "banca": "Troca **especular ↔ toque** e **às vezes ↔ sempre** palpáveis."
+      }
     },
     {
       "id": "b11",
@@ -324,7 +369,12 @@
         "banco de questões",
         "palavra trocada"
       ],
-      "referencia": "Compilado de provas P2 de SAI (2022)"
+      "referencia": "Compilado de provas P2 de SAI (2022)",
+      "duvidas": {
+        "erradas": "- **(a)** sem prurido, curto e recorrente em ciclos regulares não sugere IST.\n- **(b)** não é corrimento típico de gravidez.\n- **(d)** troca a fase: início da folicular/fim da lútea é quando o estrogênio está **baixo**.",
+        "zero": "1. Antes da ovulação o **estrogênio** sobe.\n2. O estrogênio deixa o muco cervical abundante, claro e elástico.\n3. Isso aparece no **fim da fase folicular / início da lútea**, por poucos dias.\n4. Sem prurido e em ciclos regulares = fisiológico.",
+        "banca": "Troca **fim da folicular** por **início da folicular** (e lútea início ↔ fim)."
+      }
     },
     {
       "id": "b12",
@@ -354,7 +404,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Compilado de provas P2 de SAI (2022)"
+      "referencia": "Compilado de provas P2 de SAI (2022)",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; estão certas: axila com a paciente sentada e o braço relaxado, ECM com inspeção estática e dinâmica e palpação das mamas e das cadeias, e palpação em decúbito dorsal com a mão sob a cabeça.",
+        "zero": "1. **Inspeção estática:** sentada, braços ao longo do corpo, só olhar.\n2. **Inspeção dinâmica:** sentada, **eleva os braços** e depois contrai os peitorais (mãos na cintura).\n3. O movimento evidencia retrações.\n4. **Palpação:** deitada, mão sob a cabeça.",
+        "banca": "Troca **sentada ↔ deitada** e descreve a estática (braços ao longo do corpo) com o nome de dinâmica."
+      }
     },
     {
       "id": "b13",
@@ -384,7 +439,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Compilado de provas P2 de SAI"
+      "referencia": "Compilado de provas P2 de SAI",
+      "duvidas": {
+        "erradas": "- **Só se houver queixa:** errado; sexualidade faz parte de **toda** anamnese.\n- **Insistir que ela responda tudo:** desrespeita o ritmo da paciente.\n- **Não abordar na primeira consulta:** errado; deve ser abordada.",
+        "zero": "1. A sexualidade é parte da saúde e sempre entra na anamnese.\n2. O médico pergunta com naturalidade.\n3. Se a paciente fica desconfortável, os detalhes podem ficar para depois.\n4. O vínculo vem antes da completude.",
+        "banca": "Troca **deve ser abordada** por **só se houver queixa**, ou \"pode ficar para depois\" por \"deve responder tudo\"."
+      }
     },
     {
       "id": "b14",
@@ -396,43 +456,78 @@
           "tipo": "certo_errado",
           "enunciado": "Menacme é o tempo entre a menarca e a menopausa.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** Menacme é o **período reprodutivo**, da menarca à menopausa.",
+            "zero": "1. Menarca = começo das menstruações.\n2. Menopausa = fim.\n3. O intervalo entre elas = **menacme**.",
+            "banca": "Troca **menacme ↔ climatério**."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Menopausa é a última menstruação, com diagnóstico retrospectivo após 1 ano sem menstruar, em geral entre 45 e 52 anos.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** Menopausa é a **última** menstruação, confirmada após **12 meses** de amenorreia, em geral entre 45 e 52 anos.",
+            "zero": "1. Não dá para saber na hora que uma menstruação foi a última.\n2. Só depois de **1 ano** sem menstruar se confirma.\n3. Por isso o diagnóstico é **retrospectivo**.",
+            "banca": "Troca **1 ano** por **6 meses**, ou **retrospectivo** por \"no momento\"."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Climatério é a primeira menstruação.",
           "resposta": false,
-          "explicacao": "É a **transição** com alterações menstruais e queda hormonal. Primeira menstruação = menarca."
+          "explicacao": "É a **transição** com alterações menstruais e queda hormonal. Primeira menstruação = menarca.",
+          "duvidas": {
+            "erradas": "**Errado.** Climatério é a **transição** do período reprodutivo para o não reprodutivo; primeira menstruação é a **menarca**.",
+            "zero": "1. Climatério = fase de transição, com queda hormonal.\n2. Inclui a perimenopausa e os anos seguintes.\n3. Menarca é a primeira menstruação; menopausa, a última.",
+            "banca": "Troca **climatério ↔ menarca ↔ menopausa**."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O ciclo menstrual dura de 21 a 35 dias (média 28).",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** O ciclo normal dura **21 a 35 dias**, média 28.",
+            "zero": "1. Ciclo = do 1º dia de uma menstruação ao 1º da seguinte.\n2. Normal: **21 a 35 dias**.\n3. Média: 28.",
+            "banca": "Troca os limites: \"21 a 28\" ou \"25 a 40\"."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O fluxo menstrual dura de 2 a 6 dias (média 5).",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** O fluxo normal dura **2 a 6 dias**, média 5.",
+            "zero": "1. Fluxo = dias de sangramento.\n2. Normal: **2 a 6 dias**.\n3. Mais que isso entra na investigação de SUA.",
+            "banca": "Troca o limite superior (\"até 10 dias\")."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A fase folicular é variável e a lútea dura cerca de 14 dias.",
           "resposta": true,
-          "explicacao": ""
+          "explicacao": "",
+          "duvidas": {
+            "erradas": "**Certo.** A fase **folicular** varia; a **lútea** é fixa, cerca de **14 dias**.",
+            "zero": "1. O ciclo tem fase folicular (antes da ovulação) e lútea (depois).\n2. O corpo lúteo vive cerca de **14 dias**.\n3. Por isso a lútea é constante.\n4. Quem muda o tamanho do ciclo é a **folicular**.",
+            "banca": "Inverte **folicular ↔ lútea** como a fase variável."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "O folículo dominante é selecionado entre o 10º e o 14º dia do ciclo.",
           "resposta": false,
-          "explicacao": "Entre o **5º e o 7º** dia; a ovulação é que ocorre perto do 14º."
+          "explicacao": "Entre o **5º e o 7º** dia; a ovulação é que ocorre perto do 14º.",
+          "duvidas": {
+            "erradas": "**Errado.** O folículo dominante é selecionado entre o **5º e o 7º** dia; a **ovulação** é que ocorre perto do 14º.",
+            "zero": "1. No início do ciclo vários folículos começam a crescer.\n2. Entre o **5º e o 7º dia** um vira **dominante**.\n3. Ele cresce até ovular, perto do **14º dia** (ciclo de 28).",
+            "banca": "Troca o dia da **seleção** (5º–7º) pelo da **ovulação** (14º)."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -472,7 +567,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Compilado de provas P2 de SAI (146)"
+      "referencia": "Compilado de provas P2 de SAI (146)",
+      "duvidas": {
+        "erradas": "Linfonodo axilar endurecido, pele em casca de laranja e retração **são** sinais de malignidade.",
+        "zero": "1. Câncer de mama infiltra pele, ligamentos e linfáticos.\n2. Isso causa **retração**, **casca de laranja** (edema linfático) e **linfonodo duro**.\n3. **Galactorreia** (leite fora da lactação) vem da prolactina alta.\n4. Por isso ela sugere **hiperprolactinemia**, não câncer.",
+        "banca": "Troca **galactorreia** por **descarga sanguinolenta unilateral** (essa sim é suspeita)."
+      }
     },
     {
       "id": "q01",
@@ -502,7 +602,12 @@
         "prova SAI",
         "mamas"
       ],
-      "referencia": "Prova P2 de SAI 157"
+      "referencia": "Prova P2 de SAI 157",
+      "duvidas": {
+        "erradas": "- **Deitada com a mão sob a cabeça:** é a posição de **palpação**.\n- **Em pé, braços ao longo do corpo:** é inspeção **estática**.\n- **Inclinar para trás de braços cruzados:** não é manobra do exame.",
+        "zero": "1. A inspeção dinâmica é feita **sentada**.\n2. Primeiro **elevar os braços**.\n3. Depois mãos na cintura, **contraindo os peitorais** (ombros para a frente).\n4. A contração puxa tecido doente e mostra **retração**.",
+        "banca": "Troca **sentada ↔ deitada** ou a manobra da dinâmica pela posição da estática."
+      }
     },
     {
       "id": "q02",
@@ -532,7 +637,12 @@
         "prova SAI",
         "toque"
       ],
-      "referencia": "Prova P2 de SAI 157"
+      "referencia": "Prova P2 de SAI 157",
+      "duvidas": {
+        "erradas": "- **Endurecido, fixo e doloroso:** sugere endometriose ou doença inflamatória.\n- **Irregular:** sugere **miomas**.\n- **Amolecido e fixo:** fixo nunca é normal.",
+        "zero": "1. Útero normal se move com o toque.\n2. Superfície **lisa**.\n3. Não dói.\n4. Logo: **liso, móvel e indolor**.",
+        "banca": "Troca **móvel ↔ fixo** ou **indolor ↔ doloroso**."
+      }
     },
     {
       "id": "q03",
@@ -562,7 +672,12 @@
         "prova SAI",
         "mamas"
       ],
-      "referencia": "Prova P2 de SAI 151"
+      "referencia": "Prova P2 de SAI 151",
+      "duvidas": {
+        "erradas": "- **Alergia:** não causa casca de laranja (foi a pegadinha da P2 151).\n- **Só mastite lactacional:** a inflamação pode dar edema, mas o sinal clássico é de câncer.\n- **Lipoma:** é nódulo mole, sem edema da pele.",
+        "zero": "1. Os linfáticos drenam a pele da mama.\n2. Tumor que obstrui os linfáticos causa **edema** da pele.\n3. Os folículos pilosos ficam afundados entre a pele inchada.\n4. Fica com aspecto de **casca de laranja** (*peau d’orange*).",
+        "banca": "Liga *peau d’orange* a **alergia** ou a processo benigno."
+      }
     }
   ],
   "flashcards": [
