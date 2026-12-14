@@ -8,7 +8,7 @@
   "criadoEm": "2026-12-08",
   "roteiro": "**Aula de aparelho genital (SCA 2026): complemento**\n\n**Postura no exame:** explicar procedimento e importância; examinar **ao final** e **com consentimento**; respeitar o pudor; **acompanhante familiar + outro profissional** (sobretudo no adolescente); luvas; linguagem acessível.\n**História:** telarca, ginecomastia, pubarca, menarca, DUM; atividade sexual, contracepção, drogas e **doping**; trauma, abuso, cirurgias, **parotidite** (orquite). Puberdade fisiológica: **meninas 8–13 anos, meninos 9–14 anos**. Família: infertilidade, anomalias genitais, DDS, exposição gestacional a drogas.\n\n**Pênis**\n| Achado | Pontos-chave |\n|---|---|\n| **Fimose fisiológica** | prepúcio não retrai; normal no RN e na infância (aderência balanoprepucial se desfaz gradualmente até a adolescência); graus 1–5 |\n| Fimose com **balonamento** | prepúcio infla na micção |\n| **Parafimose** | prepúcio retraído preso atrás da glande, edema: urgência |\n| **Balanopostite** | inflamação de glande e prepúcio (dor, edema, vermelhidão, coceira) |\n| Cisto de esmegma | acúmulo sob o prepúcio, benigno |\n| **Hipospádia** | meato na face **ventral**: distal (glandar, coronal, subcoronal), peniana, proximal (penoescrotal, escrotal, perineal) |\n| **Epispádia** | meato na face **dorsal** |\n| Difalia / afalia | duplicação / ausência (raríssimos) |\n| **Pênis inaparente** | obesidade, palmeado, embutido, **micropênis verdadeiro**; medida peniana **não** é rotina (RN: 2–3 cm) |\n\n**Bolsa escrotal vazia:** testículo **retrátil** (desce e fica), **ectópico/criptorquídico**, atrófico, **ausente (anorquia)**. **Hidrocele**: transiluminação positiva; diferencial com **hérnia inguinal**. Volume testicular pelo **orquidômetro de Prader**: Tanner I 1–3 mL; II 4–6; III 8–10; IV 12–15; V 20–25 (puberdade começa com **≥ 4 mL**).\n\n**Genitália feminina:** exame em posição de relógio. **RN:** epitélio vaginal róseo, **pequenos lábios proeminentes**, hímen redundante, clitóris evidente, secreção esbranquiçada e **sangramento** por hormônio materno. **Pré-puberal:** pequenos lábios **hipotróficos**. Alterações: **hímen imperfurado** (hidrocolpo), massas, **sinéquia de pequenos lábios**, corrimentos, trauma/abuso, dermatoses.\n\n**Genitália indiferenciada:** evitar o termo \"ambígua\"; usar **aparência genital atípica (AGA)** ou **diferença do desenvolvimento sexual (DDS)**. Conduta: **não atribuir o sexo** no registro, explicar à família que a genitália é indiferenciada e **iniciar a investigação**.",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **Registrar feminino ou masculino:** não se atribui sexo antes da investigação.\n- **Não comentar até a alta:** a família deve ser informada com clareza.", "zero": "1. Genitália indiferenciada = possível diferença do desenvolvimento sexual.\n2. Não se escolhe o sexo pelo aspecto.\n3. Investiga-se: cariótipo, hormônios, imagem.\n4. A família é informada desde o início.", "banca": "Oferece \"registrar pelo aspecto predominante\" como conduta."},
       "id": "b01",
       "tipo": "multipla",
       "enunciado": "RN com genitália de aspecto indiferenciado, sem possibilidade de definir o sexo ao exame. Qual a conduta do médico?",
@@ -38,7 +38,7 @@
       "dificuldade": "facil",
       "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
     },
-    {
+    { "duvidas": {"erradas": "- **Trauma de parto / vitamina K:** não explicam sangramento vaginal isolado com bom estado.\n- **Abuso:** não é a hipótese inicial para um achado fisiológico da 1ª semana.", "zero": "1. O estrogênio materno estimula o endométrio da RN.\n2. Após o parto ele cai.\n3. O endométrio descama: pequeno sangramento.\n4. Fisiológico e autolimitado.", "banca": "Troca a causa fisiológica por coagulopatia."},
       "id": "b02",
       "tipo": "multipla",
       "enunciado": "Recém-nascida de 5 dias com pequeno **sangramento vaginal**, bom estado geral. A explicação é:",
@@ -68,7 +68,7 @@
       "dificuldade": "facil",
       "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
     },
-    {
+    { "duvidas": {"erradas": "- **Hímen imperfurado:** o hímen fecha a vagina, mas os lábios não estão colados.\n- **Hidrocolpo:** acúmulo de secreção na vagina.\n- **Genitália atípica:** não é o caso de lábios aderidos.", "zero": "1. Pequenos lábios colados na linha média = **sinéquia**.\n2. É comum em meninas pequenas (pouco estrogênio).\n3. Para a banca, **não** é fisiológica.", "banca": "Troca **sinéquia ↔ hímen imperfurado**."},
       "id": "b03",
       "tipo": "multipla",
       "enunciado": "Menina de 2 anos com os **pequenos lábios colados** na linha média, sem sintomas. O achado é:",
@@ -98,7 +98,7 @@
       "dificuldade": "facil",
       "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
     },
-    {
+    { "duvidas": {"erradas": "- **Tumor:** testículo **endurecido/pétreo**, irregular.\n- **Orquite:** **doloroso**.\n- **Hidrocele:** transiluminação positiva.", "zero": "1. Testículo normal: **firme, elástico, liso, indolor**.\n2. \"Firme\" é normal; \"pétreo\" não.", "banca": "Troca **firme** por **endurecido** para sugerir tumor."},
       "id": "b04",
       "tipo": "multipla",
       "enunciado": "Ao exame de escolar, os testículos estão na bolsa, com **consistência firme**, superfície lisa e indolores. O achado é:",
@@ -128,7 +128,7 @@
       "dificuldade": "facil",
       "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** hipospádia é face **ventral**; dorsal é epispádia.\n- **(b)** fimose do lactente é **fisiológica**.\n- **(d)** medir o pênis **não** é rotina.", "zero": "1. Parafimose: o prepúcio foi retraído e não volta.\n2. Forma um anel que aperta a glande.\n3. A glande incha.\n4. É **urgência**.", "banca": "Troca **ventral ↔ dorsal** (hipospádia × epispádia)."},
       "id": "q01",
       "tipo": "multipla",
       "enunciado": "Sobre o pênis na infância, assinale a correta:",
@@ -154,7 +154,7 @@
       "dificuldade": "medio",
       "referencia": "Aula de Semiologia dos sistemas urinário e genital na infância e adolescência (SCA UFPE, 2026)"
     },
-    {
+    { "duvidas": {"erradas": "- **1–2 mL:** pré-puberal.\n- **≥ 12 mL:** puberdade avançada.\n- **20–25 mL:** adulto (G5).", "zero": "1. O primeiro sinal da puberdade no menino é o **testículo crescer**.\n2. Mede-se com o orquidômetro de Prader.\n3. **≥ 4 mL** = início (Tanner G2).", "banca": "Troca o 1º sinal masculino pelo **pelo pubiano**, ou 4 mL por 12 mL."},
       "id": "q02",
       "tipo": "multipla",
       "enunciado": "Pelo orquidômetro de Prader, o início da puberdade masculina corresponde a volume testicular de:",

@@ -8,7 +8,7 @@
   "criadoEm": "2026-12-06",
   "roteiro": "**Classificação pela idade gestacional (OMS)**\n\n| Classe | IG |\n|---|---|\n| Pré-termo | **< 37 semanas** (pré-termo tardio: **34 a 36 sem + 6 d**) |\n| Termo precoce | **37 a 38 sem + 6 d** |\n| Termo | 37 a 41 sem + 6 d |\n| Pós-termo | **≥ 42 semanas** |\n\n- IG: o **exame clínico** (Capurro, New Ballard) é o mais confiável no RN. USG só vale se feita **no 1º trimestre**; a DUM falha muito. Capurro somático e neurológico **não** serve para todo RN (o neurológico exige RN estável).\n- **Apgar** no 1º e no 5º minuto: avalia a **vitalidade** ao nascer. **Não** decide quando começar a reanimação (isso é FC, respiração e tônus). Normal **≥ 7**. Se < 7 no 5º min, repetir a cada 5 min até 20 min.\n\n**Achados fisiológicos × patológicos (o que mais cai)**\n\n| Fisiológico | Patológico |\n|---|---|\n| Mancha mongólica, eritema tóxico, melanose pustulosa, milium | **Impetigo** (infecção) |\n| Vérnix caseoso, lanugo (pré-termo), descamação (pós-termo) | **Icterícia nas primeiras 24 h** |\n| Acrocianose (cianose de extremidades), cor de Arlequim | Cianose central |\n| Pérolas de Epstein | **Craniossinostose**, **fontanela anterior fechada**, craniotabes |\n| Hiperpigmentação de pequenos lábios, secreção ou **sangramento vaginal** (hormônio materno), ingurgitamento mamário | Anquiloglossia (teste da linguinha alterado) |\n| Bossa serossanguínea, cavalgamento de suturas | Artéria umbilical única (investigar malformação) |\n| **Reflexo vermelho presente** | Reflexo vermelho ausente (catarata, retinoblastoma) |\n\n- **Bossa** cruza as suturas e some em dias; **cefalo-hematoma** respeita a sutura (subperiosteal) e dura semanas.\n- Cordão: **2 artérias e 1 veia**. Mecônio nas primeiras **24 a 48 h** (sem mecônio → ânus imperfurado, atresia). Diurese nas primeiras 24 h; urina alaranjada por **uratos** é normal.\n- Peso ao nascer: depende da IG, das doenças maternas, da **placenta e da nutrição materna**. Quanto menor o peso, maior a morbimortalidade.\n- Triagens: olhinho (reflexo vermelho), orelhinha, coraçãozinho (oximetria), pezinho, linguinha.",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **(a)** **impetigo** é infecção.\n- **(b)** icterícia < 24 h e craniossinostose são patológicas.\n- **(c)** icterícia < 24 h.\n- **(d)** cefalo-hematoma é coleção de sangue.", "zero": "1. É uma questão de achar o **intruso**.\n2. Descamação no pós-termo, pérolas de Epstein, melanose pustulosa: normais.\n3. Pigmentação dos pequenos lábios e sangramento vaginal (hormônios maternos): normais.\n4. A alternativa (e) não tem intruso.", "banca": "Esconde um patológico (impetigo, icterícia < 24 h, craniossinostose, cefalo-hematoma) numa lista de normais."},
       "id": "b01",
       "tipo": "multipla",
       "enunciado": "Qual alternativa apresenta apenas achados do exame físico do recém-nascido que podem ser considerados fisiológicos?",
@@ -46,7 +46,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154). Turmas 144/145 e Moodle 2021; na turma 154 voltou como \"achados patológicos\"."
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** normal é **≥ 7**.\n- **(b)** há divergência entre turmas; veja a explicação.\n- **(c)** durante a reanimação o Apgar **mostra** a resposta às manobras.\n- **(e)** reanimar se decide por respiração, FC e tônus, **sem esperar** o Apgar.", "zero": "1. O Apgar avalia 5 itens: FC, respiração, tônus, irritabilidade, cor.\n2. Feito no **1º e no 5º minuto**.\n3. Mede a **vitalidade** ao nascer.\n4. Não decide quando reanimar.", "banca": "Diz que o Apgar decide **iniciar** a reanimação, ou que 5–6 é normal."},
       "id": "b02",
       "tipo": "multipla",
       "enunciado": "Em relação ao boletim de Apgar, podemos afirmar:",
@@ -84,7 +84,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154). Gabarito revisado: divergência entre turmas sobre o valor prognóstico do 5º minuto."
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** mecônio sai em **24–48 h**.\n- **(b)** diástase dos retos é comum e benigna.\n- **(c)** o Moro **desaparece**, não vira voluntário.\n- **(d)** anquiloglossia é **alteração**.", "zero": "1. Nos primeiros dias a urina do RN é concentrada.\n2. Tem **uratos amorfos**.\n3. Eles mancham a fralda de laranja ou \"tijolo\".\n4. É normal.", "banca": "Troca o prazo do mecônio (5º dia) ou diz que o Moro vira voluntário."},
       "id": "b03",
       "tipo": "multipla",
       "enunciado": "Sobre características anatomofisiológicas do recém-nascido, marque a correta:",
@@ -122,7 +122,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** não há restrição a < 12 h.\n- **(b)** a DUM tem erro de memória e de ciclo.\n- **(c)** o componente neurológico exige RN estável; não vale para todos.", "zero": "1. Depois do parto, a IG é estimada pelo exame do RN.\n2. Métodos: **Capurro** e **New Ballard**.\n3. O **exame clínico** é a referência.\n4. A USG só é precisa se feita no 1º trimestre.", "banca": "Diz que a **DUM** é confiável ou que o Capurro neurológico vale para **todos**."},
       "id": "b04",
       "tipo": "multipla",
       "enunciado": "Na avaliação da idade gestacional de um recém-nascido, é correto afirmar:",
@@ -162,25 +162,25 @@
       "titulo": "Idade gestacional",
       "caso": "Sobre a avaliação da idade gestacional de um recém-nascido:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Certo.** O exame clínico (Capurro, New Ballard) é o mais confiável no RN.", "zero": "1. O exame avalia pele, orelha, mamilo, sulcos plantares, postura.\n2. Esses sinais mudam com a IG.", "banca": "Troca por \"a DUM é o mais confiável\"."},
           "tipo": "certo_errado",
           "enunciado": "O exame clínico com os métodos de avaliação da IG é o mais confiável para determinar a IG do RN.",
           "resposta": true,
           "explicacao": "Capurro e New Ballard."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Só a USG **precoce** (1º trimestre) é precisa.", "zero": "1. No início da gestação os fetos têm tamanho parecido.\n2. Depois o tamanho varia muito.\n3. Por isso só a USG do 1º trimestre data bem.", "banca": "Tira a palavra **precoce**."},
           "tipo": "certo_errado",
           "enunciado": "A ultrassonografia feita em qualquer período da gestação pode ser usada para determinar a IG.",
           "resposta": false,
           "explicacao": "Só a USG **precoce** (1º trimestre) é precisa."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** A DUM falha com frequência (memória, ciclos irregulares).", "zero": "1. Depende da lembrança da mãe.\n2. Ciclos irregulares atrapalham.\n3. Sangramento na gestação confunde.", "banca": "Diz que a DUM é confiável."},
           "tipo": "certo_errado",
           "enunciado": "A data da última menstruação é um parâmetro confiável.",
           "resposta": false,
           "explicacao": "A DUM falha com frequência."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** O componente **neurológico** não serve para RN doente ou instável.", "zero": "1. O Capurro tem parte somática e parte neurológica.\n2. A neurológica depende do tônus.\n3. RN doente tem tônus alterado: o resultado engana.", "banca": "Usa a palavra **todos**."},
           "tipo": "certo_errado",
           "enunciado": "O Capurro somático e neurológico pode ser usado em todos os RN com mais de 12 horas de vida.",
           "resposta": false,
@@ -194,7 +194,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "A questão pede a **EXCETO**; são corretos: pré-termo < 37 s, pós-termo ≥ 42 s e pré-termo tardio 34 a 36s6d.", "zero": "1. Pré-termo: < 37 s.\n2. **Termo precoce: 37 a 38s6d**.\n3. Termo pleno: 39 a 40s6d; termo tardio: 41 a 41s6d.\n4. Pós-termo: ≥ 42 s.\n5. \"Menor que 38\" incluiria os pré-termos.", "banca": "Tira o limite inferior (37) do termo precoce."},
       "id": "b06",
       "tipo": "multipla",
       "enunciado": "Quanto à classificação do recém-nascido pela idade gestacional (OMS), é correto afirmar, EXCETO:",
@@ -225,7 +225,7 @@
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)",
       "fixarOrdem": true
     },
-    {
+    { "duvidas": {"erradas": "Descamação no pós-maturo, lanugo no pré-termo e coloração de Arlequim **são** achados normais.", "zero": "1. A icterícia desce da cabeça para os pés conforme a bilirrubina sobe (zonas de Kramer).\n2. A zona III vai até o umbigo e os joelhos.\n3. **Passar da zona III** sugere bilirrubina alta.\n4. Precisa dosar, mesmo após 24 h.", "banca": "Chama de normal uma icterícia extensa só porque surgiu **após 24 h**."},
       "id": "b07",
       "tipo": "multipla",
       "enunciado": "Entre os achados normais no exame da pele do recém-nascido, é verdadeiro afirmar, EXCETO:",
@@ -256,7 +256,7 @@
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)",
       "fixarOrdem": true
     },
-    {
+    { "duvidas": {"erradas": "- **Cavalgamento:** moldagem do parto vaginal.\n- **Bossa:** edema que some em dias.\n- **Diástase discreta:** pode ser normal.", "zero": "1. **Craniotabes** = calota mole, que afunda e volta (\"bola de pingue-pongue\").\n2. Sugere raquitismo, sífilis ou hidrocefalia.\n3. Não é achado normal.", "banca": "Troca o anormal por **fontanela fechada ao nascer** (craniossinostose)."},
       "id": "b08",
       "tipo": "multipla",
       "enunciado": "Assinale o achado **anormal** do crânio do recém-nascido:",
@@ -289,7 +289,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "A questão pede a **EXCETO**; são verdadeiras: peso ligado ao tempo de gestação, influência de doenças maternas e relação com morbimortalidade.", "zero": "1. O feto cresce com o que a placenta entrega.\n2. Placenta ruim ou mãe desnutrida = feto pequeno.\n3. Por isso o peso **depende** da placenta e da nutrição materna.", "banca": "Coloca um **\"não\"** antes da relação com placenta e nutrição."},
       "id": "b09",
       "tipo": "multipla",
       "enunciado": "A classificação do recém-nascido quanto ao peso ao nascer é importante porque, EXCETO:",
@@ -327,31 +327,31 @@
       "titulo": "Achados fisiológicos do RN",
       "caso": "Julgue se cada lista contém **apenas** achados fisiológicos do recém-nascido:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Errado.** **Craniossinostose** é patológica.", "zero": "1. Craniossinostose = sutura fechada antes da hora.\n2. O crânio cresce torto e o cérebro pode ser comprimido.", "banca": "Esconde craniossinostose numa lista de normais."},
           "tipo": "certo_errado",
           "enunciado": "Milium sebáceo, craniossinostose, eritema tóxico, melanose pustulosa, secreção vaginal esbranquiçada.",
           "resposta": false,
           "explicacao": "Craniossinostose é patológica."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Todos fisiológicos.", "zero": "1. Eritema tóxico e melanose pustulosa: lesões benignas da pele.\n2. Pérolas de Epstein: cistos no palato.\n3. Pigmentação e sangramento genital: hormônios maternos.", "banca": "Troca um item por patológico."},
           "tipo": "certo_errado",
           "enunciado": "Eritema tóxico, pérolas de Epstein, melanose pustulosa, hiperpigmentação de pequenos lábios, sangramento vaginal em meninas.",
           "resposta": true,
           "explicacao": "Todos fisiológicos."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** **Cefalo-hematoma** e **pletora** não são normais.", "zero": "1. Cefalo-hematoma é sangue subperiosteal.\n2. Pletora sugere policitemia.", "banca": "Esconde cefalo-hematoma na lista."},
           "tipo": "certo_errado",
           "enunciado": "Cefalo-hematoma, pletora, icterícia, cavalgamento de suturas, fontanela posterior 1×1 cm, reflexo vermelho positivo.",
           "resposta": false,
           "explicacao": "Cefalo-hematoma e pletora não são normais."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** **Impetigo** é infecção (e ponta de baço palpável também não é normal).", "zero": "1. Impetigo = infecção bacteriana da pele.\n2. Não é achado fisiológico.", "banca": "Esconde impetigo numa lista de normais."},
           "tipo": "certo_errado",
           "enunciado": "Mancha mongólica, impetigo, ponta de baço palpável, lanugo, bossa serossanguínea.",
           "resposta": false,
           "explicacao": "Impetigo é infecção."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Icterícia nas primeiras **24 h** é patológica.", "zero": "1. A icterícia fisiológica aparece depois de 24 h.\n2. Antes disso sugere hemólise ou infecção.", "banca": "Troca **após 24 h** por **nas primeiras 24 h**."},
           "tipo": "certo_errado",
           "enunciado": "Vérnix caseoso, icterícia nas primeiras 24 h, cianose de extremidades, estrabismo.",
           "resposta": false,
@@ -372,25 +372,25 @@
       "titulo": "Abdome e ânus do RN",
       "caso": "Assinale verdadeiro ou falso:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Errado.** **Prolapso retal** não impede a evacuação e não é comum no RN.", "zero": "1. Sem mecônio: pensar em obstrução.\n2. Ânus imperfurado e atresia impedem a saída.\n3. Prolapso retal não impede.", "banca": "Inclui um intruso numa lista de causas."},
           "tipo": "certo_errado",
           "enunciado": "RN que não elimina mecônio nas primeiras horas: pensar em ânus imperfurado, atresia de ânus e prolapso retal.",
           "resposta": false,
           "explicacao": "O **prolapso retal** não impede a evacuação e não é comum no RN."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Cordão com **2 artérias e 1 veia**; artéria única pode se associar a malformações.", "zero": "1. Normal: 2 artérias, 1 veia.\n2. Artéria única: investigar malformações, sobretudo renais.", "banca": "Troca \"2 artérias e 1 veia\" por \"1 artéria e 2 veias\"."},
           "tipo": "certo_errado",
           "enunciado": "No umbigo do RN há 2 artérias e 1 veia; artéria única pode se associar a malformações (circulatórias, digestivas, renais).",
           "resposta": true,
           "explicacao": "Artéria umbilical única → investigar."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Quanto **mais baixa** a obstrução, **maior** a distensão.", "zero": "1. Obstrução baixa: muito intestino acima para encher.\n2. Distende muito e vomita tarde.\n3. Obstrução alta: distende pouco e vomita cedo.", "banca": "Inverte alta ↔ baixa."},
           "tipo": "certo_errado",
           "enunciado": "Na criança com abdome agudo obstrutivo, a distensão é tanto maior quanto mais baixo o nível da obstrução.",
           "resposta": true,
           "explicacao": "Obstrução alta distende pouco e vomita cedo."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Baço normal não é palpável; palpável = **esplenomegalia**.", "zero": "1. O baço fica sob as costelas.\n2. Só se palpa quando cresce.", "banca": "Diz que a ponta de baço é normal no RN."},
           "tipo": "certo_errado",
           "enunciado": "O baço normal é inacessível à palpação; quando excede a borda costal, há esplenomegalia.",
           "resposta": true,
@@ -404,7 +404,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **Preensão palmar:** fechar a mão ao toque.\n- **Tônico-cervical:** postura do esgrimista.\n- **Galant:** curvatura do tronco.\n- **Busca:** virar a face para o toque na bochecha.", "zero": "1. Susto ou barulho.\n2. Abre os braços e as mãos.\n3. Fecha como num abraço.\n4. É o **Moro**, que some por volta dos 6 meses.", "banca": "Troca a descrição do Moro pela da busca ou do Galant."},
       "id": "b12",
       "tipo": "multipla",
       "enunciado": "Na turma 154, a banca pediu o nome do reflexo descrito: \"estímulo brusco (susto, barulho), o RN abre os braços com as mãos abertas e depois os fecha como num abraço\". Qual é?",
@@ -438,7 +438,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **Fisiológica:** surgiu com **12 h**, antes de 24 h.\n- **Sol:** não é conduta.\n- **Aguardar a zona III:** atrasa a investigação.", "zero": "1. Icterícia fisiológica aparece **depois de 24 h**.\n2. Antes de 24 h é **sempre patológica**.\n3. Pensa-se em hemólise (incompatibilidade) ou infecção.\n4. Dosar bilirrubinas, tipagem e Coombs.", "banca": "Troca **< 24 h** por **> 24 h** para torná-la fisiológica."},
       "id": "q01",
       "tipo": "multipla",
       "enunciado": "RN de 30 horas, termo, com icterícia que começou com 12 horas de vida. A conduta semiológica correta é:",
@@ -463,7 +463,7 @@
       "explicacao": "Icterícia nas **primeiras 24 h** é sempre patológica (hemólise, infecção).",
       "dificuldade": "facil"
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** está invertido.\n- **(c)** só o cefalo-hematoma é subperiosteal.\n- **(d)** o cefalo-hematoma aparece nas primeiras horas ou dias, não só após o 7º.", "zero": "1. **Bossa:** edema do subcutâneo, **cruza** as suturas, some em dias.\n2. **Cefalo-hematoma:** sangue **sob o periósteo**.\n3. O periósteo se prende nas suturas: ele **respeita** as suturas.\n4. Dura semanas.", "banca": "Inverte quem **cruza** e quem **respeita** as suturas."},
       "id": "q02",
       "tipo": "multipla",
       "enunciado": "Diferença entre bossa serossanguínea e cefalo-hematoma:",
@@ -488,7 +488,7 @@
       "explicacao": "A bossa é edema do tecido subcutâneo; o cefalo-hematoma é sangue sob o periósteo, limitado a um osso.",
       "dificuldade": "medio"
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** Reflexo vermelho **presente e simétrico** é normal.", "zero": "1. Luz no olho: o fundo reflete vermelho.\n2. Ausência ou assimetria: catarata, retinoblastoma, glaucoma.", "banca": "Troca **presente ↔ ausente**."},
       "id": "q03",
       "tipo": "certo_errado",
       "enunciado": "O reflexo vermelho (teste do olhinho) **presente** e simétrico é achado normal do RN.",
@@ -496,7 +496,7 @@
       "explicacao": "Ausência ou assimetria → catarata congênita, retinoblastoma, glaucoma.",
       "dificuldade": "facil"
     },
-    {
+    { "duvidas": {"erradas": "**Errado.** Mancha mongólica é **fisiológica** e some na infância.", "zero": "1. São melanócitos na derme.\n2. Azul-acinzentada, sacral.\n3. Não muda de cor como um hematoma.\n4. Não indica maus-tratos.", "banca": "Liga mancha mongólica a maus-tratos."},
       "id": "q04",
       "tipo": "certo_errado",
       "enunciado": "A mancha mongólica é uma lesão azul-acinzentada na região sacral que exige investigação de maus-tratos.",

@@ -8,7 +8,7 @@
   "criadoEm": "2026-12-06",
   "roteiro": "**Como é a prova prática**: 1 estação por aluno, com um caso clínico. Você precisa **dizer a faixa etária**, **classificar pelo menos um índice antropométrico** (ex.: IMC/idade, peso/idade) e responder sobre o sistema da estação, às vezes **demonstrando o exame num boneco**. Entrar de jaleco fechado e cabelo preso, cumprimentar, apresentar-se e **dizer que lavou as mãos**.\n\n**Roteiro de anamnese (HC-UFPE 2026)**: fichas para **0–2, 3–9 e 10–19 anos**.\n\n| Parte | Pontos próprios da pediatria |\n|---|---|\n| Identificação | informante e grau de parentesco, confiabilidade |\n| QP / motivo da consulta | em puericultura ou doença crônica, registrar o **motivo da consulta** |\n| HDA | cronologia, características, tratamentos; o que não se relaciona vai para o IS |\n| IS | por aparelhos |\n| Medicações em uso | ferro, vitaminas A, D, E, zinco |\n| Antecedentes | **gestação** (pré-natal, sorologias, intercorrências), **parto/perinatal** (IG, peso, **Apgar**, AIG/PIG/GIG, internação), **triagens neonatais** (pezinho, olhinho, orelhinha, coraçãozinho, linguinha), doenças, internações, alergias |\n| Alimentação | aleitamento materno, introdução alimentar, dieta atual |\n| Imunização | conferir a caderneta |\n| Crescimento e desenvolvimento | curvas e marcos (Caderneta) |\n| Hábitos | sono, **telas**, atividade física, escola |\n| Família e social | doenças familiares, **dinâmica familiar**, moradia, saneamento, renda |\n\n- Antropometria por idade: **PC e PT até 2 anos**; **comprimento até 2 anos**, **altura a partir de 2 anos**; Tanner de 8 a 18 anos; PA a partir de 3 anos.\n- **Hipóteses diagnósticas por problemas**. No **ambulatório**, o primeiro problema é a **promoção da saúde** (crescimento, desenvolvimento, vacinas, alimentação); na **enfermaria**, começa pela doença aguda.\n- Consulta subsequente: intercorrências desde a última consulta, adesão, reavaliação dos problemas.",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **Doença aguda:** é o primeiro item na **enfermaria**, não no ambulatório.\n- **Antecedentes familiares / classe socioeconômica:** entram na lista, mas não em primeiro.", "zero": "1. A puericultura acompanha a criança saudável.\n2. Por isso a lista começa pela **promoção da saúde**: crescimento, desenvolvimento, vacinas, alimentação.\n3. Depois vêm os problemas (doenças, riscos).\n4. Na **enfermaria**, a doença que internou vem primeiro.", "banca": "Troca **ambulatório ↔ enfermaria**."},
       "id": "q01",
       "tipo": "multipla",
       "enunciado": "Na lista de problemas de uma consulta de **ambulatório** de puericultura, o primeiro item deve ser:",
@@ -34,7 +34,7 @@
       "dificuldade": "medio",
       "referencia": "Roteiro de Semiologia Pediátrica HC-UFPE 2026"
     },
-    {
+    { "duvidas": {"erradas": "Peso, altura (estadiômetro de parede) e IMC **são** rotina aos 5 anos.", "zero": "1. O perímetro cefálico acompanha o crescimento do cérebro.\n2. O cérebro cresce muito nos dois primeiros anos.\n3. Por isso PC (e perímetro torácico) são rotina **até 2 anos**.\n4. Aos 5 anos: peso, altura e IMC.", "banca": "Troca o limite do PC: \"até 5 anos\" em vez de **até 2 anos**."},
       "id": "q02",
       "tipo": "multipla",
       "enunciado": "Qual medida antropométrica **não** faz parte da rotina de uma criança de 5 anos?",
@@ -60,7 +60,7 @@
       "dificuldade": "facil",
       "referencia": "Roteiro HC-UFPE 2026"
     },
-    {
+    { "duvidas": {"erradas": "- **Sono e telas:** hábitos de vida.\n- **Vacinas:** histórico vacinal.\n- **Renda:** condições socioeconômicas.", "zero": "1. Perinatal = em volta do nascimento.\n2. Inclui **IG**, tipo de parto, **peso ao nascer**, **Apgar**.\n3. Classificação AIG/PIG/GIG.\n4. Intercorrências neonatais e UTI.", "banca": "Coloca hábitos ou vacinas como antecedente perinatal, ou troca perinatal ↔ pré-natal."},
       "id": "q03",
       "tipo": "multipla",
       "enunciado": "Quais itens pertencem aos **antecedentes perinatais** da anamnese pediátrica?",
@@ -86,7 +86,7 @@
       "dificuldade": "facil",
       "referencia": "Roteiro HC-UFPE 2026"
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** As triagens neonatais (pezinho, olhinho, orelhinha, coraçãozinho, linguinha) são registradas nos antecedentes.", "zero": "1. Ao nascer, o RN faz 5 triagens.\n2. Pezinho (metabólicas), olhinho (reflexo vermelho), orelhinha (audição), coraçãozinho (oximetria), linguinha (frênulo).\n3. O resultado vai para os **antecedentes** da anamnese.", "banca": "Tira uma das triagens ou troca **olhinho** por \"exame de fundo de olho\"."},
       "id": "q04",
       "tipo": "certo_errado",
       "enunciado": "Na anamnese pediátrica, devem-se registrar as triagens neonatais: testes do pezinho, olhinho, orelhinha, coraçãozinho e linguinha.",
@@ -95,7 +95,7 @@
       "dificuldade": "facil",
       "referencia": "Roteiro HC-UFPE 2026"
     },
-    {
+    { "duvidas": {"zero": "1. Entre de **jaleco fechado e cabelo preso**.\n2. Cumprimente e **apresente-se**.\n3. Diga que **lavou as mãos**.\n4. Defina a **faixa etária** e a **classificação antropométrica**.\n5. Só então examine o sistema pedido.", "banca": "A banca cobra a ordem: começar direto pelo exame, sem apresentação e higiene, perde ponto."},
       "id": "q05",
       "tipo": "discursiva",
       "enunciado": "Ao entrar na estação da prova prática, o que você deve fazer antes de responder ao caso?",

@@ -8,7 +8,7 @@
   "criadoEm": "2026-12-06",
   "roteiro": "- Exame sempre com o **responsável presente**, explicando o que será feito; observar sinais de **abuso**.\n\n**Masculino**\n\n| Achado | O que é | Conduta |\n|---|---|---|\n| **Fimose** | incapacidade de retrair o prepúcio para expor a glande | fisiológica até ~4–5 anos (aderências); tratar se balanopostite, ITU, balonamento importante |\n| **Parafimose** | prepúcio retraído preso atrás da glande | **urgência** |\n| **Hipospádia** | meato na face **ventral** (balânica, peniana, penoescrotal, perineal) | não circuncidar (prepúcio serve para a correção) |\n| **Epispádia** | meato na face **dorsal** | associada a extrofia vesical |\n| **Testículo retrátil** | sobe pelo cremaster, mas **desce à bolsa** com manobra e fica | benigno, só acompanhar |\n| **Criptorquidia** | testículo **no trajeto normal** de descida (abdome, canal), não desce | **cirurgia** (6–18 meses): risco de **infertilidade e câncer** |\n| **Testículo ectópico** | **fora do trajeto** normal (períneo, femoral) | cirurgia |\n| **Anorquia** | ausência de testículo | exige **exames** (USG, hormônios) |\n| **Hidrocele** | líquido na túnica vaginal, transilumina | comum no RN; costuma regredir |\n\n- Estreitamento do meato = **estenose de meato** (não é epispádia).\n\n**Feminino**\n- RN: **secreção mucoide ou sanguinolenta** pela passagem de **hormônios maternos**, edema de grandes lábios, hiperpigmentação. **Hímen imperfurado** é **anormal**.\n- **Sinéquia de pequenos lábios**: fusão adquirida (hipoestrogenismo, irritação), comum no lactente, mas a banca considera **falso** chamá-la de \"fisiológica\". Sinéquia ≠ hímen imperfurado.\n- Pelos pubianos grossos após 10 anos = **puberdade normal**, não alteração endócrina.",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **(a)** pelo grosso após os 10 anos é **puberdade normal**.\n- **(b)** hímen imperfurado é **anormal**.\n- **(d)** para a banca, a sinéquia **não** é fisiológica.", "zero": "1. Na gestação, o estrogênio da mãe passa para o bebê.\n2. Depois do parto, ele cai de repente.\n3. O endométrio da RN descama: **sangramento vaginal** na 1ª semana.\n4. É fisiológico (\"minimenstruação\").", "banca": "Coloca **sinéquia** ou **hímen imperfurado** como fisiológicos."},
       "id": "b01",
       "tipo": "multipla",
       "enunciado": "Na semiótica da genitália feminina, assinale a correta:",
@@ -41,7 +41,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154). Gabarito revisado: alguns livros descrevem a sinéquia como comum e benigna; a banca considera \"fisiológica\" falso."
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** está **invertido**.\n- **(b)** anorquia **exige** exames complementares.\n- **(c)** epispádia é meato **dorsal**; estreitamento é estenose de meato.", "zero": "1. O testículo pode subir pelo reflexo cremastérico.\n2. Se o examinador consegue levá-lo à bolsa e ele fica: **retrátil**.\n3. Retrátil é variação normal.\n4. Se não desce: criptorquidia.", "banca": "Troca **retrátil ↔ criptorquídico**."},
       "id": "b02",
       "tipo": "multipla",
       "enunciado": "Assinale a alternativa correta (genitália masculina):",
@@ -74,7 +74,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** não é fisiológica até os 5 anos; a correção é **precoce** (no 1º ano).\n- **(c)** essa é a definição de **retrátil**.\n- **(d)** unilateral também se trata.", "zero": "1. O testículo precisa de temperatura mais baixa que a do abdome.\n2. Fora da bolsa, ele fica quente.\n3. Isso prejudica a espermatogênese (**infertilidade**).\n4. E aumenta o risco de **câncer** testicular.", "banca": "Diz que é fisiológica até idade alta ou confunde com retrátil."},
       "id": "b03",
       "tipo": "multipla",
       "enunciado": "Questão do 2º exercício sobre o aparelho geniturinário masculino. A criptorquidia:",
@@ -104,7 +104,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "A questão pede a **FALSA**; são verdadeiras: fimose como incapacidade de retrair o prepúcio, hipospádia com meato ventral e retrátil que desce e permanece.", "zero": "1. O testículo desce do abdome pelo canal inguinal até a bolsa.\n2. Parado **no caminho** = **criptorquidia**.\n3. Fora do caminho (períneo, coxa) = **ectópico**.", "banca": "Troca **criptorquidia ↔ ectopia**."},
       "id": "b04",
       "tipo": "multipla",
       "enunciado": "Assinale a FALSA sobre a genitália masculina (2º exercício):",
@@ -136,7 +136,7 @@
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)",
       "fixarOrdem": true
     },
-    {
+    { "duvidas": {"erradas": "- **Coagulopatia / abuso / ginecologia:** desnecessários num achado fisiológico e autolimitado.", "zero": "1. A RN recebe estrogênio materno na gestação.\n2. Após o parto ele cai.\n3. Pode haver pequeno sangramento na 1ª semana.\n4. Conduta: **tranquilizar**.", "banca": "Coloca investigação como conduta para o sangramento fisiológico."},
       "id": "q04",
       "tipo": "multipla",
       "enunciado": "Menina recém-nascida com sangramento vaginal discreto no 5º dia, bom estado geral. Conduta:",
@@ -161,7 +161,7 @@
       "explicacao": "Fisiológico e autolimitado. Caiu na turma 154 dentro da lista de achados normais do RN.",
       "dificuldade": "facil"
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** Fimose é **fisiológica** no lactente e costuma resolver até os 4–5 anos.", "zero": "1. Ao nascer, o prepúcio está colado à glande.\n2. Essas aderências se soltam com o tempo.\n3. A maioria se resolve até 4–5 anos.", "banca": "Diz que a fimose do lactente \"é sempre patológica\"."},
       "id": "q01",
       "tipo": "certo_errado",
       "enunciado": "A fimose é fisiológica no lactente e na maioria das vezes se resolve até os 4–5 anos.",
@@ -169,7 +169,7 @@
       "explicacao": "Aderências balanoprepuciais normais.",
       "dificuldade": "facil"
     },
-    {
+    { "duvidas": {"erradas": "**Errado.** Parafimose é **urgência**: risco de isquemia da glande.", "zero": "1. O prepúcio retraído não volta.\n2. Ele aperta como um anel.\n3. A glande incha e pode sofrer isquemia.\n4. Precisa de redução imediata.", "banca": "Troca **urgência** por \"aguardar\" ou confunde parafimose com fimose."},
       "id": "q02",
       "tipo": "certo_errado",
       "enunciado": "A parafimose pode aguardar a próxima consulta de puericultura.",
@@ -177,7 +177,7 @@
       "explicacao": "É **urgência**: risco de isquemia da glande.",
       "dificuldade": "facil"
     },
-    {
+    { "duvidas": {"erradas": "**Errado.** Na hipospádia **não** se faz circuncisão: o prepúcio é usado na **correção cirúrgica**.", "zero": "1. Hipospádia = meato na face ventral.\n2. A cirurgia reconstrói a uretra.\n3. Ela usa tecido do prepúcio.\n4. Por isso nada de circuncidar antes.", "banca": "Diz que a circuncisão é indicada logo ao nascer."},
       "id": "q03",
       "tipo": "certo_errado",
       "enunciado": "Na hipospádia, a circuncisão deve ser feita logo ao nascer.",

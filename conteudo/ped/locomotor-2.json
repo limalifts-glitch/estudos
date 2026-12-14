@@ -8,7 +8,7 @@
   "criadoEm": "2026-12-08",
   "roteiro": "**Aula de aparelho locomotor (SCA 2026): complemento**\n\n**Antes do exame:** observar a criança **caminhar até a sala, tirar a roupa, subir e deitar na maca**. Comparar direito × esquerdo; **não começar pelo lado doloroso**; movimento **ativo antes do passivo**. Ordem: **ossos → músculos → articulações → estruturas periarticulares**.\n**Anamnese:** alteração da marcha, deformidades, tumefações, fraqueza, dores ósseas e articulares.\n\n**Ossos (inspeção):** anomalias estruturais: **amelia** (ausência do membro), **focomelia** (mãos/pés ligados ao tronco), **sindactilia** (dedos unidos), **braquidactilia** (dedos curtos), polidactilia (dedo extra). Assimetrias: encurtamento congênito (**DDQ**: Barlow e Ortolani), secundário a doença, crescimento exagerado (hemangioma, fístula AV, linfangioma, sinovite crônica).\n**DDQ:** displasia = desenvolvimento deficiente do acetábulo e fêmur proximal; **luxação** = perda completa da relação cabeça-acetábulo; **subluxação** = deslocamento parcial.\n\n**Alinhamento (criança descalça, em pé, examinador de frente)**\n| Idade | Fisiológico |\n|---|---|\n| até **2 anos** | **genu varo** |\n| até **6–8 anos** | **genu valgo** |\n| início da marcha | **pé plano**; arco plantar aos **2–3 anos** |\n| primeiros meses | pés varos |\n| até 5 anos (aula) | marcha na ponta dos pés ocasional |\nEncaminhar: **varo após 2 anos**, **valgo excessivo após 6**, **assimetria**, deformidade muito acentuada. Unilateral/assimétrico: tumor, deformidade congênita, trauma. Extremo simétrico: doença **metabólica ou endócrina**. (Dica: \"valGUM\" = joelhos **juntos**; \"vaRUM\" = joelhos afastados.)\n\n**Postura:** escápulas aladas; curvaturas; **teste de Adams** (flexão do tronco: giba = escoliose estrutural); altura das cristas ilíacas e pregas glúteas.\n**Músculos:** ausência congênita, atrofia, aumento de volume (**pseudo-hipertrofia de panturrilha**), contratura; força. **Sinal de Gowers** (levantar-se \"escalando\" as próprias coxas) = fraqueza proximal, **distrofia muscular de Duchenne**.\n**Articulações:** volume, rubor, calor, dor, crepitação, postura antálgica; **hipermobilidade** pelo **escore de Beighton** (0–9; **≥ 4 = hipermobilidade**): polegar no antebraço, 5º dedo > 90°, cotovelo > 10°, joelho > 10° (cada lado) e palmas no chão com joelhos estendidos. Mobilidade **patológica**: hipotonia neurológica, artrite crônica com destruição epifisária.\n**Periarticulares:** tendões, bainhas (tenossinovite, cisto sinovial), bursas, **enteses**.\n**Coluna:** lordose, cifose, escoliose, espinha bífida, cisto pilonidal, **tufos de pelos** (disrafismo).",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **Paralisia cerebral:** espasticidade desde cedo, sem Gowers e pseudo-hipertrofia.\n- **AME:** hipotonia grave, geralmente mais precoce.\n- **Displasia do quadril:** não causa Gowers.", "zero": "1. Levantar \"escalando\" as próprias coxas = **sinal de Gowers**.\n2. Indica fraqueza da cintura pélvica.\n3. Panturrilhas grandes = **pseudo-hipertrofia**.\n4. Menino de 6 anos: **Duchenne**.", "banca": "Troca **Duchenne** por **paralisia cerebral** ou AME."},
       "id": "b01",
       "tipo": "multipla",
       "enunciado": "Menino de 6 anos cai com frequência e, para levantar-se do chão, **apoia as mãos nas coxas**, \"escalando\" o próprio corpo. Há aumento de volume das panturrilhas. A principal hipótese é:",
@@ -38,7 +38,7 @@
       "dificuldade": "facil",
       "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
     },
-    {
+    { "duvidas": {"erradas": "- **Polidactilia:** dedo **extra**.\n- **Braquidactilia:** dedos **curtos**.\n- **Clinodactilia:** 5º dedo encurvado.", "zero": "1. Sin = junto: **sindactilia** = dedos unidos.", "banca": "Troca **sindactilia ↔ polidactilia**."},
       "id": "b02",
       "tipo": "multipla",
       "enunciado": "RN apresenta **união do 1º e 2º quirodáctilos**; os demais dedos são normais. O achado é:",
@@ -68,7 +68,7 @@
       "dificuldade": "facil",
       "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
     },
-    {
+    { "duvidas": {"erradas": "- **Palmilha / radiografia / fisioterapia:** desnecessários para o pé plano flexível do início da marcha.", "zero": "1. Ao começar a andar, o pé é plano (gordura plantar, frouxidão).\n2. O arco se forma por volta de **2–3 anos**.\n3. Conduta: **tranquilizar**.", "banca": "Indica palmilha para pé plano fisiológico."},
       "id": "b03",
       "tipo": "multipla",
       "enunciado": "Criança de 2–3 anos, saudável, com **pé plano** ao ficar em pé. A conduta é:",
@@ -98,7 +98,7 @@
       "dificuldade": "facil",
       "referencia": "P2 de SCA, turma 154 (gabarito tipo 1)"
     },
-    {
+    { "duvidas": {"erradas": "- **Urgência / raquitismo / radiografia:** só se houver sinal de alerta (assimetria, dor, valgo excessivo após 6 anos).", "zero": "1. Varo fisiológico até **2 anos**.\n2. Valgo fisiológico até **6–8 anos**.\n3. Aos 4 anos, valgo leve, simétrico e sem dor = normal.\n4. Tranquilizar e acompanhar.", "banca": "Troca as idades de **varo (2) ↔ valgo (6–8)**."},
       "id": "q01",
       "tipo": "multipla",
       "enunciado": "Menina de 4 anos com **genu valgo** bilateral e simétrico, leve, sem dor. A conduta é:",
@@ -134,34 +134,34 @@
       "titulo": "Exame do aparelho locomotor",
       "caso": "Julgue:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Errado.** **Não** se começa pelo lado doloroso.", "zero": "1. Comece pelo lado sadio.\n2. Assim a criança colabora e você tem o padrão normal.", "banca": "Troca **sadio ↔ doloroso**."},
           "tipo": "certo_errado",
           "enunciado": "O exame deve começar pelo lado doloroso, para definir logo a lesão.",
           "resposta": false,
           "explicacao": "**Não** iniciar pelo lado doloroso."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Movimento **ativo** antes do passivo.", "zero": "1. A criança mostra até onde consegue mexer.\n2. Depois o examinador testa o passivo, com cuidado.", "banca": "Inverte a ordem."},
           "tipo": "certo_errado",
           "enunciado": "O movimento ativo é avaliado antes do passivo.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Beighton **≥ 4** pontos = hipermobilidade articular.", "zero": "1. O escore vai de 0 a 9.\n2. Testa polegar, 5º dedo, cotovelo, joelho e tronco.\n3. 4 ou mais = hipermobilidade.", "banca": "Troca o corte (≥ 6 ou ≥ 2)."},
           "tipo": "certo_errado",
           "enunciado": "No escore de Beighton, 4 ou mais pontos indicam hipermobilidade articular.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** O teste de **Adams** avalia **escoliose**.", "zero": "1. A criança se inclina para a frente.\n2. Na escoliose, as costelas de um lado formam uma **gibosidade**.", "banca": "Liga Adams a outra coisa (quadril, pé)."},
           "tipo": "certo_errado",
           "enunciado": "O teste de Adams avalia a escoliose.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Varo **unilateral e assimétrico** não é fisiológico em idade nenhuma.", "zero": "1. O fisiológico é **bilateral e simétrico**.\n2. Assimetria sugere tumor, deformidade congênita ou trauma.", "banca": "Tira a palavra **simétrico** da definição de fisiológico."},
           "tipo": "certo_errado",
           "enunciado": "Genu varo unilateral e assimétrico é fisiológico até os 2 anos.",
           "resposta": false,
           "explicacao": "Assimetria **não** é fisiológica: pensar em tumor, deformidade congênita ou trauma."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Ausência completa é **amelia**; focomelia é mão/pé ligado ao tronco.", "zero": "1. Amelia = sem membro.\n2. Focomelia = membro reduzido, mão ou pé quase saindo do tronco.", "banca": "Troca **amelia ↔ focomelia**."},
           "tipo": "certo_errado",
           "enunciado": "Focomelia é a ausência completa do membro.",
           "resposta": false,

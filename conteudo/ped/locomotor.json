@@ -8,7 +8,7 @@
   "criadoEm": "2026-12-06",
   "roteiro": "- A avaliação começa **observando** a criança andar, deitar, vestir-se, subir na maca. Sequência: **inspeção → palpação → mobilidade (ativa antes da passiva) → manobras**.\n- **Comparar sempre os lados** (inspeção, palpação e movimentos) e **começar pelo lado sem dor**.\n- Inspeção: volume articular, rubor, desalinhamento, deformidades. **Crepitação é achado de palpação**, não de inspeção.\n- Dor óssea com calor, rubor e edema → infecção, tumor ou trauma (≠ \"dor do crescimento\": noturna, bilateral, sem sinais inflamatórios, sem limitação). Hipermobilidade: **escala de Beighton**.\n\n| Achado | Definição | Fisiológico até |\n|---|---|---|\n| **Geno varo** | joelhos **afastados**, pernas em \"arco\" (parênteses) | **~2 anos** |\n| **Geno valgo** | joelhos **juntos**, tornozelos afastados (\"X\") | pico aos 3–4 anos, regride até **6–8 anos** |\n| **Pé plano** | sem arco plantar | arco forma-se aos **2–3 anos** (até ~6 anos ainda pode ser flexível) |\n| Marcha na ponta dos pés | | até ~3 anos (persistente → investigar) |\n| Escápula alada | fraqueza do serrátil anterior | não é escoliose |\n\n- Malformações: **amelia** = ausência do membro · **focomelia** = mãos/pés ligados ao tronco por membro **curto/rudimentar** (não é \"aumento\") · **sindactilia** = dedos fundidos · **polidactilia** · **braquidactilia** = dedos curtos.\n- Quadril do RN (displasia do desenvolvimento do quadril), em decúbito dorsal, quadril e joelho fletidos a 90°:\n  - **Barlow** (provocativa): **adução** + pressão posterior → a cabeça **sai** (luxa) do acetábulo.\n  - **Ortolani** (redutora): **abdução** → a cabeça luxada **volta** ao acetábulo com \"clunk\".",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "Joelhos varos/valgos, pé torto e hiperextensão do joelho são avaliados por **inspeção**, não por Ortolani e Barlow.", "zero": "1. Ortolani e Barlow examinam o **quadril** do RN.\n2. Procuram a displasia do desenvolvimento do quadril (**luxação congênita**).\n3. Ortolani reduz o luxado; Barlow luxa o instável.", "banca": "Liga Ortolani a pé torto ou joelho."},
       "id": "b01",
       "tipo": "multipla",
       "enunciado": "As manobras de Ortolani e Barlow, realizadas no exame do recém-nascido, avaliam:",
@@ -42,7 +42,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** Barlow é **adução** com pressão posterior.\n- **(b)** o RN fica em decúbito **dorsal**.\n- **(d)** Barlow testa se um quadril **reduzido** é luxável.", "zero": "1. RN deitado de costas, quadris e joelhos fletidos.\n2. **Ortolani:** **abduz** a coxa; o quadril luxado volta (\"clunk\").\n3. **Barlow:** **aduz** e empurra para trás; o instável sai.", "banca": "Troca **abdução ↔ adução** entre Ortolani e Barlow."},
       "id": "b02",
       "tipo": "multipla",
       "enunciado": "Sobre as manobras de Ortolani e Barlow, assinale a correta:",
@@ -75,7 +75,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** joelhos para fora com afastamento é **varo**.\n- **(b)** o varo é fisiológico até ~2 anos, mas **precisa de acompanhamento**.\n- **(c)** a banca considera o arco formado aos **2–3 anos**.", "zero": "1. No quadril luxado, a cabeça do fêmur está fora do acetábulo.\n2. Na Ortolani, ao abduzir, ela **volta** para dentro.\n3. Sente-se o \"clunk\": Ortolani **positivo**.", "banca": "Troca **varo ↔ valgo** nas definições."},
       "id": "b03",
       "tipo": "multipla",
       "enunciado": "Em relação ao aparelho locomotor na infância, assinale a correta:",
@@ -115,25 +115,25 @@
       "titulo": "Locomotor (Moodle)",
       "caso": "Sobre a semiologia do sistema locomotor em crianças e adolescentes:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Errado.** **Crepitação** se avalia na **palpação**, não na inspeção.", "zero": "1. Inspeção = olhar: volume, rubor, deformidade.\n2. Crepitação é sentida com a mão: palpação.", "banca": "Coloca um achado de palpação na inspeção."},
           "tipo": "certo_errado",
           "enunciado": "Na inspeção das articulações, observam-se aumento de volume, rubor, deformidades e crepitações; a mobilidade pode ser avaliada com manobras ativas ou passivas.",
           "resposta": false,
           "explicacao": "**Crepitação** é avaliada na **palpação**."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Compara-se os lados em **todo** o exame, inclusive nos movimentos.", "zero": "1. O lado sadio é o padrão de normal da criança.\n2. Por isso compara-se sempre.", "banca": "Diz que os movimentos não se comparam."},
           "tipo": "certo_errado",
           "enunciado": "Compara-se direito e esquerdo na inspeção e palpação, mas a análise dos movimentos é feita só na estrutura acometida, sem comparação.",
           "resposta": false,
           "explicacao": "Comparar os lados **em todo o exame**."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Entre 2 e 6–8 anos o fisiológico é o **valgo**; o varo é fisiológico até ~2 anos.", "zero": "1. Ao nascer: joelhos **varos**.\n2. Por volta de 2 anos ficam retos.\n3. Depois ficam **valgos** até 6–8 anos.\n4. Então alinham.", "banca": "Troca **varo ↔ valgo** nas idades."},
           "tipo": "certo_errado",
           "enunciado": "O geno varo é praticamente universal entre 2 e 5 anos; se persistir após 6–8 anos, encaminhar.",
           "resposta": false,
           "explicacao": "Entre 2 e 6–8 anos o fisiológico é o **valgo**; o varo é fisiológico até ~2 anos."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Pé plano ao começar a andar; arco aos **2–3 anos**; arco pronunciado de 1 a 3 anos merece investigação.", "zero": "1. No início da marcha há gordura plantar e frouxidão: pé plano.\n2. O arco aparece por volta de 2–3 anos.\n3. Pé **cavo** precoce sugere doença neuromuscular.", "banca": "Diz que pé plano no início da marcha é patológico."},
           "tipo": "certo_errado",
           "enunciado": "Ao começar a andar, os pés são planos e o arco plantar se desenvolve por volta de 2–3 anos; arcos pronunciados entre 1 e 3 anos merecem investigação.",
           "resposta": true,
@@ -155,19 +155,19 @@
       "titulo": "Locomotor e edema",
       "caso": "Sobre a semiologia da criança e do adolescente:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Errado.** O exame começa pelo lado **sem dor**.", "zero": "1. Observe a criança andando, deitando, vestindo-se.\n2. Examine primeiro o lado sadio.\n3. Se doer no começo, a criança não colabora.", "banca": "Troca **sem dor ↔ com dor**."},
           "tipo": "certo_errado",
           "enunciado": "A avaliação musculoesquelética começa observando o caminhar, deitar, vestir-se e subir na maca, e o exame deve sempre começar pelo lado com dor.",
           "resposta": false,
           "explicacao": "Começar pelo lado **sem dor**."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Afastamento dos joelhos em \"aro\" é **geno varo**.", "zero": "1. **Varo:** joelhos afastados, pernas em parênteses ( ).\n2. **Valgo:** joelhos juntos, tornozelos afastados (X).", "banca": "Troca **varo ↔ valgo**."},
           "tipo": "certo_errado",
           "enunciado": "Uma criança com geno valgo apresenta afastamento dos joelhos, com formato de aro entre as pernas.",
           "resposta": false,
           "explicacao": "Isso é **geno varo**."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** **Amelia** é ausência; **focomelia** é membro curto, com mãos/pés quase ligados ao tronco.", "zero": "1. A = sem: **amelia**, sem membro.\n2. Foco = foca: **focomelia**, mão ou pé saindo quase direto do tronco.", "banca": "Define focomelia como membro **aumentado** ou como ausência."},
           "tipo": "certo_errado",
           "enunciado": "O termo amelia descreve a ausência de um membro, e focomelia, um aumento do tamanho de um membro.",
           "resposta": false,
@@ -182,7 +182,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154). Gabarito revisado: num registro antigo a resposta \"V\" para focomelia aparece marcada como erro do aluno."
     },
-    {
+    { "duvidas": {"erradas": "- **Palmilha / radiografia / ortopedista:** desnecessários para achados fisiológicos.", "zero": "1. Aos 18 meses o arco plantar ainda não se formou.\n2. Valgismo discreto é esperado após os 2 anos e pode começar antes.\n3. Sem dor e simétrico: **tranquilizar**.", "banca": "Oferece palmilha ou encaminhamento para achado fisiológico."},
       "id": "b06",
       "tipo": "multipla",
       "enunciado": "2º exercício: lactente de 18 meses com pé plano e joelhos discretamente valgos, sem dor. A conduta é:",
@@ -212,7 +212,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **Ortolani:** é abdução que **reduz** o luxado.\n- **Galeazzi:** compara altura dos joelhos (encurtamento).\n- **Barlow negativo:** houve saída da cabeça, então é positivo.", "zero": "1. Aduzir e empurrar para trás = **Barlow**.\n2. Se a cabeça sai do acetábulo, o quadril é **instável (luxável)**.\n3. Barlow positivo.", "banca": "Troca **Barlow ↔ Ortolani** ou luxável ↔ luxado."},
       "id": "q01",
       "tipo": "multipla",
       "enunciado": "Ao examinar o quadril do RN, o examinador aduz a coxa e empurra posteriormente, sentindo a cabeça femoral sair do acetábulo. Qual manobra e o que significa?",
@@ -237,7 +237,7 @@
       "explicacao": "Barlow = provoca a luxação de um quadril instável.",
       "dificuldade": "medio"
     },
-    {
+    { "duvidas": {"erradas": "- **Dor do crescimento:** bilateral, difusa, sem sinais flogísticos.\n- **Hipermobilidade / geno valgo:** não dão calor e rubor.", "zero": "1. Dor localizada, persistente, que acorda à noite.\n2. Com **calor, edema e rubor**.\n3. Isso **não** é dor do crescimento.\n4. Pensar em infecção (osteomielite), tumor ou trauma.", "banca": "Chama dor com sinais flogísticos de dor do crescimento."},
       "id": "q02",
       "tipo": "multipla",
       "enunciado": "Criança de 7 anos com dor na perna há 1 semana, que a acorda à noite, com calor, edema e rubor sobre a tíbia. Interpretação:",

@@ -14,7 +14,7 @@
       "titulo": "Estação: lactente de 1 ano (idade corrigida)",
       "caso": "Lactente de 1 ano e 2 meses, ex-prematuro de 32 semanas. Peso 11,5 kg; comprimento 78 cm; IMC 18,9 kg/m². Ao plotar na idade corrigida (1 ano): IMC entre z +1 e +2; comprimento entre 0 e +2; peso entre 0 e +2; PC 46 cm entre 0 e +2.",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "- **Eutrofia:** é entre −2 e +1.\n- **Sobrepeso:** +2 a +3.\n- **Obesidade:** > +3 (em < 5 anos).", "zero": "1. Use a **idade corrigida** do prematuro (aqui, 1 ano).\n2. Em **menores de 5 anos**, IMC/idade:\n3. +1 a +2 = **risco de sobrepeso**; +2 a +3 = sobrepeso; > +3 = obesidade.\n4. O IMC está entre +1 e +2.", "banca": "Troca a tabela de < 5 anos pela de 5–10 anos (onde +1 a +2 já é sobrepeso)."},
           "tipo": "multipla",
           "enunciado": "Classificação do IMC/idade:",
           "alternativas": [
@@ -37,7 +37,7 @@
           ],
           "explicacao": "Menores de 5 anos: z entre +1 e +2 = **risco de sobrepeso**."
         },
-        {
+        { "duvidas": {"erradas": "- **Baixa/muito baixa estatura:** só abaixo de −2 e −3.\n- **Alta estatura:** não é classificação usada aqui; acima de 0 até +2 é adequado.", "zero": "1. Estatura/idade:\n2. < −3 = muito baixa; −3 a −2 = baixa.\n3. **≥ −2 = adequada**.\n4. Entre 0 e +2 está adequado.", "banca": "Troca o ponto de corte de −2 por 0 (\"abaixo da mediana = baixa estatura\")."},
           "tipo": "multipla",
           "enunciado": "Classificação do comprimento/idade:",
           "alternativas": [
@@ -60,7 +60,7 @@
           ],
           "explicacao": "≥ −2 z = adequado."
         },
-        {
+        { "duvidas": {"erradas": "- **Sobrancelhas, uma medida:** o ponto é a **glabela**, e são 3 medidas.\n- **Média das 3:** registra-se a **maior**.\n- **Paquímetro:** usa-se **fita inextensível**.", "zero": "1. Fita inextensível na **glabela** (entre as sobrancelhas).\n2. Passe **acima das orelhas**.\n3. Atrás, na **proeminência occipital**.\n4. Meça 3 vezes e registre a **maior**.", "banca": "Troca **maior** por **média**."},
           "tipo": "multipla",
           "enunciado": "Como medir o PC?",
           "alternativas": [
@@ -87,7 +87,7 @@
       "dificuldade": "medio",
       "referencia": "Simulação de prova prática de SCA e Prática PED (monitoria)"
     },
-    {
+    { "duvidas": {"erradas": "- **6 meses / até ficar de pé:** cedo demais.\n- **5 anos:** tarde demais.", "zero": "1. Até **2 anos** (ou ~15–16 kg): balança **pediátrica** e medida **deitada** (antropômetro).\n2. Depois: balança de **plataforma** e estadiômetro de **parede**, em pé.", "banca": "Troca **2 anos** por **1 ano** ou **5 anos**."},
       "id": "q02",
       "tipo": "multipla",
       "enunciado": "Até quando a criança é pesada na balança pediátrica e medida deitada?",
@@ -113,7 +113,7 @@
       "dificuldade": "facil",
       "referencia": "Simulação de prova prática de SCA e Prática PED (monitoria)"
     },
-    {
+    { "duvidas": {"erradas": "- **Risco de sobrepeso:** +1 a +2.\n- **Obesidade:** > +3.\n- **Eutrofia:** −2 a +1.", "zero": "1. Criança de **4 anos** usa a tabela de **< 5 anos**.\n2. Nela: +1 a +2 risco; **+2 a +3 sobrepeso**; > +3 obesidade.", "banca": "Usa a tabela errada (5–10 anos), em que +2 a +3 vira obesidade."},
       "id": "q03",
       "tipo": "multipla",
       "enunciado": "Pré-escolar de 4 anos com IMC/idade entre z +2 e +3. Classificação:",
@@ -139,7 +139,7 @@
       "dificuldade": "medio",
       "referencia": "Tabela de índices antropométricos (Revisão SCA)"
     },
-    {
+    { "duvidas": {"erradas": "- **Sobrepeso:** é +1 a +2 nessa idade.\n- **Obesidade grave:** > +3.\n- **Risco de sobrepeso:** só existe em < 5 anos.", "zero": "1. Aos **8 anos** a tabela é a de **5 a 10 anos**.\n2. Nela tudo \"sobe\" um degrau.\n3. +1 a +2 sobrepeso; **+2 a +3 obesidade**; > +3 obesidade grave.", "banca": "Usa a tabela de < 5 anos e classifica como sobrepeso."},
       "id": "q04",
       "tipo": "multipla",
       "enunciado": "Escolar de 8 anos com IMC/idade entre z +2 e +3. Classificação:",
@@ -168,7 +168,7 @@
       "dificuldade": "dificil",
       "referencia": "Tabela de índices antropométricos (Revisão SCA)"
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** A partir dos 2 anos, estadiômetro de parede, com **calcanhares, nádegas, escápulas e occipício** encostados.", "zero": "1. Após 2 anos a criança é medida em pé.\n2. Posição \"de soldado\".\n3. Quatro pontos encostam na parede: calcanhares, nádegas, escápulas, occipício.", "banca": "Troca **2 anos** por outra idade ou tira um dos 4 pontos de contato."},
       "id": "q05",
       "tipo": "certo_errado",
       "enunciado": "A altura com estadiômetro de parede é usada a partir dos 2 anos, com calcanhares, nádegas, escápulas e occipício encostados.",
@@ -177,7 +177,7 @@
       "dificuldade": "facil",
       "referencia": "Simulação de prova prática de SCA e Prática PED (monitoria)"
     },
-    {
+    { "duvidas": {"erradas": "**Errado.** Registra-se a **maior** das três medidas, não a média.", "zero": "1. A fita pode escorregar e medir menos.\n2. Nunca mede a mais.\n3. Então a **maior** medida é a mais fiel.", "banca": "É a troca **maior ↔ média**."},
       "id": "q06",
       "tipo": "certo_errado",
       "enunciado": "Ao medir o PC três vezes, registra-se a média das medidas.",

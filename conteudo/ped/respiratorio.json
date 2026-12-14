@@ -8,7 +8,7 @@
   "criadoEm": "2026-12-06",
   "roteiro": "- **Forma do tórax** (Revisão SCA): **RN redondo** (diâmetro anteroposterior > laterolateral) → **lactente elíptico** (AP semelhante ao LL) → **após 7 anos cilíndrico** (LL > AP).\n- **Tipo respiratório**: lactente **abdominal/diafragmático** (e respiração **nasal** obrigatória nos primeiros meses) → 3 a 7 anos **toracoabdominal** → > 7 anos **torácico** (meninos podem manter abdominal).\n- FR: RN 40–45 · lactente 25–35 · pré-escolar 20–25 · escolar 18–20.\n- **Sinais de esforço**: batimento de asa nasal, **tiragem** (subcostal, intercostal, de fúrcula), retração xifoide, gemência, balanço toracoabdominal, cianose.\n- Ritmos: **Kussmaul** (profunda e rápida: cetoacidose) · **Cheyne-Stokes** (crescendo-decrescendo com apneia: ICC, lesão neurológica) · **Biot** (irregular com apneias: lesão de tronco).\n- **Palpação**: expansibilidade, **frêmito toracovocal** (no lactente, pelo choro): **aumentado na consolidação**, diminuído no derrame e pneumotórax.\n- **Percussão**: submacicez/macicez (consolidação, derrame), hipertimpanismo (pneumotórax, hiperinsuflação).\n- **Ausculta**: MV; estertores **finos** (crepitantes: pneumonia, congestão) × grossos (secreção); sibilos (broncoespasmo); estridor (obstrução alta: laringite).\n\n| | Pneumonia (consolidação) | Derrame pleural |\n|---|---|---|\n| FTV | **aumentado** | **diminuído/abolido** |\n| Percussão | submaciço | maciço |\n| Ausculta | MV ↓, **estertores finos**, sopro tubário | MV abolido |",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **Redondo:** RN.\n- **Elíptico:** lactente.\n- **Em quilha:** deformidade (pectus carinatum).", "zero": "1. O tórax muda de forma com a idade.\n2. RN **redondo** (AP ≈ LL).\n3. Lactente **elíptico**.\n4. **Após 7 anos, cilíndrico** (laterolateral > anteroposterior).", "banca": "Troca a idade de cada formato."},
       "id": "q01",
       "tipo": "multipla",
       "enunciado": "Qual a forma normal do tórax de um escolar de 9 anos?",
@@ -34,7 +34,7 @@
       "dificuldade": "facil",
       "referencia": "Revisão SCA (monitoria)"
     },
-    {
+    { "duvidas": {"erradas": "- **Torácico:** depois dos 7 anos.\n- **Toracoabdominal:** 3 a 7 anos.\n- **Costal superior:** padrão feminino adulto.", "zero": "1. No lactente as costelas são horizontais e a musculatura intercostal é fraca.\n2. Quem trabalha é o **diafragma**.\n3. Por isso a respiração é **abdominal**.", "banca": "Troca **abdominal ↔ torácico** entre lactente e escolar."},
       "id": "q02",
       "tipo": "multipla",
       "enunciado": "Tipo respiratório predominante no lactente:",
@@ -66,7 +66,7 @@
       "titulo": "Estação: pneumonia",
       "caso": "Pré-escolar de 4 anos com febre e tosse há 4 dias. FR 48 irpm, tiragem subcostal. Na base direita: frêmito toracovocal aumentado, submacicez e estertores finos.",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "- **Normal / normal por febre:** 48 passa do limite de 40 para 1–5 anos.\n- **Bradipneia:** é o oposto.", "zero": "1. Taquipneia OMS em **1 a 5 anos: ≥ 40 irpm**.\n2. 48 é taquipneia.\n3. Febre aumenta a FR, mas não torna 48 normal.", "banca": "Usa o corte errado (50 ou 60)."},
           "tipo": "multipla",
           "enunciado": "A FR é:",
           "alternativas": [
@@ -88,7 +88,7 @@
             }
           ]
         },
-        {
+        { "duvidas": {"erradas": "- **Derrame:** FTV **diminuído** e macicez.\n- **Pneumotórax:** FTV diminuído e **hipertimpanismo**.\n- **Broncoespasmo:** sibilos, sem submacicez.", "zero": "1. Pulmão consolidado vira um bloco sólido.\n2. Sólido **conduz melhor** a voz: FTV **aumentado**.\n3. Percussão submaciça.\n4. Alvéolos com líquido: estertores finos.\n5. = **consolidação** (pneumonia).", "banca": "Troca **FTV aumentado ↔ diminuído** entre consolidação e derrame."},
           "tipo": "multipla",
           "enunciado": "O conjunto de achados indica:",
           "alternativas": [
@@ -111,7 +111,7 @@
           ],
           "explicacao": "FTV **aumentado** + submacicez + crepitantes = consolidação."
         },
-        {
+        { "duvidas": {"zero": "1. Olhe o nariz: **batimento de asa nasal**.\n2. Olhe o tórax: **tiragens** (subcostal, intercostal, fúrcula) e retração xifoide.\n3. Escute: **gemência**.\n4. Veja o balanço toracoabdominal e a cor (**cianose**).", "banca": "Inclui sinal que não é de esforço (tosse, febre)."},
           "tipo": "discursiva",
           "enunciado": "Que sinais de esforço respiratório você procuraria?",
           "gabarito": "Batimento de asa nasal, tiragem (subcostal, intercostal, fúrcula), retração xifoide, gemência, balanço toracoabdominal, cianose."
@@ -120,7 +120,7 @@
       "dificuldade": "medio",
       "referencia": "Simulação de prova prática de SCA e Prática PED (monitoria)"
     },
-    {
+    { "duvidas": {"erradas": "- **Cheyne-Stokes:** ciclos que crescem, diminuem e param (ICC, lesão neurológica).\n- **Biot:** irregular, com pausas (lesão bulbar).\n- **Paradoxal:** abdome afunda na inspiração (fadiga diafragmática).", "zero": "1. Na cetoacidose o sangue fica ácido.\n2. O corpo elimina CO₂ para compensar.\n3. A respiração fica **profunda e rápida**.\n4. Esse padrão é a **Kussmaul**.", "banca": "Troca **Kussmaul ↔ Cheyne-Stokes**."},
       "id": "q04",
       "tipo": "multipla",
       "enunciado": "Respiração profunda e rápida em criança com cetoacidose diabética chama-se:",
@@ -145,7 +145,7 @@
       "explicacao": "**Kussmaul** compensa a acidose metabólica eliminando CO₂.",
       "dificuldade": "facil"
     },
-    {
+    { "duvidas": {"erradas": "**Errado.** No derrame o FTV está **diminuído ou abolido**; aumenta na **consolidação**.", "zero": "1. O líquido pleural afasta o pulmão da parede.\n2. O som da voz não atravessa bem o líquido.\n3. FTV **diminui**.\n4. Na consolidação o tecido sólido conduz melhor: FTV **aumenta**.", "banca": "É a troca clássica **derrame ↔ consolidação**."},
       "id": "q05",
       "tipo": "certo_errado",
       "enunciado": "No derrame pleural, o frêmito toracovocal está aumentado.",
@@ -156,7 +156,7 @@
       ],
       "dificuldade": "facil"
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** No lactente o FTV é avaliado durante o **choro**.", "zero": "1. O FTV é a vibração da voz sentida na mão.\n2. O adulto fala \"33\".\n3. O lactente não fala: usa-se a vibração do **choro**.", "banca": "Diz que o FTV \"não pode ser avaliado\" no lactente."},
       "id": "q06",
       "tipo": "certo_errado",
       "enunciado": "No lactente, o frêmito toracovocal pode ser avaliado durante o choro.",

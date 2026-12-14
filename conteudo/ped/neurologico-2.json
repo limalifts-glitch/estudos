@@ -8,7 +8,7 @@
   "criadoEm": "2026-12-08",
   "roteiro": "**Aula de semiologia neurológica (SCA 2026): complemento**\n\n**Anamnese:** sintoma agudo × crônico, estático × progressivo, monofásico × recorrente; pré-natal (idade materna, drogas), neonatal (icterícia, Apgar, PC ao nascer), infecções do SNC, crises; família (**consanguinidade**, doenças hereditárias).\n**M-CHAT-R/F:** triagem de risco de **TEA** entre **16 e 30 meses**, 20 itens respondidos pelos pais, **obrigatório na Caderneta**; baixo risco 0–2, médio 3–7, alto 8–20 (itens 2, 5 e 12 têm pontuação invertida). **Resultado positivo não confirma TEA.**\n**Desenho:** 2 anos rabiscos; 3 anos círculos e primeira figura humana; 4–5 anos figura humana com detalhes; 6–7 anos paisagens; 8–10 anos realismo.\n\n**Crânio:** fontanela **anterior** (4–5 cm) fecha aos **9–18 meses**; **posterior** até **2 meses**. Fácies: assimetria (hemorragia, paralisia facial), Wilson (sialorreia, sorriso), coreica (caretas), **tetânica (riso sardônico)**.\n**Alerta do RN (Prechtl):** 1 sono quieto; 2 sono ativo; 3 despertar quieto; 4 despertar ativo; 5 choro; 6 coma (sem resposta).\n**Glasgow pediátrica com pupilas (1–15):** ocular 1–4, verbal 1–5, motor 1–6, menos pupilas (2 reagem 0; 1 reage −1; nenhuma −2).\n\n**Motricidade:** atitude (depende da idade; meningite = **posição em gatilho**, rigidez de nuca, **Kernig**); **tônus** (RN: **hipertonia flexora** → hipotonia fisiológica por volta do **6º mês** → normal com 1 ano); força (observar movimentação espontânea); **Gowers** (Duchenne).\n\n**Reflexos primitivos (aula)**\n| Reflexo | Desaparece |\n|---|---|\n| Sucção reflexa, marcha reflexa | **2 meses** |\n| **Moro**, preensão **palmar**, demais (exceto dos pés) | **6 meses** |\n| Preensão **plantar** | **9 meses** |\nCutâneo-plantar: 1º semestre **extensão**; 2º semestre flexão, indiferente ou extensão; **1–2 anos: flexão** (Babinski após essa idade = lesão piramidal). **Reflexos profundos** (patelar, **aquileu**) persistem por toda a vida.\n**Moro assimétrico:** **lesão do plexo braquial** (Erb), fratura de clavícula ou de úmero, hemiparesia.\n\n**Nervos cranianos no lactente:** II fixação visual, fotomotor, **piscamento à ameaça após 3–4 meses**; III, IV, VI motricidade ocular; V, IX, X, XII sucção, deglutição, mastigação; VII choro e riso; VIII procura do som, **cócleo-palpebral**; IX/X reflexo nauseoso; XI rotação da cabeça; XII simetria da língua.",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **Moro:** some aos 6 meses.\n- **Preensão plantar:** some aos 9 meses.\n- **Cutâneo-plantar em extensão:** aos 3 anos seria **patológico**.", "zero": "1. Reflexos **profundos** (aquileu, patelar) existem a vida toda.\n2. Reflexos primitivos somem no primeiro ano.\n3. Aos 3 anos, o aquileu está presente.", "banca": "Coloca o cutâneo-plantar em **extensão** (era em flexão nas provas antigas) para tentar o aluno."},
       "id": "b01",
       "tipo": "multipla",
       "enunciado": "Qual reflexo está **presente** em uma criança saudável de **3 anos**?",
@@ -38,7 +38,7 @@
       "dificuldade": "medio",
       "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas). Nas turmas antigas a resposta era \"cutâneo-plantar em flexão\"; na 157 a banca trocou para extensão (errada) e a resposta passou a ser o aquileu."
     },
-    {
+    { "duvidas": {"erradas": "- **Moro no 1º trimestre:** some por volta dos **6 meses**.\n- **Preensão plantar aos 2 meses:** some aos **9 meses**.\n- **Marcha reflexa até 1 ano:** some aos **2 meses**.", "zero": "1. Marcha e sucção reflexas: **2 meses**.\n2. Moro e **preensão palmar: 6 meses**.\n3. Preensão plantar: **9 meses**.", "banca": "Troca os prazos entre os reflexos."},
       "id": "b02",
       "tipo": "multipla",
       "enunciado": "Sobre o desaparecimento dos reflexos primitivos, assinale a correta:",
@@ -68,7 +68,7 @@
       "dificuldade": "medio",
       "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
     },
-    {
+    { "duvidas": {"erradas": "- **Vestibulococlear / paralisia facial:** não mexem no braço.\n- **Trissomia do 21:** Moro reduzido simétrico (hipotonia), não assimétrico.", "zero": "1. Parto difícil pode estirar o pescoço.\n2. Isso lesa o **plexo braquial** (paralisia de Erb).\n3. O braço daquele lado não abre no Moro.", "banca": "Troca **assimétrico** (periférico) por **ausente bilateral** (SNC)."},
       "id": "b03",
       "tipo": "multipla",
       "enunciado": "RN de parto difícil apresenta **reflexo de Moro assimétrico**, sem movimentar o braço direito. A causa mais provável é:",
@@ -98,7 +98,7 @@
       "dificuldade": "facil",
       "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
     },
-    {
+    { "duvidas": {"erradas": "- **(b)** positivo **não confirma** TEA; indica avaliação.\n- **(c)** não é para RN nem avalia tônus.\n- **(d)** é questionário dos **pais**, não teste de reflexos.", "zero": "1. M-CHAT-R/F é um questionário de 20 itens.\n2. Respondido pelos **pais**.\n3. Aplicado entre **16 e 30 meses**.\n4. Rastreia risco de **autismo** (TEA).", "banca": "Troca **meses ↔ semanas** ou rastreio ↔ diagnóstico."},
       "id": "b04",
       "tipo": "multipla",
       "enunciado": "Sobre a escala **M-CHAT-R/F**, assinale a correta:",
@@ -128,7 +128,7 @@
       "dificuldade": "facil",
       "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas). O relato dizia \"15 a 30 semanas\"; a faixa correta é 16–30 **meses**."
     },
-    {
+    { "duvidas": {"erradas": "- **Tônico-cervical assimétrico:** postura do \"esgrimista\" ao virar a cabeça.\n- **Landau:** extensão do tronco na suspensão ventral.\n- **Preensão palmar:** fechar a mão ao toque.", "zero": "1. Queda brusca da cabeça para trás.\n2. Braços em **abdução e extensão**, mãos abertas.\n3. Depois adução e choro.\n4. É o **Moro**.", "banca": "Troca **Moro ↔ Landau**."},
       "id": "b05",
       "tipo": "multipla",
       "enunciado": "O lactente é suspenso em posição vertical e, ao ser deixado cair alguns centímetros para trás, faz **abdução e extensão dos braços com abertura das mãos**, seguida de adução e choro. Qual é esse reflexo?",
@@ -158,7 +158,7 @@
       "dificuldade": "facil",
       "referencia": "P2 de SCA, turma 154 (gabarito tipo 1)"
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** o RN é **hipertônico** (flexor), não hipotônico.\n- **(c)** o tônus varia, sim.\n- **(d)** a hipotonia aos 6 meses é **fisiológica**.", "zero": "1. RN: **hipertonia flexora** (posição fetal).\n2. Por volta do 6º mês: hipotonia **fisiológica**.\n3. Com 1 ano: tônus normal.", "banca": "Diz que o RN é hipotônico ou que a hipotonia aos 6 meses é sempre patológica."},
       "id": "q01",
       "tipo": "multipla",
       "enunciado": "Sobre o tônus muscular no primeiro ano de vida, é correto:",
@@ -194,33 +194,33 @@
       "titulo": "Exame neurológico pediátrico",
       "caso": "Julgue:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Certo.** Anterior: 9–18 meses; posterior: até 2 meses.", "zero": "1. Anterior (losango): 9–18 meses.\n2. Posterior (triângulo): até 2 meses.", "banca": "Inverte os prazos."},
           "tipo": "certo_errado",
           "enunciado": "A fontanela anterior fecha entre 9 e 18 meses e a posterior até 2 meses.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** O piscamento à ameaça surge após **3–4 meses**.", "zero": "1. Exige que o bebê veja e reconheça a ameaça.\n2. A via visual amadurece até 3–4 meses.", "banca": "Diz que está presente desde o nascimento."},
           "tipo": "certo_errado",
           "enunciado": "O piscamento à ameaça (nervo óptico) surge após 3–4 meses.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** No Glasgow com pupilas, as duas sem reação subtraem **2 pontos**.", "zero": "1. Glasgow-P = Glasgow − pupilas.\n2. Uma pupila sem reação: −1.\n3. Duas sem reação: −2.", "banca": "Troca o número de pontos subtraídos."},
           "tipo": "certo_errado",
           "enunciado": "Na escala de Glasgow com reatividade pupilar, a ausência de reação nas duas pupilas subtrai 2 pontos.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Após 1–2 anos o cutâneo-plantar é em **flexão**; em extensão é **Babinski** (lesão piramidal).", "zero": "1. No lactente, extensão é normal.\n2. Depois de 1–2 anos vira flexão.\n3. Extensão aos 3 anos = sinal de Babinski.", "banca": "Troca **flexão ↔ extensão** aos 3 anos."},
           "tipo": "certo_errado",
           "enunciado": "O cutâneo-plantar em extensão aos 3 anos é normal.",
           "resposta": false,
           "explicacao": "Após 1–2 anos é em **flexão**; extensão = sinal de Babinski (lesão piramidal)."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Posição em gatilho e Kernig sugerem **irritação meníngea**.", "zero": "1. A meninge inflamada dói ao ser esticada.\n2. A criança se encolhe (gatilho).\n3. Kernig: dor ao estender o joelho com quadril fletido.", "banca": "Liga esses sinais a outra coisa (lesão medular, Gowers)."},
           "tipo": "certo_errado",
           "enunciado": "A posição em gatilho e o sinal de Kernig sugerem irritação meníngea.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Aos 2 anos a criança **rabisca**; figura humana com detalhes vem aos 4–5 anos.", "zero": "1. 2 anos: rabiscos.\n2. 3 anos: círculo.\n3. 4–5 anos: figura humana com partes.", "banca": "Antecipa a idade da figura humana."},
           "tipo": "certo_errado",
           "enunciado": "No desenho, a criança de 2 anos já faz figura humana com detalhes.",
           "resposta": false,

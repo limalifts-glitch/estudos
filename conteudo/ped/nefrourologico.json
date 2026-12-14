@@ -8,7 +8,7 @@
   "criadoEm": "2026-12-06",
   "roteiro": "**Termos (a banca descreve o caso e pede o nome)**\n\n| Termo | Definição |\n|---|---|\n| **Disúria** | dor/ardor ao urinar (ou dificuldade) |\n| **Estrangúria** | emissão **lenta e dolorosa**, jato fraco, por espasmo do trígono (inflamação vesical intensa) |\n| **Polaciúria** | **muitas micções de pequeno volume** (não é aumento de volume!) |\n| **Poliúria** | **volume** de 24 h aumentado |\n| **Oligúria** | volume diminuído (< 1 mL/kg/h no lactente; < 0,5 mL/kg/h na criança) |\n| **Anúria** | ausência de diurese |\n| **Retenção urinária** | não consegue esvaziar a bexiga: dor suprapúbica intensa, **bexigoma** palpável (ex.: após acidente, pós-operatório) |\n| **Enurese** | perda involuntária após a idade do controle (> 5 anos); primária ou secundária |\n| **Anasarca** | edema generalizado, inclusive face |\n\n- A apresentação **muda com a idade**: **neonato e lactente → sintomas gerais** (febre, baixo ganho de peso, irritabilidade, icterícia); **escolar → sintomas urinários** (disúria, polaciúria). Desfralde ~2 anos.\n- **Edema**: ↑ pressão **hidrostática** (nefrítica, ICC), ↓ pressão **oncótica** (**nefrótica, desnutrição grave**), ↑ **permeabilidade**, obstrução **linfática**. \"Número de hemácias\" **não** causa edema (pegadinha). Cacifo 1+ a 4+.\n\n| | Síndrome nefrítica | Síndrome nefrótica |\n|---|---|---|\n| Urina | **hematúria** (\"Coca-Cola\"), cilindros hemáticos, oligúria | **proteinúria maciça, urina espumosa** |\n| Edema | por **hipervolemia** (pressão hidrostática) | por **hipoalbuminemia** (oncótica) |\n| Outros | **HAS**, C3 baixo, pós-estreptocócica (impetigo, faringite) | colesterol alto |\n\n- **Giordano (punho-percussão) positivo** = **pielonefrite**, não cistite. **Sopro abdominal** + HAS na criança → **estenose de artéria renal**.\n- **PA**: manguito com bolsa de largura **40%** da circunferência do braço (ponto médio acrômio–olécrano). Medir **anualmente a partir de 3 anos**; antes de 3 anos, só com fator de risco (prematuro, cardiopatia, doença renal). **P90–P95 = PA elevada**; **≥ P95 em 3 ocasiões = HAS** (estágio 2: ≥ P95 + 12 mmHg).",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **(b)** no neonato predominam sintomas **gerais** (febre ou hipotermia, icterícia, sucção débil).\n- **(c)** no escolar predominam **disúria e polaciúria**.\n- **(d)** o lactente não consegue referir disúria.\n- **(e)** icterícia é do neonato.", "zero": "1. Quanto menor a criança, mais **inespecífico** o quadro.\n2. Neonato: febre ou hipotermia, icterícia, sucção débil.\n3. **Lactente: febre e ganho de peso ruim**.\n4. Escolar: disúria, polaciúria, dor.", "banca": "Inverte: sintomas urinários específicos no neonato e gerais no escolar."},
       "id": "b01",
       "tipo": "multipla",
       "enunciado": "A infecção urinária na infância pode ter várias manifestações. Considerando a faixa etária, assinale a correta:",
@@ -46,7 +46,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **Helena:** dor hipogástrica sem urinar sugere **retenção**.\n- **Roberto:** edema, urina escura e diminuída = **nefrítica** com oligúria.\n- **Guilherme:** edema que começa nos olhos e urina espumosa = **nefrótica**.", "zero": "1. **Disúria** = dor ou desconforto ao urinar.\n2. Pedro **refere dor ao urinar**.\n3. O jato fraco junto sugere também estrangúria.", "banca": "Chama de disúria um quadro sem dor (retenção, polaciúria)."},
       "id": "b02",
       "tipo": "multipla",
       "enunciado": "Assinale a alternativa que descreve um paciente pediátrico com disúria:",
@@ -79,7 +79,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** dor ao urinar é **disúria**, não anúria.\n- **(c)** urina espumosa é **proteinúria**.\n- **(d)** sugere **retenção**, não proteinúria.", "zero": "1. **Oligúria** = urina em menor quantidade.\n2. **Anúria** = quase nenhuma urina.\n3. O menino tem \"urina em menor quantidade\": oligúria.", "banca": "Troca **oligúria ↔ anúria**."},
       "id": "b03",
       "tipo": "multipla",
       "enunciado": "Assinale a alternativa correta acerca dos sintomas nefrourológicos:",
@@ -112,7 +112,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **(b)** Giordano positivo sugere **pielonefrite**, não cistite.\n- **(c)** na nefrítica espera-se **hematúria**, não piúria.\n- **(d)** isso é **criptorquidia**; o retrátil desce e é benigno.", "zero": "1. A albumina segura água dentro do vaso (pressão **oncótica**).\n2. Se a albumina cai, a água sai para o tecido.\n3. Ela cai por perda (**nefrótica**) ou falta de proteína (**desnutrição**, kwashiorkor).", "banca": "Troca **pielonefrite ↔ cistite** no Giordano."},
       "id": "b04",
       "tipo": "multipla",
       "enunciado": "Assinale a correta:",
@@ -152,25 +152,25 @@
       "titulo": "Nomeie o sintoma",
       "caso": "Assinale V quando o sintoma corresponde à descrição:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Certo.** Dor hipogástrica intensa sem saber quando urinou sugere **retenção** (bexiga cheia).", "zero": "1. A urina é produzida mas não sai.\n2. A bexiga enche e dói.\n3. Isso é retenção.", "banca": "Chama retenção de anúria."},
           "tipo": "certo_errado",
           "enunciado": "Retenção urinária provável: Helena, 2a6m, internada por pneumonia, dor hipogástrica intensa há 1 h, evacuação normal, não lembram quando urinou, irritada.",
           "resposta": true,
           "explicacao": "Bexiga cheia e dolorosa."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Sem dor não é disúria; é **polaciúria/tenesmo**. A correção de 2021 aceitou V; o compilado revisado dá F.", "zero": "1. Disúria exige **dor ou ardor**.\n2. Ir muitas vezes e fazer pouco = **polaciúria**.\n3. Vontade que não passa = tenesmo.", "banca": "Chama de disúria a dificuldade sem dor."},
           "tipo": "certo_errado",
           "enunciado": "Disúria: Isabela, 3 anos, dificuldade para urinar há 6 h, vai várias vezes ao banheiro e faz pouco ou nada; nega dor ou choro ao urinar.",
           "resposta": false,
           "explicacao": "Sem dor não é disúria: é **polaciúria/tenesmo**. **Divergência:** a correção de 2021 do Moodle aceitou V; o compilado revisado dá F."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Micção lenta, dolorosa, com jato fraco = **estrangúria**.", "zero": "1. Estrangúria = urina sai devagar e dói.\n2. Por espasmo do trígono e do colo da bexiga.", "banca": "Troca **estrangúria ↔ disúria**."},
           "tipo": "certo_errado",
           "enunciado": "Estrangúria: Eduardo, 7 anos, dificuldade para urinar há 2 dias, dor ao urinar e jato fraco.",
           "resposta": true,
           "explicacao": "Emissão lenta e dolorosa."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Edema no corpo todo = **anasarca**.", "zero": "1. Anasarca = edema generalizado.\n2. Aqui, com urina escura e diminuída: nefrítica.", "banca": "Chama anasarca de edema localizado."},
           "tipo": "certo_errado",
           "enunciado": "Anasarca: Roberto, 7 anos, inchaço no corpo todo há 3 dias, começou na face; urina escura e diminuída.",
           "resposta": true,
@@ -184,7 +184,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154). Gabarito revisado no item \"Disúria – Isabela\"."
     },
-    {
+    { "duvidas": {"erradas": "- **(b)** as crepitações mostram **congestão** por hipervolemia; o tórax precisa ser examinado.\n- **(c)** fígado a 3 cm aos 5 anos é **hepatomegalia**.\n- **(d)** a PA se classifica pelo percentil de **estatura**, não de peso.", "zero": "1. A história fala em urina \"Coca-Cola\": hematúria.\n2. O sumário mostra **hemácias incontáveis e cilindros hemáticos**.\n3. Os exames **confirmam a hematúria**.\n4. Com impetigo prévio, HAS, edema e C3 baixo: glomerulonefrite pós-estreptocócica.", "banca": "Troca percentil de **estatura ↔ peso** na classificação da PA."},
       "id": "b06",
       "tipo": "multipla",
       "enunciado": "Criança de 5 anos e meio, rural, há 48 h com edema bipalpebral matinal, urina cor de \"Coca-Cola\", cefaleia. Exame: edema de MMII +/4+, PA 130×90 (> P95 + 12 mmHg), FR 40, crepitações finas nas bases, fígado a 3 cm do RCD, cicatrizes de impetigo. Urina: proteína ++, hemácias incontáveis, cilindros hemáticos. C3 = 15 mg/dL. Sobre o exame físico, assinale a correta:",
@@ -217,7 +217,7 @@
       "dificuldade": "dificil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "A questão pede a **INCORRETA**; são corretas as definições de disúria, oligúria e enurese.", "zero": "1. **Poliúria** = muito **volume** em 24 h.\n2. **Polaciúria** = muitas **vezes**, pouco volume.\n3. Polaciúria não aumenta o volume total.", "banca": "Troca **poliúria ↔ polaciúria**."},
       "id": "b07",
       "tipo": "multipla",
       "enunciado": "Questão do 2º exercício: assinale a INCORRETA sobre o aparelho geniturinário:",
@@ -255,7 +255,7 @@
       "titulo": "Relacione o quadro ao achado",
       "caso": "Questão de relacionar colunas do 2º exercício.",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "- **Anúria:** não produz urina.\n- **Poliúria:** muito volume.\n- **Enurese:** perda involuntária.", "zero": "1. Dor ao urinar = **disúria**.", "banca": "Troca disúria por estrangúria (que tem jato lento)."},
           "tipo": "multipla",
           "enunciado": "Escolar com dor ao urinar:",
           "alternativas": [
@@ -278,7 +278,7 @@
           ],
           "explicacao": "Dor ao urinar."
         },
-        {
+        { "duvidas": {"erradas": "- **↓ oncótica isolada:** é a nefrótica.\n- **Linfática / hemácias:** não explicam o quadro.", "zero": "1. Urina escura e diminuída + edema = **nefrítica**.\n2. O rim inflamado **retém sal e água**.\n3. O volume dentro do vaso sobe: **↑ pressão hidrostática**.\n4. A água é empurrada para fora.", "banca": "Troca o mecanismo da nefrítica (hidrostática) pelo da nefrótica (oncótica)."},
           "tipo": "multipla",
           "enunciado": "Edema generalizado, urina escura e em menor quantidade. O edema se deve a:",
           "alternativas": [
@@ -301,7 +301,7 @@
           ],
           "explicacao": "Na nefrítica há retenção de sal e água."
         },
-        {
+        { "duvidas": {"erradas": "- **Hipervolemia isolada:** é a nefrítica.\n- **Alergia / IC:** não explicam urina espumosa.", "zero": "1. Urina espumosa = **proteinúria**.\n2. Perde albumina: cai a pressão **oncótica**.\n3. A água sai do vaso.\n4. O rim ainda retém sódio: soma hidrostática.", "banca": "Inverte os mecanismos de nefrótica e nefrítica."},
           "tipo": "multipla",
           "enunciado": "Escolar de 5 anos com edema generalizado e urina espumosa. O mecanismo é:",
           "alternativas": [
@@ -324,7 +324,7 @@
           ],
           "explicacao": "Proteinúria → hipoalbuminemia."
         },
-        {
+        { "duvidas": {"erradas": "- **Giordano:** pielonefrite.\n- **Cacifo:** edema.\n- **Prega:** desidratação.", "zero": "1. HAS na criança pequena quase sempre tem causa.\n2. Uma causa é a **estenose de artéria renal**.\n3. O estreitamento faz fluxo turbulento: **sopro abdominal**.", "banca": "Diz que HAS na criança pequena é \"geralmente primária\"."},
           "tipo": "multipla",
           "enunciado": "Pré-escolar de 2 anos com PA elevada em 2 medidas. Qual achado do exame ajuda?",
           "alternativas": [
@@ -355,7 +355,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **Normal:** < P90.\n- **HAS estágio 1:** ≥ P95 (em 3 ocasiões).\n- **Estágio 2:** ≥ P95 + 12 mmHg.", "zero": "1. A PA da criança é classificada por percentil (sexo, idade, estatura).\n2. **P90 a < P95 = PA elevada**.\n3. HAS só com ≥ P95, confirmada em 3 ocasiões.", "banca": "Chama P90–P95 de **HAS estágio 1**."},
       "id": "b09",
       "tipo": "multipla",
       "enunciado": "2º exercício: menina de 2 anos, 91 cm, PA 105×63 mmHg, entre os percentis 90 e 95. Classificação:",
@@ -386,7 +386,7 @@
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)",
       "fixarOrdem": true
     },
-    {
+    { "duvidas": {"erradas": "- **Anúria por insuficiência renal:** bexiga ficaria **vazia**, sem massa.\n- **Oligúria por desidratação:** também não forma bexigoma.\n- **Hidronefrose:** massa no flanco, não no hipogastro.", "zero": "1. Massa no hipogastro sem urinar = bexiga cheia.\n2. A urina é produzida mas não sai.\n3. **Retenção urinária (bexigoma)**.", "banca": "Troca **retenção ↔ anúria**."},
       "id": "b10",
       "tipo": "multipla",
       "enunciado": "Turma 154: criança após acidente automobilístico, sem urinar há horas, com massa palpável em hipogastro. Qual o achado?",
@@ -423,18 +423,18 @@
       "titulo": "Geniturinário e edema",
       "caso": "Assinale verdadeiro ou falso:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Errado.** É o **inverso**: no neonato predominam sintomas gerais e no escolar, urinários.", "zero": "1. O neonato não sabe referir sintoma.\n2. Mostra só febre, irritabilidade, recusa alimentar.\n3. O escolar conta que dói ao urinar.", "banca": "Inverte neonato ↔ escolar."},
           "tipo": "certo_errado",
           "enunciado": "Os sinais de doença geniturinária variam com a idade: no neonato predominam sintomas urinários e no escolar, sintomas gerais.",
           "resposta": false,
           "explicacao": "É o **inverso**."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Edema vem de desequilíbrio **hidrostática × oncótica**, **permeabilidade** ou **linfático**.", "zero": "1. A água sai do vaso se a pressão de dentro sobe (hidrostática).\n2. Se a albumina cai (oncótica).\n3. Se o vaso vaza (permeabilidade).\n4. Ou se o linfático não drena.", "banca": "Inclui um mecanismo que não existe (número de hemácias)."},
           "tipo": "certo_errado",
           "enunciado": "O edema decorre de desequilíbrio entre pressão hidrostática e oncótica, alteração da permeabilidade ou disfunção linfática.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** O número de hemácias **não** entra nos mecanismos do edema.", "zero": "1. Os quatro mecanismos são hidrostática, oncótica, permeabilidade e linfático.\n2. Hemácias não estão entre eles.", "banca": "Acrescenta hemácias à lista de mecanismos."},
           "tipo": "certo_errado",
           "enunciado": "O edema pode ocorrer por alteração do número de hemácias.",
           "resposta": false,
@@ -449,7 +449,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **20%:** bolsa estreita **superestima** a PA.\n- **Igual ao comprimento do braço / qualquer manguito:** não seguem a regra.", "zero": "1. Meça a circunferência no ponto médio acrômio–olécrano.\n2. A **largura** da bolsa = **40%** dessa circunferência.\n3. O **comprimento** cobre 80–100% da circunferência.\n4. Manguito pequeno dá PA falsamente alta.", "banca": "Troca **40% ↔ 80%** (largura × comprimento)."},
       "id": "q01",
       "tipo": "multipla",
       "enunciado": "Qual a largura correta da bolsa do manguito para medir a PA na criança?",
@@ -474,7 +474,7 @@
       "explicacao": "Bolsa estreita **superestima** a PA. O comprimento deve cobrir 80–100% da circunferência.",
       "dificuldade": "medio"
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** PA em toda consulta **a partir dos 3 anos**; antes, só com fator de risco.", "zero": "1. Rotina a partir dos 3 anos.\n2. Antes, se houver risco: prematuridade, cardiopatia, doença renal, remédios que sobem a PA.", "banca": "Troca **3 anos** por **6 anos** ou por \"desde o nascimento\"."},
       "id": "q02",
       "tipo": "certo_errado",
       "enunciado": "A PA deve ser medida em toda consulta a partir dos 3 anos; antes disso, apenas se houver fator de risco.",

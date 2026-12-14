@@ -8,7 +8,7 @@
   "criadoEm": "2026-12-08",
   "roteiro": "**Aula de abdome e aparelho digestório (SCA 2026): complemento**\n\n**Cooperação por idade:** RN e lactente até 6 meses = **passivos**; pré-escolar = **resistência**; escolar = **obedece comandos**. Regras: boa iluminação, examinar a criança toda, ambiente aquecido, evitar manipulação desnecessária, criança com fome atrapalha, paciência.\n\n**Boca:** lábios (cor: cianose, palidez, icterícia; lábio leporino, edema, ressecamento, **queilose, queilite angular, queilite herpética, mucocele**); mandíbula (**prognatismo, micrognatia**: alteração de mandíbula, não de língua); má oclusão; dentes (hipoplasia, macro/microdontia, amelogênese imperfeita); gengivas (equimoses, sangramento, cisto de erupção); parotidite.\n**Língua:** macroglossia, aglossia, microglossia, **anquiloglossia** (teste da linguinha), língua bífida, **geográfica**, **saburrosa**, **em morango/framboesa** (escarlatina, Kawasaki). Faringe: palato ogival; tonsilas graduadas de 0 a 4.\n\n**O que perguntar por órgão**\n| Órgão | Perguntar |\n|---|---|\n| Estômago | fome e apetite, epigastralgia, azia, vômito |\n| Pâncreas | esteatorreia, dor abdominal, diabetes |\n| Fígado e baço | dor, **icterícia**, ascite, sangramentos |\n| Delgado | dor, aspecto das fezes |\n| Grosso | dor, constipação, distensão, flatulência |\n| Ânus e reto | imperfuração, prolapso, fístula, fissuras, abuso, pólipos/hemorroidas, incontinência e **encoprese** |\n\n**Fezes:** frequência, volume, características, esforço, dor; o padrão muda com a **idade** (mecônio → fezes líquidas no aleitamento exclusivo, sem esforço → mais consistentes após a alimentação complementar).\n- **Hematoquezia:** sangue **vivo** misturado às fezes (origem baixa). **Enterorragia:** grande volume de sangue vivo. **Melena:** fezes **pretas** (sangue digerido, origem alta). Sais de ferro escurecem as fezes (diferencial de melena).\n- **Diarreia:** ↓ consistência; **persistente > 2 semanas**; **crônica > 4 semanas**; esteatorreia = excesso de gordura.\n\n**Exame do abdome (inspeção → ausculta → palpação → percussão)**\n- **Inspeção:** 9 regiões; forma normal (globoso, semigloboso, plano, escavado); formas anormais (**Prune Belly**, extrofia de bexiga); abaulamentos (súbito/progressivo, localizado/global, líquido/gasoso/maciço); **ondas peristálticas** (normalmente ausentes; visíveis = **estenose hipertrófica do piloro**/obstrução); **circulação colateral** (porta ou cava inferior; hipertensão porta).\n- **Ausculta:** ruídos hidroaéreos = **borborigmo**, auscultar no **QID**; na obstrução, **aumentados e depois silêncio**; procurar **sopros**.\n- **Palpação superficial:** sensibilidade, pele, tumorações, continuidade, tensão, **piparote** (onda líquida). **Profunda:** decúbito dorsal, examinador **à direita**, mãos aquecidas e espalmadas (**RN: 2 dedos**), aprofundar na **expiração**, regiões dolorosas **por último**.\n- **Fígado:** RN e lactente **2–3 cm** do RCD; pré-escolar **1–2 cm** (a aula de RN cita 1–2 cm no RN). Baço: palpação simples e bimanual.\n- **Percussão:** timpanismo normal ou **exagerado (gases)**; **macicez** = fígado, baço, tumores (e líquido).",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "Ascite, fecaloma e hepatoesplenomegalia dão **macicez**, não timpanismo.", "zero": "1. Percussão: ar soa **timpânico**; líquido ou sólido soa **maciço**.\n2. Timpanismo aumentado em todo o abdome = muito **gás**.", "banca": "Troca **timpanismo ↔ macicez** na ascite."},
       "id": "b01",
       "tipo": "multipla",
       "enunciado": "Criança com abdome distendido; à percussão há **timpanismo aumentado** difusamente. Esse achado indica:",
@@ -38,7 +38,7 @@
       "dificuldade": "facil",
       "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
     },
-    {
+    { "duvidas": {"erradas": "- **DRGE:** regurgitação, sem ondas visíveis.\n- **Constipação / adenite:** não dão vômito em jato com ondas no andar superior.", "zero": "1. O piloro hipertrofiado fecha a saída do estômago.\n2. O lactente vomita **em jato** após mamar.\n3. O estômago contrai forte: **ondas peristálticas visíveis** no andar superior.\n4. Clássico: \"oliva\" pilórica palpável.", "banca": "Troca **estenose de piloro ↔ refluxo**."},
       "id": "b02",
       "tipo": "multipla",
       "enunciado": "Lactente com vômitos em jato após as mamadas. À inspeção do abdome, observam-se **ondas peristálticas visíveis** no andar superior. A principal hipótese é:",
@@ -68,7 +68,7 @@
       "dificuldade": "facil",
       "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
     },
-    {
+    { "duvidas": {"erradas": "- **Odinofagia:** é **dor ao** engolir.\n- **Pirose:** queimação retroesternal.\n- **Regurgitação:** retorno do conteúdo.", "zero": "1. O alimento \"para\" no caminho: dificuldade de passar.\n2. Isso é **disfagia**.\n3. O desconforto no peito é o local, não a dor ao engolir.", "banca": "Usa o desconforto retroesternal para puxar para **odinofagia** ou **pirose**."},
       "id": "b03",
       "tipo": "multipla",
       "enunciado": "Escolar refere que, ao engolir, sente o alimento \"parar\" no meio do peito, com desconforto retroesternal. O sintoma principal descrito é:",
@@ -98,7 +98,7 @@
       "dificuldade": "medio",
       "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas). Enunciado reconstruído: o relato diz que a criança tinha dor retroesternal e a resposta era disfagia."
     },
-    {
+    { "duvidas": {"erradas": "- **Encoprese:** perda de fezes em local inadequado depois da idade de controle.\n- **Puxo:** contração dolorosa do reto.\n- **Incontinência fecal:** perda involuntária.", "zero": "1. Vontade de evacuar que não passa.\n2. Faz força e pouco ou nada sai.\n3. Sensação de evacuação incompleta.\n4. Isso é **tenesmo**.", "banca": "Troca **tenesmo ↔ encoprese**."},
       "id": "b04",
       "tipo": "multipla",
       "enunciado": "Criança evacua várias vezes ao dia, com esforço e vontade persistente de evacuar, mas pouco ou nada sai. Esse sintoma é:",
@@ -128,7 +128,7 @@
       "dificuldade": "facil",
       "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
     },
-    {
+    { "duvidas": {"erradas": "- **Sem desidratação:** já há 2 ou mais sinais.\n- **Grave:** exige letargia, bebe mal, prega **muito** lenta e pulso fraco.\n- **Choque:** pulso fraco, má perfusão.", "zero": "1. Some os sinais da tabela do MS.\n2. Irritado, **bebe com avidez**, olhos fundos, prega lenta.\n3. **2 ou mais** = **desidratação**.\n4. Grave só com letargia, não bebe, prega > 2 s, pulso fraco.", "banca": "Troca **irritado/bebe com avidez** (desidratação) por **letárgico/bebe mal** (grave)."},
       "id": "b05",
       "tipo": "multipla",
       "enunciado": "Lactente com diarreia: a mãe nota diminuição da diurese e sede intensa; olhos levemente fundos e mucosas **levemente secas**; criança irritada, bebe com avidez; prega desaparece lentamente; pulso cheio. A classificação é:",
@@ -158,7 +158,7 @@
       "dificuldade": "medio",
       "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
     },
-    {
+    { "duvidas": {"erradas": "A questão pede a **INCORRETA**; são corretas: decúbito dorsal com examinador à direita, mãos aquecidas (2 dedos no RN) e áreas dolorosas por último.", "zero": "1. Na inspiração o diafragma desce e a parede abdominal fica tensa.\n2. Na **expiração** a parede **relaxa**.\n3. É aí que se aprofunda a mão.", "banca": "Troca **expiração ↔ inspiração**."},
       "id": "q01",
       "tipo": "multipla",
       "enunciado": "Sobre a palpação profunda do abdome na criança, é **INCORRETO**:",
@@ -187,7 +187,7 @@
       "dificuldade": "facil",
       "referencia": "Aulas de Abdome e aparelho digestório, partes 1 e 2 (SCA UFPE, 2026)"
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** fezes pretas por sangue digerido é **melena**.\n- **(c)** raios de sangue vivo = origem **baixa**.\n- **(d)** enterorragia é sangue **visível**, não oculto.", "zero": "1. **Melena:** fezes pretas, sangue digerido, origem **alta**.\n2. O **ferro** também escurece as fezes: diferencial.\n3. **Hematoquezia/raios de sangue:** sangue vivo, origem **baixa**.", "banca": "Troca **melena ↔ hematoquezia** e **alta ↔ baixa**."},
       "id": "q02",
       "tipo": "multipla",
       "enunciado": "Sobre o sangue nas fezes, assinale a correta:",
@@ -220,34 +220,34 @@
       "titulo": "Inspeção, ausculta e percussão do abdome",
       "caso": "Julgue:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Certo.** Ausculta-se os RHA preferencialmente no **quadrante inferior direito** (região ileocecal).", "zero": "1. A válvula ileocecal fica na fossa ilíaca direita.\n2. É onde os ruídos são mais constantes.", "banca": "Troca **inferior direito** por **superior esquerdo**."},
           "tipo": "certo_errado",
           "enunciado": "Os ruídos hidroaéreos (borborigmo) são auscultados preferencialmente no quadrante inferior direito.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Na obstrução, RHA **aumentados** no início e silêncio depois.", "zero": "1. Primeiro o intestino luta: mais ruído.\n2. Depois cansa: silêncio.", "banca": "Diz que ficam ausentes desde o início."},
           "tipo": "certo_errado",
           "enunciado": "Na obstrução intestinal, os ruídos ficam aumentados inicialmente e depois podem desaparecer (silêncio).",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Ondas peristálticas visíveis **não** são normais; sugerem obstrução.", "zero": "1. O peristaltismo normal não se vê.\n2. Visível = estômago ou alça lutando contra obstrução.\n3. No lactente: pensar em estenose de piloro.", "banca": "Diz que é \"normal no lactente magro\"."},
           "tipo": "certo_errado",
           "enunciado": "Ondas peristálticas visíveis são achado normal no lactente magro.",
           "resposta": false,
           "explicacao": "Normalmente **ausentes**; visíveis sugerem obstrução (estenose de piloro)."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Circulação colateral abdominal sugere **hipertensão porta** ou obstrução da **cava inferior**.", "zero": "1. Quando o fluxo venoso normal é bloqueado, o sangue procura desvios.\n2. Veias da parede abdominal dilatam.\n3. Causas: hipertensão porta e obstrução da cava.", "banca": "Troca por \"achado normal\" ou por insuficiência cardíaca."},
           "tipo": "certo_errado",
           "enunciado": "Circulação colateral no abdome pode indicar hipertensão porta ou obstrução da veia cava inferior.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Diarreia **persistente** dura mais de **2 semanas**; **crônica**, mais de 4.", "zero": "1. Aguda: até 14 dias.\n2. **Persistente: > 14 dias**.\n3. Crônica: > 30 dias.", "banca": "Troca os prazos de **persistente ↔ crônica**."},
           "tipo": "certo_errado",
           "enunciado": "Diarreia persistente é a que dura mais de 4 semanas.",
           "resposta": false,
           "explicacao": "Persistente > **2 semanas**; crônica > **4 semanas**."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Micrognatia é da **mandíbula**.", "zero": "1. Gnatia = mandíbula.\n2. Micrognatia = mandíbula pequena (como na sequência de Pierre Robin).\n3. Alterações da língua: macro, micro e aglossia.", "banca": "Coloca micrognatia na lista da língua."},
           "tipo": "certo_errado",
           "enunciado": "Micrognatia é uma alteração da língua.",
           "resposta": false,

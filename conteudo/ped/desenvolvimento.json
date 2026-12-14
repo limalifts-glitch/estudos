@@ -8,7 +8,7 @@
   "criadoEm": "2026-12-06",
   "roteiro": "- **Domínios**: **motor grosso** (sustentar a cabeça, rolar, sentar, arrastar, engatinhar, andar) · **motor fino** (preensão, pinça, transferir objetos, apontar, desenhar, empilhar) · **linguagem** · **cognitivo** (explorar objetos com mão e boca, **imitar gestos**, brincar, atenção, curiosidade) · **pessoal-social**.\n- Direção: **cefalocaudal** e **proximodistal**. Os marcos são **ordenados e previsíveis**, o que permite faixas de normalidade. Depende do **potencial genético** com grande influência do **ambiente** (condições socioeconômicas, escolaridade dos pais, estímulo).\n- **Escute a preocupação dos pais**: na maioria das vezes há de fato atraso.\n- **Idade corrigida** = idade cronológica − (**40 − IG**) semanas. Corrigir **até 2 anos** (IG < 28 semanas: até 3 anos). Não se corrige para vacinas. Serve para não **superdiagnosticar** atraso no prematuro.\n  - 31 sem, 18 m 1 sem → −9 sem → **16 meses**\n  - 31 sem, 13 m 3 sem → −9 sem → **11 m 2 sem**\n  - 34 sem, 1 a 2 m 15 d → −6 sem → **1 ano e 1 mês**\n  - 32 sem, 1 a 2 m → −8 sem → **1 ano**\n- Marcos úteis: sorriso social 2 m · sustenta a cabeça 3–4 m · **senta sem apoio 6–8 m** · pinça 9–10 m · anda 12–15 m · rabisca 2 a · **círculo 3 a** · frases 2–3 a.\n- **Caderneta da Criança**: **Adequado** · **Alerta para o desenvolvimento** (marcos da faixa presentes, mas com **fator de risco**, ex. prematuridade) · **Provável atraso** (falta marco da faixa anterior).\n- Faixas etárias: RN 0–28 dias · lactente 29 d a 2 anos incompletos · pré-escolar 2 a 6 incompletos · escolar 6 a 10 incompletos · adolescente 10 a 19.",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **Sistema dinâmico / habilidades complexas:** não são domínios.\n- **Linguagem receptiva:** é compreender.\n- **Motor fino:** é a mão (pinça, desenho).", "zero": "1. Domínios: motor grosso, motor fino, linguagem, cognitivo, pessoal-social.\n2. **Motor grosso** = postura e locomoção do corpo todo.\n3. Sentar e andar são motor grosso.", "banca": "Troca **grosso ↔ fino**."},
       "id": "b01",
       "tipo": "multipla",
       "enunciado": "O desenvolvimento de sentar e da marcha livre são habilidades de qual domínio?",
@@ -42,7 +42,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **Reflexo de preensão:** é involuntário, do RN.\n- **Cognitivo:** explorar e imitar.\n- **Motor grosso:** postura e locomoção.", "zero": "1. Pegar com a mão inteira, depois com o polegar, e passar de uma mão à outra.\n2. Tudo é uso **voluntário da mão**.\n3. Isso é **motor fino**.", "banca": "Troca **motor fino** por **reflexo de preensão palmar**."},
       "id": "b02",
       "tipo": "multipla",
       "enunciado": "Aos 4 meses, a criança usa a mão inteira para agarrar; aos 6 meses apreende um cubo com oposição parcial do polegar e transfere-o de mão. É exemplo de:",
@@ -72,7 +72,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **Motor fino:** é o gesto da mão em si, não o explorar/imitar.\n- **Reflexo de preensão:** involuntário.\n- **Motor grosso:** locomoção.", "zero": "1. Explorar um objeto = entender como ele funciona.\n2. Imitar gestos = aprender observando.\n3. Os dois são **cognitivo (adaptativo)**.", "banca": "Troca **cognitivo ↔ motor fino** quando o marco envolve a mão."},
       "id": "b03",
       "tipo": "multipla",
       "enunciado": "Aos 6 meses, a criança explora objetos com as mãos e a boca; aos 12 meses explora e **imita gestos**. São marcos do:",
@@ -102,7 +102,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **Tendência proximodistal:** é o padrão de maturação (do centro para as extremidades), não a habilidade.\n- **Reflexo de caminhar:** é do RN.\n- **Motor fino:** é a mão.", "zero": "1. Rolar, puxar para sentar e se arrastar movem o corpo todo.\n2. Isso é **motor grosso**.", "banca": "Troca **motor grosso** por **reflexo** ou por tendência de maturação."},
       "id": "b04",
       "tipo": "multipla",
       "enunciado": "Aos 6 meses, a criança se puxa para sentar e rola; aos 8 meses usa as pernas para se mover para a frente com a barriga no chão. Isso demonstra:",
@@ -139,25 +139,25 @@
       "titulo": "Atividades motoras finas",
       "caso": "Quais são exemplos de atividades motoras finas?",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Certo.** Apontar usa o dedo de forma precisa: **motor fino**.", "zero": "1. Motor fino = mãos e dedos.\n2. Apontar isola o indicador.", "banca": "Pode classificar apontar como linguagem ou cognitivo."},
           "tipo": "certo_errado",
           "enunciado": "Apontar.",
           "resposta": true,
           "explicacao": "Motor fino."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Imitar gestos é **cognitivo**.", "zero": "1. Imitar exige observar e reproduzir.\n2. O que se avalia é a compreensão, não a mão.\n3. Por isso é cognitivo.", "banca": "Coloca imitar como motor fino."},
           "tipo": "certo_errado",
           "enunciado": "Imitar gestos.",
           "resposta": false,
           "explicacao": "Cognitivo."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Desenhar é **motor fino**.", "zero": "1. Segurar o lápis e traçar = precisão da mão.\n2. Motor fino.", "banca": "Raramente troca; pode chamar de cognitivo."},
           "tipo": "certo_errado",
           "enunciado": "Desenhar.",
           "resposta": true,
           "explicacao": "Motor fino."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Engatinhar é **motor grosso**.", "zero": "1. Engatinhar move o corpo todo.\n2. Locomoção = motor grosso.", "banca": "Coloca engatinhar entre as atividades finas."},
           "tipo": "certo_errado",
           "enunciado": "Engatinhar.",
           "resposta": false,
@@ -171,7 +171,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **16 m 3 sem / 15 m 2 sem:** contas erradas.\n- **18 m 1 sem:** é a idade cronológica, sem correção.", "zero": "1. Falta para 40 semanas: 40 − 31 = **9 semanas**.\n2. 9 semanas ≈ 2 meses e 1 semana.\n3. 18 m 1 sem − 2 m 1 sem = **16 meses**.", "banca": "Corrige para **37** semanas em vez de 40, ou não corrige."},
       "id": "b06",
       "tipo": "multipla",
       "enunciado": "Roberto está com 18 meses e 1 semana de idade cronológica; nasceu com 31 semanas. Para avaliar o desenvolvimento, qual idade considerar?",
@@ -201,7 +201,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **13 m 3 sem:** sem correção.\n- **12 m 1 sem / 15 m 1 sem:** contas erradas (a última até soma).", "zero": "1. 40 − 31 = **9 semanas** = 2 m 1 sem.\n2. 13 m 3 sem − 2 m 1 sem = **11 m 2 sem**.", "banca": "Soma em vez de subtrair a prematuridade."},
       "id": "b07",
       "tipo": "multipla",
       "enunciado": "Pedro tem 13 meses e 3 semanas; nasceu com 31 semanas. Qual idade considerar para o DNPM?",
@@ -231,7 +231,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **Não precisa corrigir:** corrige-se **até 2 anos**.\n- **1 a 1 m 3 sem / 1 a 4 m:** contas erradas.", "zero": "1. 40 − 34 = **6 semanas** ≈ 1 m 2 sem.\n2. 1 a 2 m 15 d − 1 m 2 sem ≈ **1 ano e 1 mês**.\n3. Ainda corrige porque tem menos de 2 anos.", "banca": "Diz que após 1 ano não se corrige (o limite é **2 anos**)."},
       "id": "b08",
       "tipo": "multipla",
       "enunciado": "Bete tem 1 ano, 2 meses e 15 dias; nasceu com 34 semanas. Que idade considerar?",
@@ -261,7 +261,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"zero": "1. (a) 40 − 27 = 13 semanas ≈ 3 meses.\n2. 11 m 2 sem − 3 m ≈ **8 meses e 1 semana**.\n3. Como nasceu com < 28 semanas, corrige até **3 anos**.\n4. (b) Fatores: genética, ambiente/estímulo, condição socioeconômica, escolaridade dos pais, prematuridade.\n5. Domínios: motor grosso, motor fino, linguagem, cognitivo, pessoal-social.", "banca": "Troca o limite de correção: **2 anos** em geral, **3 anos** se < 28 semanas."},
       "id": "b09",
       "tipo": "discursiva",
       "enunciado": "Ana, 11 meses e 2 semanas, nasceu com 27 semanas. (a) Que idade considerar para o DNPM? (b) Cite 2 fatores determinantes e 3 domínios do desenvolvimento.",
@@ -273,7 +273,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **Evitar subdiagnosticar:** é o contrário; evita **superdiagnosticar** atraso.\n- **37 semanas:** corrige-se para **40**.\n- **Peso > 2.500 g:** o critério é a **IG**, não o peso.", "zero": "1. O prematuro nasceu antes; o cérebro dele tem menos tempo de maturação.\n2. Comparado pela idade cronológica, pareceria atrasado.\n3. Corrigindo para **40 semanas**, a comparação fica justa.", "banca": "Troca **super ↔ sub**diagnosticar, **40 ↔ 37** semanas, ou IG ↔ peso."},
       "id": "b10",
       "tipo": "multipla",
       "enunciado": "Há motivo para corrigir a idade de um bebê prematuro?",
@@ -314,28 +314,28 @@
       "titulo": "DNPM (V ou F)",
       "caso": "Assinale V ou F:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Errado.** Corrige-se até **2 anos** (até 3 se < 28 semanas), não 5.", "zero": "1. A diferença de semanas pesa muito no começo da vida.\n2. Com o tempo ela se dilui.\n3. Por isso corrige-se até 2 anos (3 nos muito prematuros).", "banca": "Troca **2 anos** por **5 anos**."},
           "tipo": "certo_errado",
           "enunciado": "A duração da gestação influencia o DNPM, sendo preciso corrigir a idade dos prematuros durante os primeiros **cinco anos**.",
           "resposta": false,
           "explicacao": "Corrige-se até **2 anos** (até 3 se < 28 semanas)."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** A preocupação dos pais costuma estar certa: na maioria dos casos há atraso.", "zero": "1. Os pais convivem com a criança todo dia.\n2. Eles percebem atrasos cedo.\n3. Por isso a queixa deve ser valorizada.", "banca": "Troca por \"a preocupação dos pais costuma ser infundada\"."},
           "tipo": "certo_errado",
           "enunciado": "É fundamental escutar as queixas dos pais sobre o desenvolvimento, pois na maioria dos casos de preocupação existe de fato um atraso.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** O DNPM segue o potencial genético, com grande influência do ambiente.", "zero": "1. A genética define o potencial.\n2. As experiências (estímulo, afeto, nutrição) definem quanto dele se realiza.", "banca": "Diz que o ambiente tem \"pouca influência\"."},
           "tipo": "certo_errado",
           "enunciado": "O desenvolvimento neuromotor ocorre segundo o potencial genético, com grande influência das experiências vividas.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Os marcos são **ordenados e previsíveis**, por isso há faixas de normalidade.", "zero": "1. As crianças seguem a mesma sequência (sustentar a cabeça → sentar → andar).\n2. A idade varia um pouco, mas dentro de faixas.\n3. Isso permite tabelas como a da Caderneta.", "banca": "Troca **previsíveis** por **imprevisíveis**."},
           "tipo": "certo_errado",
           "enunciado": "Os marcos do DNPM são geralmente ordenados e previsíveis, permitindo faixas de normalidade.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Interesse, atenção, curiosidade e forma de brincar avaliam a **cognição**, não a motricidade.", "zero": "1. Motricidade = movimento.\n2. Atenção, curiosidade e orientação = como a criança **pensa e percebe**.\n3. Isso é cognitivo.", "banca": "Troca **cognição ↔ motricidade**."},
           "tipo": "certo_errado",
           "enunciado": "Observar interesse, atenção, mímica, curiosidade, orientação visual e auditiva e a forma de brincar avalia a **motricidade** infantil.",
           "resposta": false,
@@ -350,7 +350,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "**Errado.** Os marcos são ordenados **e previsíveis**, e há faixas de normalidade.", "zero": "1. A sequência dos marcos é a mesma para quase todas as crianças.\n2. A idade de cada marco varia dentro de uma faixa.\n3. Por isso dá para definir o normal e o atraso.", "banca": "Coloca \"**não** previsíveis\" para invalidar a frase."},
       "id": "b12",
       "tipo": "certo_errado",
       "enunciado": "Os marcos do DNPM são geralmente ordenados, mas não previsíveis, o que impossibilita estabelecer faixas de normalidade.",
@@ -370,7 +370,7 @@
       "titulo": "Estação prática: DNPM",
       "caso": "Lactente masculino de 1 ano e 2 meses, nascido com **32 semanas** (pré-eclâmpsia grave), icterícia neonatal prolongada. Bate palmas, dá tchau, pega objetos pequenos com pinça, dá passos com apoio, balbucia sem palavras. Peso 11,5 kg; comprimento 78 cm; IMC 18,9.",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "- **1 a 2 m:** sem correção.\n- **10 meses / 1 a 4 m:** contas erradas.", "zero": "1. 40 − 32 = **8 semanas** = 2 meses.\n2. 1 a 2 m − 2 m = **1 ano**.", "banca": "Soma em vez de subtrair, ou esquece de corrigir."},
           "tipo": "multipla",
           "enunciado": "Qual a idade corrigida para avaliar o DNPM?",
           "alternativas": [
@@ -393,7 +393,7 @@
           ],
           "explicacao": "40 − 32 = 8 semanas (2 meses) → **1 ano**."
         },
-        {
+        { "duvidas": {"erradas": "- **Estadiômetro de parede e plataforma:** só após 2 anos.\n- **Balança de adulto / paquímetro:** inadequados.", "zero": "1. Ele tem 14 meses (menos de 2 anos) e 11,5 kg.\n2. Mede-se **deitado** no antropômetro de mesa.\n3. Pesa-se na **balança pediátrica**.", "banca": "Troca os instrumentos de < 2 anos pelos de > 2 anos."},
           "tipo": "multipla",
           "enunciado": "Que instrumentos usar para medir e pesar?",
           "alternativas": [
@@ -416,7 +416,7 @@
           ],
           "explicacao": "Até 2 anos (ou < 15–16 kg): **deitado** e **balança pediátrica**."
         },
-        {
+        { "duvidas": {"erradas": "- **Adequado:** seria se não houvesse fator de risco.\n- **Provável atraso:** exige marco ausente para a faixa.\n- **Atraso confirmado:** não é categoria da Caderneta.", "zero": "1. A Caderneta cruza marcos e fatores de risco.\n2. Marcos presentes, sem risco = adequado.\n3. Marcos presentes **com fator de risco** (prematuridade) = **alerta**.\n4. Conduta: orientar estímulo e reavaliar em 30 dias.", "banca": "Ignora o fator de risco e marca \"adequado\"."},
           "tipo": "multipla",
           "enunciado": "Pela Caderneta, a classificação do desenvolvimento é:",
           "alternativas": [

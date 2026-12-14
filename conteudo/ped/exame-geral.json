@@ -8,7 +8,7 @@
   "criadoEm": "2026-12-06",
   "roteiro": "**Sinais vitais (Revisão SCA)**\n\n| Idade | FC (bpm) | FR (irpm) |\n|---|---|---|\n| RN | 120–160 | **40–45** |\n| Lactente | 90–140 | 25–35 |\n| Pré-escolar | 80–110 | 20–25 |\n| Escolar | 75–100 | 18–20 |\n| Adolescente/adulto | 60–90 | 16–18 |\n\n- Taquipneia (OMS, para pneumonia): **≥ 60 irpm < 2 meses; ≥ 50 de 2 a 12 meses; ≥ 40 de 1 a 5 anos**. Contar a FR por **1 minuto**, com a criança calma, antes de manipular.\n- Temperatura axilar: normal até ~37,2–37,5 °C; febre ≥ 37,8 °C (axilar).\n- Ectoscopia (estado geral): **atividade/reatividade, fácies, atitude, biótipo, hidratação, coloração (palidez, icterícia, cianose), perfusão (enchimento capilar < 2–3 s), edema, fala, marcha**.\n- **Hidratação**: estado de alerta, como bebe, olhos (lágrimas, encovados), boca e língua, **sinal da prega**, pulso e enchimento capilar. Lactente: **fontanela deprimida**.\n- **Linfonodos**: até 1 cm (cervical/axilar) e 1,5 cm (inguinal) costumam ser normais; supraclavicular palpável é sempre suspeito.\n- Ordem prática: o que incomoda menos primeiro (inspeção, ausculta com a criança calma, no colo da mãe); **orofaringe e otoscopia por último**.",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **16–18:** adolescente/adulto.\n- **20–25:** pré-escolar.\n- **25–35:** lactente.", "zero": "1. Quanto menor a criança, mais rápida a respiração.\n2. RN **40–45**; lactente 25–35.\n3. Pré-escolar 20–25; escolar 18–20.", "banca": "Troca as faixas entre as idades (RN com a do lactente)."},
       "id": "q01",
       "tipo": "multipla",
       "enunciado": "Qual a FR normal de um RN?",
@@ -34,7 +34,7 @@
       "dificuldade": "facil",
       "referencia": "Revisão SCA (monitoria)"
     },
-    {
+    { "duvidas": {"erradas": "- **120–160:** RN.\n- **90–140:** lactente.\n- **50–70:** bradicardia para a idade.", "zero": "1. A FC cai com a idade.\n2. RN 120–160; lactente 90–140.\n3. Pré-escolar 80–110; **escolar 75–100**.", "banca": "Troca a faixa do escolar pela do pré-escolar ou do lactente."},
       "id": "q02",
       "tipo": "multipla",
       "enunciado": "Qual a FC normal de um escolar?",
@@ -60,7 +60,7 @@
       "dificuldade": "facil",
       "referencia": "Revisão SCA (monitoria)"
     },
-    {
+    { "duvidas": {"erradas": "- **Normal:** 54 está acima do limite de 50.\n- **Bradipneia:** é o oposto.\n- **Só acima de 60:** esse corte é para **menores de 2 meses**.", "zero": "1. Taquipneia pela OMS depende da idade.\n2. < 2 meses: ≥ 60.\n3. **2 a 12 meses: ≥ 50**.\n4. 1 a 5 anos: ≥ 40.\n5. Conte por **1 minuto inteiro**, em repouso.", "banca": "Troca o corte do lactente (50) pelo do RN (60)."},
       "id": "q03",
       "tipo": "multipla",
       "enunciado": "Lactente de 6 meses com FR de 54 irpm, contada em 1 minuto, em repouso. Interpretação (critério OMS):",
@@ -85,7 +85,7 @@
       "explicacao": "< 2 m: ≥ 60; 2–12 m: ≥ 50; 1–5 anos: ≥ 40.",
       "dificuldade": "medio"
     },
-    {
+    { "duvidas": {"erradas": "- **Otoscopia primeiro:** incomoda e faz chorar, estragando FR e ausculta.\n- **Palpação primeiro / começar pelo que dói:** mesmo problema.", "zero": "1. Criança calma = exame melhor.\n2. Comece **olhando** e contando a FR.\n3. Depois **ausculte** (precisa de silêncio).\n4. Palpe.\n5. **Orofaringe e otoscopia por último**, porque incomodam.", "banca": "Inverte a ordem, pondo procedimentos incômodos no início."},
       "id": "q04",
       "tipo": "multipla",
       "enunciado": "Qual sequência faz mais sentido no exame de um lactente choroso no colo da mãe?",
@@ -110,7 +110,7 @@
       "explicacao": "Procedimentos incômodos ficam para o fim.",
       "dificuldade": "facil"
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** Linfonodo **supraclavicular** palpável na criança é sempre suspeito e deve ser investigado.", "zero": "1. Linfonodos cervicais pequenos são comuns na criança.\n2. O supraclavicular drena tórax e abdome.\n3. Palpável ali sugere doença profunda (linfoma, mediastino).\n4. Por isso: **sempre investigar**.", "banca": "Troca **supraclavicular** por **cervical** (este pode ser reacional)."},
       "id": "q05",
       "tipo": "certo_errado",
       "enunciado": "Linfonodo supraclavicular palpável na criança é sempre achado suspeito.",
@@ -118,7 +118,7 @@
       "explicacao": "Investigar (linfoma, doença mediastinal).",
       "dificuldade": "medio"
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** Fontanela **deprimida** sugere **desidratação**.", "zero": "1. A fontanela reflete a pressão dentro do crânio.\n2. Falta de líquido: ela **afunda**.\n3. Pressão alta: ela **abaúla**.", "banca": "Troca **deprimida ↔ abaulada** entre desidratação e hipertensão intracraniana."},
       "id": "q06",
       "tipo": "certo_errado",
       "enunciado": "A fontanela anterior deprimida no lactente sugere desidratação.",

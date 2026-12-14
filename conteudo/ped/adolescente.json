@@ -8,7 +8,7 @@
   "criadoEm": "2026-12-06",
   "roteiro": "- Faixa etária: **OMS 10 a 19 anos**; **ECA 12 a 18 anos**. **Puberdade** (componente físico, maturação sexual) **≠ adolescência** (físico + psicológico + social).\n- Consulta: **duas anamneses** (responsáveis + adolescente a sós). Ter **menos de 18 anos não impede** atendimento a sós. Exceções: déficit intelectual que impeça responder, transtorno psiquiátrico grave, o próprio adolescente não querer ficar sozinho.\n- **Sigilo**: garantido, e o adolescente deve saber **quando ele pode ser quebrado** (risco de vida para si ou terceiros, abuso, gravidez de risco). A confidencialidade não é exclusiva do adolescente.\n- Particularidades da anamnese (HEADSSS): casa, escola, atividades, **drogas e álcool**, **sexualidade**, **suicídio/humor**, segurança, uso de telas, mudanças corporais. **Escolaridade** e **antecedentes pré-natais** **não** são particularidades desta consulta (na 154: \"o que NÃO se pergunta na consulta individual\" = antecedentes pré-natais).\n- Exame físico: ambiente **privado**; **pode conversar** durante o exame; explicar os achados; não precisa estar totalmente despido; outro profissional presente para **evitar fantasias** (não para \"auxiliar\"). Tratamento e procedimentos são **discutidos com o adolescente e a família**.\n- **Tanner** a partir de ~8 anos (independe da menarca). Menina: inspeção e palpação das mamas, depois genitália em **posição ginecológica**. Menino: **decúbito dorsal ou de pé** (nunca sentado).\n\n| Estágio | Menina (M) | Menino (G) |\n|---|---|---|\n| 2 | **Telarca** (broto mamário): 1º sinal | **Volume testicular ≥ 4 mL**: 1º sinal |\n| 3 | Mama e aréola crescem **sem separação** de contornos | Pênis cresce em **comprimento** |\n| 4 | Aréola forma **segundo contorno** (menarca ~M4) | Pênis cresce em **diâmetro**, glande |\n| 5 | Mama adulta | Adulto |\n\nPelos (P): P2 finos e esparsos na base · **P3 mais grossos, escuros, encaracolados, esparsos na sínfise** · P4 tipo adulto sem atingir coxas · P5 adulto, atinge coxas.",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **10 a 19 pelo ECA / 12 a 19 pelo ECA:** o ECA é **12 a 18**.\n- **10 a 18 / 12 a 18 pela OMS:** a OMS é **10 a 19**.", "zero": "1. Duas definições.\n2. **OMS: 10 a 19 anos**.\n3. **ECA: 12 a 18 anos**.", "banca": "Cruza o órgão com a faixa errada."},
       "id": "b01",
       "tipo": "multipla",
       "enunciado": "A faixa etária que engloba a adolescência é:",
@@ -43,7 +43,7 @@
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)",
       "fixarOrdem": true
     },
-    {
+    { "duvidas": {"erradas": "Álcool e drogas, Tanner, mudanças corporais e atividade sexual **são** particularidades do adolescente.", "zero": "1. Escolaridade se pergunta em qualquer idade.\n2. O que é próprio do adolescente: corpo em mudança, sexualidade, drogas e Tanner.", "banca": "Coloca um item geral (escolaridade, vacinas) entre os específicos."},
       "id": "b02",
       "tipo": "multipla",
       "enunciado": "Dentro da semiologia pediátrica, são particularidades da semiologia do adolescente, EXCETO:",
@@ -77,7 +77,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "A questão pede a **INCORRETA**; são corretas: puberdade como componente físico, início com a maturação sexual e adolescência como processo bio-psico-social.", "zero": "1. **Puberdade** = mudanças do corpo (biológica).\n2. **Adolescência** = corpo + mente + vida social.\n3. A puberdade é parte da adolescência, não sinônimo.", "banca": "Faz de puberdade e adolescência sinônimos."},
       "id": "b03",
       "tipo": "multipla",
       "enunciado": "Em relação aos conceitos abaixo, é INCORRETO afirmar:",
@@ -107,7 +107,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "Déficit intelectual que impeça responder, distúrbio psiquiátrico grave e o adolescente não querer ficar só são **exceções**: o responsável deve estar presente.", "zero": "1. O adolescente tem direito a ser atendido a sós.\n2. Ter **menos de 18 anos não impede**.\n3. Exceções: não consegue responder, doença psiquiátrica grave, ou ele mesmo não quer.", "banca": "Diz que **menor de 18** precisa de responsável."},
       "id": "b04",
       "tipo": "multipla",
       "enunciado": "Assinale a situação em que o adolescente **pode** ser atendido a sós:",
@@ -137,7 +137,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **M3P4 / M4P4 / M4P3:** M4 exige **segundo contorno** (aréola acima da mama); P4 é pelo **adulto** cobrindo o púbis.", "zero": "1. Mama e aréola crescendo **juntas, sem separação** = **M3**.\n2. Pelos grossos, escuros, encaracolados, **esparsos** na sínfise = **P3**.\n3. M3P3.", "banca": "Troca \"**sem** separação dos contornos\" (M3) por \"**com** segunda saliência\" (M4)."},
       "id": "b05",
       "tipo": "multipla",
       "enunciado": "Ana, 12 anos, ainda não menstruou. Exame: aumento da mama e da aréola **sem separação dos contornos**; pelos pubianos mais grossos, escuros e encaracolados, espalhados esparsamente pela sínfise púbica. Estadiamento:",
@@ -167,7 +167,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **Pubarca:** pode vir depois ou junto, mas não é o 1º sinal clássico.\n- **Ginecomastia:** é masculina.\n- **Menarca:** vem ~2 anos depois.", "zero": "1. Na menina, o primeiro sinal é o **broto mamário**.\n2. Isso é a **telarca** (M2).\n3. A menarca vem cerca de 2 anos depois.", "banca": "Troca **telarca ↔ menarca** ou ↔ pubarca."},
       "id": "b06",
       "tipo": "multipla",
       "enunciado": "Qual o primeiro sinal feminino de puberdade?",
@@ -197,7 +197,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **Ginecomastia:** pode ocorrer na puberdade, mas não é o 1º sinal.\n- **Estirão:** é **tardio** no menino (G4).\n- **Voz:** também tardia.", "zero": "1. No menino, o primeiro sinal é o **testículo crescer**.\n2. Volume **≥ 4 mL** (G2).", "banca": "Coloca o **estirão** como primeiro sinal (no menino é tardio)."},
       "id": "b07",
       "tipo": "multipla",
       "enunciado": "Qual o primeiro sinal masculino de puberdade?",
@@ -234,29 +234,29 @@
       "titulo": "Consulta do adolescente",
       "caso": "Verdadeiro ou falso:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Certo.** Duas anamneses: responsáveis e adolescente; os motivos podem diferir.", "zero": "1. A família traz uma queixa.\n2. O adolescente pode ter outra.\n3. Por isso duas conversas.", "banca": "Diz que a anamnese é só com os pais."},
           "tipo": "certo_errado",
           "enunciado": "Na primeira consulta são feitas 2 anamneses: a dos responsáveis e a do adolescente, cujo motivo nem sempre coincide.",
           "resposta": true,
           "explicacao": "Duas anamneses."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Cultura geral e humanística, ética e respeito ao pudor.", "zero": "1. O vínculo depende da postura do médico.\n2. Respeito e ética abrem a conversa.", "banca": "Raramente trocado."},
           "tipo": "certo_errado",
           "enunciado": "O profissional deve ter cultura geral e humanística, formação ética e respeitar o pudor do adolescente.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** O adolescente deve saber quando o sigilo pode ser quebrado (risco de vida, abuso).", "zero": "1. O sigilo é garantido.\n2. Mas tem limites: risco para ele ou para outros.\n3. Ele deve saber disso desde o início.", "banca": "Diz que o sigilo é **absoluto**."},
           "tipo": "certo_errado",
           "enunciado": "O adolescente deve ser informado das circunstâncias em que o sigilo poderá ser interrompido.",
           "resposta": true,
           "explicacao": "Risco à vida, abuso."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Acolher com respeito e sem preconceito.", "zero": "1. Sem acolhimento, o adolescente não volta nem conta.", "banca": "Raramente trocado."},
           "tipo": "certo_errado",
           "enunciado": "O pediatra deve acolher o adolescente com respeito e sem preconceitos.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** A confidencialidade vale para **todo** paciente.", "zero": "1. Sigilo médico é direito de qualquer paciente.\n2. No adolescente ele só ganha destaque.", "banca": "Usa a palavra **somente**."},
           "tipo": "certo_errado",
           "enunciado": "A confidencialidade é garantida somente para os pacientes adolescentes.",
           "resposta": false,
@@ -277,23 +277,23 @@
       "titulo": "Consulta do adolescente (2)",
       "caso": "Sobre a consulta médica do adolescente:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Certo.** O tratamento é discutido com os familiares.", "zero": "1. A família participa do cuidado.\n2. Respeitando o sigilo do que foi dito a sós.", "banca": "Diz que a família deve ser excluída."},
           "tipo": "certo_errado",
           "enunciado": "O tratamento deve ser discutido com os familiares.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** O exame do adolescente inclui o **Tanner**, que não se faz no pré-escolar.", "zero": "1. O adolescente está em puberdade.\n2. É preciso estadiar mamas, genitália e pelos.", "banca": "Diz que o exame é igual ao do pré-escolar."},
           "tipo": "certo_errado",
           "enunciado": "O exame físico é feito da mesma forma que no pré-escolar.",
           "resposta": false,
           "explicacao": "Inclui o **estadiamento puberal** (Tanner), que não se faz no lactente/pré-escolar."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** A anamnese é o momento mais importante.", "zero": "1. A maior parte do diagnóstico vem da história.\n2. No adolescente, a conversa a sós revela riscos.", "banca": "Coloca o exame físico como mais importante."},
           "tipo": "certo_errado",
           "enunciado": "A anamnese é o momento mais importante e fundamental para o diagnóstico.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Procedimentos são discutidos com o adolescente e a família.", "zero": "1. O adolescente participa das decisões (autonomia).\n2. A família também.", "banca": "Exclui o adolescente da decisão."},
           "tipo": "certo_errado",
           "enunciado": "Procedimentos diagnósticos devem ser discutidos com o adolescente e os familiares.",
           "resposta": true
@@ -306,7 +306,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "A questão pede a **EXCETO**; são corretas: local privado, explicar os achados e outro profissional presente.", "zero": "1. Durante o exame **pode-se conversar**.\n2. É um bom momento para esclarecer dúvidas da anamnese.\n3. E para explicar o que se está examinando.", "banca": "Diz que **não** se pode conversar durante o exame."},
       "id": "b10",
       "tipo": "multipla",
       "enunciado": "São particularidades do exame físico do adolescente, EXCETO:",
@@ -344,35 +344,35 @@
       "titulo": "Renata, 10 anos, ainda não menstruou",
       "caso": "Avaliação da genitália e do desenvolvimento puberal de Renata:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Certo.** Explicar os achados de forma clara.", "zero": "1. Explicar reduz ansiedade e cria vínculo.", "banca": "Raramente trocado."},
           "tipo": "certo_errado",
           "enunciado": "É fundamental que o médico explique de forma clara os achados do exame.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Garantir que o local é privado.", "zero": "1. Privacidade é condição para o exame.", "banca": "Raramente trocado."},
           "tipo": "certo_errado",
           "enunciado": "É importante que Renata saiba que o local é privado e que ninguém vai entrar.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Tanner se faz **independentemente da menarca**.", "zero": "1. A puberdade começa antes da menarca (telarca).\n2. Por isso o estadiamento é feito antes também.", "banca": "Condiciona o Tanner à menarca."},
           "tipo": "certo_errado",
           "enunciado": "Em Renata não se faz o estadiamento de mamas e pelos (Tanner), pois ela ainda não menstruou.",
           "resposta": false,
           "explicacao": "Tanner é feito **independentemente da menarca**."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Expõe-se **uma região por vez**, respeitando o pudor.", "zero": "1. Nunca despir completamente.\n2. Examina-se por partes.", "banca": "Diz \"completamente despida\"."},
           "tipo": "certo_errado",
           "enunciado": "A paciente deve estar completamente despida durante o exame.",
           "resposta": false,
           "explicacao": "Expõe-se uma região por vez, respeitando o pudor."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** A genitália externa é inspecionada em **posição ginecológica**, mesmo antes da menarca.", "zero": "1. A inspeção detecta, por exemplo, hímen imperfurado.\n2. Isso independe da menarca.", "banca": "Condiciona o exame à menarca."},
           "tipo": "certo_errado",
           "enunciado": "Não se faz o exame da genitália em posição ginecológica, pois ela ainda não menstruou.",
           "resposta": false,
           "explicacao": "Depois das mamas, a genitália externa é inspecionada em **posição ginecológica** (ex.: hímen imperfurado)."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** O segundo profissional serve para **evitar fantasias**, não para auxiliar.", "zero": "1. A presença protege paciente e médico.\n2. Não é ajudante do exame.", "banca": "Troca a finalidade: \"para auxiliar\"."},
           "tipo": "certo_errado",
           "enunciado": "Deve haver outro profissional no local para auxiliar o médico durante o exame.",
           "resposta": false,
@@ -393,23 +393,23 @@
       "titulo": "Paulo, 10 anos, irmão de 14 já entrou na puberdade",
       "caso": "Avaliação da genitália e do desenvolvimento puberal de Paulo:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Certo.** Explicar os achados claramente.", "zero": "1. Explicar acalma e cria confiança.", "banca": "Raramente trocado."},
           "tipo": "certo_errado",
           "enunciado": "É fundamental explicar os achados do exame de forma clara.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Saber que o local é privado.", "zero": "1. Privacidade é condição do exame.", "banca": "Raramente trocado."},
           "tipo": "certo_errado",
           "enunciado": "É importante que Paulo saiba que o local é privado.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** **Pode-se** conversar durante o exame.", "zero": "1. A conversa esclarece a anamnese e tranquiliza.", "banca": "Proíbe a conversa."},
           "tipo": "certo_errado",
           "enunciado": "Durante o exame não se conversa nem se esclarecem aspectos da anamnese.",
           "resposta": false,
           "explicacao": "Pode-se conversar."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Para o Tanner do menino: decúbito dorsal ou de pé, **nunca sentado**.", "zero": "1. Sentado, a genitália fica comprimida.\n2. Deitado ou de pé dá para inspecionar e palpar.", "banca": "Inclui **sentado** entre as posições."},
           "tipo": "certo_errado",
           "enunciado": "Para o Tanner de Paulo, inspeciona-se e palpa-se a genitália; ele pode estar em decúbito dorsal, de pé ou sentado.",
           "resposta": false,
@@ -423,7 +423,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "Religião, ideação suicida e uso de eletrônicos **devem** ser perguntados a sós.", "zero": "1. Antecedentes pré-natais vêm dos **responsáveis**.\n2. A sós entram humor, suicídio, sexualidade, drogas, telas, religião.", "banca": "Coloca **ideação suicida** como pergunta a evitar."},
       "id": "b13",
       "tipo": "multipla",
       "enunciado": "Na turma 154: o que **não** se deve perguntar na consulta individual do adolescente?",
@@ -453,7 +453,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** o 1º passo (G2) é o **testículo**, não o pênis.\n- **(c)** pelos e voz não definem os estágios G.\n- **(d)** estirão não é G2.", "zero": "1. **G2:** testículo aumenta (≥ 4 mL).\n2. **G3:** pênis cresce em **comprimento**.\n3. **G4:** pênis cresce em **diâmetro**, glande desenvolve.\n4. **G5:** adulto.", "banca": "Inverte **comprimento ↔ diâmetro** ou põe o pênis antes do testículo."},
       "id": "b14",
       "tipo": "multipla",
       "enunciado": "Nos meninos, a sequência dos estágios genitais de Tanner é:",
@@ -483,7 +483,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** Broto mamário = **M2**; pelos finos e esparsos nos grandes lábios = **P2**.", "zero": "1. Telarca = broto = M2.\n2. Primeiros pelos, finos e esparsos = P2.", "banca": "Chama os pelos esparsos de P3 (P3 já são escuros e encaracolados)."},
       "id": "q01",
       "tipo": "certo_errado",
       "enunciado": "Telarca aos 9 anos com pelos esparsos na base dos grandes lábios corresponde a M2P2.",
@@ -491,7 +491,7 @@
       "explicacao": "Broto mamário = M2; pelos finos e esparsos = P2.",
       "dificuldade": "medio"
     },
-    {
+    { "duvidas": {"erradas": "**Errado.** O adolescente tem direito a atendimento a sós e sigilo; ser menor de 18 não impede.", "zero": "1. ECA e Código de Ética garantem a consulta a sós.\n2. Não precisa de autorização escrita dos pais.", "banca": "Exige autorização dos pais para menores de 18."},
       "id": "q02",
       "tipo": "certo_errado",
       "enunciado": "Um adolescente de 15 anos não pode ser atendido sozinho sem autorização por escrito dos pais.",

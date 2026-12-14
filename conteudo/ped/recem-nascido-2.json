@@ -8,7 +8,7 @@
   "criadoEm": "2026-12-08",
   "roteiro": "**Aula de semiologia do recém-nascido (SCA 2026): complemento**\n\n**Faixas etárias:** neonatal **0 a < 28 dias**; lactente 28 d a < 2 anos; pré-escolar 2 a < 6; escolar 6 a < 10; adolescente 10 a < 20.\n**Sinais vitais do RN:** T **36,5–37,4 °C**; FC **100–160**; FR **30–60** (40–60 no slide de respiratório); BSA > 8 = desconforto grave.\n\n**Classificações**\n| Peso ao nascer | | Idade gestacional (OMS) | |\n|---|---|---|---|\n| < 1.000 g | extremo baixo peso | < 28 s | pré-termo extremo |\n| < 1.500 g | muito baixo peso | 28–31s6d | muito pré-termo |\n| < 2.500 g | baixo peso | 32–33s6d | pré-termo moderado |\n| > 4.000 g | macrossômico | 34–36s6d | pré-termo tardio |\n| | | **37–38s6d** | **termo precoce** |\n| | | 39–40s6d | termo pleno |\n| | | 41–41s6d | termo tardio |\n| | | ≥ 42 s | pós-termo |\nCrescimento intrauterino: **PIG < P10**, AIG P10–P90, **GIG > P90** (Intergrowth-21).\n**Idade corrigida:** IC = idade cronológica − (40 − IG ao nascer). Usar até **2 anos** (nascidos > 28 s) ou **3 anos** (≤ 28 s). Ex.: nasceu com 28 s → faltaram 12 s (3 meses): aos 6 meses tem IC de 3 meses.\n\n**Exame completo:** após **12 h** de vida (recuperação do parto), despido, aquecido, com os pais. Postura do RNT: **flexão dos 4 membros** (hipertonia transitória). Tremores discretos e esporádicos são benignos.\n\n**Pele (o que é normal)**\n| Achado | Pontos |\n|---|---|\n| Vérnix caseoso | abundante no PT, escasso no termo (dobras); **não remover à força** |\n| Milium sebáceo | pontos brancos no **nariz**; estrógeno materno; 40% |\n| Lanugo | abundante no **PT**; cai a partir da 1ª semana |\n| Eritema tóxico | pápulas com halo eritematoso, primeiros dias, some em dias |\n| Nevo/mancha salmão | nuca, glabela, pálpebras; some à pressão e em meses |\n| Mancha mongólica | azul-acinzentada, lombossacra; regride até **2 anos** |\n| Melanose pustulosa | pústulas estéreis que deixam hipercromia; ≠ **impetigo** |\n| Descamação | fina no termo; **grosseira (pergaminho) no pós-termo** |\n| Arlequim | metade avermelhada/metade pálida; imaturidade do tônus vascular; 1as 3 semanas |\n**Investigar:** icterícia **< 24 h**, palidez, pletora (Ht > 65%), cianose central, petéquias fora de áreas de compressão, hemangioma que cresce. Icterícia em zonas de **Kramer** (I cabeça → V mãos e pés).\n\n**Cabeça:** PC do RNT **34–36 cm**; fontanela anterior 2–5 cm, posterior fechada ou 1–2 cm; **craniotabes** normal se regride < 3 meses; **craniossinostose** = fusão precoce (patológica). **Bossa serossanguínea** ultrapassa as suturas; **cefalo-hematoma** respeita as suturas; hemorragia subgaleal = grave.\n**Boca:** **pérolas de Epstein** (cistos na linha média do palato), teste da linguinha; macroglossia (Beckwith-Wiedemann, hipotireoidismo).\n**Coto umbilical:** gelatinoso → mumifica no **3º–4º dia** → cai entre **7 e 14 dias**; **2 artérias e 1 veia** (artéria única → investigar malformação renal); onfalite.\n**Ânus:** inspeção obrigatória, ~1 cm da borda inferior da vulva/base do escroto; não passar sonda. **Mecônio** em **24–36 h**, por 3–4 dias. **1ª diurese:** 90% nas primeiras 24 h, normal até 48 h; **uratos amorfos** deixam a urina avermelhada.\n**Genitália:** feminina com secreção esbranquiçada e **sangramento normal**; masculina: pênis 2–3 cm, fimose fisiológica, hidrocele (transiluminação +), criptorquidia.\n**Mãos:** clinodactilia; polidactilia **pós-axial (ulnar)** geralmente benigna; **pré-axial (radial)** → investigar alterações hematológicas e cardíacas.\n**Coluna:** tufos de pelos, hemangioma, lipoma, fosseta → disrafismo. **Reflexos primitivos** presentes até ~6º mês.",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **Cefalo-hematoma:** **respeita** as suturas.\n- **Craniotabes:** calota mole.\n- **Craniossinostose:** sutura fechada precocemente.", "zero": "1. Edema mole que **cruza as suturas** = está acima do periósteo.\n2. É a **bossa serossanguínea**.\n3. Some em poucos dias.", "banca": "Inverte as descrições de bossa e cefalo-hematoma."},
       "id": "b01",
       "tipo": "multipla",
       "enunciado": "Ao palpar a cabeça de um RN, nota-se edema **mole e móvel que ultrapassa as linhas de sutura**. Trata-se de:",
@@ -38,7 +38,7 @@
       "dificuldade": "facil",
       "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
     },
-    {
+    { "duvidas": {"erradas": "- **Lanugo e vérnix abundantes:** típicos do **pré-termo**.\n- **Icterícia < 24 h e cianose central:** investigar.\n- **Cefalo-hematoma e baço palpável:** anormais.", "zero": "1. RN de 41 semanas é termo tardio.\n2. Icterícia **depois** de 24 h pode ser fisiológica.\n3. Eritema tóxico é lesão benigna comum.", "banca": "Troca **após ↔ nas primeiras** 24 h."},
       "id": "b02",
       "tipo": "multipla",
       "enunciado": "Em um RN de **41 semanas**, quais achados são **fisiológicos**?",
@@ -68,7 +68,7 @@
       "dificuldade": "medio",
       "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
     },
-    {
+    { "duvidas": {"erradas": "- **Pré-termo tardio:** 34 a 36s6d.\n- **Termo pleno:** 39 a 40s6d.\n- **Termo tardio:** 41 a 41s6d.", "zero": "1. 37 semanas e 4 dias está entre 37 e 38s6d.\n2. Essa faixa é o **termo precoce**.", "banca": "Desloca a faixa (37s = pré-termo tardio)."},
       "id": "b03",
       "tipo": "multipla",
       "enunciado": "Segundo a OMS, o RN de **37 semanas e 4 dias** é classificado como:",
@@ -98,7 +98,7 @@
       "dificuldade": "facil",
       "referencia": "P2 de SCA, turma 154 (gabarito tipo 1)"
     },
-    {
+    { "duvidas": {"erradas": "- **Hipotireoidismo:** sem relação.\n- **Cardiopatia cianótica obrigatória:** a associação não é obrigatória.\n- **Nada:** deve-se investigar.", "zero": "1. Cordão normal: 2 artérias e 1 veia.\n2. Artéria única se associa a malformações.\n3. Principalmente **renais**: fazer USG.", "banca": "Diz que artéria única é variação sem significado."},
       "id": "q01",
       "tipo": "multipla",
       "enunciado": "RN com **artéria umbilical única** ao exame do coto. O que se deve investigar?",
@@ -127,7 +127,7 @@
       "dificuldade": "medio",
       "referencia": "Aula de Semiologia do recém-nascido (SCA UFPE, 2026)"
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** precisa corrigir.\n- **(b)** a idade está certa, mas o limite é **3 anos**.\n- **(d)** conta e limite errados.", "zero": "1. 40 − 28 = **12 semanas** = 3 meses.\n2. 6 − 3 = **3 meses** de idade corrigida.\n3. Nascido com **≤ 28 semanas**: corrige até **3 anos**.", "banca": "Troca o limite de correção **3 ↔ 2 anos**."},
       "id": "q02",
       "tipo": "multipla",
       "enunciado": "Lactente nascido com **28 semanas** está com 6 meses de idade cronológica. Qual a idade corrigida e até quando corrigir?",
@@ -163,33 +163,33 @@
       "titulo": "Exame do RN",
       "caso": "Julgue:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Certo.** O mecônio sai nas primeiras **24–36 h** (até 48 h).", "zero": "1. Mecônio = primeiras fezes, escuras e pegajosas.\n2. Sai no primeiro ou segundo dia.\n3. Atraso: pensar em obstrução.", "banca": "Estende o prazo para 5 dias."},
           "tipo": "certo_errado",
           "enunciado": "O mecônio deve ser eliminado nas primeiras 24–36 h.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Urina avermelhada/alaranjada nos primeiros dias pode ser por **uratos**.", "zero": "1. A urina do RN é concentrada no início.\n2. Os uratos coram a fralda.\n3. É normal.", "banca": "Chama de hematúria."},
           "tipo": "certo_errado",
           "enunciado": "Urina avermelhada nos primeiros dias pode ser por uratos amorfos.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** O coto cai entre o **7º e o 14º dia**.", "zero": "1. O coto seca e mumifica.\n2. Cai em 1 a 2 semanas.\n3. Atraso pode sugerir defeito de neutrófilos.", "banca": "Troca o prazo (3º dia, 30º dia)."},
           "tipo": "certo_errado",
           "enunciado": "O coto umbilical cai normalmente entre o 7º e o 14º dia.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** A **inspeção** do ânus é obrigatória; **não** se recomenda sonda retal.", "zero": "1. Olhar o ânus é suficiente na rotina.\n2. Sonda pode machucar.\n3. A saída do mecônio confirma a permeabilidade.", "banca": "Diz que a sonda é obrigatória."},
           "tipo": "certo_errado",
           "enunciado": "Deve-se passar sonda retal para confirmar a permeabilidade anal em todo RN.",
           "resposta": false,
           "explicacao": "A inspeção é obrigatória; **não** se recomenda sonda."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Polidactilia **pré-axial** (lado radial) deve ser investigada (sangue e coração).", "zero": "1. Pré-axial = lado do polegar.\n2. Associa-se a síndromes com alterações hematológicas e cardíacas.\n3. A pós-axial (lado do 5º dedo) costuma ser isolada.", "banca": "Troca **pré ↔ pós-axial**."},
           "tipo": "certo_errado",
           "enunciado": "Polidactilia pré-axial (lado radial) deve ser investigada para alterações hematológicas e cardíacas.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** O vérnix **protege** (calor e defesa) e não deve ser removido à força.", "zero": "1. Vérnix = camada branca gordurosa.\n2. Isola o calor e tem função de defesa.\n3. Sai sozinho.", "banca": "Diz que deve ser removido logo."},
           "tipo": "certo_errado",
           "enunciado": "O vérnix caseoso deve ser removido logo após o nascimento.",
           "resposta": false,

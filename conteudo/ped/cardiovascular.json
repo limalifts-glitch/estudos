@@ -8,7 +8,7 @@
   "criadoEm": "2026-12-06",
   "roteiro": "- **Anamnese**: cansaço/sudorese **às mamadas**, cianose, **baixo ganho ponderoestatural** (comum nas cardiopatias congênitas), infecções respiratórias de repetição, síncope, dor torácica.\n- **Inspeção e palpação**: cianose central, baqueteamento, abaulamento precordial, **ictus** (lactente: 4º EIC por fora da linha hemiclavicular; **escolar: 5º EIC esquerdo** na linha hemiclavicular), frêmitos.\n- **Pulsos nos 4 membros**: **pulsos femorais fracos/ausentes** com braquiais amplos → **coarctação da aorta** (medir PA nos 4 membros).\n- **Ausculta** nos focos (mitral, tricúspide, aórtico, pulmonar, aórtico acessório), com a criança calma. **B3 pode ser fisiológica na criança**; arritmia sinusal respiratória é normal.\n- **Sopros** (Levine, 1 a 6): 1+ só com atenção · 2+ suave, fácil de ouvir · 3+ moderado **sem frêmito** · 4+ alto **com frêmito** · 5+ audível com a borda do estetoscópio · 6+ com o estetoscópio afastado.\n- **Sopro inocente**: sistólico, suave (≤ 2+), sem frêmito, muda com a posição, criança assintomática. Sinais de alarme: diastólico, ≥ 3+, frêmito, sintomas, cianose, B2 anormal.\n- FC: RN 120–160 · lactente 90–140 · pré-escolar 80–110 · escolar 75–100.",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "A questão pede a **INCORRETA**; são corretas: pulsos nos 4 membros para coarctação, arritmia sinusal respiratória normal e cansaço/sudorese às mamadas como sinal de IC.", "zero": "1. Cardiopatias com hiperfluxo ou IC aumentam o gasto de energia.\n2. O lactente cansa para mamar e come menos.\n3. Resultado: **ganho de peso e altura insuficiente**.\n4. Por isso déficit de crescimento é **característico**.", "banca": "Coloca um **\"não\"** na frase: \"o déficit de crescimento **não** é característico\"."},
       "id": "b01",
       "tipo": "multipla",
       "enunciado": "2º exercício (cardiovascular): assinale a INCORRETA:",
@@ -39,7 +39,7 @@
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154). Alternativas reconstruídas a partir da discussão do 2º exercício (só a incorreta foi registrada).",
       "fixarOrdem": true
     },
-    {
+    { "duvidas": {"erradas": "- **PCA:** pulsos **amplos** em todos os membros.\n- **CIA:** não altera pulsos.\n- **Normal:** femorais fracos nunca são normais.", "zero": "1. A coarctação é um estreitamento da aorta, em geral após a subclávia esquerda.\n2. Antes do estreitamento (braços): pulso forte.\n3. Depois (pernas): pulso **fraco** e atrasado.\n4. Confirme medindo a PA nos 4 membros.", "banca": "Troca **coarctação ↔ PCA** ou inverte os membros (braços fracos e femorais fortes)."},
       "id": "q01",
       "tipo": "multipla",
       "enunciado": "Lactente com pulsos braquiais amplos e **femorais muito fracos**. Hipótese:",
@@ -64,7 +64,7 @@
       "explicacao": "Medir PA nos 4 membros.",
       "dificuldade": "facil"
     },
-    {
+    { "duvidas": {"erradas": "- **2+:** suave, sem frêmito.\n- **3+:** alto, mas **sem** frêmito.\n- **6+:** audível com o estetoscópio **afastado** do tórax.", "zero": "1. Graus de sopro vão de 1 a 6.\n2. O **frêmito** começa no **4+**.\n3. 5+: ouve com só a borda do estetoscópio.\n4. 6+: ouve com o estetoscópio afastado.", "banca": "Diz que o frêmito aparece no **3+**."},
       "id": "q02",
       "tipo": "multipla",
       "enunciado": "Sopro alto, palpável como frêmito, audível só com o estetoscópio encostado. Grau:",
@@ -90,7 +90,7 @@
       "dificuldade": "medio",
       "referencia": "Revisão SCA (monitoria)"
     },
-    {
+    { "duvidas": {"erradas": "- **3º EIC:** alto demais.\n- **4º EIC por fora da hemiclavicular:** é do **lactente**.\n- **Xifoide:** não é foco do ictus.", "zero": "1. O ictus é o choque da ponta do coração.\n2. No lactente o coração é mais horizontal: **4º EIC**, por fora da hemiclavicular.\n3. Com o crescimento, desce: no escolar, **5º EIC na hemiclavicular**.", "banca": "Troca a posição do lactente pela do escolar."},
       "id": "q03",
       "tipo": "multipla",
       "enunciado": "Onde se palpa o ictus de um escolar normal?",
@@ -116,7 +116,7 @@
       "dificuldade": "medio",
       "referencia": "Simulação de prova prática de SCA e Prática PED (monitoria)"
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** B3 pode ser **fisiológica** na criança.", "zero": "1. B3 vem do enchimento rápido do ventrículo.\n2. Na criança o enchimento é rápido e a parede do tórax é fina.\n3. Por isso B3 é ouvida sem doença.", "banca": "Troca **B3 ↔ B4** (B4 é sempre patológica)."},
       "id": "q04",
       "tipo": "certo_errado",
       "enunciado": "A terceira bulha (B3) pode ser fisiológica na criança.",
@@ -125,7 +125,7 @@
       "dificuldade": "medio",
       "referencia": "Simulação de prova prática de SCA e Prática PED (monitoria)"
     },
-    {
+    { "duvidas": {"erradas": "**Errado.** Sopro **diastólico** é sempre **patológico**.", "zero": "1. Sopros inocentes são **sistólicos**, suaves, sem frêmito.\n2. Mudam com a posição.\n3. Sopro diastólico nunca é inocente: investigar.", "banca": "Troca **sistólico ↔ diastólico**."},
       "id": "q05",
       "tipo": "certo_errado",
       "enunciado": "Sopro diastólico na criança costuma ser inocente.",

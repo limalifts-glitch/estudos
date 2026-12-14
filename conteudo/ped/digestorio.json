@@ -8,7 +8,7 @@
   "criadoEm": "2026-12-06",
   "roteiro": "**Anamnese**\n- Dor abdominal: **localização, irradiação, tipo/caráter, intensidade (0 a 10 ou quanto atrapalha as atividades), duração, ritmicidade/periodicidade, fatores de melhora e piora, sintomas associados**. Dor **periumbilical** na criança costuma ser **funcional**.\n- **Disfagia** = dificuldade de deglutir · **odinofagia** = dor ao deglutir · **pirose** = queimação retroesternal (refluxo) · **regurgitação** = retorno **sem esforço** · **vômito** = com esforço (bilioso ou fecaloide sugere obstrução).\n- Sangue: **hematêmese** (vômito com sangue) · **melena** (sangue **digerido**, fezes pretas; pergunte por **sais de ferro**) · **enterorragia/hematoquezia** (sangue vivo; raios de sangue = intestino grosso/ânus, **não** hemorragia alta). **Hematoquezia ≠ sangue digerido** (pegadinha do 2º exercício).\n- **Esteatorreia** = gordura nas fezes (má absorção entérica ou pancreática). **Acolia** = fezes esbranquiçadas (colestase). **Restos alimentares** ≠ constipação (trânsito rápido).\n- **Constipação**: esforço ou dor, fezes endurecidas, intervalo alargado, às vezes sangue (Roma IV, escala de Bristol).\n\n**Exame** (mãos aquecidas, criança em decúbito dorsal relaxada, sem travesseiro; **região dolorosa por último**)\n\n| Etapa | O que ver |\n|---|---|\n| Inspeção estática | forma, cicatrizes, umbigo, circulação colateral (cabeça de medusa), distensão |\n| Inspeção dinâmica | **ondas peristálticas visíveis** (obstrução), hérnias, respiração abdominal |\n| Ausculta | **RHA (borborigmos)**: ↑ na diarreia; na obstrução **↑ (\"de luta\") e depois silêncio**; ausentes na peritonite. **Sopros** (estenose, aneurisma) |\n| Percussão | timpanismo (↑ na aerofagia e pneumoperitônio), macicez (visceromegalia, ascite: piparote, macicez móvel), hepatimetria |\n| Palpação | superficial → profunda; fígado palpável até **2–3 cm do rebordo no lactente** é normal; **baço palpável = esplenomegalia** |\n\n- Ordem no abdome: **inspeção → ausculta → percussão → palpação**.\n- Boca: língua (**macroglossia, microglossia, aglossia**; micrognatia é da mandíbula!), **saburra = branca**; **língua em framboesa** = escarlatina/Kawasaki; **sapinho = Candida albicans**; estomatite herpética **dói muito**; gengiva/conjuntiva pálidas → anemia.\n- Hepatomegalia: esquistossomose, sífilis congênita, toxoplasmose, anemias hemolíticas, desnutrição, ICC. Febre + icterícia + dor em HD → **hepatomegalia dolorosa** (154).\n- Hidratação (questão que sempre repete): **estado de alerta, como bebe, boca e língua, olhos (lágrimas, encovamento), sinal da prega, pulso e enchimento capilar**.\n- Ânus no escolar: fístulas, hemorroidas, prolapso; **imperfuração anal é do RN**.",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **(b)** RHA e PA não fazem parte da classificação.\n- **(c)** FR e orientação não entram.\n- **(d)** percentil de peso não mede hidratação aguda.", "zero": "1. A classificação do MS (AIDPI) usa sinais simples.\n2. **Estado de alerta** e **como bebe**.\n3. **Boca e língua**, **olhos** (lágrimas, encovamento).\n4. **Sinal da prega**.\n5. **Pulso** e **enchimento capilar**.", "banca": "Inclui um parâmetro que não é da tabela (PA, RHA, FR, percentil)."},
       "id": "b01",
       "tipo": "multipla",
       "enunciado": "Lactente de 10 meses, 3 dias de febre, vômitos e diarreia; 7 evacuações hoje, urinando menos e aceitando só o seio. Para avaliar o estado de hidratação, deve-se observar:",
@@ -41,7 +41,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "A questão pede a **INCORRETA**; são corretas: dor periumbilical mais funcional, pirose e regurgitação no refluxo, e as definições de disfagia e odinofagia.", "zero": "1. Macroglossia, aglossia e microglossia são da **língua**.\n2. **Micrognatia** = mandíbula pequena.\n3. Por isso não é alteração da língua.", "banca": "Mistura **micrognatia** (mandíbula) na lista da língua."},
       "id": "b02",
       "tipo": "multipla",
       "enunciado": "Sobre a semiologia do sistema digestório na infância e adolescência, assinale a INCORRETA:",
@@ -72,7 +72,7 @@
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)",
       "fixarOrdem": true
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** sangue digerido e fezes pretas é **melena**, não hematoquezia.\n- **(b)** raios de sangue indicam origem **baixa**.\n- **(c)** a escala de 0 a 10 mede **intensidade**, não caráter.", "zero": "1. A ausculta do abdome procura RHA (borborigmos).\n2. Também se procuram **sopros**.\n3. Sopro = fluxo turbulento: **estenose** (renal, mesentérica) ou **aneurisma**.", "banca": "Troca **melena ↔ hematoquezia** e **intensidade ↔ caráter**."},
       "id": "b03",
       "tipo": "multipla",
       "enunciado": "Assinale a alternativa correta:",
@@ -105,7 +105,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** micrognatia é da mandíbula.\n- **(b)** imperfuração anal é diagnóstico do **RN**.\n- **(d)** pólipo de sigmoide sangra **por baixo**.", "zero": "1. Constipação não é só \"evacuar pouco\".\n2. Inclui **esforço ou dor**, **fezes duras** e **intervalo longo**.\n3. A fezes dura pode fissurar o ânus: **sangue vivo** (hematoquezia).", "banca": "Coloca causa de sangramento **baixo** como diferencial de hematêmese, ou um achado do RN no escolar."},
       "id": "b04",
       "tipo": "multipla",
       "enunciado": "Assinale a alternativa correta:",
@@ -138,7 +138,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** sopro indica **estenose ou aneurisma**.\n- **(b)** 2–3 cm vale para o **lactente**.\n- **(d)** a ausculta vem **antes** da percussão e da palpação.", "zero": "1. **Disfagia** = dificuldade de engolir.\n2. **Odinofagia** = dor ao engolir.\n3. **Regurgitação** = retorno **sem esforço** (passivo).\n4. **Vômito** = com esforço (ativo).", "banca": "Troca **sem esforço ↔ com esforço** na regurgitação."},
       "id": "b05",
       "tipo": "multipla",
       "enunciado": "Sobre a semiologia do aparelho gastrintestinal, assinale a correta:",
@@ -179,25 +179,25 @@
       "titulo": "Heitor, 4 anos, dor abdominal há 1 ano",
       "caso": "Heitor, 4 anos e 2 meses, com dor abdominal difusa, às vezes periumbilical, mensal no início e diária há 2 semanas. Sobre o caso:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Errado.** Sangue **digerido** é **melena**, que sugere origem **alta**, não intestino grosso.", "zero": "1. Sangue que passa pelo estômago é digerido e fica preto: **melena** (alta).\n2. Sangue vivo vem de perto do ânus: **hematoquezia/enterorragia** (baixa).", "banca": "Chama sangue digerido de **hematoquezia**."},
           "tipo": "certo_errado",
           "enunciado": "Fezes com raios de sangue (enterorragia) e com sangue digerido (hematoquezia) chamam atenção para acometimento do intestino grosso.",
           "resposta": false,
           "explicacao": "Sangue **digerido** é **melena** (origem alta)."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** No início da obstrução os RHA estão **aumentados** (peristalse de luta); o silêncio vem depois.", "zero": "1. O intestino tenta vencer a obstrução.\n2. Contrai mais forte: RHA **aumentados**, metálicos.\n3. Com a fadiga e o sofrimento da alça, **silêncio**.", "banca": "Diz que estão **ausentes desde o início**."},
           "tipo": "certo_errado",
           "enunciado": "Na obstrução intestinal, os RHA estão ausentes desde o início, o que facilita o diagnóstico.",
           "resposta": false,
           "explicacao": "No início estão **aumentados** (luta); depois vem o silêncio."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Na inspeção do abdome observa-se também a **respiração** (abdominal no lactente).", "zero": "1. A inspeção olha forma, abaulamentos e movimentos.\n2. A respiração mexe o abdome, sobretudo no lactente.\n3. Por isso faz parte da inspeção.", "banca": "Raramente trocada; pode dizer que respiração \"não se avalia no abdome\"."},
           "tipo": "certo_errado",
           "enunciado": "Na inspeção do abdome, além da forma e dos abaulamentos, podemos observar a respiração.",
           "resposta": true,
           "explicacao": "Respiração abdominal do lactente."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Intensidade se mede com **escala de 0 a 10** ou pelo impacto nas atividades.", "zero": "1. Intensidade = o quanto dói.\n2. Mede-se com escala numérica ou de faces.\n3. Ou perguntando se a dor atrapalha brincar, comer, dormir.", "banca": "Troca **intensidade ↔ caráter**."},
           "tipo": "certo_errado",
           "enunciado": "Para quantificar a intensidade da dor, usamos escala de 0 a 10 ou o quanto ela atrapalha as atividades.",
           "resposta": true
@@ -217,23 +217,23 @@
       "titulo": "Diarreia aguda com dor abdominal",
       "caso": "Menino de 4 anos com dor abdominal há 3 dias, diarreia líquida, explosiva, fétida, às vezes com restos alimentares, náuseas, cólica e flatulência. Também relata jato urinário partido e balonamento prepucial ocasionais.",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Certo.** A dor é caracterizada por localização, irradiação, tipo, intensidade, fatores de melhora/piora e sintomas associados.", "zero": "1. Toda dor tem os mesmos eixos.\n2. Onde, para onde vai, como é, quão forte.\n3. O que melhora, o que piora, o que vem junto.", "banca": "Tira um dos itens ou acrescenta algo que não é atributo da dor."},
           "tipo": "certo_errado",
           "enunciado": "Sobre a dor, deve-se perguntar localização, irradiação, tipo, intensidade, fatores atenuantes e agravantes e sintomas associados.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Esteatorreia = **gordura** nas fezes, por lesão do intestino ou do **pâncreas**.", "zero": "1. A gordura precisa de enzima pancreática e de mucosa sã.\n2. Faltando uma das duas, sobra gordura nas fezes.\n3. Fezes volumosas, brilhantes, fétidas.", "banca": "Troca **esteatorreia ↔ acolia**."},
           "tipo": "certo_errado",
           "enunciado": "Esteatorreia é a presença de gordura nas fezes, por lesão entérica ou pancreática.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Restos alimentares indicam **trânsito acelerado**, não constipação.", "zero": "1. Comida precisa de tempo no intestino para ser digerida.\n2. Se passa rápido, sai inteira.\n3. Isso é trânsito **acelerado** (diarreia).", "banca": "Troca **acelerado ↔ lento**."},
           "tipo": "certo_errado",
           "enunciado": "Resíduos alimentares não digeridos nas fezes podem indicar constipação.",
           "resposta": false,
           "explicacao": "Indicam **trânsito acelerado**."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Sintomas sem relação com a queixa vão para o **interrogatório sintomatológico**, não para a HDA.", "zero": "1. A HDA conta a história da queixa principal.\n2. Jato partido e balonamento não se ligam à diarreia.\n3. Vão para o **ISDA** (interrogatório dos outros aparelhos).", "banca": "Troca **HDA ↔ interrogatório sintomatológico**."},
           "tipo": "certo_errado",
           "enunciado": "Os sintomas geniturinários devem ser detalhados na HDA.",
           "resposta": false,
@@ -254,24 +254,24 @@
       "titulo": "Abdome do RN e do escolar",
       "caso": "Assinale verdadeiro ou falso:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Errado.** Imperfuração anal é diagnóstico do **RN**, não do escolar.", "zero": "1. Ânus imperfurado é malformação.\n2. Aparece logo ao nascer (sem mecônio).\n3. No escolar não faz sentido procurá-lo.", "banca": "Coloca um achado do RN na lista do escolar."},
           "tipo": "certo_errado",
           "enunciado": "No exame anal da criança em idade escolar, devemos procurar fístulas, hemorroidas, prolapso retal e imperfuração anal.",
           "resposta": false,
           "explicacao": "Imperfuração é do RN."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Ondas peristálticas visíveis com vômitos incoercíveis sugerem **obstrução** (ex.: estenose de piloro).", "zero": "1. Peristaltismo normalmente não se vê.\n2. Se há obstrução, o estômago contrai forte para vencer.\n3. As ondas ficam visíveis.", "banca": "Diz que ondas visíveis são normais."},
           "tipo": "certo_errado",
           "enunciado": "No RN com vômitos incoercíveis, ondas peristálticas visíveis levantam a hipótese de obstrução.",
           "resposta": true,
           "explicacao": "Ex.: estenose hipertrófica de piloro."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** RHA **aumentam** na diarreia e **somem** na peritonite e no pós-operatório imediato.", "zero": "1. Diarreia = intestino agitado: RHA aumentados.\n2. Peritonite e pós-operatório paralisam o intestino (íleo).\n3. Resultado: silêncio abdominal.", "banca": "Inverte aumentam ↔ somem."},
           "tipo": "certo_errado",
           "enunciado": "Os RHA aumentam na diarreia e ficam ausentes (silêncio abdominal) na peritonite ou no pós-operatório imediato.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Vômito fecaloide, parada de fezes e flatos e distensão = **obstrução intestinal**.", "zero": "1. O conteúdo não passa.\n2. Acumula e distende.\n3. Nada sai por baixo; volta por cima (fecaloide nas obstruções baixas).", "banca": "Troca obstrução por gastroenterite."},
           "tipo": "certo_errado",
           "enunciado": "Vômitos fecaloides, parada de eliminação de fezes e flatos e distensão evocam obstrução intestinal.",
           "resposta": true
@@ -291,35 +291,35 @@
       "titulo": "Boca, esôfago e fígado",
       "caso": "Assinale verdadeiro ou falso:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Certo.** No **lactente** o fígado pode ser palpado até **2–3 cm** do rebordo.", "zero": "1. O fígado da criança pequena é proporcionalmente grande.\n2. Lactente: até 2–3 cm.\n3. Pré-escolar: cerca de 1–2 cm.", "banca": "Troca **lactente ↔ pré-escolar** no limite de 2–3 cm."},
           "tipo": "certo_errado",
           "enunciado": "A borda inferior do fígado do lactente pode ser palpável até 2 a 3 cm do rebordo costal direito.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Esquistossomose, sífilis congênita, toxoplasmose, anemias hemolíticas e desnutrição causam hepatomegalia.", "zero": "1. Hepatomegalia vem de inflamação, depósito, congestão ou hematopoese extramedular.\n2. Infecções congênitas e esquistossomose inflamam.\n3. Hemólise faz o fígado trabalhar e crescer.\n4. Desnutrição causa esteatose.", "banca": "Inclui uma causa que não aumenta o fígado."},
           "tipo": "certo_errado",
           "enunciado": "São causas frequentes de hepatomegalia: esquistossomose, sífilis congênita, toxoplasmose, anemias hemolíticas e desnutrição.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Regurgitação é **sem esforço**.", "zero": "1. Regurgitar = conteúdo volta passivamente.\n2. Vomitar = expulsão com esforço.", "banca": "Troca **sem ↔ com esforço**."},
           "tipo": "certo_errado",
           "enunciado": "Disfagia é dificuldade de deglutir, odinofagia é dor ao deglutir e regurgitação é o retorno **com esforço** do conteúdo gástrico.",
           "resposta": false,
           "explicacao": "Regurgitação é **sem esforço**."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** Na gengivoestomatite herpética a **dor é marcante**.", "zero": "1. O herpes causa vesículas e úlceras na boca.\n2. Elas doem muito: a criança recusa comer.\n3. Há salivação, halitose e febre.", "banca": "Diz que \"não há dor\"."},
           "tipo": "certo_errado",
           "enunciado": "Na estomatite pelo herpes simples há salivação abundante e halitose, mas não há dor.",
           "resposta": false,
           "explicacao": "A dor é **marcante**."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** O sapinho é causado por ***Candida albicans***.", "zero": "1. Sapinho = placas brancas que não saem fácil.\n2. É candidíase oral (monilíase).\n3. Lactobacilo é flora normal, não causa sapinho.", "banca": "Troca **Candida** por **Lactobacillus**."},
           "tipo": "certo_errado",
           "enunciado": "O \"sapinho\" é causado pelo *Lactobacillus acidophilus*.",
           "resposta": false,
           "explicacao": "***Candida albicans***."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Palidez de gengivas e conjuntivas sugere **anemia**.", "zero": "1. A cor da mucosa depende da hemoglobina.\n2. Menos hemoglobina = mucosa pálida.\n3. Conjuntiva e gengiva são bons lugares para ver.", "banca": "Troca anemia por desidratação."},
           "tipo": "certo_errado",
           "enunciado": "Gengivas e conjuntivas muito pálidas podem ser sinal de anemia.",
           "resposta": true
@@ -339,24 +339,24 @@
       "titulo": "Língua, palpação e percussão",
       "caso": "Assinale verdadeiro ou falso:",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Errado.** Saburra é **esbranquiçada**; a língua vermelha com papilas salientes é a **em framboesa** (escarlatina).", "zero": "1. Saburra = camada branca de restos e células na língua.\n2. Língua em framboesa = vermelha, papilas grandes.\n3. São coisas diferentes.", "banca": "Junta saburra e língua em framboesa como sinônimos."},
           "tipo": "certo_errado",
           "enunciado": "Saburra é o acúmulo de substância rósea ou avermelhada na língua, chamado língua em framboesa.",
           "resposta": false,
           "explicacao": "Saburra é **esbranquiçada**; framboesa é a língua vermelha com papilas salientes (escarlatina)."
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** As regiões dolorosas são palpadas **por último**.", "zero": "1. Ganhe a confiança e aqueça as mãos.\n2. Comece **longe** da dor.\n3. Se doer no começo, a criança contrai e o resto do exame se perde.", "banca": "Troca **por último ↔ primeiro**."},
           "tipo": "certo_errado",
           "enunciado": "Antes de palpar, conquistar a confiança, aquecer as mãos e iniciar a palpação **pelas regiões mais dolorosas**.",
           "resposta": false,
           "explicacao": "As regiões dolorosas são palpadas **por último**."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Timpanismo exagerado na **aerofagia** e no **pneumoperitônio**.", "zero": "1. Timpanismo = som de ar.\n2. Mais ar no abdome (engolido ou livre) = timpanismo maior.", "banca": "Troca timpanismo por macicez."},
           "tipo": "certo_errado",
           "enunciado": "O timpanismo está exagerado na aerofagia e no pneumoperitônio.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Borborigmos aumentam com o peristaltismo (diarreia) e somem na peritonite.", "zero": "1. RHA = som do conteúdo se movendo.\n2. Peristaltismo forte = mais som.\n3. Peritonite paralisa: silêncio.", "banca": "Inverte as situações."},
           "tipo": "certo_errado",
           "enunciado": "Os RHA (borborigmos) aumentam com o peristaltismo, como na diarreia, e somem na peritonite (silêncio abdominal).",
           "resposta": true
@@ -369,7 +369,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"zero": "1. (a) Dor: **localização, irradiação, caráter, intensidade, fatores de melhora e piora** (e duração, sintomas associados).\n2. (b) Inspeção estática: forma, cicatrizes.\n3. Inspeção dinâmica: abaulamentos, hérnias, peristaltismo visível.\n4. Ausculta: RHA, sopros.\n5. Percussão: timpanismo, macicez. Palpação: dor, defesa, massas, visceromegalias.", "banca": "Põe a ausculta depois da palpação; a ordem é inspeção, **ausculta**, percussão, palpação."},
       "id": "b11",
       "tipo": "discursiva",
       "enunciado": "Adolescente de 15 anos com dor abdominal há 8 horas. (a) Cite 5 dados semiológicos da dor. (b) Cite 2 achados possíveis em cada uma das 5 etapas do exame abdominal.",
@@ -381,7 +381,7 @@
       "dificuldade": "medio",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **Esplenomegalia indolor:** não explica a dor no hipocôndrio direito.\n- **Rovsing:** é da apendicite (fossa ilíaca direita).\n- **Ascite com piparote:** não é o achado do quadro agudo.", "zero": "1. Febre + icterícia + dor no hipocôndrio direito = problema no **fígado ou vias biliares**.\n2. Hepatite ou colangite inflamam o fígado.\n3. Ele cresce e dói: **hepatomegalia dolorosa**.", "banca": "Troca **hepatomegalia ↔ esplenomegalia** ou dolorosa ↔ indolor."},
       "id": "b12",
       "tipo": "multipla",
       "enunciado": "Turma 154: criança com **febre, icterícia e dor em hipocôndrio direito**. Qual achado do exame físico é esperado?",
@@ -411,7 +411,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "- **Meteorismo/esteatorreia:** gases e gordura nas fezes.\n- **Peristalse de luta/melena:** obstrução e fezes pretas.\n- **Timpanismo/colúria:** som de percussão e urina escura.", "zero": "1. RHA que se ouve à distância, sem estetoscópio = **borborigmo**.\n2. Fezes brancas = sem pigmento biliar = **acolia** (colestase).", "banca": "Troca **acolia ↔ colúria** (fezes brancas × urina escura)."},
       "id": "b13",
       "tipo": "multipla",
       "enunciado": "Turma 154: os termos \"ruído hidroaéreo audível à distância\" e \"fezes esbranquiçadas\" correspondem, respectivamente, a:",
@@ -441,7 +441,7 @@
       "dificuldade": "facil",
       "referencia": "Provas antigas de SCA (compilados das turmas 144–154)"
     },
-    {
+    { "duvidas": {"erradas": "**Errado.** O **ferro escurece as fezes**; antes de rotular melena, pergunta-se por ele.", "zero": "1. Sulfato ferroso deixa as fezes escuras.\n2. Isso imita melena.\n3. Por isso a pergunta sobre ferro vem antes de investigar sangramento.", "banca": "Troca **nem sempre** por **sempre** exigir investigação."},
       "id": "q01",
       "tipo": "certo_errado",
       "enunciado": "Fezes pretas em criança que usa sulfato ferroso exigem sempre investigação de hemorragia digestiva alta.",
@@ -449,7 +449,7 @@
       "explicacao": "O **ferro escurece as fezes**; por isso perguntamos por ele antes de rotular melena.",
       "dificuldade": "medio"
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** No abdome, **ausculta antes** de percussão e palpação.", "zero": "1. Percutir e palpar estimulam o intestino.\n2. Isso muda os RHA.\n3. Por isso ausculta-se primeiro.", "banca": "Diz que a ordem é inspeção, percussão, palpação, ausculta."},
       "id": "q02",
       "tipo": "certo_errado",
       "enunciado": "Na criança, a ausculta do abdome é feita antes da percussão e da palpação.",
