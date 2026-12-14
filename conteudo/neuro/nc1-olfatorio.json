@@ -7,7 +7,7 @@
   "fonte": "Resumo NC I (DeJong + aula) e banco de questões de NC",
   "criadoEm": "2026-11-28",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "As outras sequências marcam como falsa alguma das afirmações 1 a 4, que são verdadeiras, ou como verdadeira a 5.", "zero": "1. O olfato é o único sentido que não passa pelo tálamo antes do córtex.\n2. Os **nervos olfatórios** verdadeiros são os filetes que atravessam a lâmina cribriforme.\n3. Bulbo e trato são SNC.\n4. Na **anosmia**, perde-se a capacidade de **perceber** odores (afirmação 5 é falsa).", "banca": "Coloca um **\"não há perda\"** na definição de anosmia."},
       "id": "q88",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -24,7 +24,7 @@
       "explicacao": "Só a 5 é falsa: na anosmia verdadeira o paciente perde a capacidade de perceber os odores e, por tabela, boa parte do sabor (que depende do olfato).\n\nOs **nervos olfatórios** verdadeiros são os ~20 filamentos amielínicos que atravessam a **lâmina cribriforme** do etmoide. Bulbo e trato olfatório são parte do SNC.",
       "referencia": "Banco de questões de NC (questão 88); DeJong"
     },
-    {
+    { "duvidas": {"erradas": "- **Lesão permanente / não volátil / glossofaríngeo:** não são o motivo.", "zero": "1. A amônia é **irritante**.\n2. Irritantes ativam as terminações do **trigêmeo** na mucosa.\n3. O paciente \"sente\" mesmo com anosmia.\n4. Use café, canela, cravo.", "banca": "Troca **trigêmeo ↔ glossofaríngeo**."},
       "id": "q01",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -38,7 +38,7 @@
       ],
       "explicacao": "Use substâncias **não irritantes** (café, canela, cravo). Substâncias irritantes ativam as terminações livres do **trigêmeo** e o paciente \"sente\" algo mesmo com anosmia."
     },
-    {
+    { "duvidas": {"erradas": "- **Duas narinas juntas:** esconde déficit unilateral.\n- **Perceber sem identificar = anosmia:** perceber já exclui anosmia.\n- **Não checar permeabilidade:** obstrução é a causa mais comum.", "zero": "1. Verifique se a narina está **permeável**.\n2. Teste **uma narina por vez**, a outra ocluída, olhos fechados.\n3. Comece pelo lado suspeito.\n4. **Perceber** = via íntegra; **identificar** = córtex íntegro.", "banca": "Diz que não perceber o nome do odor é anosmia."},
       "id": "q02",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -52,7 +52,7 @@
       ],
       "explicacao": "**Perceber** o odor indica que a via olfatória está contínua. **Identificar** o odor indica que a função cortical também está preservada."
     },
-    {
+    { "duvidas": {"erradas": "**Errado.** A via olfatória tem **representação bilateral**; lesão cortical unilateral não causa anosmia.", "zero": "1. Cada bulbo projeta para os dois hemisférios.\n2. Lesão cortical dá só déficits sutis de discriminação.\n3. Anosmia **unilateral** sugere lesão periférica (epitélio, filetes, bulbo, trato).", "banca": "Atribui anosmia à lesão cortical."},
       "id": "q03",
       "tipo": "certo_errado",
       "dificuldade": "medio",
@@ -61,7 +61,7 @@
       "resposta": false,
       "explicacao": "A via olfatória tem **representação bilateral** (cada bulbo projeta para os dois hemisférios), redundância e várias áreas de processamento. Lesões corticais causam déficits sutis de discriminação/identificação, **não anosmia**. A anosmia unilateral aponta para lesão periférica (epitélio, filetes, bulbo ou trato)."
     },
-    {
+    { "duvidas": {"erradas": "- **Neurite óptica:** sem anosmia.\n- **Pseudo Foster Kennedy:** sem anosmia.\n- **Crise uncinada:** episódica, sem papiledema.", "zero": "1. Tumor na base do lobo frontal (sulco olfatório).\n2. Comprime o nervo do **mesmo lado**: **atrofia óptica** + **anosmia**.\n3. Aumenta a pressão intracraniana: **papiledema** do outro lado.\n4. = **Foster Kennedy**.", "banca": "Troca o lado da atrofia e do papiledema."},
       "id": "q04",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -75,7 +75,7 @@
       ],
       "explicacao": "**Foster Kennedy:** anosmia + **atrofia óptica ipsilateral** (compressão direta do nervo pelo tumor orbitofrontal) + **papiledema contralateral** (hipertensão intracraniana)."
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** A hiposmia é **prodrômica** no Parkinson; sua ausência faz repensar o diagnóstico.", "zero": "1. A doença começa no bulbo olfatório e no tronco.\n2. Hiposmia, constipação e distúrbio do sono REM vêm antes do tremor.", "banca": "Diz que a hiposmia é tardia."},
       "id": "q05",
       "tipo": "certo_errado",
       "dificuldade": "facil",
@@ -84,7 +84,7 @@
       "resposta": true,
       "explicacao": "A disfunção olfatória está presente em cerca de 85–90% dos pacientes com Parkinson ou Alzheimer, inclusive nas fases iniciais. É um dos sintomas **prodrômicos** do Parkinson, junto com a constipação e o transtorno comportamental do sono REM."
     },
-    {
+    { "duvidas": {"erradas": "TCE, Alzheimer e meningioma lesam receptor ou via: déficit **neurossensorial**.", "zero": "1. **Condução**: o odor não chega ao epitélio.\n2. Causas: pólipos, desvio de septo, rinite, sinusite.\n3. Costuma ser reversível.", "banca": "Troca **condução ↔ neurossensorial**."},
       "id": "q06",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -98,7 +98,7 @@
       ],
       "explicacao": "**Condução:** algo impede o odor de chegar ao epitélio (pólipos, desvio de septo, rinite, sinusite, tumor nasal); costuma ser reversível.\n**Neurossensorial:** lesão do receptor ou da via (pós-viral, TCE, neurodegeneração, tumor, tóxicos); costuma ser irreversível."
     },
-    {
+    { "duvidas": {"erradas": "- **Anosmia pós-viral / bulbo:** déficit contínuo, sem crises.\n- **Hiperosmia:** sensibilidade aumentada.", "zero": "1. Aura de **cheiro ruim**.\n2. Estalar de lábios e perda de contato.\n3. Crise do **úncus** (temporal mesial).\n4. = **crise uncinada**.", "banca": "Liga a aura olfatória ao bulbo."},
       "id": "q07",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -112,7 +112,7 @@
       ],
       "explicacao": "As **crises uncinadas** envolvem o úncus e estruturas mesiais do lobo temporal: aura olfatória/gustativa desagradável e automatismos orais. Entre as crises, o olfato é normal."
     },
-    {
+    { "duvidas": {"zero": "1. **Receptores** bipolares no teto do nariz.\n2. **Filetes** olfatórios pela lâmina cribriforme.\n3. **Bulbo** (células mitrais).\n4. **Trato** no sulco olfatório.\n5. Estrias: lateral → úncus, amígdala, córtex piriforme; medial → área septal.\n6. **Sem passar pelo tálamo**.", "banca": "Inclui o tálamo na via."},
       "id": "q08",
       "tipo": "discursiva",
       "dificuldade": "medio",

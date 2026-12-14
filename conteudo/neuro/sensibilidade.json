@@ -7,7 +7,7 @@
   "fonte": "Aula \"Sistema sensitivo — anatomia, fisiologia e semiologia\" e banco de questões de NC",
   "criadoEm": "2026-11-28",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **Não é SNC:** é.\n- **Medula:** não pega a face.\n- **Tálamo:** face e corpo do **mesmo** lado.\n- **Nervos:** não dão padrão alterno.", "zero": "1. Face **de um lado**, corpo **do outro**: padrão **alterno**.\n2. = **tronco encefálico**.\n3. Com disfagia, disfonia e ataxia: **Wallenberg** (bulbo lateral).", "banca": "Coloca a lesão no tálamo."},
       "id": "b21",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -24,7 +24,7 @@
       "explicacao": "Hipoestesia **alterna** (face de um lado, corpo do outro) indica **tronco encefálico**. Com disfagia, disfonia e ataxia, é o quadro da **síndrome bulbar lateral (Wallenberg)** à esquerda: trato espinal do V (face ipsilateral) + trato espinotalâmico (corpo contralateral) + núcleo ambíguo (IX/X) + vias cerebelares.",
       "referencia": "Banco de questões de NC"
     },
-    {
+    { "duvidas": {"erradas": "- **(b)/(c)/(d)** trocam os níveis de cruzamento.", "zero": "1. **Dor e temperatura** (espinotalâmico): cruzam **na medula**, logo após entrar.\n2. **Vibração e propriocepção** (coluna dorsal): sobem do mesmo lado e cruzam no **bulbo**.", "banca": "Inverte medula ↔ bulbo."},
       "id": "q01",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -38,7 +38,7 @@
       ],
       "explicacao": "**Espinotalâmico** (dor/temperatura): cruza na comissura anterior, 1–2 segmentos acima da entrada.\n**Coluna dorsal–lemnisco medial** (vibração, propriocepção, tato epicrítico): sobe ipsilateral nos fascículos grácil/cuneiforme e cruza no **bulbo**."
     },
-    {
+    { "duvidas": {"erradas": "- **Hiperalgesia:** dor exagerada a estímulo **já** doloroso.\n- **Parestesia:** sensação espontânea.\n- **Hipoestesia:** sente menos.", "zero": "1. O lençol não deveria doer.\n2. Dor por estímulo **não doloroso** = **alodínia**.", "banca": "Troca alodínia ↔ hiperalgesia."},
       "id": "q02",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -51,7 +51,7 @@
         { "texto": "Hipoestesia", "correta": false }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **Ventre muscular / proximal:** errado.\n- **Algodão:** tato.\n- **Mover as falanges:** propriocepção.", "zero": "1. Diapasão sobre **proeminências ósseas**.\n2. Comece **distal** (hálux).\n3. Suba até onde o paciente perceber.", "banca": "Troca distal ↔ proximal."},
       "id": "q03",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -65,7 +65,7 @@
       ],
       "explicacao": "Sequência nos MMII: hálux → maléolo → crista tibial → crista ilíaca. Nos MMSS: IFD → IFP → processo estiloide da ulna → epicôndilo → acrômio. Também nos processos espinhosos (nível)."
     },
-    {
+    { "duvidas": {"erradas": "- **Mediano:** perderia sensibilidade primária.\n- **Medula:** idem.\n- **Parietal esquerdo:** afetaria a mão direita.", "zero": "1. Sente toque e dor normalmente.\n2. Não reconhece o objeto pelo tato: **astereognosia**.\n3. É função **cortical** parietal.\n4. Mão esquerda = parietal **direito**.", "banca": "Coloca a lesão do mesmo lado."},
       "id": "q04",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -79,7 +79,7 @@
       ],
       "explicacao": "As sensibilidades **corticais** (estereognosia, grafestesia, discriminação de dois pontos, extinção) só podem ser avaliadas se a sensibilidade **primária** estiver preservada."
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** Olhos fechados; comparar **lados** e **proximal × distal**.", "zero": "1. Lados: procura assimetria.\n2. Proximal × distal: procura gradiente (bota e luva).", "banca": "Diz para examinar de olhos abertos."},
       "id": "q05",
       "tipo": "certo_errado",
       "dificuldade": "facil",
@@ -88,7 +88,7 @@
       "resposta": true,
       "explicacao": "Comparar lados busca **assimetria** (lesão unilateral); comparar proximal × distal busca **gradiente** (polineuropatia \"em bota e luva\")."
     },
-    {
+    { "duvidas": {"erradas": "- **Medula:** não pega a face; dá nível.\n- **Tronco:** padrão alterno.\n- **Polineuropatia:** bota e luva.", "zero": "1. Hemicorpo **com face** = lesão **encefálica**.\n2. Do lado **oposto** (tálamo ou córtex esquerdo).", "banca": "Coloca a lesão na medula."},
       "id": "q06",
       "tipo": "multipla",
       "dificuldade": "medio",

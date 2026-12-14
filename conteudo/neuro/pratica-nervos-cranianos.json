@@ -39,7 +39,12 @@
       "tags": [
         "exame prático",
         "NC XI"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **ECM esquerdo:** vira a cabeça para a **direita**.\n- **Trapézio:** eleva o ombro.\n- **Hipoglosso:** língua.",
+        "zero": "1. O ECM puxa a mastoide para o esterno.\n2. Isso gira o queixo para o lado **oposto**.\n3. Virar para a esquerda = **ECM direito**.",
+        "banca": "Troca o lado do ECM."
+      }
     },
     {
       "id": "q02",
@@ -72,7 +77,12 @@
       "tags": [
         "exame prático",
         "NC IX-X"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **IX e X à direita:** a úvula iria para a esquerda.\n- **XII / VII / V:** não elevam o palato.",
+        "zero": "1. O lado **são** do palato contrai.\n2. Ele puxa a úvula para **si**.\n3. Úvula para a direita = lado são direito.\n4. Lesão do **IX e X à esquerda** (sinal da cortina).",
+        "banca": "Diz que a úvula desvia para o lado lesado."
+      }
     },
     {
       "id": "q03",
@@ -105,7 +115,12 @@
       "tags": [
         "exame prático",
         "NC VII"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Central esquerda:** pouparia a **testa**.\n- **V:** sensibilidade da face e mastigação.\n- **III:** olho.\n- **Miastenia:** flutuante, bilateral.",
+        "zero": "1. Toda a hemiface direita fraca, **inclusive a testa**.\n2. Olho roda para cima ao tentar fechar (**sinal de Bell**).\n3. = paralisia facial **periférica** direita.\n4. Na central, a testa é poupada.",
+        "banca": "Troca periférica ↔ central (testa)."
+      }
     },
     {
       "id": "q04",
@@ -138,7 +153,12 @@
       "tags": [
         "exame prático",
         "pupilas"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Eferente direita:** o olho direito contrai com a luz no esquerdo, então o III direito funciona.\n- **Olho esquerdo / mesencéfalo:** a luz no esquerdo funciona.",
+        "zero": "1. Luz no esquerdo: **ambos** contraem → as eferências estão boas.\n2. Luz no direito: **nenhum** contrai.\n3. A luz não está \"entrando\" pelo olho direito.\n4. = defeito **aferente direito** (Marcus Gunn).",
+        "banca": "Troca **aferente ↔ eferente**."
+      }
     },
     {
       "id": "q05",
@@ -171,7 +191,12 @@
       "tags": [
         "exame prático",
         "NC VIII"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Neurossensorial à esquerda:** Weber iria para a **direita** e Rinne seria positivo.\n- **Lado direito / normal:** não batem.",
+        "zero": "1. **Condutiva**: o som pelo osso fica mais alto no lado doente.\n2. Weber vai para o lado **doente**.\n3. Rinne **negativo** (óssea > aérea) nesse lado.\n4. = condutiva **esquerda**.",
+        "banca": "Troca **condutiva ↔ neurossensorial** (no Weber)."
+      }
     },
     {
       "id": "q06",
@@ -204,7 +229,12 @@
       "tags": [
         "exame prático",
         "NC V"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Trigêmeo esquerdo:** desviaria para a esquerda.\n- **Facial / hipoglosso / XI:** não movem a mandíbula.",
+        "zero": "1. O **pterigoideo lateral** empurra a mandíbula para o lado oposto.\n2. Se um lado está fraco, o são empurra para o lado **lesado**.\n3. Desvio para a direita = **V3 direito**.",
+        "banca": "Diz que desvia para o lado são."
+      }
     },
     {
       "id": "q07",
@@ -215,7 +245,11 @@
       "tags": [
         "exame prático",
         "NC V"
-      ]
+      ],
+      "duvidas": {
+        "zero": "1. Paciente olha para cima e para o lado oposto.\n2. Toque a **córnea** com algodão, vindo pela lateral.\n3. Normal: os **dois** olhos piscam.\n4. Aferência **V1**; eferência **VII**.\n5. Lesão do V: nenhum pisca. Lesão do VII: só o lado lesado não pisca.",
+        "banca": "Troca a aferência (V1) pela eferência (VII)."
+      }
     }
   ],
   "flashcards": [

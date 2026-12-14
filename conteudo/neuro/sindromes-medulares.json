@@ -15,7 +15,7 @@
       "tags": ["Brown-Séquard"],
       "caso": "Jovem sofre ferimento por arma branca na região torácica posterior, à **direita**. Evolui com fraqueza na perna direita, perda da sensibilidade vibratória e proprioceptiva na perna direita e perda da sensibilidade **dolorosa e térmica** na perna esquerda, a partir de T10.",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "- **Secção completa:** déficit bilateral total.\n- **Cordonal posterior:** só profunda, bilateral.\n- **Cauda equina:** abaixo do cone, sem nível torácico.", "zero": "1. Fraqueza e perda profunda **à direita** (lado da lesão).\n2. Dor e temperatura perdidas **à esquerda**.\n3. = **hemissecção direita** (Brown-Séquard).", "banca": "Troca os lados."},
           "tipo": "multipla",
           "enunciado": "O diagnóstico sindrômico é:",
           "alternativas": [
@@ -25,12 +25,12 @@
             { "texto": "Síndrome da cauda equina", "correta": false }
           ]
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** O espinotalâmico **cruza logo** na medula: dor e temperatura ficam **contralaterais**.", "zero": "1. A fibra de dor entra e cruza 1–2 segmentos acima.\n2. Sobe do outro lado.", "banca": "Diz que cruza no bulbo."},
           "tipo": "certo_errado",
           "enunciado": "A perda de dor e temperatura é contralateral porque o trato espinotalâmico cruza a linha média logo após a entrada na medula.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Errado.** O corticoespinal já cruzou no bulbo; na medula o déficit motor é **ipsilateral**.", "zero": "1. A via motora cruza na decussação das pirâmides (bulbo).\n2. Abaixo disso, ela desce do lado que vai inervar.", "banca": "Coloca a fraqueza do lado oposto."},
           "tipo": "certo_errado",
           "enunciado": "A síndrome piramidal (fraqueza, hiper-reflexia, Babinski) aparece no membro contralateral à lesão.",
           "resposta": false,
@@ -38,7 +38,7 @@
         }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **Cordonal posterior:** perde vibração e propriocepção.\n- **Polineuropatia:** bota e luva.\n- **Hemissecção:** padrão cruzado.", "zero": "1. Cavidade no centro da medula cervical.\n2. Lesa as fibras de dor que **cruzam** na comissura anterior.\n3. Perda de dor e temperatura **em xale**.\n4. Tato e propriocepção preservados: **dissociação**.\n5. = **siringomielia**.", "banca": "Troca siringomielia ↔ cordonal posterior."},
       "id": "q02",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -52,7 +52,7 @@
       ],
       "explicacao": "A cavidade central lesa as fibras espinotalâmicas que **cruzam na comissura anterior** → perda **suspensa** e **dissociada** (dor/temperatura perdidas, tato e propriocepção preservados). Pode progredir para o corno anterior (atrofia, fasciculações) e os tratos piramidais."
     },
-    {
+    { "duvidas": {"erradas": "- **Cerebelar:** Romberg negativo.\n- **Siringomielia:** dissociação em xale.\n- **Cone:** anestesia em sela.", "zero": "1. Vegetariano: falta de **B12**.\n2. Lesa os funículos **posteriores** (ataxia sensitiva, Romberg +).\n3. E os **laterais** (Babinski).\n4. = **degeneração combinada subaguda**.", "banca": "Troca B12 ↔ tabes (que não dá Babinski)."},
       "id": "q03",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -66,7 +66,7 @@
       ],
       "explicacao": "A B12 lesa os **funículos posteriores** (ataxia sensitiva, perda vibratória/proprioceptiva) e os **laterais** (liberação piramidal). Outra causa clássica de síndrome cordonal posterior é a **tabes dorsalis** (neurossífilis)."
     },
-    {
+    { "duvidas": {"erradas": "- **(b)** anestesia em sela simétrica, esfíncter precoce sem dor: **cone**.\n- **(c)** hiper-reflexia: NMS, acima do cone.\n- **(d)** xale: siringomielia.", "zero": "1. **Cauda equina** = raízes.\n2. Raiz comprimida dói: **radiculalgia** intensa.\n3. Déficit **assimétrico**, flácido, arreflexo.\n4. Esfíncter mais tardio.", "banca": "Troca cone ↔ cauda equina."},
       "id": "q04",
       "tipo": "multipla",
       "dificuldade": "dificil",
@@ -80,7 +80,7 @@
       ],
       "explicacao": "**Cone (S2–S5):** anestesia em sela, esfíncteres e função sexual precoces, pouca dor, pouca fraqueza.\n**Cauda equina (raízes L3–S5):** radiculalgias, déficit **assimétrico**, paraparesia flácida, arreflexia, alterações esfincterianas mais tardias."
     },
-    {
+    { "duvidas": {"erradas": "- **(b)** espasticidade é da fase **crônica**.\n- **(c)** a secção completa tira tudo.\n- **(d)** é bilateral.", "zero": "1. Logo após a secção: **choque medular**.\n2. Paraplegia **flácida**, arreflexia, anestesia abaixo do nível.\n3. Semanas depois: espasticidade.", "banca": "Coloca hiper-reflexia logo após o trauma."},
       "id": "q05",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -93,7 +93,7 @@
         { "texto": "Déficit só no membro do lado do trauma", "correta": false }
       ]
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** No adulto a medula termina em **L1–L2**; abaixo, só raízes (cauda equina).", "zero": "1. A coluna cresce mais que a medula.\n2. A medula termina alto.\n3. Por isso a punção é em L3–L4 ou L4–L5.", "banca": "Diz que a medula termina em S1."},
       "id": "q06",
       "tipo": "certo_errado",
       "dificuldade": "facil",

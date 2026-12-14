@@ -39,7 +39,12 @@
       "tags": [
         "exame prático",
         "tônus"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Roda denteada / cano de chumbo:** rigidez extrapiramidal (resistência uniforme).\n- **Hipotonia / paratonia:** outros padrões.",
+        "zero": "1. Resistência grande no início.\n2. Que **cede de repente**, como um canivete.\n3. = **espasticidade** (NMS).",
+        "banca": "Troca **canivete ↔ roda denteada**."
+      }
     },
     {
       "id": "q02",
@@ -72,7 +77,12 @@
       "tags": [
         "exame prático",
         "tônus"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Espasticidade / canivete:** cede de repente.\n- **Hipotonia:** sem resistência.\n- **Clônus:** contrações repetidas ao estirar.",
+        "zero": "1. Resistência **igual** em todo o arco = rigidez plástica.\n2. Com \"trancos\" do tremor por cima.\n3. = **roda denteada** (Parkinson).",
+        "banca": "Troca **roda denteada ↔ canivete**."
+      }
     },
     {
       "id": "q03",
@@ -105,7 +115,12 @@
       "tags": [
         "exame prático",
         "trofismo"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Proximal simétrica, reflexos preservados, pseudo-hipertrofia:** miopatia.\n- **Sem alteração sensitiva:** não diferencia.",
+        "zero": "1. Neurônio motor inferior lesado: o músculo perde o nervo.\n2. Atrofia **distal**.\n3. **Fasciculações** (unidades desnervadas disparando).\n4. **Arreflexia**.",
+        "banca": "Troca **distal (NMI) ↔ proximal (miopatia)**."
+      }
     },
     {
       "id": "q04",
@@ -116,7 +131,11 @@
       "tags": [
         "exame prático",
         "tônus"
-      ]
+      ],
+      "duvidas": {
+        "zero": "1. Paciente relaxado e distraído.\n2. **Inspeção** do relevo e **palpação** da consistência.\n3. **Movimentação passiva** de cada articulação, variando a velocidade.\n4. Avaliar extensibilidade e passividade.\n5. Classificar: espasticidade, rigidez ou hipotonia.",
+        "banca": "Troca a classificação: canivete = espasticidade; cano de chumbo = rigidez."
+      }
     }
   ],
   "flashcards": [

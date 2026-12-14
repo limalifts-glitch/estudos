@@ -39,7 +39,12 @@
       "tags": [
         "exame prático",
         "sensibilidade"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Radicular L5:** faixa unilateral.\n- **Nível medular:** tudo abaixo de um nível.\n- **Brown-Séquard / tálamo:** hemicorpo.",
+        "zero": "1. Fibras **longas** adoecem primeiro.\n2. A perda começa nos pés, simétrica: **bota**.\n3. Depois as mãos: **luva**.\n4. = **polineuropatia** distal.",
+        "banca": "Troca polineuropatia por radiculopatia."
+      }
     },
     {
       "id": "q02",
@@ -72,7 +77,12 @@
       "tags": [
         "exame prático",
         "sensibilidade"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **512 Hz:** é para Weber e Rinne.\n- **Agulha / algodão / tubos:** dor, tato, temperatura.",
+        "zero": "1. Diapasão de **128 Hz**.\n2. Sobre **proeminências ósseas**.\n3. Do **distal** para o proximal.\n4. Se sente no hálux, o resto está normal.",
+        "banca": "Troca **128 ↔ 512 Hz**."
+      }
     },
     {
       "id": "q03",
@@ -105,7 +115,12 @@
       "tags": [
         "exame prático",
         "sensibilidade"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Dorsal e plantar:** a pressão entrega a direção.\n- **Paciente move / olhos abertos:** não testa propriocepção.\n- **Diapasão:** vibração.",
+        "zero": "1. Segure o hálux pelas **faces laterais**.\n2. Movimentos **pequenos**.\n3. Paciente de **olhos fechados** diz \"para cima\" ou \"para baixo\".",
+        "banca": "Troca laterais ↔ dorsal e plantar."
+      }
     },
     {
       "id": "q04",
@@ -138,7 +153,12 @@
       "tags": [
         "exame prático",
         "padrões"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **(a)/(c)** lados trocados.\n- **(d)** hemissecção não é total.\n- **(e)** capa é siringomielia.",
+        "zero": "1. Coluna posterior e corticoespinal cruzam **acima** (no tronco): déficit **do mesmo lado**.\n2. Espinotalâmico cruza **na medula**: dor e temperatura do **outro lado**.\n3. = **Brown-Séquard**.",
+        "banca": "Troca os lados da dor e da propriocepção."
+      }
     },
     {
       "id": "q05",
@@ -171,7 +191,12 @@
       "tags": [
         "exame prático",
         "córtex"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Cerebelo:** não dá extinção.\n- **Parietal esquerda:** extinguiria o lado direito.\n- **Cordão / nervo esquerdo:** não sentiria o lado esquerdo isolado.",
+        "zero": "1. Sente cada lado sozinho.\n2. Juntos, ignora o **esquerdo** (extinção).\n3. O lado ignorado é o **contralateral** à lesão.\n4. = parietal **direito**.",
+        "banca": "Troca o lado da lesão."
+      }
     }
   ],
   "flashcards": [

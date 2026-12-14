@@ -41,7 +41,12 @@
         "banco de questões",
         "palavra trocada"
       ],
-      "referencia": "Prova P2 de SAI 145"
+      "referencia": "Prova P2 de SAI 145",
+      "duvidas": {
+        "erradas": "- **MEEM:** global.\n- **Cópia / relógio:** visuoconstrução e executivo.\n- **Provérbios:** abstração.",
+        "zero": "1. Repetir uma sequência de dígitos na ordem direta.\n2. Mede quanto o paciente segura na mente: **atenção**.",
+        "banca": "Troca dígitos (atenção) ↔ provérbios (abstração)."
+      }
     },
     {
       "id": "b02",
@@ -77,7 +82,12 @@
         "banco de questões",
         "palavra trocada"
       ],
-      "referencia": "Prova P2 de SAI 146"
+      "referencia": "Prova P2 de SAI 146",
+      "duvidas": {
+        "erradas": "- **MEEM / relógio / cópia:** outras funções.\n- **Digit span:** atenção.",
+        "zero": "1. Interpretar um provérbio exige sair do literal.\n2. = **abstração**.\n3. Lesão frontal: interpretação literal.",
+        "banca": "É a mesma questão com a palavra trocada."
+      }
     },
     {
       "id": "b03",
@@ -89,43 +99,78 @@
           "tipo": "certo_errado",
           "enunciado": "Na maioria das pessoas, o hemisfério dominante para a linguagem é o direito.",
           "resposta": false,
-          "explicacao": "É o **esquerdo**."
+          "explicacao": "É o **esquerdo**.",
+          "duvidas": {
+            "erradas": "**Errado.** O hemisfério dominante para a linguagem é o **esquerdo** na maioria.",
+            "zero": "1. Mais de 90% dos destros e boa parte dos canhotos: linguagem à esquerda.",
+            "banca": "Troca esquerdo ↔ direito."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A afasia de Wernicke localiza-se mais no lobo temporal não dominante.",
           "resposta": false,
-          "explicacao": "Temporal **dominante** (esquerdo)."
+          "explicacao": "Temporal **dominante** (esquerdo).",
+          "duvidas": {
+            "erradas": "**Errado.** Wernicke fica no temporal **dominante** (esquerdo).",
+            "zero": "1. As áreas de linguagem ficam no hemisfério dominante.",
+            "banca": "Troca dominante ↔ não dominante."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Na afasia de Broca a fluência verbal está diminuída.",
           "resposta": true,
-          "explicacao": "Gabarito de 2021."
+          "explicacao": "Gabarito de 2021.",
+          "duvidas": {
+            "erradas": "**Certo.** Na afasia de Broca a fluência está **diminuída**.",
+            "zero": "1. Broca = produção da fala.\n2. Lesada: fala pouca e com esforço.",
+            "banca": "Troca diminuída ↔ aumentada."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Na afasia de Broca a fluência verbal está aumentada.",
           "resposta": false,
-          "explicacao": "Palavra trocada."
+          "explicacao": "Palavra trocada.",
+          "duvidas": {
+            "erradas": "**Errado.** Na Broca a fluência está **diminuída**.",
+            "zero": "1. Fluente é a de Wernicke.",
+            "banca": "É a troca."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Na afasia de Wernicke há dificuldade de compreensão verbal.",
           "resposta": true,
-          "explicacao": "Gabarito da outra versão."
+          "explicacao": "Gabarito da outra versão.",
+          "duvidas": {
+            "erradas": "**Certo.** Na afasia de Wernicke há dificuldade de **compreensão**.",
+            "zero": "1. Wernicke = compreensão.",
+            "banca": "Atribui a dificuldade de compreensão a Broca."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A alexia é uma alteração da linguagem escrita.",
           "resposta": true,
-          "explicacao": "Também verdadeira; a banca marcou outra alternativa como gabarito."
+          "explicacao": "Também verdadeira; a banca marcou outra alternativa como gabarito.",
+          "duvidas": {
+            "erradas": "**Certo.** Alexia é alteração da linguagem **escrita** (leitura).",
+            "zero": "1. A = sem; lexia = leitura.",
+            "banca": "Confunde com agrafia (escrita)."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "A disartria é uma alteração da linguagem.",
           "resposta": false,
-          "explicacao": "É da **articulação** da fala."
+          "explicacao": "É da **articulação** da fala.",
+          "duvidas": {
+            "erradas": "**Errado.** Disartria é alteração da **articulação**, não da linguagem.",
+            "zero": "1. Linguagem = formular e entender.\n2. Disartria = músculos da fala.\n3. O disártrico fala certo, mas articula mal.",
+            "banca": "Confunde disartria com afasia."
+          }
         }
       ],
       "rotulo": "Julgue as afirmações",
@@ -169,7 +214,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Provas P2 de SAI 147 e 2022"
+      "referencia": "Provas P2 de SAI 147 e 2022",
+      "duvidas": {
+        "erradas": "Occipital, parietal, tronco e temporal não explicam desinibição e falha de planejamento.",
+        "zero": "1. Desinibição, comportamento inadequado.\n2. Dificuldade de planejar.\n3. Fala cada vez mais pobre.\n4. = lobo **frontal**.",
+        "banca": "Troca frontal ↔ temporal."
+      }
     },
     {
       "id": "b05",
@@ -203,7 +253,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 2022"
+      "referencia": "Prova P2 de SAI 2022",
+      "duvidas": {
+        "erradas": "- **Anosognosia:** não percebe o déficit.\n- **Disartria:** articulação.\n- **Prosopagnosia:** rostos.\n- **Hemianopsia:** campo visual.",
+        "zero": "1. Não faz o ato sob comando, mas faz espontaneamente.\n2. Sem déficit motor ou sensitivo.\n3. = **apraxia** ideomotora.",
+        "banca": "Troca apraxia ↔ agnosia."
+      }
     },
     {
       "id": "b06",
@@ -237,7 +292,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 155"
+      "referencia": "Prova P2 de SAI 155",
+      "duvidas": {
+        "erradas": "- **Afasia:** linguagem.\n- **Agnosia:** reconhecimento.\n- **Executiva:** planejamento.\n- **Anosognosia:** não perceber o déficit.",
+        "zero": "1. Não consegue **copiar um desenho**.\n2. Sem déficit primário.\n3. = apraxia **construtiva** (parietal, mais à direita).",
+        "banca": "Chama de agnosia."
+      }
     },
     {
       "id": "b07",
@@ -271,7 +331,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 155"
+      "referencia": "Prova P2 de SAI 155",
+      "duvidas": {
+        "erradas": "- **Estereognosia:** é a função **normal**.\n- **Temporal / occipital / ipsilateral:** local errado.",
+        "zero": "1. Sente, mas não reconhece pelo tato: **astereognosia**.\n2. Córtex associativo **parietal**.\n3. Do lado **oposto** à mão.",
+        "banca": "Troca ipsilateral ↔ contralateral."
+      }
     },
     {
       "id": "b08",
@@ -301,7 +366,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 154"
+      "referencia": "Prova P2 de SAI 154",
+      "duvidas": {
+        "erradas": "Frontal, temporal e occipital não são a sede da heminegligência.",
+        "zero": "1. Ignora metade do espaço.\n2. Não reconhece o déficit.\n3. = **parietal** não dominante (direito).",
+        "banca": "Troca parietal ↔ occipital."
+      }
     },
     {
       "id": "b09",
@@ -331,7 +401,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Provas P2 de SAI 154 e 156"
+      "referencia": "Provas P2 de SAI 154 e 156",
+      "duvidas": {
+        "erradas": "- **Alexia:** leitura.\n- **Anosognosia:** não perceber o déficit.\n- **Apraxia:** gesto.",
+        "zero": "1. Vê e descreve, mas **não reconhece rostos**.\n2. = **prosopagnosia** (giro fusiforme).",
+        "banca": "Troca prosopagnosia ↔ anosognosia."
+      }
     },
     {
       "id": "b10",
@@ -365,7 +440,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 151"
+      "referencia": "Prova P2 de SAI 151",
+      "duvidas": {
+        "erradas": "Tronco, temporal, frontal e parietal não são a sede do reconhecimento visual.",
+        "zero": "1. Enxerga, mas não reconhece pela **visão**.\n2. Reconhece pelo tato e som.\n3. = **agnosia visual** (córtex occipital associativo).",
+        "banca": "Coloca no lobo parietal."
+      }
     }
   ],
   "flashcards": []

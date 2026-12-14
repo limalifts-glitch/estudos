@@ -39,7 +39,12 @@
       "tags": [
         "exame prático",
         "tremor"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Essencial:** postural/ação, bilateral.\n- **Cerebelar:** intenção.\n- **Hipertireoidismo:** fino, postural.\n- **Asterixis:** queda das mãos.",
+        "zero": "1. Tremor de **repouso**, ~5 Hz.\n2. **Some com a ação**.\n3. Assimétrico (\"rolar pílulas\").\n4. = **Parkinson**.",
+        "banca": "Troca **repouso ↔ ação** (Parkinson × essencial)."
+      }
     },
     {
       "id": "q02",
@@ -72,7 +77,12 @@
       "tags": [
         "exame prático",
         "involuntários"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Intenção:** cerebelar.\n- **Coreia:** movimentos dançantes.\n- **Mioclonia:** abalos positivos.\n- **Essencial:** tremor regular.",
+        "zero": "1. Braços estendidos, punhos em dorsiflexão.\n2. As mãos \"caem\" e voltam, irregular.\n3. É perda momentânea do tônus.\n4. = **asterixis** (encefalopatia hepática).",
+        "banca": "Chama asterixis de tremor."
+      }
     },
     {
       "id": "q03",
@@ -105,7 +115,12 @@
       "tags": [
         "exame prático",
         "involuntários"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Subtalâmico esquerdo:** daria balismo à **direita**.\n- **Cerebelo / putâmen / tálamo:** outros quadros.",
+        "zero": "1. Movimentos amplos de arremesso = **hemibalismo**.\n2. Lesão do **núcleo subtalâmico**.\n3. Do lado **oposto** (contralateral).\n4. Balismo à esquerda = subtalâmico **direito**.",
+        "banca": "Coloca a lesão do mesmo lado."
+      }
     },
     {
       "id": "q04",
@@ -138,7 +153,12 @@
       "tags": [
         "exame prático",
         "involuntários"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Tiques:** repetitivos, suprimíveis.\n- **Distonia:** posturas sustentadas.\n- **Mioclonia / atetose:** outros movimentos.",
+        "zero": "1. Criança, semanas após **faringite**.\n2. Movimentos rápidos, irregulares, que migram.\n3. Somem no sono.\n4. = **coreia de Sydenham** (febre reumática).",
+        "banca": "Troca coreia por tiques."
+      }
     },
     {
       "id": "q05",
@@ -171,7 +191,12 @@
       "tags": [
         "exame prático",
         "involuntários"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **NMS:** dá espasticidade, não fasciculação.\n- **Cerebelo / miopatia:** não fasciculam.\n- **Sempre normal:** com fraqueza e atrofia, não.",
+        "zero": "1. Feixes musculares contraem sozinhos, sem mover a articulação.\n2. São **fasciculações**.\n3. Unidades motoras desnervadas disparando.\n4. = lesão de **NMI**.",
+        "banca": "Liga fasciculações ao NMS."
+      }
     }
   ],
   "flashcards": [

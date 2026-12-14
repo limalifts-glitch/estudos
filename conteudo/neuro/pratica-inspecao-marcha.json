@@ -41,7 +41,12 @@
       "tags": [
         "exame prático",
         "marcha"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Ceifante:** membro **estendido** que circunda (piramidal).\n- **Talonante:** bate o **calcanhar** (cordão posterior).\n- **Anserina:** bamboleio (miopatia).\n- **Ebriosa:** cerebelar.",
+        "zero": "1. O pé não sobe (fraqueza do tibial anterior): **pé caído**.\n2. Para não tropeçar, o paciente **eleva o joelho**.\n3. A ponta toca o chão primeiro.\n4. = marcha **escarvante** (fibular comum ou L5).",
+        "banca": "Troca **escarvante ↔ talonante**."
+      }
     },
     {
       "id": "q02",
@@ -75,7 +80,12 @@
       "tags": [
         "exame prático",
         "marcha"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Cerebelo:** não piora tanto ao fechar os olhos.\n- **Piramidal / núcleos da base / fibular:** outras marchas.",
+        "zero": "1. Bate o calcanhar e olha para os pés: **talonante**.\n2. Piora muito sem a visão.\n3. A visão compensava a **propriocepção** perdida.\n4. = **cordão posterior** (ataxia sensitiva).",
+        "banca": "Troca **cordão posterior ↔ cerebelo**."
+      }
     },
     {
       "id": "q03",
@@ -108,7 +118,12 @@
       "tags": [
         "exame prático",
         "marcha"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Tesoura:** paraparesia espástica (pernas cruzando).\n- **Festinante:** Parkinson.\n- **Anserina / estrela:** miopatia, vestibular.",
+        "zero": "1. Espasticidade piramidal é **eletiva**.\n2. Braço: predominam os **flexores** (fletido junto ao tronco).\n3. Perna: predominam os **extensores** (estendida).\n4. A perna estendida circunda: **ceifante** + atitude de **Wernicke-Mann**.",
+        "banca": "Troca **ceifante ↔ tesoura**."
+      }
     },
     {
       "id": "q04",
@@ -141,7 +156,12 @@
       "tags": [
         "exame prático",
         "fala"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Vago:** voz anasalada.\n- **Broca:** afasia, não disartria.\n- **Parkinson:** fala baixa e monótona.\n- **Hipoglosso:** articulação de consoantes linguais.",
+        "zero": "1. Fala **escandida**: sílabas separadas, ritmo irregular.\n2. É disartria **atáxica**.\n3. = **cerebelo** (tríade de Charcot da EM).",
+        "banca": "Troca **escandida (cerebelar) ↔ hipofônica (Parkinson)**."
+      }
     },
     {
       "id": "q05",
@@ -152,7 +172,11 @@
       "tags": [
         "exame prático",
         "marcha"
-      ]
+      ],
+      "duvidas": {
+        "zero": "1. Observe a marcha espontânea: base, passos, braços, postura.\n2. Ida, volta e **meia-volta**.\n3. **Ponta dos pés** (S1) e **calcanhares** (L4–L5).\n4. **Tandem** (pé ante pé).\n5. **Olhos fechados** e, se possível, escada.",
+        "banca": "Troca as raízes: pontas = **S1**, calcanhares = **L4–L5**."
+      }
     }
   ],
   "flashcards": [

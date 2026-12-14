@@ -39,7 +39,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 145"
+      "referencia": "Prova P2 de SAI 145",
+      "duvidas": {
+        "erradas": "- **Cortical / mononeurite / plexo:** não dão padrão cruzado.\n- **Medula à esquerda:** a fraqueza seria à esquerda.",
+        "zero": "1. Fraqueza + perda profunda = lado da lesão.\n2. Estão à **direita**.\n3. = Brown-Séquard **direito**.",
+        "banca": "Troca o lado."
+      }
     },
     {
       "id": "b02",
@@ -73,7 +78,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 145"
+      "referencia": "Prova P2 de SAI 145",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; são corretas: nível medular, dermátomos = raiz, tálamo = dimidiado contralateral, córtex = estereognosia.",
+        "zero": "1. Sensibilidade profunda sobe nos **cordões posteriores**.\n2. A síndrome **anterior** poupa vibração e propriocepção.",
+        "banca": "Troca **posterior ↔ anterior**."
+      }
     },
     {
       "id": "b03",
@@ -108,7 +118,12 @@
         "banco de questões",
         "palavra trocada"
       ],
-      "referencia": "Provas P2 de SAI 146, 147 e 2022"
+      "referencia": "Provas P2 de SAI 146, 147 e 2022",
+      "duvidas": {
+        "erradas": "- **T4:** nível do mamilo.\n- **Corno anterior:** motor.\n- **Direita:** a profunda perdida está à **esquerda**.",
+        "zero": "1. Profunda perdida à **esquerda** = lado da lesão.\n2. Nível no **umbigo** = **T10**.\n3. = hemissecção esquerda, T10.",
+        "banca": "Troca lado e nível (mamilo T4 ↔ umbigo T10)."
+      }
     },
     {
       "id": "b04",
@@ -142,7 +157,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 146"
+      "referencia": "Prova P2 de SAI 146",
+      "duvidas": {
+        "erradas": "- **(a)** corno anterior é **motor**.\n- **(b)** invertido: hiper-reflexia é **medular**, arreflexia é **radicular**.\n- **(e)** dor cruza **na medula**.",
+        "zero": "1. Dermátomo da **raiz da coxa** (virilha) = **L1**.\n2. Nível sensitivo ali = lesão em L1.",
+        "banca": "Inverte medular ↔ radicular nos reflexos."
+      }
     },
     {
       "id": "b05",
@@ -176,7 +196,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 147"
+      "referencia": "Prova P2 de SAI 147",
+      "duvidas": {
+        "erradas": "- **(b)** colunas posteriores = **profunda**.\n- **(d)** ELA é **motora**.\n- **(e)** mamilo = **T4**.",
+        "zero": "1. **Nível sensitivo** e **choque espinal** = sinais de síndrome medular.\n2. Pedem investigação urgente.",
+        "banca": "Diz que mamilo = C4."
+      }
     },
     {
       "id": "b06",
@@ -211,7 +236,12 @@
         "banco de questões",
         "palavra trocada"
       ],
-      "referencia": "Provas P2 de SAI 155 (e 154, 156 com xifoide)"
+      "referencia": "Provas P2 de SAI 155 (e 154, 156 com xifoide)",
+      "duvidas": {
+        "erradas": "- **T2:** acima do mamilo.\n- **T6:** xifoide.\n- **T10:** umbigo.\n- **T12:** abaixo do umbigo.",
+        "zero": "1. Referências: mamilo **T4**, xifoide **T6**, umbigo **T10**.\n2. Preservado dos mamilos para cima = **T4**.",
+        "banca": "Troca mamilo (T4) ↔ xifoide (T6)."
+      }
     },
     {
       "id": "b07",
@@ -242,7 +272,12 @@
         "banco de questões",
         "palavra trocada"
       ],
-      "referencia": "Provas P2 de SAI 154 e 156"
+      "referencia": "Provas P2 de SAI 154 e 156",
+      "duvidas": {
+        "erradas": "- **T4:** mamilo.\n- **T8:** entre xifoide e umbigo.\n- **T10:** umbigo.",
+        "zero": "1. **Apêndice xifoide = T6**.",
+        "banca": "Troca xifoide (T6) ↔ mamilo (T4)."
+      }
     },
     {
       "id": "b08",
@@ -276,7 +311,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Provas P2 de SAI 155 e 156"
+      "referencia": "Provas P2 de SAI 155 e 156",
+      "duvidas": {
+        "erradas": "- **Cordonal posterior:** perde a profunda.\n- **Brown-Séquard:** cruzado.\n- **Canal central:** em xale.\n- **Transecção:** perde tudo.",
+        "zero": "1. Fraqueza + perda de dor e temperatura **bilateral**.\n2. Vibração e propriocepção **preservadas**.\n3. = síndrome **anterior** (artéria espinal anterior).",
+        "banca": "Troca anterior ↔ posterior."
+      }
     },
     {
       "id": "b09",
@@ -310,7 +350,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 151"
+      "referencia": "Prova P2 de SAI 151",
+      "duvidas": {
+        "erradas": "- **Cordonal posterior:** perde a profunda.\n- **Cauda equina / epicone:** raízes, sela.\n- **Hemissecção:** cruzado.",
+        "zero": "1. Perde **só** dor e temperatura, em faixa (xale).\n2. Profunda preservada.\n3. = **siringomielia**.",
+        "banca": "Troca siringomielia ↔ cordonal posterior."
+      }
     },
     {
       "id": "b10",
@@ -340,7 +385,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 151"
+      "referencia": "Prova P2 de SAI 151",
+      "duvidas": {
+        "erradas": "- **Mamilo:** T4.\n- **Pênis:** sacral.\n- **Joelho:** L3–L4.",
+        "zero": "1. **T10 = umbigo**.",
+        "banca": "Troca umbigo ↔ mamilo."
+      }
     },
     {
       "id": "b11",
@@ -374,7 +424,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 151"
+      "referencia": "Prova P2 de SAI 151",
+      "duvidas": {
+        "erradas": "Dor e temperatura são do **espinotalâmico** (anterolateral).",
+        "zero": "1. Cordões posteriores = **vibração e propriocepção**.",
+        "banca": "Coloca dor nos cordões posteriores."
+      }
     },
     {
       "id": "b12",
@@ -405,7 +460,12 @@
         "banco de questões",
         "palavra trocada"
       ],
-      "referencia": "Provas P2 de SAI 154 e 156"
+      "referencia": "Provas P2 de SAI 154 e 156",
+      "duvidas": {
+        "erradas": "- **(a)** lados invertidos.\n- **(c)/(d)** não é bilateral.",
+        "zero": "1. Dor e temperatura: **contralaterais** (cruzam na medula).\n2. Profunda e força: **ipsilaterais** (cruzam acima).",
+        "banca": "Inverte os lados."
+      }
     }
   ],
   "flashcards": []

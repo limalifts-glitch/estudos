@@ -7,7 +7,7 @@
   "fonte": "Resumo \"Função cortical superior\" (aula + Duus)",
   "criadoEm": "2026-11-28",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **Wernicke:** fluente, compreensão ruim.\n- **Condução:** repetição ruim.\n- **Aprosodia:** hemisfério direito.", "zero": "1. **Não fluente**, com esforço.\n2. **Compreende**.\n3. Percebe e se frustra.\n4. = **Broca** (áreas 44 e 45).", "banca": "Troca Broca ↔ Wernicke."},
       "id": "q01",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -20,7 +20,7 @@
         { "texto": "Aprosodia", "correta": false, "comentario": "Perda da melodia da fala, por lesão do hemisfério **direito**." }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **Frontal inferior:** Broca.\n- **Fascículo arqueado:** condução.\n- **Angular não dominante:** outro quadro.", "zero": "1. Fluente, com jargão.\n2. Não entende e não percebe.\n3. = **Wernicke**, temporal superior posterior **dominante** (área 22).", "banca": "Coloca Wernicke no hemisfério não dominante."},
       "id": "q02",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -34,7 +34,7 @@
       ],
       "explicacao": "Na afasia de **Wernicke** a fluência está preservada, mas a **compreensão** está alterada; a fala fica vazia, com parafasias e neologismos (jargão), e o paciente costuma não perceber o déficit (anosognosia)."
     },
-    {
+    { "duvidas": {"erradas": "- **Broca / Wernicke:** fluência ou compreensão alteradas.\n- **Corpo caloso:** outras síndromes.", "zero": "1. O **fascículo arqueado** liga Wernicke a Broca.\n2. Lesado: entende e fala, mas **não repete**.", "banca": "Troca repetição ↔ nomeação."},
       "id": "q03",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -48,7 +48,7 @@
       ],
       "explicacao": "O **fascículo arqueado** liga Wernicke (compreensão) a Broca (produção). Com ele lesado, o paciente entende e fala, mas não consegue **repetir** o que ouve, e faz parafasias fonêmicas."
     },
-    {
+    { "duvidas": {"erradas": "- **Fonêmica:** troca sons dentro da palavra.\n- **Circunlóquio:** descreve sem nomear.\n- **Neologismo:** palavra inventada.", "zero": "1. Trocou uma palavra por outra **do mesmo grupo de sentido** (fruta por fruta).\n2. = parafasia **semântica**.", "banca": "Troca semântica ↔ fonêmica."},
       "id": "q04",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -61,7 +61,7 @@
         { "texto": "Neologismo", "correta": false, "comentario": "Palavra inventada, sem sentido." }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **Parietal esquerda:** apraxia.\n- **Occipital:** quem tem hemianopsia **percebe** e compensa.\n- **Frontal bilateral:** comportamento.", "zero": "1. Ignora o lado **esquerdo** do mundo e do corpo.\n2. Não percebe a própria fraqueza (**anosognosia**).\n3. = parietal **direito** (não dominante).", "banca": "Troca heminegligência ↔ hemianopsia."},
       "id": "q05",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -74,7 +74,7 @@
         { "texto": "Frontal bilateral", "correta": false }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **Ideativa:** não sabe o que fazer com o objeto.\n- **Construcional:** não copia desenhos.\n- **Agnosia visual:** não reconhece o objeto.", "zero": "1. Entende a ordem, mas não faz o gesto **sob comando**.\n2. Faz **espontaneamente**.\n3. = apraxia **ideomotora** (parietal dominante).", "banca": "Troca ideomotora ↔ ideativa."},
       "id": "q06",
       "tipo": "multipla",
       "dificuldade": "dificil",
@@ -87,7 +87,7 @@
         { "texto": "Agnosia visual", "correta": false }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **Nomeação:** linguagem.\n- **Estereognosia:** sensibilidade cortical.\n- **Orientação:** atenção e memória.", "zero": "1. Funções **executivas** = planejar, alternar, inibir.\n2. **Teste de trilhas** (1-A-2-B...) exige alternar regras.", "banca": "Troca trilhas (executiva) ↔ dígitos (atenção)."},
       "id": "q07",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -109,7 +109,7 @@
       "tags": ["demências", "memória"],
       "caso": "Mulher de 78 anos: a filha conta que há 2 anos ela repete perguntas, esquece recados e remédios, e recentemente se perdeu voltando da padaria. Ela nega problemas. MEEM 21 (8 anos de escolaridade).",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "- **Frontotemporal:** começa com comportamento.\n- **Envelhecimento normal:** não atrapalha a rotina.\n- **Vascular:** em degraus, com sinais focais.", "zero": "1. Começa pela **memória recente**.\n2. Progride devagar (2 anos).\n3. Desorientação espacial.\n4. A paciente nega o problema.\n5. = **Alzheimer**.", "banca": "Troca Alzheimer ↔ frontotemporal."},
           "tipo": "multipla",
           "enunciado": "A hipótese mais provável é:",
           "alternativas": [
@@ -120,19 +120,19 @@
           ],
           "explicacao": "Alzheimer: demência mais prevalente; começa pela **memória recente** (episódica) e evolui com desorientação espacial, linguagem, funções executivas e visuoespaciais."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** O MEEM depende da escolaridade e avalia pouco o executivo; o **MoCA** é mais sensível no comprometimento leve.", "zero": "1. MEEM: rápido, mas grosseiro.\n2. MoCA: inclui funções executivas.", "banca": "Diz que o MEEM independe da escolaridade."},
           "tipo": "certo_errado",
           "enunciado": "O MEEM é influenciado pela escolaridade e avalia pouco as funções executivas; o MoCA é mais sensível para o comprometimento cognitivo leve.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** É essencial ouvir um **acompanhante** que convive com o paciente.", "zero": "1. Quem tem demência muitas vezes não percebe o déficit.\n2. O familiar conta o que mudou.", "banca": "Diz que basta o relato do paciente."},
           "tipo": "certo_errado",
           "enunciado": "Na anamnese de queixas cognitivas, é essencial ouvir um acompanhante que convive com o paciente.",
           "resposta": true
         }
       ]
     },
-    {
+    { "duvidas": {"erradas": "Hipocampo, corpos mamilares, núcleo anterior do tálamo e cíngulo **fazem parte** do circuito.", "zero": "1. Papez: hipocampo → fórnix → corpos mamilares → tálamo anterior → cíngulo → para-hipocampal.\n2. É límbico (memória e emoção).\n3. O **núcleo caudado** é dos núcleos da base.", "banca": "Coloca o caudado no circuito."},
       "id": "q09",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -147,7 +147,7 @@
       ],
       "explicacao": "O núcleo caudado faz parte dos **núcleos da base** (motricidade automática). O circuito de Papez é límbico: hipocampo → fórnix → corpos mamilares → núcleo anterior do tálamo → cíngulo → giro para-hipocampal."
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** Avalia-se a **atenção primeiro**; se estiver ruim (delirium), os outros testes ficam prejudicados.", "zero": "1. Sem atenção, o paciente erra tudo.\n2. Testes: dígitos, \"mundo\" ao contrário, dias da semana ao contrário.", "banca": "Diz que a atenção é avaliada por último."},
       "id": "q10",
       "tipo": "certo_errado",
       "dificuldade": "facil",

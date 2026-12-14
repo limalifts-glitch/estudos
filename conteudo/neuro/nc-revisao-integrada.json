@@ -7,7 +7,7 @@
   "fonte": "Síntese dos resumos de NC e banco de questões de NC",
   "criadoEm": "2026-11-28",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "As outras combinações trocam funções ou riscos.", "zero": "1. **V**: sensibilidade da face → risco à pele e mucosas.\n2. **VIII**: meato acústico interno → **queda**.\n3. **VII**: lágrima e mímica → comunicação.\n4. **IX**: sensibilidade da língua e faringe → **aspiração**.", "banca": "Troca VII ↔ VIII no meato acústico (os dois passam por ele)."},
       "id": "b02",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -23,7 +23,7 @@
       "explicacao": "- **V:** sensibilidade da face → sem dor/tato, risco de lesões de pele, córnea e mucosas\n- **VIII:** atravessa o meato acústico interno → vestibular: **risco de queda**\n- **VII:** lágrimas (nervo intermédio) → mímica e articulação: comunicação prejudicada\n- **IX:** sensibilidade da língua/faringe → **engasgo e aspiração**",
       "referencia": "Banco de questões de NC"
     },
-    {
+    { "duvidas": {"erradas": "As outras distribuem os núcleos de forma errada.", "zero": "1. **Mesencéfalo: III e IV** (2).\n2. **Ponte: V, VI, VII e VIII** (4).\n3. **Bulbo: IX, X, XI e XII** (4).\n4. I e II não são do tronco.", "banca": "Coloca o VI no mesencéfalo."},
       "id": "q01",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -37,7 +37,7 @@
       ],
       "explicacao": "Regra prática: **2 no mesencéfalo (III, IV), 4 na ponte (V–VIII), 4 no bulbo (IX–XII)**. I e II não são nervos do tronco. O V tem núcleos que se estendem do mesencéfalo até a medula cervical, e o VIII fica na junção bulbopontina."
     },
-    {
+    { "duvidas": {"erradas": "- **V3:** sai direto pelo forame oval.\n- **II / VII / VIII:** fora do seio.", "zero": "1. Parede lateral do seio cavernoso: **III, IV, V1, V2**.\n2. Livre, junto da carótida: **VI**.\n3. O VI é o primeiro a sofrer.", "banca": "Inclui o V3 no seio cavernoso."},
       "id": "q02",
       "tipo": "multipla",
       "dificuldade": "dificil",
@@ -59,7 +59,7 @@
       "tags": ["localização", "tronco encefálico"],
       "caso": "Paciente com **paralisia facial periférica e paralisia do VI à esquerda**, com **hemiparesia direita**.",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "- **Cápsula:** não lesa nervo craniano periférico.\n- **Mesencéfalo:** III.\n- **Bulbo:** XII.", "zero": "1. **Síndrome alterna**: nervo craniano do lado da lesão + hemiparesia do outro.\n2. VI e VII à esquerda = **ponte esquerda**.\n3. Hemiparesia direita (via piramidal cruza abaixo).", "banca": "Troca o nível pelo nervo (III = mesencéfalo, VI/VII = ponte)."},
           "tipo": "multipla",
           "enunciado": "Onde está a lesão?",
           "alternativas": [

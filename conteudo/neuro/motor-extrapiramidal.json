@@ -15,7 +15,7 @@
       "tags": ["parkinsonismo", "Parkinson"],
       "caso": "Homem de 69 anos, destro, com dificuldade progressiva para escrever com a mão direita (letra cada vez menor). A família o acha \"travado\" ao andar. Há anos tem **constipação** e **sono agitado, com pesadelos vívidos**. Ao exame: movimentos lentos à direita, rigidez discreta com **roda denteada** à direita, **tremor de repouso** em prono-supinação na mão direita. Força grau 5, reflexos simétricos, plantar flexor.",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "- **Piramidal:** fraqueza, hiper-reflexia, Babinski.\n- **Cerebelar:** tremor de **intenção**.\n- **Essencial:** postural e simétrico, sem bradicinesia.", "zero": "1. Lentidão + rigidez em roda denteada + tremor de repouso.\n2. = **síndrome parkinsoniana**.\n3. Bradicinesia é obrigatória.", "banca": "Troca repouso ↔ intenção."},
           "tipo": "multipla",
           "enunciado": "O diagnóstico sindrômico é:",
           "alternativas": [
@@ -26,12 +26,12 @@
           ],
           "explicacao": "**Síndrome parkinsoniana = bradicinesia (obrigatória) + pelo menos 1 de: rigidez, tremor de repouso, instabilidade postural.**"
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Constipação, distúrbio do sono REM e hiposmia podem vir **anos antes** do tremor.", "zero": "1. A doença começa no intestino, no bulbo olfatório e no tronco.\n2. Só depois chega à substância negra.", "banca": "Diz que são sintomas tardios."},
           "tipo": "certo_errado",
           "enunciado": "Constipação, transtorno comportamental do sono REM e hiposmia podem preceder em anos os sintomas motores da doença de Parkinson.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "- **Quedas precoces / disautonomia grave / oftalmoparesia vertical:** são **sinais de alerta** para parkinsonismo atípico.", "zero": "1. Parkinson idiopático começa **assimétrico**.\n2. Responde **bem à levodopa**.", "banca": "Coloca quedas precoces como típicas do Parkinson."},
           "tipo": "multipla",
           "enunciado": "Qual dado mais apoia a doença de Parkinson idiopática (e não um parkinsonismo atípico)?",
           "alternativas": [
@@ -41,7 +41,7 @@
             { "texto": "Oftalmoparesia vertical para baixo", "correta": false, "comentario": "Sugere paralisia supranuclear progressiva." }
           ]
         },
-        {
+        { "duvidas": {"erradas": "- **Ataxia / distonia / fraqueza:** não explicam a letra que diminui.", "zero": "1. Micrografia = letra que **diminui** ao escrever.\n2. É o decremento da amplitude.\n3. = **bradicinesia**.", "banca": "Atribui a micrografia à rigidez ou ao tremor."},
           "tipo": "multipla",
           "enunciado": "A micrografia observada é manifestação de:",
           "alternativas": [
@@ -53,7 +53,7 @@
         }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **Pull test:** instabilidade postural.\n- **Índex-nariz:** dismetria.\n- **Romberg:** equilíbrio.", "zero": "1. Bradicinesia é **decremento** em movimentos repetidos.\n2. **Finger tapping**: velocidade e amplitude caem.", "banca": "Troca finger tapping ↔ pull test."},
       "id": "q02",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -67,7 +67,7 @@
       ],
       "explicacao": "Bradicinesia não é só lentidão: é **decremento progressivo** de velocidade e amplitude em movimentos repetidos (finger tapping, abrir e fechar a mão, bater o pé)."
     },
-    {
+    { "duvidas": {"erradas": "- **1 passo:** normal.\n- **Não se mover / inclinar:** não definem anormalidade.", "zero": "1. Puxa-se o paciente pelos ombros para trás.\n2. Até 1 passo é normal.\n3. **2 ou mais** passos (ou cair) = instabilidade postural.", "banca": "Troca 1 ↔ 2 passos."},
       "id": "q03",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -80,7 +80,7 @@
         { "texto": "Inclina o tronco para frente", "correta": false }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **MSA:** disautonomia, cerebelo, \"cruz\" na ponte.\n- **Lewy:** demência e alucinações precoces.\n- **Corticobasal:** muito assimétrico, apraxia, mão alienígena.", "zero": "1. Parkinsonismo **simétrico**.\n2. **Quedas precoces**.\n3. Não olha para **baixo** (oftalmoparesia vertical).\n4. \"Beija-flor\" na RM.\n5. = **paralisia supranuclear progressiva**.", "banca": "Troca PSP ↔ MSA."},
       "id": "q04",
       "tipo": "multipla",
       "dificuldade": "dificil",
@@ -101,7 +101,7 @@
       "tags": ["coreia", "Huntington"],
       "caso": "Homem de 55 anos com anos de apatia, depressão e um surto psicótico. Apresenta movimentos involuntários **rápidos, irregulares, erráticos e migratórios** em membros, pescoço e face, sem conseguir manter a língua protraída. Hipotonia de membros. Vários parentes adoeceram por volta dos 40–50 anos.",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "- **Tremor:** rítmico.\n- **Distonia:** posturas sustentadas.\n- **Mioclonia:** abalos em choque.", "zero": "1. Movimentos **rápidos, irregulares, que migram**.\n2. Não consegue manter a língua para fora.\n3. = **coreia**.", "banca": "Troca coreia ↔ mioclonia."},
           "tipo": "multipla",
           "enunciado": "O movimento descrito é:",
           "alternativas": [
@@ -111,7 +111,7 @@
             { "texto": "Mioclonia", "correta": false, "comentario": "Abalos em choque, de curtíssima duração." }
           ]
         },
-        {
+        { "duvidas": {"erradas": "- **Sydenham:** criança pós-estreptococo.\n- **Parkinson:** hipocinético.\n- **Wilson:** autossômica **recessiva**.", "zero": "1. Coreia + **demência** + **psiquiátrico**.\n2. Começa aos 30–50 anos.\n3. Vários parentes afetados = **autossômica dominante**.\n4. = **Huntington**.", "banca": "Troca dominante ↔ recessiva."},
           "tipo": "multipla",
           "enunciado": "A doença mais provável e sua herança:",
           "alternativas": [
@@ -122,14 +122,14 @@
           ],
           "explicacao": "**Huntington:** tríade **coreia + demência + alterações psiquiátricas**; atrofia dos neurônios estriatais da via indireta (núcleo caudado); início entre 30 e 50 anos. Tratamento sintomático com antidopaminérgicos."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** \"Sinal da ordenha\" e língua de camaleão são da **coreia**.", "zero": "1. O paciente não consegue manter uma contração.\n2. Aperta e solta a mão; a língua entra e sai.\n3. É a **impersistência motora**.", "banca": "Atribui esses sinais ao Parkinson."},
           "tipo": "certo_errado",
           "enunciado": "O \"sinal da ordenha\" (o paciente aperta e solta a mão do examinador ritmicamente) e a impersistência da língua (\"língua de camaleão\") são achados da coreia.",
           "resposta": true
         }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **Via direta predominando:** dá hipercinesia (coreia).\n- **Excesso de dopamina:** o oposto.\n- **Corticoespinal:** piramidal.", "zero": "1. Dopamina ativa a via **direta** (facilita movimento) e inibe a **indireta** (freia).\n2. Sem dopamina, a **indireta** domina.\n3. Resultado: pouco movimento (parkinsonismo).", "banca": "Troca direta ↔ indireta."},
       "id": "q06",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -142,7 +142,7 @@
         { "texto": "Lesão do trato corticoespinal", "correta": false }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **Cerebelo / cápsula / medula:** não dão balismo.", "zero": "1. Movimentos de arremesso = **hemibalismo/hemicoreia**.\n2. Lesão nos núcleos da base **contralaterais**.\n3. Hiperglicemia não cetótica lesa o putâmen: **estriatopatia diabética**.", "banca": "Coloca a lesão do mesmo lado."},
       "id": "q07",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -156,7 +156,7 @@
       ],
       "explicacao": "Hemibalismo/hemicoreia é **contralateral** à lesão nos núcleos da base (clássico: núcleo subtalâmico; também AVC e hiperglicemia)."
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** Parkinson: **repouso**, melhora com o movimento. Essencial: **postura e ação**, simétrico.", "zero": "1. Parkinson: 4–6 Hz, assimétrico, \"contar moedas\".\n2. Essencial: ao segurar o copo, melhora com álcool, familiar.", "banca": "Troca repouso ↔ ação."},
       "id": "q08",
       "tipo": "certo_errado",
       "dificuldade": "facil",

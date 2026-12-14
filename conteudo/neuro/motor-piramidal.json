@@ -7,7 +7,7 @@
   "fonte": "Resumos \"Sistema motor e síndrome piramidal\" e \"Semiologia neurológica 1ª prova\"",
   "criadoEm": "2026-11-28",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **NMS na liberação:** hipertonia, hiper-reflexia, Babinski.\n- **Núcleos da base / cerebelo:** sem atrofia nem fasciculações.", "zero": "1. NMI lesado: o músculo perde o nervo.\n2. **Hipotonia** e **arreflexia**.\n3. **Atrofia** acentuada.\n4. **Fasciculações**.", "banca": "Troca NMI ↔ NMS."},
       "id": "q01",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -29,13 +29,13 @@
       "tags": ["fase de choque", "NMS × NMI"],
       "caso": "Homem de 68 anos chega 2 horas após início súbito de hemiplegia esquerda. Ao exame: membros esquerdos **flácidos** e **reflexos abolidos** à esquerda.",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "**Errado.** Na **fase de choque** da lesão piramidal aguda há flacidez e arreflexia; a espasticidade vem semanas depois.", "zero": "1. Logo após o AVC, a medula fica \"atordoada\": **choque**.\n2. Tônus e reflexos caem.\n3. Semanas depois vem a **liberação**: espasticidade e hiper-reflexia.", "banca": "Usa flacidez aguda para excluir NMS."},
           "tipo": "certo_errado",
           "enunciado": "A flacidez e a arreflexia afastam lesão do neurônio motor superior.",
           "resposta": false,
           "explicacao": "Na **fase de choque** da lesão piramidal aguda há hipotonia e hipo/arreflexia. Semanas depois vem a **fase de liberação**: espasticidade, hiper-reflexia, clônus."
         },
-        {
+        { "duvidas": {"erradas": "- **Predomínio crural:** artéria cerebral **anterior**.\n- **Braquiofacial:** córtex da artéria cerebral **média**.\n- **Só a face:** não é o padrão capsular.", "zero": "1. Na **cápsula interna** as fibras passam juntas.\n2. Uma lesão pequena pega face, braço e perna.\n3. = hemiparesia **proporcionada**.", "banca": "Troca cápsula (proporcionada) ↔ córtex (desproporcionada)."},
           "tipo": "multipla",
           "enunciado": "Se a lesão estiver na cápsula interna, espera-se uma hemiparesia:",
           "alternativas": [
@@ -46,14 +46,14 @@
           ],
           "explicacao": "Na cápsula interna as fibras estão **compactadas**: uma lesão pequena pega tudo → hemiparesia **proporcionada**. No córtex as fibras estão espalhadas → **desproporcionada**."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Na lesão central, a fraqueza facial é da metade **inferior**, poupando a testa.", "zero": "1. A testa recebe inervação dos dois hemisférios.\n2. Lesão de um lado só não a paralisa.", "banca": "Diz que a testa também fica paralisada."},
           "tipo": "certo_errado",
           "enunciado": "Na face, espera-se fraqueza predominante na metade inferior, poupando a testa.",
           "resposta": true
         }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **ACM esquerda:** predomínio de **face e braço**.\n- **ACA direita:** perna **esquerda**.\n- **Basilar:** tronco, quadro bilateral.", "zero": "1. No homúnculo, a **perna** fica na face **medial** do hemisfério.\n2. Quem irriga a face medial é a **artéria cerebral anterior**.\n3. Perna direita = hemisfério **esquerdo**.", "banca": "Troca **ACA (perna) ↔ ACM (face e braço)**."},
       "id": "q03",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -67,7 +67,7 @@
       ],
       "explicacao": "No homúnculo motor, a **perna** fica na **face medial** do giro pré-central (artéria cerebral anterior); **face e braço** ficam na **face lateral** (artéria cerebral média)."
     },
-    {
+    { "duvidas": {"erradas": "- **Rigidez:** constante em todo o arco, sem depender da velocidade.\n- **Paratonia:** resistência que acompanha o movimento (frontal).\n- **Miotonia:** dificuldade de relaxar após contrair.", "zero": "1. Resistência grande no começo que **cede de repente**.\n2. Aumenta com a **velocidade**.\n3. = **espasticidade** (canivete), piramidal.", "banca": "Troca canivete ↔ roda denteada."},
       "id": "q04",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -80,7 +80,7 @@
         { "texto": "Miotonia", "correta": false }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **2:** não vence a gravidade.\n- **4:** vence resistência moderada.\n- **1:** só contração.", "zero": "1. Escala MRC de 0 a 5.\n2. **3** = vence a gravidade, mas nenhuma resistência.", "banca": "Troca grau 3 ↔ 4."},
       "id": "q05",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -94,7 +94,7 @@
       ],
       "fixarOrdem": true
     },
-    {
+    { "duvidas": {"erradas": "Barré, desvio pronador e Mingazzini **exigem colaboração**.", "zero": "1. Paciente rebaixado não colabora.\n2. Deitado, pernas fletidas, plantas apoiadas.\n3. Solta-se as pernas.\n4. O lado parético cai em **abdução**.", "banca": "Oferece uma manobra que precisa de colaboração."},
       "id": "q06",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -108,7 +108,7 @@
       ],
       "explicacao": "Com o paciente em decúbito dorsal, pernas fletidas e plantas apoiadas, o examinador solta as pernas: o lado parético cai em **abdução** da coxa e extensão da perna."
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** Na piramidal, profundos **aumentam** e superficiais **diminuem**; aparece o **Babinski**.", "zero": "1. Profundos: liberados pela perda do controle de cima.\n2. Superficiais: dependem da via piramidal, então somem.\n3. O plantar inverte: Babinski.", "banca": "Diz que os superficiais aumentam."},
       "id": "q07",
       "tipo": "certo_errado",
       "dificuldade": "medio",
@@ -117,7 +117,7 @@
       "resposta": true,
       "explicacao": "O reflexo cutâneo-plantar se inverte: em vez de flexão dos dedos, **extensão do hálux** (com ou sem leque dos dedos) = **sinal de Babinski**."
     },
-    {
+    { "duvidas": {"erradas": "- **Só mais amplo:** é **vivo**.\n- **Só com Jendrassik:** hipoativo.\n- **Abolido:** ausente.", "zero": "1. **Vivo** = mais amplo, na área habitual.\n2. **Exaltado** = a área que desencadeia o reflexo **aumenta**.", "banca": "Troca vivo ↔ exaltado."},
       "id": "q08",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -130,7 +130,7 @@
         { "texto": "É abolido", "correta": false }
       ]
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** Wernicke-Mann: braço **fletido e pronado**, perna **estendida**.", "zero": "1. O tônus predomina nos flexores do braço e extensores da perna.\n2. A fraqueza, nos opostos.\n3. A perna estendida faz a marcha ceifante.", "banca": "Inverte flexores ↔ extensores."},
       "id": "q09",
       "tipo": "certo_errado",
       "dificuldade": "medio",
@@ -139,7 +139,7 @@
       "resposta": true,
       "explicacao": "A **fraqueza** predomina nos extensores, supinadores e abdutores do braço e nos flexores da perna. Por isso a marcha é ceifante (a perna estendida \"roça\" em semicírculo)."
     },
-    {
+    { "duvidas": {"zero": "1. **MMSS**: braços estendidos e **desvio pronador** (palmas para cima, olhos fechados).\n2. **MMII**: **Mingazzini** (decúbito dorsal, 90°) e **Barré** (decúbito ventral, joelho a 90°).\n3. Paciente que não colabora: **queda em abdução**.", "banca": "Troca o decúbito de Barré (ventral) ↔ Mingazzini (dorsal)."},
       "id": "q10",
       "tipo": "discursiva",
       "dificuldade": "medio",

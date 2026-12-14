@@ -39,7 +39,12 @@
       "tags": [
         "exame prático",
         "manobras"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Barré:** é em decúbito **ventral**.\n- **Mingazzini, iliopsoas:** a **coxa** cairia.\n- **Raimiste / Wartenberg:** outras manobras.",
+        "zero": "1. **Mingazzini**: deitado de costas, coxas e pernas a 90°.\n2. Cai a **perna** = **quadríceps**.\n3. Cai a **coxa** = **iliopsoas**.",
+        "banca": "Troca **quadríceps (perna) ↔ iliopsoas (coxa)**."
+      }
     },
     {
       "id": "q02",
@@ -72,7 +77,12 @@
       "tags": [
         "exame prático",
         "manobras"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Mingazzini:** decúbito dorsal.\n- **Barré + quadríceps:** Barré testa os **flexores** da perna.\n- **Lasègue / Raimiste:** outras manobras.",
+        "zero": "1. **Barré**: deitado de bruços, pernas fletidas a 90°.\n2. Quem segura são os **flexores da perna** (isquiotibiais).\n3. A perna que cai mostra o déficit.",
+        "banca": "Troca **Barré ↔ Mingazzini**."
+      }
     },
     {
       "id": "q03",
@@ -106,7 +116,12 @@
         "exame prático",
         "força"
       ],
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "- **Grau 1:** só contração palpável.\n- **Grau 3:** vence a gravidade.\n- **Grau 4:** vence alguma resistência.\n- **Grau 0:** nada.",
+        "zero": "1. Grau **2**: move só com a gravidade **eliminada**.\n2. Deslizar o pé no leito é movimento sem vencer a gravidade.",
+        "banca": "Troca grau 2 ↔ 3."
+      }
     },
     {
       "id": "q04",
@@ -139,7 +154,12 @@
       "tags": [
         "exame prático",
         "topografia"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Córtex (ACM / ACA):** desproporcionada.\n- **Medula direita:** fraqueza ipsilateral.\n- **Nervos:** não dão hemiparesia.",
+        "zero": "1. Na **cápsula interna** as fibras de face, braço e perna passam juntas.\n2. Uma lesão pequena pega todas.\n3. = hemiparesia **proporcionada**, contralateral.",
+        "banca": "Troca **proporcionada (cápsula) ↔ desproporcionada (córtex)**."
+      }
     },
     {
       "id": "q05",
@@ -172,7 +192,12 @@
       "tags": [
         "exame prático",
         "topografia"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Ponte (Millard-Gubler):** VI e VII.\n- **Wallenberg:** bulbo lateral, sem hemiparesia.\n- **Cápsula / córtex:** não dão III ipsilateral.",
+        "zero": "1. Paralisia **alterna**: nervo craniano do lado da lesão + hemiparesia do outro lado.\n2. III par = **mesencéfalo**.\n3. = síndrome de **Weber**.",
+        "banca": "Troca **Weber (III) ↔ Millard-Gubler (VI/VII)**."
+      }
     },
     {
       "id": "q06",
@@ -183,7 +208,11 @@
       "tags": [
         "exame prático",
         "manobras"
-      ]
+      ],
+      "duvidas": {
+        "zero": "1. Braços estendidos à frente, **palmas para cima**.\n2. **Olhos fechados**, 20–30 s.\n3. Positiva: o braço **prona e desce** (deriva pronadora).\n4. = paresia **piramidal** leve.",
+        "banca": "Troca palmas para cima por palmas para baixo."
+      }
     }
   ],
   "flashcards": [

@@ -7,7 +7,7 @@
   "fonte": "Resumos VIII–XII e 1ª prova; aula de pares cranianos VIII–XII",
   "criadoEm": "2026-11-28",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **ECM direito:** vira para a **esquerda**.\n- **Trapézio:** eleva o ombro.", "zero": "1. Cada ECM gira a cabeça para o lado **oposto**.\n2. Virar para a direita = **ECM esquerdo**.", "banca": "Troca o lado."},
       "id": "q01",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -21,7 +21,7 @@
       ],
       "explicacao": "Cada ECM gira a cabeça para o lado **oposto**. Para testar os dois ECM juntos, o paciente flete a cabeça contra resistência na testa."
     },
-    {
+    { "duvidas": {"erradas": "- **Torácico longo:** escápula alada (serrátil).\n- **XII / frênico:** língua e diafragma.", "zero": "1. O XI é **superficial** no trígono posterior do pescoço.\n2. Fácil de lesar em biópsia de linfonodo.\n3. Trapézio fraco: ombro **cai** e não eleva.", "banca": "Troca XI ↔ torácico longo."},
       "id": "q02",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -35,7 +35,7 @@
       ],
       "explicacao": "O XI tem trajeto **superficial** no trígono posterior e é vulnerável em cirurgias do pescoço. A fraqueza do **trapézio** causa queda do ombro e dificuldade de elevá-lo."
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** O XI nasce na medula cervical, **sobe pelo forame magno** e sai pelo **forame jugular**.", "zero": "1. Origem medular.\n2. Entra no crânio e sai de novo.\n3. A antiga \"raiz craniana\" hoje é considerada do vago.", "banca": "Troca forame jugular por estilomastóideo."},
       "id": "q03",
       "tipo": "certo_errado",
       "dificuldade": "medio",

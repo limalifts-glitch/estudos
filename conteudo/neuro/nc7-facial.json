@@ -7,7 +7,7 @@
   "fonte": "Resumo Semiologia neurológica 1ª prova (NC VII) e banco de questões de NC",
   "criadoEm": "2026-11-28",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **Figura A:** hemiface inteira, com testa e olho: **periférica**.", "zero": "1. O núcleo do VII que comanda a **testa** recebe fibras dos **dois** hemisférios.\n2. Na lesão **central**, a testa é poupada.\n3. Só a metade **inferior** da face fica fraca, do lado oposto à lesão.", "banca": "Troca central ↔ periférica pela testa."},
       "id": "b13",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -31,9 +31,9 @@
       "tags": ["paralisia facial", "banco de questões"],
       "caso": "Na avaliação de um paciente com paralisia facial, julgue se cada área abaixo é importante para o exame.",
       "subquestoes": [
-        { "tipo": "certo_errado", "enunciado": "Franzir da testa", "resposta": true, "explicacao": "Diferencia central (testa poupada) de periférica (testa paralisada)." },
-        { "tipo": "certo_errado", "enunciado": "Tamanho da abertura palpebral", "resposta": true, "explicacao": "Na periférica a fenda fica maior (lagoftalmo) e o olho não fecha." },
-        { "tipo": "certo_errado", "enunciado": "Ângulo da boca durante o sorriso e no repouso", "resposta": true, "explicacao": "Desvio da comissura para o lado são e apagamento do sulco nasolabial do lado fraco." }
+        { "duvidas": {"erradas": "**Certo.** Franzir a testa separa **central** (testa poupada) de **periférica** (testa paralisada).", "zero": "1. A testa tem inervação bilateral.\n2. Só a lesão periférica a paralisa.", "banca": "Diz que a testa não ajuda a diferenciar."}, "tipo": "certo_errado", "enunciado": "Franzir da testa", "resposta": true, "explicacao": "Diferencia central (testa poupada) de periférica (testa paralisada)." },
+        { "duvidas": {"erradas": "**Certo.** Na periférica a fenda palpebral fica **maior** (lagoftalmo).", "zero": "1. O orbicular fraco não fecha o olho.\n2. A fenda aumenta.", "banca": "Diz que a fenda diminui (ptose)."}, "tipo": "certo_errado", "enunciado": "Tamanho da abertura palpebral", "resposta": true, "explicacao": "Na periférica a fenda fica maior (lagoftalmo) e o olho não fecha." },
+        { "duvidas": {"erradas": "**Certo.** A comissura desvia para o lado **são** e o sulco nasolabial apaga do lado fraco.", "zero": "1. O lado são puxa a boca.\n2. O lado fraco fica liso.", "banca": "Diz que a boca desvia para o lado lesado."}, "tipo": "certo_errado", "enunciado": "Ângulo da boca durante o sorriso e no repouso", "resposta": true, "explicacao": "Desvio da comissura para o lado são e apagamento do sulco nasolabial do lado fraco." }
       ]
     },
     {
@@ -44,7 +44,7 @@
       "tags": ["paralisia facial", "localização"],
       "caso": "Homem de 40 anos acorda com a hemiface **direita** \"caída\": não consegue franzir a testa nem fechar o olho direito, e a boca desvia para a esquerda ao sorrir. Refere gosto alterado e incômodo com sons altos à direita.",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "- **Central:** pouparia a testa.\n- **Periférica esquerda:** o lado fraco é o **direito**.", "zero": "1. Testa e olho direitos não funcionam.\n2. Toda a hemiface direita: **periférica**.\n3. Boca desvia para o lado são (esquerdo).", "banca": "Troca o lado."},
           "tipo": "multipla",
           "enunciado": "Trata-se de paralisia facial:",
           "alternativas": [
@@ -54,7 +54,7 @@
             { "texto": "Periférica esquerda", "correta": false }
           ]
         },
-        {
+        { "duvidas": {"erradas": "- **Tensor do tímpano:** é do **V**.\n- **Bucinador / platisma:** não protegem a audição.", "zero": "1. O **estapédio** amortece sons altos.\n2. É inervado pelo VII.\n3. Paralisado: sons incomodam (**hiperacusia**).\n4. Com alteração do gosto: lesão dentro do canal facial.", "banca": "Troca estapédio (VII) ↔ tensor do tímpano (V)."},
           "tipo": "multipla",
           "enunciado": "A hiperacusia indica acometimento do nervo para o músculo:",
           "alternativas": [
@@ -65,7 +65,7 @@
           ],
           "explicacao": "O estapédio amortece sons intensos. Hiperacusia e alteração da gustação (corda do tímpano) indicam lesão do VII **dentro do canal facial**, proximal a esses ramos."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** A aferência (V1) está boa; o **VII direito** não fecha o olho direito, mas o esquerdo pisca.", "zero": "1. O estímulo entra (V1 íntegro).\n2. O comando chega aos dois lados.\n3. Só o olho com VII lesado não pisca.", "banca": "Diz que nenhum olho pisca (isso seria lesão do V)."},
           "tipo": "certo_errado",
           "enunciado": "No reflexo corneano, ao tocar a córnea direita, o olho esquerdo pisca normalmente (consensual preservado), mas o direito não.",
           "resposta": true,
@@ -73,7 +73,7 @@
         }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **Mastigação:** V.\n- **Forame jugular:** IX, X, XI; o VII sai pelo **estilomastóideo**.\n- **Parótida:** IX (gânglio ótico).", "zero": "1. O VII tem o **nervo intermédio**.\n2. Ele leva o **gosto** dos 2/3 anteriores (corda do tímpano).\n3. E a secreção das glândulas **lacrimal, submandibular e sublingual**.", "banca": "Coloca a parótida no VII."},
       "id": "q02",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -86,7 +86,7 @@
         { "texto": "Inerva a glândula parótida", "correta": false, "comentario": "A parótida é do IX (via gânglio ótico)." }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **VII periférico / V1:** não explicam a falta de habituação.\n- **Normal:** se esgota em ~3 percussões.", "zero": "1. Percutir a glabela faz piscar.\n2. Normalmente o paciente se habitua em poucas batidas.\n3. Se continua piscando = **Myerson** positivo.\n4. = parkinsonismo.", "banca": "Diz que piscar persistente é normal."},
       "id": "q03",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -99,7 +99,7 @@
         { "texto": "Lesão do V1", "correta": false }
       ]
     },
-    {
+    { "duvidas": {"erradas": "**Errado.** O VII **fecha** o olho; a paralisia causa **lagoftalmo**, não ptose.", "zero": "1. Orbicular (VII) fecha o olho.\n2. Levantador (III) abre.\n3. Paralisia facial: o olho fica aberto.", "banca": "Atribui ptose ao VII."},
       "id": "q04",
       "tipo": "certo_errado",
       "dificuldade": "facil",

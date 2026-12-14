@@ -17,13 +17,13 @@
       "caso": "Observe a inspeção estática (em cima) e dinâmica (embaixo) da orofaringe: normal à esquerda e alterada à direita. Julgue as afirmações.",
       "imagem": "img/neuro/q-palato-ix-x.jpg",
       "subquestoes": [
-        { "tipo": "certo_errado", "enunciado": "Na inspeção estática, o arco palatino cai do lado em que o IX e o X **não** estão íntegros.", "resposta": true },
-        { "tipo": "certo_errado", "enunciado": "Na inspeção estática, o arco palatino cai do lado em que o IX e o X estão íntegros.", "resposta": false },
-        { "tipo": "certo_errado", "enunciado": "Ao dizer \"Aaa\", o lado são sobe mais e a úvula se desloca para o lado **são** (sinal da cortina de Vernet).", "resposta": true },
-        { "tipo": "certo_errado", "enunciado": "Ao dizer \"Aaa\", o lado lesado sobe mais e a úvula se desloca para o lado lesado.", "resposta": false }
+        { "duvidas": {"erradas": "**Certo.** Em repouso o arco palatino **cai** do lado lesado.", "zero": "1. Sem tônus, o arco do lado doente fica mais baixo.", "banca": "Coloca a queda no lado íntegro."}, "tipo": "certo_errado", "enunciado": "Na inspeção estática, o arco palatino cai do lado em que o IX e o X **não** estão íntegros.", "resposta": true },
+        { "duvidas": {"erradas": "**Errado.** O arco cai do lado **lesado**.", "zero": "1. O lado íntegro tem tônus e fica alto.", "banca": "É a troca."}, "tipo": "certo_errado", "enunciado": "Na inspeção estática, o arco palatino cai do lado em que o IX e o X estão íntegros.", "resposta": false },
+        { "duvidas": {"erradas": "**Certo.** Ao dizer \"Aaa\", a úvula vai para o lado **são** (sinal da cortina).", "zero": "1. O lado são contrai e puxa.\n2. A úvula segue para ele.", "banca": "Diz que vai para o lado lesado."}, "tipo": "certo_errado", "enunciado": "Ao dizer \"Aaa\", o lado são sobe mais e a úvula se desloca para o lado **são** (sinal da cortina de Vernet).", "resposta": true },
+        { "duvidas": {"erradas": "**Errado.** O lado **são** sobe mais e puxa a úvula para si.", "zero": "1. O lado lesado não contrai.", "banca": "É a troca."}, "tipo": "certo_errado", "enunciado": "Ao dizer \"Aaa\", o lado lesado sobe mais e a úvula se desloca para o lado lesado.", "resposta": false }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **XI:** ECM e trapézio.\n- **XII:** língua.\n- **V:** mastigação.", "zero": "1. **IX**: sensibilidade da orofaringe (aferência do nauseoso).\n2. **X**: motricidade do palato, faringe e laringe.\n3. Saem juntos pelo forame jugular: examinam-se juntos.", "banca": "Coloca o XI ou o XII no palato."},
       "id": "b89",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -40,7 +40,7 @@
       "explicacao": "O **IX** dá a sensibilidade da orofaringe (aferência do reflexo nauseoso) e o **X** a motricidade do palato mole, da faringe e da laringe. Como raramente se lesam isolados (saem juntos pelo forame jugular), são examinados em conjunto.",
       "referencia": "Banco de questões de NC (questão 89; gabarito revisado)"
     },
-    {
+    { "duvidas": {"erradas": "- **Tumor de esôfago:** pior para **sólidos**.\n- **XII / V:** não explicam refluxo nasal.", "zero": "1. Engasga mais com **líquidos**.\n2. Líquido sai pelo nariz: o véu palatino não fecha (X).\n3. = disfagia **orofaríngea neurogênica**.", "banca": "Troca líquidos (neurogênica) ↔ sólidos (obstrutiva)."},
       "id": "q01",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -54,7 +54,7 @@
       ],
       "explicacao": "Disfagia neurogênica: **líquidos > sólidos > pastosos** (do mais difícil para o mais fácil). O refluxo nasal indica falha do véu palatino (X)."
     },
-    {
+    { "duvidas": {"erradas": "**Errado.** Cerca de um terço das pessoas normais não tem o reflexo; o que vale é a **assimetria**.", "zero": "1. Ausência bilateral pode ser normal.\n2. Ausente de um lado só é que sugere lesão.\n3. Aferência IX, eferência X.", "banca": "Usa **sempre patológica**."},
       "id": "q02",
       "tipo": "certo_errado",
       "dificuldade": "medio",
@@ -63,7 +63,7 @@
       "resposta": false,
       "explicacao": "Cerca de um terço das pessoas normais não tem reflexo nauseoso bilateralmente. A **assimetria** é que tem valor. Aferência: IX; eferência: X."
     },
-    {
+    { "duvidas": {"erradas": "- **Laringe, vísceras, constritores e palato:** são do **vago**.", "zero": "1. O **IX** leva o gosto do **terço posterior** da língua.\n2. E a secreção da **parótida** (gânglio ótico).", "banca": "Coloca a parótida no VII."},
       "id": "q03",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -76,7 +76,7 @@
         { "texto": "Motricidade dos constritores da faringe e do palato mole", "correta": false, "comentario": "Predominantemente vago." }
       ]
     },
-    {
+    { "duvidas": {"zero": "1. Perguntar: disfagia para líquidos, refluxo nasal, voz anasalada.\n2. Ouvir a voz: \"pá-tá-cá\".\n3. Ver o paciente **beber água**.\n4. **Palato** em repouso e com \"Aaa\" (sinal da cortina).\n5. **Reflexo nauseoso** e gosto do terço posterior.", "banca": "Esquece de observar a deglutição."},
       "id": "q04",
       "tipo": "discursiva",
       "dificuldade": "facil",

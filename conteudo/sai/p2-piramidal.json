@@ -39,7 +39,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 147"
+      "referencia": "Prova P2 de SAI 147",
+      "duvidas": {
+        "erradas": "Tônus que aumenta com a velocidade, reflexos superficiais patológicos, canivete e fraqueza **são** da fase de liberação.",
+        "zero": "1. Atrofia **importante** = NMI.\n2. No NMS a atrofia é leve, por desuso.",
+        "banca": "Coloca atrofia acentuada na síndrome piramidal."
+      }
     }
   ],
   "flashcards": []

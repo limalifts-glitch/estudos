@@ -40,7 +40,12 @@
       "tags": [
         "exame prático",
         "afasia"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Wernicke:** fala **fluente**, compreensão ruim.\n- **Condução:** fluente, repetição ruim.\n- **Global:** tudo alterado.\n- **Anômica:** só falta de nomes.",
+        "zero": "1. Fala **não fluente**, telegráfica.\n2. **Compreende** ordens complexas.\n3. Sabe que erra e se frustra.\n4. = afasia de **Broca** (frontal inferior esquerdo).",
+        "banca": "Troca **Broca ↔ Wernicke**."
+      }
     },
     {
       "id": "q02",
@@ -73,7 +78,12 @@
       "tags": [
         "exame prático",
         "afasia"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Broca:** não fluente.\n- **Condução:** compreensão boa.\n- **Transcortical motora:** repetição preservada, pouca fala.\n- **Anômica:** compreensão boa.",
+        "zero": "1. Fala **muito e fluente**.\n2. Troca e inventa palavras (jargão).\n3. **Não entende** e não percebe os erros.\n4. = **Wernicke** (temporal posterior esquerdo).",
+        "banca": "Troca fluente ↔ não fluente."
+      }
     },
     {
       "id": "q03",
@@ -106,7 +116,12 @@
       "tags": [
         "exame prático",
         "afasia"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "Nomeação, fala automática, escrita e compreensão não isolam a condução.",
+        "zero": "1. Na afasia de **condução** a fala é fluente e a compreensão boa.\n2. Lesa o fascículo arqueado, que liga compreensão e fala.\n3. O que falha é **repetir**.",
+        "banca": "Troca **repetição ↔ nomeação**."
+      }
     },
     {
       "id": "q04",
@@ -139,7 +154,12 @@
       "tags": [
         "exame prático",
         "praxia"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Agnosia:** não reconhecer.\n- **Wernicke:** não entende (ele entende).\n- **Ataxia / paresia:** força e coordenação normais.",
+        "zero": "1. Entende a ordem.\n2. Tem força.\n3. Não consegue fazer o gesto aprendido.\n4. = **apraxia** ideomotora (parietal esquerdo).",
+        "banca": "Troca **apraxia ↔ agnosia**."
+      }
     },
     {
       "id": "q05",
@@ -150,7 +170,11 @@
       "tags": [
         "exame prático",
         "linguagem"
-      ]
+      ],
+      "duvidas": {
+        "zero": "1. **Percepção auditiva**: apontar objetos, ordens simples e complexas.\n2. **Percepção visual**: ordem escrita, leitura.\n3. **Expressão verbal**: fala espontânea, automática, nomeação, **repetição**.\n4. **Expressão gráfica**: escrever, copiar, ditado.",
+        "banca": "Esquece a **repetição**, que separa a afasia de condução."
+      }
     }
   ],
   "flashcards": [

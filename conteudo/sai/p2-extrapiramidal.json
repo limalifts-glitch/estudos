@@ -39,7 +39,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 145"
+      "referencia": "Prova P2 de SAI 145",
+      "duvidas": {
+        "erradas": "Perda do balanço dos braços, roda denteada, micrografia e bradicinesia **ocorrem** no Parkinson.",
+        "zero": "1. O tremor parkinsoniano é **de repouso**.\n2. Tremor **de ação** é do tremor essencial ou cerebelar.",
+        "banca": "Troca repouso ↔ ação."
+      }
     },
     {
       "id": "b02",
@@ -73,7 +78,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 145"
+      "referencia": "Prova P2 de SAI 145",
+      "duvidas": {
+        "erradas": "- **Tremor:** rítmico.\n- **Balismo:** amplo.\n- **Coreia:** fluida e migratória.\n- **Tique:** estereotipado e suprimível.",
+        "zero": "1. Abalos **muito breves**, como choque.\n2. Imprevisíveis.\n3. Em uremia = **mioclonia metabólica**.",
+        "banca": "Troca mioclonia ↔ coreia."
+      }
     },
     {
       "id": "b03",
@@ -108,7 +118,12 @@
         "banco de questões"
       ],
       "referencia": "Prova P2 de SAI 146",
-      "fixarOrdem": true
+      "fixarOrdem": true,
+      "duvidas": {
+        "erradas": "Movimentos involuntários, prejuízo dos voluntários, tônus e postura alterados **são** extrapiramidais.",
+        "zero": "1. **Babinski** é sinal **piramidal**.\n2. Não faz parte das síndromes extrapiramidais.",
+        "banca": "Coloca Babinski entre os extrapiramidais."
+      }
     }
   ],
   "flashcards": []

@@ -7,7 +7,7 @@
   "fonte": "Resumo NC II (DeJong + aula) e banco de questões de NC",
   "criadoEm": "2026-11-28",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **(a)** quadrantopsia superior: alça de Meyer.\n- **(b)** quadrantes inferiores: parietal.\n- **(c)** um olho todo: nervo óptico.", "zero": "1. O trato óptico esquerdo leva o **hemicampo direito** dos dois olhos.\n2. Lesão = **hemianopsia homônima direita**.\n3. No trato, costuma ser **incongruente**.", "banca": "Troca o lado do defeito (homônima esquerda)."},
       "id": "b05",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -24,7 +24,7 @@
       "explicacao": "O trato óptico esquerdo leva as fibras da retina temporal esquerda e da retina nasal direita, ou seja, o **hemicampo direito** dos dois olhos. A lesão causa **hemianopsia homônima contralateral (direita)**, tipicamente **incongruente**.",
       "referencia": "Banco de questões de NC"
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** homônima: retroquiasmática.\n- **(b)/(c)** outros padrões.", "zero": "1. Lesão **antes do quiasma** (nervo óptico).\n2. Afeta **só o olho do mesmo lado**.\n3. Perda monocular, cores pioram, defeito pupilar aferente.", "banca": "Coloca defeito nos dois olhos para lesão do nervo."},
       "id": "b07",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -41,7 +41,7 @@
       "explicacao": "Lesão **pré-quiasmática** (nervo óptico) afeta **só o olho do mesmo lado**: perda monocular, com queda da acuidade, da visão de cores e defeito pupilar aferente.",
       "referencia": "Banco de questões de NC"
     },
-    {
+    { "duvidas": {"erradas": "A questão pede a **INCORRETA**; as outras descrevem efeitos reais do macroadenoma.", "zero": "1. 2,7 cm = **macroadenoma**.\n2. Comprime o quiasma por baixo: **hemianopsia bitemporal**.\n3. Também causa **cefaleia**.\n4. Por isso cefaleia e alteração visual **podem** ser dele.", "banca": "Nega o efeito de massa."},
       "id": "b19",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -58,7 +58,7 @@
       "explicacao": "Macroadenomas (> 1 cm) causam cefaleia, **hemianopsia bitemporal** por compressão do quiasma por baixo, diplopia se invadirem o seio cavernoso e distúrbios hormonais (hipopituitarismo, hiperprolactinemia).",
       "referencia": "Banco de questões de NC"
     },
-    {
+    { "duvidas": {"erradas": "Amenorreia/impotência, diplopia, hemianopsia bitemporal e galactorreia **podem** ocorrer no tumor hipofisário.", "zero": "1. Tumor selar comprime para cima (quiasma) e para os lados (seio cavernoso).\n2. Altera hormônios.\n3. **Exoftalmia** é de processo **orbitário** ou Graves.", "banca": "Inclui exoftalmia entre as queixas do tumor hipofisário."},
       "id": "b20",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -75,7 +75,7 @@
       "explicacao": "Exoftalmia sugere processo **orbitário** ou doença de Graves, não tumor selar.",
       "referencia": "Banco de questões de NC"
     },
-    {
+    { "duvidas": {"erradas": "- **(b)** congruente = defeitos **parecidos** nos dois olhos.\n- **(c)** bitemporal vem do **quiasma** (adenoma).\n- **(d)** heterônima é bitemporal ou binasal.\n- **(e)** compressão por baixo começa nos quadrantes **temporais superiores**.", "zero": "1. As fibras nasais e temporais se separam no **quiasma**.\n2. Do quiasma para trás, cada lado leva um hemicampo.\n3. Por isso as hemianopsias **respeitam o meridiano vertical**.", "banca": "Troca **homônima ↔ heterônima**."},
       "id": "b92",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -92,7 +92,7 @@
       "explicacao": "Defeitos de quiasma para trás **respeitam o meridiano vertical**, porque a divisão nasal/temporal das fibras acontece no quiasma.",
       "referencia": "Banco de questões de NC (questão 92; gabarito revisado)"
     },
-    {
+    { "duvidas": {"erradas": "- **(b)** iluminando o olho cego, **direto e consensual** somem.\n- **(c)** retroquiasmática = **homônima** contralateral.\n- **(d)** lesão bilateral não é quadrantopsia lateral.\n- **(e)** binasal vem das faces **laterais** do quiasma.", "zero": "1. A maioria das fibras do nervo óptico é **macular**.\n2. Lesão do nervo atinge primeiro a mácula.\n3. Cai a **acuidade**, o vermelho perde a cor, aparece escotoma central.", "banca": "Troca **homônima ↔ heterônima** na lesão retroquiasmática."},
       "id": "b95",
       "tipo": "multipla",
       "dificuldade": "dificil",
@@ -109,7 +109,7 @@
       "explicacao": "Como a maior parte das fibras do nervo óptico é macular, os primeiros sinais de neuropatia óptica são **queda da acuidade, dessaturação do vermelho e escotoma central**.",
       "referencia": "Banco de questões de NC (questão 95; gabarito revisado)"
     },
-    {
+    { "duvidas": {"erradas": "- **(b)** do lado da paralisia facial a fenda é **maior** (lagoftalmo).\n- **(c)** pupila normal é **redonda e regular**.\n- **(d)** miose é para **perto**.\n- **(e)** na acomodação há **convergência**.", "zero": "1. A pálpebra caída tapa a parte de cima do campo.\n2. Parece defeito altitudinal superior.\n3. Ao **elevar a pálpebra**, o defeito some: é artefato.", "banca": "Troca convergência ↔ divergência, ou perto ↔ longe."},
       "id": "b99",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -125,7 +125,7 @@
       "fixarOrdem": true,
       "referencia": "Banco de questões de NC (questão 99; gabarito revisado)"
     },
-    {
+    { "duvidas": {"erradas": "- **Parietal direito:** quadrantopsia **inferior** (\"pie on the floor\").\n- **Temporal esquerdo:** defeito à direita.\n- **Quiasma:** bitemporal.", "zero": "1. A **alça de Meyer** passa pelo lobo **temporal**.\n2. Leva fibras da retina inferior = **campo superior**.\n3. Lesão à direita = defeito no campo **esquerdo**.\n4. = quadrantopsia superior esquerda.", "banca": "Troca **temporal (superior) ↔ parietal (inferior)**."},
       "id": "q01",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -139,7 +139,7 @@
       ],
       "explicacao": "A **alça de Meyer** (lobo temporal) carrega as fibras da retina inferior, que representam o **campo superior**. Lesão à direita → defeito no campo esquerdo."
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** Quanto mais posterior, mais **congruente**; lesões occipitais tendem a **poupar a mácula**.", "zero": "1. No trato as fibras dos dois olhos ainda estão misturadas de forma irregular: incongruente.\n2. No occipital estão alinhadas: congruente.\n3. A mácula tem dupla irrigação no occipital: costuma ser poupada.", "banca": "Inverte anterior ↔ posterior."},
       "id": "q02",
       "tipo": "certo_errado",
       "dificuldade": "medio",
@@ -148,7 +148,7 @@
       "resposta": true,
       "explicacao": "As hemianopsias **mais incongruentes** ocorrem no trato óptico e no corpo geniculado lateral; as **occipitais** são altamente congruentes e frequentemente com **preservação macular**."
     },
-    {
+    { "duvidas": {"erradas": "- **Hemorragias em chama:** fase bem desenvolvida.\n- **Palidez:** atrofia tardia.\n- **Escotoma central:** a acuidade é poupada até tarde.", "zero": "1. Papiledema = disco inchado por **hipertensão intracraniana**.\n2. O primeiro sinal é a **perda do pulso venoso** que existia.\n3. Depois: margens borradas, disco elevado, hemorragias.", "banca": "Coloca hemorragias como sinal precoce."},
       "id": "q03",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -170,7 +170,7 @@
       "tags": ["pupila", "reflexos"],
       "caso": "Ao iluminar o **olho direito**, nenhuma das pupilas contrai. Ao iluminar o **olho esquerdo**, as duas pupilas contraem normalmente.",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "- **Eferente direita:** a pupila esquerda contrairia com a luz no direito.\n- **Aferente esquerda / mesencéfalo:** a luz no esquerdo funciona.", "zero": "1. Luz no esquerdo: ambas contraem → eferências boas.\n2. Luz no direito: nenhuma contrai.\n3. = defeito **aferente direito**.", "banca": "Troca aferente ↔ eferente."},
           "tipo": "multipla",
           "enunciado": "Onde está a lesão?",
           "alternativas": [
@@ -181,19 +181,19 @@
           ],
           "explicacao": "Se o estímulo de um olho não chega (aferência), **nenhuma** pupila responde a ele. Se a eferência de um lado falha, **só aquela pupila** não contrai, qualquer que seja o olho iluminado."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Eferência parassimpática: Edinger-Westphal → **III** → gânglio ciliar → esfíncter da pupila.", "zero": "1. A miose é parassimpática.\n2. Sai do mesencéfalo pelo **oculomotor**.\n3. Faz sinapse no gânglio ciliar.", "banca": "Troca parassimpática por simpática."},
           "tipo": "certo_errado",
           "enunciado": "A via eferente do reflexo fotomotor é parassimpática: núcleo de Edinger-Westphal → nervo oculomotor → gânglio ciliar → músculo esfíncter da pupila.",
           "resposta": true
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Cada pré-tectal projeta para os **dois** Edinger-Westphal: reflexo direto e consensual.", "zero": "1. A luz entra por um olho.\n2. O sinal vai para os dois lados do mesencéfalo.\n3. As duas pupilas contraem.", "banca": "Diz que só a pupila iluminada contrai."},
           "tipo": "certo_errado",
           "enunciado": "Como cada núcleo pré-tectal projeta para os dois núcleos de Edinger-Westphal, a luz em um olho contrai normalmente as duas pupilas (reflexo direto e consensual).",
           "resposta": true
         }
       ]
     },
-    {
+    { "duvidas": {"zero": "1. **Inspeção** dos olhos.\n2. **Acuidade** de cada olho, com a correção habitual.\n3. **Cores** (Ishihara, vermelho).\n4. **Campos por confrontação**.\n5. **Reflexos pupilares** (lanterna alternante).\n6. **Fundoscopia**.", "banca": "Esquece de testar cada olho separadamente."},
       "id": "q05",
       "tipo": "discursiva",
       "dificuldade": "medio",

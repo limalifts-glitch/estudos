@@ -7,7 +7,7 @@
   "fonte": "Resumos VIII–XII e 1ª prova; aula de pares cranianos VIII–XII; banco de questões de NC",
   "criadoEm": "2026-11-28",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **(a)** atrofia com sulcos é **crônica**.\n- **(b)** atrofia é **NMI**, não supranuclear.\n- **(c)** só o XII.", "zero": "1. Hemilíngua esquerda **atrófica e sulcada**.\n2. Atrofia = neurônio motor **inferior**, crônico.\n3. = lesão periférica do **XII esquerdo**.", "banca": "Troca NMI (atrofia) ↔ NMS."},
       "id": "b08",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -34,13 +34,13 @@
       "caso": "Observe a inspeção estática e dinâmica da língua. Julgue as afirmações sobre a lesão periférica unilateral do XII.",
       "imagem": "img/neuro/q-lingua-xii-figura.jpg",
       "subquestoes": [
-        { "tipo": "certo_errado", "enunciado": "Na fase aguda (inspeção estática), a ponta da língua desvia para o lado **são**.", "resposta": true, "explicacao": "A hemilíngua flácida (hipotônica) ocupa mais espaço e empurra a ponta para o lado são." },
-        { "tipo": "certo_errado", "enunciado": "Na fase crônica (inspeção estática), a ponta da língua desvia para o lado **lesado**.", "resposta": true, "explicacao": "A hemilíngua atrófica ocupa menos espaço; a sã a empurra para o lado lesado." },
-        { "tipo": "certo_errado", "enunciado": "Na inspeção dinâmica (protrusão), a língua vai para o lado **são**.", "resposta": false },
-        { "tipo": "certo_errado", "enunciado": "Na inspeção dinâmica (protrusão), a língua vai para o lado **lesado**.", "resposta": true, "explicacao": "O genioglosso são empurra a língua sem oposição para o lado do genioglosso paralisado." }
+        { "duvidas": {"erradas": "**Certo.** Na fase **aguda**, em repouso, a ponta vai para o lado **são**.", "zero": "1. A hemilíngua flácida ocupa mais espaço.\n2. Empurra a ponta para o lado são.", "banca": "Troca agudo ↔ crônico."}, "tipo": "certo_errado", "enunciado": "Na fase aguda (inspeção estática), a ponta da língua desvia para o lado **são**.", "resposta": true, "explicacao": "A hemilíngua flácida (hipotônica) ocupa mais espaço e empurra a ponta para o lado são." },
+        { "duvidas": {"erradas": "**Certo.** Na fase **crônica**, em repouso, a ponta vai para o lado **lesado**.", "zero": "1. A hemilíngua atrofiada ocupa menos espaço.\n2. O lado são empurra para o lesado.", "banca": "Troca agudo ↔ crônico."}, "tipo": "certo_errado", "enunciado": "Na fase crônica (inspeção estática), a ponta da língua desvia para o lado **lesado**.", "resposta": true, "explicacao": "A hemilíngua atrófica ocupa menos espaço; a sã a empurra para o lado lesado." },
+        { "duvidas": {"erradas": "**Errado.** Ao protrair, a língua vai para o lado **lesado**.", "zero": "1. O genioglosso empurra a língua para o lado oposto.\n2. Só o são empurra: a língua vai para o lado fraco.", "banca": "Diz que vai para o lado são."}, "tipo": "certo_errado", "enunciado": "Na inspeção dinâmica (protrusão), a língua vai para o lado **são**.", "resposta": false },
+        { "duvidas": {"erradas": "**Certo.** Ao protrair, a língua vai para o lado **lesado**.", "zero": "1. O genioglosso são empurra sem oposição.", "banca": "Inverte."}, "tipo": "certo_errado", "enunciado": "Na inspeção dinâmica (protrusão), a língua vai para o lado **lesado**.", "resposta": true, "explicacao": "O genioglosso são empurra a língua sem oposição para o lado do genioglosso paralisado." }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **Direita com atrofia:** padrão periférico.\n- **Sem desvio:** a inervação do genioglosso é predominantemente cruzada.\n- **Direita sem atrofia:** lado errado.", "zero": "1. Lesão **central** (cápsula direita).\n2. A língua desvia para o lado **oposto** à lesão cerebral.\n3. = mesmo lado da hemiparesia (esquerda).\n4. **Sem atrofia**.", "banca": "Inverte o desvio entre lesão central e periférica."},
       "id": "q01",
       "tipo": "multipla",
       "dificuldade": "dificil",
@@ -54,7 +54,7 @@
       ],
       "explicacao": "**Lesão supranuclear (NMS):** desvio para o lado **oposto à lesão cerebral** (o mesmo lado da hemiparesia), sem atrofia.\n**Lesão periférica (NMI):** desvio para o lado **da lesão**, com atrofia/fasciculações."
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** O XII inerva todos os músculos da língua, exceto o **palatoglosso** (vago).", "zero": "1. Intrínsecos e quase todos os extrínsecos: XII.\n2. Palatoglosso: X.\n3. O **genioglosso** protrai a língua.", "banca": "Diz que o palatoglosso é do XII."},
       "id": "q02",
       "tipo": "certo_errado",
       "dificuldade": "facil",
@@ -63,7 +63,7 @@
       "resposta": true,
       "explicacao": "O XII inerva os músculos intrínsecos e os extrínsecos (genioglosso, hioglosso, estiloglosso). O **genioglosso** é o protrusor: cada um empurra a ponta da língua para o lado oposto."
     },
-    {
+    { "duvidas": {"erradas": "- **Pseudobulbar:** NMS, sem atrofia; língua espástica.\n- **Unilateral / normal:** é bilateral e progressivo.", "zero": "1. **Atrofia + fasciculações** = NMI.\n2. **Bilateral** e progressivo.\n3. Pensa-se em **ELA** bulbar.", "banca": "Troca bulbar (NMI) ↔ pseudobulbar (NMS)."},
       "id": "q03",
       "tipo": "multipla",
       "dificuldade": "medio",

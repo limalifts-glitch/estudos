@@ -35,7 +35,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 154"
+      "referencia": "Prova P2 de SAI 154",
+      "duvidas": {
+        "erradas": "- **Funículo anterior / lateral:** tato grosseiro, dor e temperatura.\n- **Corticoespinal:** motor.",
+        "zero": "1. Romberg positivo + ataxia sensitiva = falta de **propriocepção**.\n2. Propriocepção consciente sobe no **funículo posterior**.",
+        "banca": "Troca posterior ↔ lateral."
+      }
     },
     {
       "id": "b02",
@@ -66,7 +71,12 @@
         "banco de questões",
         "palavra trocada"
       ],
-      "referencia": "Prova P2 de SAI 157 (reconstruída)"
+      "referencia": "Prova P2 de SAI 157 (reconstruída)",
+      "duvidas": {
+        "erradas": "- **Espinotalâmicos:** dor, temperatura, tato grosseiro.\n- **Grácil:** membros **inferiores**.",
+        "zero": "1. Sensibilidade profunda sobe nos fascículos posteriores.\n2. **Grácil**: membros inferiores (medial).\n3. **Cuneiforme**: membros superiores (lateral, acima de T6).",
+        "banca": "Troca **grácil ↔ cuneiforme**."
+      }
     },
     {
       "id": "b03",
@@ -100,7 +110,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 155"
+      "referencia": "Prova P2 de SAI 155",
+      "duvidas": {
+        "erradas": "- **Assinergia, decomposição e rechaço:** são **cerebelares**.\n- **Reflexos exaltados:** na ataxia sensitiva os reflexos ficam **diminuídos**.",
+        "zero": "1. Ataxia sensitiva = falta de propriocepção.\n2. O paciente bate o calcanhar e olha para o chão.\n3. = marcha **talonante**.",
+        "banca": "Coloca um sinal cerebelar na ataxia sensitiva."
+      }
     }
   ],
   "flashcards": []

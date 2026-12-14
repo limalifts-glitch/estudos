@@ -16,13 +16,13 @@
       "tags": ["provas de desvio", "banco de questões"],
       "caso": "Julgue as afirmações sobre a semiologia da coordenação.",
       "subquestoes": [
-        { "tipo": "certo_errado", "enunciado": "Ataxia é a desorganização dos movimentos, que se manifesta por incoordenação, tremor e disdiadococinesia.", "resposta": true },
-        { "tipo": "certo_errado", "enunciado": "Na prova dos braços estendidos, ocorre abdução do membro do lado do hemisfério cerebelar afetado.", "resposta": true },
-        { "tipo": "certo_errado", "enunciado": "Na prova da indicação de Bárány, lesões vestibulares causam desvio bilateral para o lado da lesão.", "resposta": true },
-        { "tipo": "certo_errado", "enunciado": "Na prova da indicação de Bárány, lesões cerebelares causam desvio bilateral para o lado da lesão.", "resposta": false, "explicacao": "Na lesão cerebelar o desvio é **unilateral**: só o membro do lado da lesão desvia." }
+        { "duvidas": {"erradas": "**Certo.** Ataxia = movimentos desorganizados: incoordenação, tremor, disdiadococinesia.", "zero": "1. O cerebelo organiza o movimento.\n2. Sem ele, o movimento sai desajeitado.", "banca": "Raramente trocado."}, "tipo": "certo_errado", "enunciado": "Ataxia é a desorganização dos movimentos, que se manifesta por incoordenação, tremor e disdiadococinesia.", "resposta": true },
+        { "duvidas": {"erradas": "**Certo.** Nos braços estendidos, o membro do lado cerebelar afetado **desvia em abdução**.", "zero": "1. O cerebelo controla o mesmo lado.\n2. Hipotonia faz o braço abrir.", "banca": "Diz que o desvio é do lado oposto."}, "tipo": "certo_errado", "enunciado": "Na prova dos braços estendidos, ocorre abdução do membro do lado do hemisfério cerebelar afetado.", "resposta": true },
+        { "duvidas": {"erradas": "**Certo.** Na lesão **vestibular**, o Bárány desvia **os dois braços** para o lado da lesão.", "zero": "1. O labirinto afeta os dois lados do corpo.\n2. Os dois braços desviam juntos.", "banca": "Diz que o desvio vestibular é unilateral."}, "tipo": "certo_errado", "enunciado": "Na prova da indicação de Bárány, lesões vestibulares causam desvio bilateral para o lado da lesão.", "resposta": true },
+        { "duvidas": {"erradas": "**Errado.** Na lesão **cerebelar** o desvio é **unilateral** (só o membro do lado da lesão).", "zero": "1. Cada hemisfério cerebelar controla os membros do seu lado.\n2. Só aquele braço desvia.", "banca": "Iguala cerebelar e vestibular (bilateral)."}, "tipo": "certo_errado", "enunciado": "Na prova da indicação de Bárány, lesões cerebelares causam desvio bilateral para o lado da lesão.", "resposta": false, "explicacao": "Na lesão cerebelar o desvio é **unilateral**: só o membro do lado da lesão desvia." }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **Sensitiva:** Romberg **positivo**.\n- **Vestibular:** queda lateralizada com latência.\n- **Neuropatia sensitiva:** Romberg positivo.", "zero": "1. O Romberg mede se a visão compensa a propriocepção.\n2. No cerebelo o problema não é propriocepção.\n3. Instável **de olhos abertos e fechados igual**: Romberg **negativo**.\n4. = ataxia **cerebelar**.", "banca": "Diz que o cerebelopata tem Romberg positivo."},
       "id": "q01",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -36,7 +36,7 @@
       ],
       "explicacao": "O Romberg testa se o paciente depende da **visão** para compensar a perda de **propriocepção**. O cerebelopata é instável mesmo de olhos abertos, então o Romberg é negativo."
     },
-    {
+    { "duvidas": {"erradas": "- **Hemisférica:** ataxia dos membros.\n- **Sensitiva / piramidal:** outros quadros.", "zero": "1. O **verme** fica na linha média.\n2. Controla tronco, postura e marcha.\n3. Lesão: marcha ebriosa, titubeação, membros quase normais.\n4. = síndrome **da linha média**.", "banca": "Troca verme ↔ hemisfério."},
       "id": "q02",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -50,7 +50,7 @@
       ],
       "explicacao": "**Linha média:** ataxia **axial** (tronco, marcha, postura).\n**Hemisférica:** ataxia **apendicular ipsilateral**, mais nos MMSS e nos movimentos finos."
     },
-    {
+    { "duvidas": {"erradas": "- **Sem cruzar / corticoespinal direto / sempre bilateral:** não explicam.", "zero": "1. Cerebelo direito → tálamo e córtex **esquerdos** (1º cruzamento).\n2. Córtex esquerdo → trato corticoespinal → **direita** (2º cruzamento).\n3. Dois cruzamentos = efeito **do mesmo lado**.", "banca": "Diz que o cerebelo age no lado oposto."},
       "id": "q03",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -64,7 +64,7 @@
       ],
       "explicacao": "O cerebelo direito projeta para o tálamo e o córtex motor **esquerdos** (1º cruzamento), cujo trato corticoespinal volta a cruzar para a **direita** (2º cruzamento)."
     },
-    {
+    { "duvidas": {"erradas": "- **Dismetria:** erra a medida.\n- **Dissinergia:** decompõe o movimento.\n- **Discronometria:** atraso para começar e parar.", "zero": "1. Movimentos **alternados rápidos** (pronação-supinação).\n2. A falha = **disdiadococinesia**.", "banca": "Troca disdiadococinesia ↔ dismetria."},
       "id": "q04",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -77,7 +77,7 @@
         { "texto": "Discronometria", "correta": false, "comentario": "Atraso no início e no fim da contração." }
       ]
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** Na síndrome cerebelar há **hipotonia** e reflexos **pendulares**.", "zero": "1. Com hipotonia, nada freia a perna.\n2. Percutido o patelar, ela balança várias vezes.", "banca": "Diz que há hiper-reflexia."},
       "id": "q05",
       "tipo": "certo_errado",
       "dificuldade": "medio",
@@ -86,7 +86,7 @@
       "resposta": true,
       "explicacao": "Ao percutir o patelar com a perna pendente, ela oscila várias vezes (reflexo pendular) por causa da hipotonia."
     },
-    {
+    { "duvidas": {"erradas": "- **Cerebelar:** ebriosa, sem piora no escuro.\n- **Vestibular:** desvio para o lado lesado.\n- **Frontal:** pés colados.", "zero": "1. Bate o **calcanhar** e olha para os pés.\n2. **Piora no escuro**.\n3. = ataxia **sensitiva**.", "banca": "Troca sensitiva ↔ cerebelar."},
       "id": "q06",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -99,7 +99,7 @@
         { "texto": "Ataxia frontal (Bruns)", "correta": false, "comentario": "Apraxia da marcha: pés \"colados\" ao chão." }
       ]
     },
-    {
+    { "duvidas": {"zero": "1. **Índex-nariz** e calcanhar-joelho: dismetria e tremor de intenção.\n2. **Diadococinesia**: movimentos alternados.\n3. **Rechaço** (Stewart-Holmes): o braço não freia.\n4. **Bárány** e braços estendidos: desvios.\n5. **Dissinergia tronco-membro**: cai ao inclinar para trás.", "banca": "Inclui o Romberg como prova apendicular."},
       "id": "q07",
       "tipo": "discursiva",
       "dificuldade": "medio",

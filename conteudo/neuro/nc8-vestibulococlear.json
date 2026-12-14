@@ -16,13 +16,13 @@
       "tags": ["audição", "banco de questões"],
       "caso": "Julgue as afirmações sobre os testes com diapasão.",
       "subquestoes": [
-        { "tipo": "certo_errado", "enunciado": "No teste de Weber, há lateralização para o lado doente nas perdas de condução.", "resposta": true },
-        { "tipo": "certo_errado", "enunciado": "No teste de Weber, há lateralização para o lado sadio nas perdas de condução.", "resposta": false },
-        { "tipo": "certo_errado", "enunciado": "No teste de Weber, há lateralização para o lado sadio nas perdas neurossensoriais.", "resposta": true },
-        { "tipo": "certo_errado", "enunciado": "No teste de Weber, há lateralização para o lado doente nas perdas neurossensoriais.", "resposta": false },
-        { "tipo": "certo_errado", "enunciado": "Na perda de condução, o Rinne é negativo (condução óssea maior que a aérea).", "resposta": true },
-        { "tipo": "certo_errado", "enunciado": "Na perda de condução, o Rinne é positivo (condução óssea maior que a aérea).", "resposta": false },
-        { "tipo": "certo_errado", "enunciado": "Na perda neurossensorial, o Rinne é positivo.", "resposta": true, "explicacao": "A condução aérea continua maior que a óssea; as duas estão encurtadas." }
+        { "duvidas": {"erradas": "**Certo.** Na perda **de condução**, o Weber vai para o lado **doente**.", "zero": "1. O ruído ambiente entra mal pelo ouvido doente.\n2. O som do osso parece mais alto ali.", "banca": "Troca doente ↔ sadio."}, "tipo": "certo_errado", "enunciado": "No teste de Weber, há lateralização para o lado doente nas perdas de condução.", "resposta": true },
+        { "duvidas": {"erradas": "**Errado.** Na condução o Weber vai para o lado **doente**.", "zero": "1. Condução: lado doente.\n2. Neurossensorial: lado sadio.", "banca": "É a troca."}, "tipo": "certo_errado", "enunciado": "No teste de Weber, há lateralização para o lado sadio nas perdas de condução.", "resposta": false },
+        { "duvidas": {"erradas": "**Certo.** Na **neurossensorial**, o Weber vai para o lado **sadio**.", "zero": "1. A cóclea doente capta menos.\n2. O som é ouvido do lado bom.", "banca": "Troca sadio ↔ doente."}, "tipo": "certo_errado", "enunciado": "No teste de Weber, há lateralização para o lado sadio nas perdas neurossensoriais.", "resposta": true },
+        { "duvidas": {"erradas": "**Errado.** Na neurossensorial o Weber vai para o lado **sadio**.", "zero": "1. Neurossensorial: lado sadio.", "banca": "É a troca."}, "tipo": "certo_errado", "enunciado": "No teste de Weber, há lateralização para o lado doente nas perdas neurossensoriais.", "resposta": false },
+        { "duvidas": {"erradas": "**Certo.** Na condução, Rinne **negativo** (óssea > aérea).", "zero": "1. O som não passa bem pelo ar até a cóclea.\n2. Pelo osso chega melhor.", "banca": "Troca negativo ↔ positivo."}, "tipo": "certo_errado", "enunciado": "Na perda de condução, o Rinne é negativo (condução óssea maior que a aérea).", "resposta": true },
+        { "duvidas": {"erradas": "**Errado.** Óssea > aérea é Rinne **negativo**.", "zero": "1. Rinne positivo = aérea > óssea (normal).\n2. Negativo = óssea > aérea.", "banca": "Troca o nome do resultado."}, "tipo": "certo_errado", "enunciado": "Na perda de condução, o Rinne é positivo (condução óssea maior que a aérea).", "resposta": false },
+        { "duvidas": {"erradas": "**Certo.** Na neurossensorial o Rinne é **positivo** (aérea > óssea, ambas encurtadas).", "zero": "1. A transmissão está boa; a cóclea é que falha.\n2. A proporção normal se mantém.", "banca": "Diz que é negativo."}, "tipo": "certo_errado", "enunciado": "Na perda neurossensorial, o Rinne é positivo.", "resposta": true, "explicacao": "A condução aérea continua maior que a óssea; as duas estão encurtadas." }
       ]
     },
     {
@@ -34,12 +34,12 @@
       "tags": ["equilíbrio", "banco de questões"],
       "caso": "Julgue as afirmações sobre a técnica do teste de Romberg.",
       "subquestoes": [
-        { "tipo": "certo_errado", "enunciado": "\"Posição de soldado\": paciente ereto, pés juntos, inicialmente de olhos abertos, braços encostados no tronco, olhando fixamente para um ponto a ~60 cm.", "resposta": true },
-        { "tipo": "certo_errado", "enunciado": "Depois de ~30 segundos, pede-se que o paciente feche os olhos.", "resposta": true },
-        { "tipo": "certo_errado", "enunciado": "Observa-se a oscilação, a harmonia do paciente e a relação da oscilação com o movimento da cabeça.", "resposta": true }
+        { "duvidas": {"erradas": "**Certo.** Posição de soldado: ereto, pés juntos, olhos abertos, braços no tronco, olhando um ponto.", "zero": "1. Primeiro observa-se com os olhos abertos.", "banca": "Muda a posição (pés afastados)."}, "tipo": "certo_errado", "enunciado": "\"Posição de soldado\": paciente ereto, pés juntos, inicialmente de olhos abertos, braços encostados no tronco, olhando fixamente para um ponto a ~60 cm.", "resposta": true },
+        { "duvidas": {"erradas": "**Certo.** Após ~30 s, fecham-se os olhos.", "zero": "1. Compara-se com e sem visão.", "banca": "Troca o tempo."}, "tipo": "certo_errado", "enunciado": "Depois de ~30 segundos, pede-se que o paciente feche os olhos.", "resposta": true },
+        { "duvidas": {"erradas": "**Certo.** Observa-se oscilação, harmonia e relação com o movimento da cabeça.", "zero": "1. A relação com a cabeça separa vestibular de outras causas.", "banca": "Tira a observação da cabeça."}, "tipo": "certo_errado", "enunciado": "Observa-se a oscilação, a harmonia do paciente e a relação da oscilação com o movimento da cabeça.", "resposta": true }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **Surdez real:** a pessoa fala alto, olha os lábios e vira o melhor ouvido.\n- **Não ler lábios / central / periférica:** não explicam a ausência desses comportamentos.", "zero": "1. Quem ouve mal **fala alto**.\n2. Olha para os **lábios** de quem fala.\n3. Vira o **melhor ouvido**.\n4. Sem nada disso, suspeita-se de **simulação**.", "banca": "Conclui surdez só pela queixa."},
       "id": "b102",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -56,7 +56,7 @@
       "explicacao": "Quem ouve mal **fala alto**, olha para os lábios e vira o melhor ouvido para quem fala. A ausência desses comportamentos sugere simulação.",
       "referencia": "Banco de questões de NC (questão 102; gabarito revisado)"
     },
-    {
+    { "duvidas": {"erradas": "- **Neurossensorial esquerda:** Weber iria para a **direita**, Rinne positivo.\n- **Neurossensorial direita:** o Rinne esquerdo seria positivo.\n- **Normal:** Weber não lateralizaria.", "zero": "1. Weber para a esquerda + Rinne negativo à esquerda.\n2. = **condução esquerda** (ex.: cerume).", "banca": "Troca condução ↔ neurossensorial."},
       "id": "q01",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -69,7 +69,7 @@
         { "texto": "Audição normal", "correta": false }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **(b)** direções invertidas.\n- **(c)** nistagmo vertical puro é **central**.\n- **(d)** queda imediata sem direção é **sensitiva**.", "zero": "1. Na lesão vestibular a **fase lenta** vai para o lado **lesado**.\n2. A **fase rápida** (que dá o nome) vai para o lado **são**.\n3. O paciente cai para o lado **lesado**.", "banca": "Inverte a fase rápida."},
       "id": "q02",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -83,7 +83,7 @@
       ],
       "explicacao": "Na lesão vestibular periférica, a **fase lenta** vai para o lado lesado e a **rápida para o lado são**. O paciente cai e desvia (Romberg, Fukuda, Bárány, marcha em estrela) **para o lado lesado**, oposto à fase rápida."
     },
-    {
+    { "duvidas": {"erradas": "- **Sacada corretiva:** periférica (neurite).\n- **Unidirecional:** periférica.\n- **Skew sem desvio:** periférica.", "zero": "1. HINTS: Head Impulse, Nistagmo, Test of Skew.\n2. Head impulse **normal** numa vertigem aguda é **perigoso**: sugere AVC.\n3. Nistagmo que muda de direção ou desvio no skew também.", "banca": "Diz que head impulse normal é tranquilizador."},
       "id": "q03",
       "tipo": "multipla",
       "dificuldade": "dificil",
@@ -97,7 +97,7 @@
       ],
       "explicacao": "| Teste | Periférico | Central |\n|---|---|---|\n| **H**ead **I**mpulse | alterado (sacada corretiva) | **normal** |\n| **N**istagmo | unidirecional | **muda de direção** / vertical |\n| **T**est of **S**kew | sem desvio | **desvio vertical** |\n\nQualquer achado central = tratar como AVC até prova em contrário."
     },
-    {
+    { "duvidas": {"erradas": "- **Epley:** tratamento.\n- **Calórica / Weber:** outros testes.", "zero": "1. Vertigem de **segundos** ao deitar e virar = **VPPB**.\n2. Diagnóstico: **Dix-Hallpike**.\n3. Tratamento: Epley.", "banca": "Troca diagnóstico (Dix-Hallpike) ↔ tratamento (Epley)."},
       "id": "q04",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -111,7 +111,7 @@
       ],
       "explicacao": "**VPPB:** otólitos soltos, geralmente no **canal semicircular posterior**. No Dix-Hallpike, o paciente sentado vira a cabeça para um lado e é deitado rapidamente com a cabeça pendente: aparecem vertigem e nistagmo."
     },
-    {
+    { "duvidas": {"erradas": "- **Labirinto direito:** a falha seria ao girar para a direita.\n- **Normal:** não precisaria de sacada.\n- **Cerebelo:** head impulse costuma ser normal.", "zero": "1. Gira-se a cabeça rápido.\n2. O RVO deveria manter o olhar no alvo.\n3. Se falha, os olhos acompanham a cabeça e corrigem depois.\n4. A falha é **para o lado do labirinto doente** (esquerdo).", "banca": "Troca o lado."},
       "id": "q05",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -125,7 +125,7 @@
       ],
       "explicacao": "O RVO falha **na direção do lado afetado**: os olhos perdem o alvo ao girar a cabeça para o lado doente e precisam de sacada de correção."
     },
-    {
+    { "duvidas": {"erradas": "- **(b)** fase rápida para o mesmo lado é com água **quente**.\n- **(c)** ausência sugere lesão de tronco.\n- **(d)** não é vertical.", "zero": "1. **COWS**: Cold Opposite, Warm Same (fase rápida).\n2. Água **fria** à direita: fase rápida para a **esquerda**.\n3. Fase lenta para a direita.", "banca": "Troca fria ↔ quente."},
       "id": "q06",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -138,7 +138,7 @@
         { "texto": "Nistagmo vertical", "correta": false }
       ]
     },
-    {
+    { "duvidas": {"erradas": "**Certo.** Sensitivo: queda **imediata**, sem direção. Vestibular: **latência**, para o lado lesado, muda com a cabeça.", "zero": "1. Propriocepção perdida: ao fechar os olhos cai logo.\n2. Labirinto lesado: demora e cai para um lado.\n3. Girar a cabeça muda a direção da queda vestibular.", "banca": "Troca as características dos dois tipos."},
       "id": "q07",
       "tipo": "certo_errado",
       "dificuldade": "medio",
@@ -147,7 +147,7 @@
       "resposta": true,
       "explicacao": "Ex.: labirinto direito lesado. Com a cabeça girada para a esquerda, a orelha direita fica para a frente e o paciente cai **para a frente**; girando para a direita, cai **para trás**. No cerebelopata o Romberg é negativo: ele já é instável de olhos abertos."
     },
-    {
+    { "duvidas": {"zero": "1. Esfregar os dedos de uma mão por vez.\n2. Ouve a **~70 cm**: normal.\n3. Só a 35 cm: redução moderada.\n4. Só a 10 cm: acentuada; a 2 cm: severa.\n5. Não ouve: anacusia. Menos de 70 cm: audiometria.", "banca": "Troca a distância normal."},
       "id": "q08",
       "tipo": "discursiva",
       "dificuldade": "medio",

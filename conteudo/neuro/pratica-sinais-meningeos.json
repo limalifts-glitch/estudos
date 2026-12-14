@@ -39,7 +39,12 @@
       "tags": [
         "exame prático",
         "meníngeos"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Lasègue:** perna estendida elevada (ciático).\n- **Brudzinski:** fletir o pescoço.\n- **Bragard:** dorsiflexão no Lasègue.\n- **Rigidez de nuca:** pescoço.",
+        "zero": "1. Coxa fletida a 90°.\n2. Tentar **estender o joelho**.\n3. Dor e resistência = **Kernig** (irritação meníngea).",
+        "banca": "Troca **Kernig ↔ Lasègue**."
+      }
     },
     {
       "id": "q02",
@@ -72,7 +77,12 @@
       "tags": [
         "exame prático",
         "meníngeos"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Kernig:** estender o joelho.\n- **Lasègue:** ciático.\n- **Lhermitte:** choque ao fletir o pescoço.\n- **Babinski:** planta do pé.",
+        "zero": "1. Fletir o **pescoço** passivamente.\n2. O paciente flete quadris e joelhos.\n3. = **Brudzinski**.",
+        "banca": "Troca **Brudzinski ↔ Lhermitte**."
+      }
     },
     {
       "id": "q03",
@@ -105,7 +115,12 @@
       "tags": [
         "exame prático",
         "radiculares"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Kernig / Brudzinski:** irritação meníngea.\n- **Lasègue negativo:** houve dor irradiada, então é positivo.\n- **Bragard:** complementa o Lasègue.",
+        "zero": "1. Elevar a perna **estendida** estica o ciático.\n2. Dor **irradiada** entre **30° e 70°** = raiz comprimida.\n3. = **Lasègue positivo** (L5/S1).",
+        "banca": "Troca **Lasègue ↔ Kernig**."
+      }
     },
     {
       "id": "q04",
@@ -116,7 +131,11 @@
       "tags": [
         "exame prático",
         "meníngeos"
-      ]
+      ],
+      "duvidas": {
+        "zero": "1. **Meníngea:** resiste só à **flexão** do pescoço.\n2. Rotação e lateralização ficam **livres**.\n3. Costuma vir com Kernig e Brudzinski.\n4. **Cervical** (artrose, contratura): **todos** os movimentos limitados, sem Kernig/Brudzinski.",
+        "banca": "Diz que na meníngea a rotação também fica limitada."
+      }
     }
   ],
   "flashcards": [

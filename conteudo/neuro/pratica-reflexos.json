@@ -39,7 +39,12 @@
       "tags": [
         "exame prático",
         "reflexos"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Normal / hipoativo / pendular:** não há difusão.\n- **4+:** exigiria clônus **inesgotável**.",
+        "zero": "1. Responde também ao percutir a tíbia: área reflexógena aumentada.\n2. Contrai o adutor do outro lado: difusão.\n3. Poucas oscilações que param = clônus **esgotável**.\n4. = **exaltado (3+)**.",
+        "banca": "Troca **esgotável (3+) ↔ inesgotável (4+)**."
+      }
     },
     {
       "id": "q02",
@@ -72,7 +77,12 @@
       "tags": [
         "exame prático",
         "reflexos"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **L4:** patelar.\n- **L5:** sem reflexo próprio.\n- **C7:** tricipital.\n- **L2:** cremastérico/coxa.",
+        "zero": "1. Aquileu = **S1**.\n2. Hérnia L5–S1 comprime S1 e abole o aquileu.",
+        "banca": "Troca **aquileu (S1) ↔ patelar (L4)**."
+      }
     },
     {
       "id": "q03",
@@ -105,7 +115,12 @@
       "tags": [
         "exame prático",
         "Babinski"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Picar o centro:** não é a técnica.\n- **Panturrilha:** Gordon.\n- **Crista da tíbia:** Oppenheim.\n- **Fletir o hálux:** não é Babinski.",
+        "zero": "1. Objeto **rombo**.\n2. Borda **lateral** da planta, do calcanhar à base dos dedos, curvando para medial.\n3. Normal: dedos **fletem**.\n4. Babinski: hálux **estende**.",
+        "banca": "Troca **borda lateral ↔ centro**, ou Babinski ↔ Gordon."
+      }
     },
     {
       "id": "q04",
@@ -138,7 +153,12 @@
       "tags": [
         "exame prático",
         "reflexos"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Bater mais forte / em pé:** não desinibe.\n- **Considerar abolido:** cedo demais.\n- **Babinski:** outra pesquisa.",
+        "zero": "1. Tensão do paciente inibe o reflexo.\n2. **Jendrassik**: enganchar as mãos e puxar no momento do golpe.\n3. Só é arreflexia se continuar ausente.",
+        "banca": "Conclui arreflexia sem reforço."
+      }
     },
     {
       "id": "q05",
@@ -171,7 +191,12 @@
       "tags": [
         "exame prático",
         "reflexos"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **NMI:** abole os profundos também.\n- **Obesidade:** abole dos dois lados.\n- **Cordão posterior / normal:** não explicam a assimetria.",
+        "zero": "1. Na síndrome **piramidal**: profundos **exaltados**.\n2. Superficiais (abdominais, cremastérico) **abolidos** do lado afetado.\n3. A assimetria é o dado útil.",
+        "banca": "Diz que na piramidal os superficiais ficam exaltados."
+      }
     },
     {
       "id": "q06",
@@ -182,7 +207,11 @@
       "tags": [
         "exame prático",
         "reflexos"
-      ]
+      ],
+      "duvidas": {
+        "zero": "1. Braço em **abdução**, antebraço pendente a 90°.\n2. Percutir o tendão do **tríceps** acima do olécrano.\n3. Resposta: extensão do antebraço.\n4. Raiz: **C7** (C6–C8).",
+        "banca": "Troca tricipital (C7) ↔ bicipital (C5)."
+      }
     }
   ],
   "flashcards": [

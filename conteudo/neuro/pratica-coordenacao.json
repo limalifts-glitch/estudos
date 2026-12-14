@@ -39,7 +39,12 @@
       "tags": [
         "exame prático",
         "Romberg"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Hemisfério / vérmis cerebelar:** instabilidade já de olhos abertos.\n- **Piramidal / núcleos da base:** outro padrão.",
+        "zero": "1. Estável de olhos abertos.\n2. Cai ao fechar os olhos (**Romberg positivo**).\n3. A visão compensava a **propriocepção**.\n4. = **cordão posterior** (ataxia sensitiva).",
+        "banca": "Troca **sensitiva ↔ cerebelar**."
+      }
     },
     {
       "id": "q02",
@@ -72,7 +77,12 @@
       "tags": [
         "exame prático",
         "coordenação"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Ataxia sensitiva:** piora de olhos fechados.\n- **Repouso:** Parkinson.\n- **Cerebelar esquerdo:** o cerebelo é **ipsilateral**.\n- **Apraxia:** gesto aprendido.",
+        "zero": "1. O dedo oscila mais perto do alvo: **tremor de intenção**.\n2. Passa do alvo: **dismetria**.\n3. Igual com olhos abertos ou fechados: **cerebelo**.\n4. Mesmo lado: hemisfério cerebelar **direito**.",
+        "banca": "Troca o lado (o cerebelo é ipsilateral)."
+      }
     },
     {
       "id": "q03",
@@ -105,7 +115,12 @@
       "tags": [
         "exame prático",
         "Romberg"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Cerebelar:** não muda com a posição da cabeça.\n- **Cordão posterior:** cai para qualquer lado.\n- **Vestibular direita:** cairia para a direita.\n- **Piramidal:** não dá esse Romberg.",
+        "zero": "1. Cai **sempre para o mesmo lado** (esquerda), após latência.\n2. Muda de direção ao girar a cabeça.\n3. = **vestibular**, do lado da queda.",
+        "banca": "Diz que a queda vestibular é para o lado são."
+      }
     },
     {
       "id": "q04",
@@ -138,7 +153,12 @@
       "tags": [
         "exame prático",
         "coordenação"
-      ]
+      ],
+      "duvidas": {
+        "erradas": "- **Hemisférios:** alterariam índex-nariz e calcanhar-joelho.\n- **Cordões / nervos / labirinto:** outros padrões.",
+        "zero": "1. O **vérmis** controla o tronco e a marcha.\n2. Os **hemisférios** controlam os membros.\n3. Marcha ruim com membros bons = **vérmis**.\n4. Típico do alcoolismo.",
+        "banca": "Troca **vérmis ↔ hemisfério**."
+      }
     },
     {
       "id": "q05",
@@ -149,7 +169,11 @@
       "tags": [
         "exame prático",
         "coordenação"
-      ]
+      ],
+      "duvidas": {
+        "zero": "1. Paciente flete o antebraço contra a mão do examinador.\n2. O examinador **solta de repente** e protege o rosto.\n3. Normal: o braço freia.\n4. Positivo: o braço vai em direção ao rosto.\n5. = síndrome **cerebelar** ipsilateral.",
+        "banca": "Atribui o rebote a lesão piramidal."
+      }
     }
   ],
   "flashcards": [

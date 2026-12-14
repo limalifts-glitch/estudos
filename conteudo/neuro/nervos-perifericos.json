@@ -40,7 +40,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Compilado de provas P2 de SAI (2021)"
+      "referencia": "Compilado de provas P2 de SAI (2021)",
+      "duvidas": {
+        "erradas": "- **Parkinsoniana:** sem fraqueza.\n- **Piramidal (cortical ou medular):** teria hiper-reflexia e Babinski.\n- **Cerebelar:** sem fraqueza.",
+        "zero": "1. Após gripe, fraqueza **ascendente**.\n2. **Arreflexia**, **flacidez**, sem Babinski.\n3. = sistema nervoso **periférico** (Guillain-Barré).",
+        "banca": "Chama de piramidal uma fraqueza com arreflexia."
+      }
     },
     {
       "id": "b02",
@@ -75,7 +80,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Compilado de provas P2 de SAI (2021)"
+      "referencia": "Compilado de provas P2 de SAI (2021)",
+      "duvidas": {
+        "erradas": "- **Mielopatia / cortical / plexo:** não lesam nervos salteados.\n- **Polineuropatia:** simétrica e distal.",
+        "zero": "1. Ulnar direito, radial esquerdo, fibular direito.\n2. Nervos **diferentes**, **assimétricos**.\n3. = **mononeurite múltipla** (vasculite).",
+        "banca": "Troca mononeurite múltipla ↔ polineuropatia."
+      }
     },
     {
       "id": "b03",
@@ -109,7 +119,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Compilado de provas P2 de SAI (146)"
+      "referencia": "Compilado de provas P2 de SAI (146)",
+      "duvidas": {
+        "erradas": "- **(a)/(b)** fibras finas = dor e temperatura, não vibração nem Romberg.\n- **(d)** grossas: reflexos **caem**.\n- **(e)** fuso e órgão tendinoso vão por fibras **grossas mielinizadas**.",
+        "zero": "1. Fibras **grossas**: vibração, propriocepção, reflexos.\n2. Lesadas: **ataxia sensitiva**, Romberg, arreflexia.\n3. Fibras **finas**: dor e temperatura.",
+        "banca": "Troca fibras finas ↔ grossas."
+      }
     },
     {
       "id": "b04",
@@ -143,7 +158,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 2022"
+      "referencia": "Prova P2 de SAI 2022",
+      "duvidas": {
+        "erradas": "Fâneros, gordura, cartilagem e músculo não conduzem bem a vibração.",
+        "zero": "1. Palestesia = vibração.\n2. Diapasão de 128 Hz sobre **proeminências ósseas**.",
+        "banca": "Coloca o diapasão sobre músculo."
+      }
     },
     {
       "id": "q01",
@@ -172,7 +192,12 @@
       "tags": [
         "padrões"
       ],
-      "referencia": "Conteúdo padrão de neurologia"
+      "referencia": "Conteúdo padrão de neurologia",
+      "duvidas": {
+        "erradas": "- **Assimétrica e proximal:** não é polineuropatia típica.\n- **Nível no tronco:** medular.\n- **Hiper-reflexia:** NMS.",
+        "zero": "1. Fibras mais longas adoecem primeiro.\n2. Começa nos pés, depois mãos: **bota e luva**.\n3. Aquileus caem primeiro.",
+        "banca": "Coloca hiper-reflexia na polineuropatia."
+      }
     },
     {
       "id": "q02",
@@ -201,7 +226,12 @@
       "tags": [
         "fibras"
       ],
-      "referencia": "Conteúdo padrão de neurologia"
+      "referencia": "Conteúdo padrão de neurologia",
+      "duvidas": {
+        "erradas": "- **Grossas / alfa / fusos:** dariam perda de reflexos e propriocepção.",
+        "zero": "1. Queimação e perda de dor e temperatura.\n2. Reflexos e propriocepção normais.\n3. = fibras **finas** (Aδ e C).",
+        "banca": "Troca finas ↔ grossas."
+      }
     }
   ],
   "flashcards": [

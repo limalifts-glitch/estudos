@@ -7,7 +7,7 @@
   "fonte": "Resumos do NC V (DeJong + aula; Semiologia neurológica 1ª prova) e banco de questões de NC",
   "criadoEm": "2026-11-28",
   "questoes": [
-    {
+    { "duvidas": {"erradas": "- **X:** faringe e laringe.\n- **IX:** terço **posterior** da língua.\n- **XII:** motor puro.", "zero": "1. Dois terços **anteriores** da língua.\n2. Sensibilidade geral (dor, tato): nervo **lingual (V3)**.\n3. Gustação da mesma área: VII (corda do tímpano).", "banca": "Troca sensibilidade geral (V) ↔ gustação (VII)."},
       "id": "b04",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -24,7 +24,7 @@
       "explicacao": "A sensibilidade **geral** (dor, tato, temperatura) dos **dois terços anteriores** da língua é do **nervo lingual (V3)**. A **gustação** dessa região é do VII (corda do tímpano).",
       "referencia": "Banco de questões de NC"
     },
-    {
+    { "duvidas": {"erradas": "As outras estão corretas: o VII é a eferência, o reflexo testa a ponte e o V é a aferência.", "zero": "1. Toca-se uma córnea.\n2. Os **dois** olhos piscam (direto e consensual).\n3. A resposta normal é **bilateral**.", "banca": "Diz que a resposta normal é unilateral."},
       "id": "b03",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -39,7 +39,7 @@
       "fixarOrdem": true,
       "referencia": "Banco de questões de NC"
     },
-    {
+    { "duvidas": {"erradas": "- **(b)** V3 é motor da mastigação; quem fecha o olho é o **VII**.", "zero": "1. Aferência: **V1** (córnea).\n2. Integração: **ponte**.\n3. Eferência: **VII** (orbicular do olho).", "banca": "Troca a eferência VII por V3."},
       "id": "b17",
       "tipo": "multipla",
       "dificuldade": "facil",
@@ -53,7 +53,7 @@
       "explicacao": "A córnea é sensível pelo **V1** (nervos ciliares longos); a integração ocorre na **ponte** e a resposta (piscar bilateral) é pelo **VII**.",
       "referencia": "Banco de questões de NC"
     },
-    {
+    { "duvidas": {"erradas": "- **(a)** V2 sai pelo forame **redondo**.\n- **(b)** V3 sai pelo forame **oval**.\n- **(c)** o V é sobretudo **sensitivo**.\n- **(e)** V1 é a via **aferente**.", "zero": "1. A parte motora do V (V3) inerva masseter e temporal.\n2. Se paralisada, ao cerrar os dentes **não se sente** a contração desses músculos.", "banca": "Troca forame **redondo (V2) ↔ oval (V3)**."},
       "id": "b97",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -69,7 +69,7 @@
       "fixarOrdem": true,
       "referencia": "Banco de questões de NC (questão 97; gabarito revisado)"
     },
-    {
+    { "duvidas": {"erradas": "- **Pterigoideo esquerdo:** desviaria para a esquerda.\n- **Masseter / temporal:** fecham a boca.", "zero": "1. O pterigoideo lateral empurra a mandíbula para o lado **oposto**.\n2. O direito fraco: o esquerdo empurra sem oposição.\n3. A mandíbula vai para a **direita** (lado fraco).", "banca": "Diz que desvia para o lado são."},
       "id": "q01",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -91,7 +91,7 @@
       "tags": ["reflexo corneano", "localização"],
       "caso": "Ao tocar a córnea **direita**, nenhum dos olhos pisca. Ao tocar a córnea **esquerda**, os dois olhos piscam normalmente.",
       "subquestoes": [
-        {
+        { "duvidas": {"erradas": "- **VII direito:** o olho **esquerdo** piscaria ao tocar a córnea direita.\n- **Lado esquerdo:** a córnea esquerda funciona.", "zero": "1. Tocar a direita: **nenhum** pisca → o estímulo não entra.\n2. Tocar a esquerda: os dois piscam → eferências boas.\n3. = lesão **V1 direito** (aferente).", "banca": "Troca aferente (V) ↔ eferente (VII)."},
           "tipo": "multipla",
           "enunciado": "Onde está a lesão?",
           "alternativas": [
@@ -102,14 +102,14 @@
           ],
           "explicacao": "**Lesão aferente (V):** o estímulo daquele olho não provoca piscar em nenhum dos lados.\n**Lesão eferente (VII):** aquele olho não pisca, qualquer que seja a córnea tocada."
         },
-        {
+        { "duvidas": {"erradas": "**Certo.** Tocar a **córnea**, não a esclera, vindo por baixo ou pelo lado.", "zero": "1. A esclera é menos sensível.\n2. Vindo de frente, o paciente vê e pisca por ameaça.", "banca": "Diz para tocar a esclera."},
           "tipo": "certo_errado",
           "enunciado": "O estímulo deve tocar a córnea, e não a esclera, e vir por baixo ou pelo lado, para o paciente não piscar por ameaça visual.",
           "resposta": true
         }
       ]
     },
-    {
+    { "duvidas": {"erradas": "- **Mielopatia cervical:** o mandibular fica **normal** (arco na ponte).\n- **V3:** deprime o reflexo.\n- **Normal:** normalmente é mínimo.", "zero": "1. O arco do mandibular é todo no **V**, na ponte.\n2. Mandibular exaltado = lesão **acima da ponte**.\n3. Se a hiper-reflexia nos membros vem com mandibular normal, pensa-se em medula cervical.", "banca": "Liga mandibular exaltado à mielopatia cervical."},
       "id": "q03",
       "tipo": "multipla",
       "dificuldade": "medio",
@@ -123,7 +123,7 @@
       ],
       "explicacao": "O arco do reflexo mandibular é todo no NC V (aferência e eferência; núcleo mesencefálico e motor). Ele ajuda a separar **hiper-reflexia generalizada** de **mielopatia cervical**."
     },
-    {
+    { "duvidas": {"erradas": "**Errado.** O ângulo da mandíbula é **C2–C3** (auricular magno), não V3.", "zero": "1. O trigêmeo cobre a face, mas **não o ângulo da mandíbula**.\n2. Perda que inclui o ângulo sugere outra causa (ou quadro não orgânico).", "banca": "Coloca o ângulo no território do V3."},
       "id": "q04",
       "tipo": "certo_errado",
       "dificuldade": "medio",
@@ -132,7 +132,7 @@
       "resposta": false,
       "explicacao": "O ângulo da mandíbula é território de **C2–C3** (nervo auricular magno). Perda de sensibilidade que inclui o ângulo sugere que não é lesão do trigêmeo (ou sugere quadro não orgânico)."
     },
-    {
+    { "duvidas": {"erradas": "- **Gasser / mentual:** seguem o território dos ramos.\n- **Núcleo principal:** processa o **tato** (preservado).", "zero": "1. O núcleo **espinal** do V desce até a medula cervical.\n2. Nele a face fica em anéis: boca em cima, periferia embaixo.\n3. Lesão baixa: perda em **casca de cebola**.\n4. Dor e temperatura somem, tato fica: **dissociação**.", "banca": "Troca núcleo espinal (dor) ↔ principal (tato)."},
       "id": "q05",
       "tipo": "multipla",
       "dificuldade": "dificil",
@@ -146,7 +146,7 @@
       ],
       "explicacao": "No núcleo espinal, a face é representada em anéis concêntricos: a região **perioral é rostral** e a **posterior da face é caudal** (perto de C2–C3). Por isso há a distribuição em casca de cebola e a **dissociação** (dor/temperatura alteradas, tato normal)."
     },
-    {
+    { "duvidas": {"zero": "1. **Motor**: palpar masseter e temporal com os dentes cerrados; abrir a boca (desvia para o lado fraco); lateralizar contra resistência.\n2. **Sensitivo**: tato, dor e temperatura em **V1, V2 e V3**, comparando lados.\n3. **Reflexos**: corneano (V1 → VII), mandibular (V → V).", "banca": "Troca a eferência do corneano (VII) por V."},
       "id": "q06",
       "tipo": "discursiva",
       "dificuldade": "medio",

@@ -39,7 +39,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 2022"
+      "referencia": "Prova P2 de SAI 2022",
+      "duvidas": {
+        "erradas": "Nistagmo, Romberg que muda com a cabeça e desvios para a esquerda **são** vestibulares.",
+        "zero": "1. Vertigem + zumbido + hipoacusia = **vestibular periférica**.\n2. **Dismetria** é cerebelar.\n3. Não se espera.",
+        "banca": "Coloca dismetria na vestibulopatia."
+      }
     },
     {
       "id": "b02",
@@ -73,7 +78,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 2022 (gabarito revisado)"
+      "referencia": "Prova P2 de SAI 2022 (gabarito revisado)",
+      "duvidas": {
+        "erradas": "- **(a)** vestibular desvia para o lado **lesado**.\n- **(b)** talonante é **sensitiva**.\n- **(d)** cerebelar **não** piora de olhos fechados.\n- **(e)** tesoura é **espástica** (gabarito oficial revisado).",
+        "zero": "1. Na ataxia **sensitiva** a visão compensa.\n2. De olhos fechados, piora.",
+        "banca": "Coloca a marcha em tesoura nas ataxias sensitivas."
+      }
     },
     {
       "id": "b03",
@@ -107,7 +117,12 @@
         "prova SAI",
         "banco de questões"
       ],
-      "referencia": "Prova P2 de SAI 155"
+      "referencia": "Prova P2 de SAI 155",
+      "duvidas": {
+        "erradas": "Marcha ebriosa, fala escandida, decomposição e disdiadococinesia **são** cerebelares.",
+        "zero": "1. No cerebelopata o desequilíbrio já existe **de olhos abertos**.\n2. Não piora ao fechar.\n3. Romberg **não** é positivo.",
+        "banca": "Diz que lesão cerebelar dá Romberg positivo."
+      }
     }
   ],
   "flashcards": []
