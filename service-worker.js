@@ -1,6 +1,6 @@
 // Service worker: deixa o app e o conteúdo disponíveis offline.
 // IMPORTANTE: ao mudar qualquer arquivo do app (html/css/js), aumente VERSAO.
-const VERSAO = 'estudos-v12';
+const VERSAO = 'estudos-v13';
 
 const SHELL = [
   './',
@@ -20,6 +20,7 @@ const SHELL = [
   'js/protegido.js',
   'js/duvidas.js',
   'js/sync.js',
+  'js/colegas.js',
   'manifest.webmanifest',
   'icons/icon-192.png',
   'icons/icon-512.png',

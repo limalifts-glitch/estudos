@@ -1,10 +1,11 @@
 // Biblioteca: matérias → temas, busca e página do tema (estudar / ver conteúdo).
 
 import { S, salvar } from './db.js';
-import { C, modulos, chaveTema, reconstruir, gruposDe, NOME_TIPO } from './content.js';
+import { C, modulos, moduloEscolhido, chaveTema, reconstruir, gruposDe, NOME_TIPO } from './content.js';
 import { contarDevidos, iniciarCards, frenteVerso } from './cards.js';
 import { iniciarQuestoes, revisaoItem } from './quiz.js';
 import { linkDuvidaTema } from './duvidas.js';
+import { AVISO } from './colegas.js';
 import { esc, md, normalizar, resumo, pct, plural, rota, parametros, toast, fmtData } from './util.js';
 
 function acertoDe(qs) {
@@ -15,6 +16,7 @@ function acertoDe(qs) {
 }
 
 let filtroModulo = '';
+const filtroAtivo = () => moduloEscolhido() ? '' : filtroModulo;
 
 function itemTema(n) {
   const m = n.materia;
@@ -35,7 +37,7 @@ export function renderBiblioteca(root) {
     let corpo = '';
     if (nt.length >= 2) {
       const palavras = nt.split(' ').filter(Boolean);
-      const bate = it => palavras.every(p => it.busca.includes(p)) && (!filtroModulo || it.modulo === filtroModulo);
+      const bate = it => palavras.every(p => it.busca.includes(p)) && (!filtroAtivo() || it.modulo === filtroAtivo());
       const qs = [...C.Q.values()].filter(bate).slice(0, 40);
       const ks = [...C.K.values()].filter(bate).filter((k, i, a) => a.findIndex(x => x.nota === k.nota && x.packId === k.packId) === i).slice(0, 40);
       corpo = `<div class="cartao busca-res"><h2>${plural(qs.length + ks.length, 'resultado', 'resultados')}${qs.length + ks.length >= 80 ? '+' : ''}</h2>
@@ -50,7 +52,7 @@ export function renderBiblioteca(root) {
         <p class="peq">Mande seus arquivos para o Claude gerar pacotes, ou importe um em <a href="#/ferramentas">Ferramentas</a>.</p></div>`;
     } else {
       for (const [m, temas] of C.arvore) {
-        const lista = [...temas.values()].filter(n => !filtroModulo || n.modulos.has(filtroModulo) || n.packs.some(p => p.modulo === filtroModulo));
+        const lista = [...temas.values()].filter(n => !filtroAtivo() || n.modulos.has(filtroAtivo()) || n.packs.some(p => p.modulo === filtroAtivo()));
         if (!lista.length) continue;
         const nq = lista.reduce((a, n) => a + n.q.length, 0), nk = lista.reduce((a, n) => a + n.k.length, 0);
         corpo += `<div class="cartao">
@@ -71,8 +73,9 @@ export function renderBiblioteca(root) {
   root.innerHTML = `
     <div class="cabecalho"><h1>Biblioteca</h1><p>${C.Q.size} questões e ${C.K.size} flashcards em ${C.arvore.size} ${C.arvore.size === 1 ? 'matéria' : 'matérias'}.</p></div>
     <label class="campo"><span class="sr">Buscar</span><input type="search" id="bib-busca" placeholder="Buscar em questões e cards (ex.: epífise, sinovial)…" value="${esc(busca)}"></label>
-    ${mods.length > 1 ? `<div class="chips" style="margin-bottom:14px">${['', ...mods].map(x => `<button class="chip" data-mod="${esc(x)}" aria-pressed="${filtroModulo === x}">${x ? esc(x) : 'Todos os módulos'}</button>`).join('')}</div>` : ''}
-    <div id="bib-corpo"></div>`;
+    ${mods.length > 1 && !moduloEscolhido() ? `<div class="chips" style="margin-bottom:14px">${['', ...mods].map(x => `<button class="chip" data-mod="${esc(x)}" aria-pressed="${filtroModulo === x}">${x ? esc(x) : 'Todos os módulos'}</button>`).join('')}</div>` : ''}
+    <div id="bib-corpo"></div>
+    <p class="peq mudo" style="text-align:center;margin-top:18px">${esc(AVISO)}</p>`;
   const inp = root.querySelector('#bib-busca');
   let t;
   inp.oninput = () => { clearTimeout(t); t = setTimeout(() => { history.replaceState(null, '', rota('/biblioteca', { busca: inp.value })); desenhar(inp.value); }, 160); };

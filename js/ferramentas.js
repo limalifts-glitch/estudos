@@ -4,9 +4,11 @@ import { S, salvar, getMeta, setMeta, exportarBackup, importarBackup, apagarProg
 import { conectar, desconectar, sincronizar, estadoSync } from './sync.js';
 import { C, validarPacote, reconstruir, carregarConteudo, materias, temasDe } from './content.js';
 import { desbloquear, bloquear, desbloqueado } from './protegido.js';
+import { seletorModulo, mudarModulo, AVISO } from './colegas.js';
+import { ehDono } from './duvidas.js';
 import { esc, toast, baixar, lerArquivo, slug, uid, chaveDia, plural } from './util.js';
 
-export const VERSAO_APP = '1.0.0';
+export const VERSAO_APP = '1.1.0';
 
 export function aplicarTema() {
   const t = getMeta('tema', 'auto');
@@ -156,8 +158,15 @@ export function renderFerramentas(root) {
     ${!S.persistente ? '<div class="aviso bad">Este navegador não permite salvar dados (modo anônimo?). O progresso será perdido ao fechar.</div>' : ''}
 
     <div class="cartao">
+      <h2>Meu módulo</h2>
+      <p class="peq mudo">O app mostra o conteúdo do site só deste módulo. Seus pacotes locais aparecem sempre.</p>
+      <label class="campo"><span class="sr">Módulo</span>${seletorModulo('c-modulo')}</label>
+    </div>
+
+    <div class="cartao">
       <h2>Importar pacote</h2>
       <p class="peq mudo">Arquivos .json gerados pelo Claude, ou cole o JSON abaixo. Pacotes importados ficam só neste aparelho; os publicados no site aparecem em todos.</p>
+      <p class="peq">Ainda não tem pacote? Veja <a href="#/gerar">Criar pacote com o Claude</a>: transforma as suas aulas em questões e flashcards.</p>
       <label class="btn"><input type="file" id="f-pacote" accept=".json,application/json" multiple hidden>Escolher arquivo(s)</label>
       <details style="margin-top:10px"><summary class="peq">Colar JSON</summary>
         <textarea id="t-pacote" rows="6" placeholder='{"id": "...", "materia": "...", "tema": "...", "questoes": [...], "flashcards": [...]}'></textarea>
@@ -171,14 +180,14 @@ export function renderFerramentas(root) {
         <p class="peq mudo">Baixe um pacote local e mande para o Claude publicar no site: assim ele aparece no celular e no PC.</p>` : ''}
     </div>
 
-    <div class="cartao">
+    ${ehDono() ? '' : '<!--'}<div class="cartao">
       <h2>Conteúdo protegido</h2>
       ${desbloqueado() && prot.length ? `<p class="peq">🔓 Desbloqueado neste aparelho: ${prot.map(r => `<b>${esc(r.pacote.tema)}</b> (${(r.pacote.flashcards || []).length} cards)`).join(', ')}.</p>
         <button class="btn peq" data-a="bloquear">Bloquear neste aparelho</button>`
       : `<p class="peq mudo">Material pessoal (figuras do Netter). Digite a senha uma vez neste aparelho; depois funciona offline e se atualiza sozinho.</p>
         <form id="f-senha"><label class="campo"><span>Senha</span><input type="password" id="t-senha" autocomplete="off" required></label>
         <button class="btn prim" type="submit">Desbloquear</button></form><div id="r-senha" style="margin-top:10px"></div>`}
-    </div>
+    </div>${ehDono() ? '' : '-->'}
 
     ${cartaoSync()}
 
@@ -196,6 +205,7 @@ export function renderFerramentas(root) {
       <h2>Configurações</h2>
       <label class="campo"><span>Cards novos por dia</span><input type="number" id="c-novos" min="0" max="500" value="${esc(getMeta('novosPorDia', 20))}"></label>
       <label class="alternar"><input type="checkbox" id="c-emb" ${getMeta('embaralharAlt', true) ? 'checked' : ''}> Embaralhar alternativas por padrão</label>
+      <label class="alternar"><input type="checkbox" id="c-dono" ${ehDono() ? 'checked' : ''} ${desbloqueado() ? 'disabled' : ''}> Modo do dono do site <span class="mudo peq">(chat do tira-dúvidas e conteúdo protegido; só funcionam na conta de quem cuida do app)</span></label>
       <div class="campo-grupo" style="margin-top:10px"><div class="tit">Aparência</div>
         <div class="chips">${[['auto', 'Automático'], ['light', 'Claro'], ['dark', 'Escuro']].map(([k, v]) => `<button class="chip" data-tema="${k}" aria-pressed="${getMeta('tema', 'auto') === k}">${v}</button>`).join('')}</div></div>
     </div>
@@ -212,6 +222,7 @@ export function renderFerramentas(root) {
       <p class="peq mudo">Apaga revisões, histórico, caderno de erros e provas deste aparelho. Os pacotes continuam. Faça um backup antes.</p>
       <button class="btn perigo" data-a="apagar">Apagar todo o progresso</button>
     </div>
+    <p class="peq mudo" style="text-align:center">${esc(AVISO)}</p>
     <p class="peq mudo" style="text-align:center">Estudos v${VERSAO_APP} · funciona offline · seus dados ficam no seu aparelho</p>`;
 
   const rp = root.querySelector('#r-pacote');
@@ -253,6 +264,8 @@ export function renderFerramentas(root) {
   };
   root.querySelector('#c-novos').onchange = e => { const n = Math.max(0, Math.min(500, Math.round(Number(e.target.value) || 0))); e.target.value = n; setMeta('novosPorDia', n); toast('Salvo'); };
   root.querySelector('#c-emb').onchange = e => { setMeta('embaralharAlt', e.target.checked); toast('Salvo'); };
+  root.querySelector('#c-dono').onchange = async e => { await setMeta('dono', e.target.checked); document.body.classList.toggle('dono', ehDono()); renderFerramentas(root); };
+  root.querySelector('#c-modulo').onchange = async e => { await mudarModulo(e.target.value); toast(e.target.value ? `Mostrando o ${e.target.value}` : 'Mostrando todos os módulos'); renderFerramentas(root); };
 
   const fsync = root.querySelector('#f-sync');
   if (fsync) fsync.onsubmit = async e => {

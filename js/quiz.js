@@ -2,7 +2,7 @@
 
 import { S, salvar, registrar, getMeta } from './db.js';
 import { C, materias, gruposDe, chaveTema, noEscopo, todasQuestoes, NOME_TIPO, NOME_DIF } from './content.js';
-import { linkDuvida } from './duvidas.js';
+import { linkDuvida, respostasProntas } from './duvidas.js';
 import { esc, md, embaralhar, chaveDia, toast, ir, pct, plural, resumo, parametros } from './util.js';
 
 const LETRAS = 'ABCDEF';
@@ -229,6 +229,7 @@ export function renderQuiz(root) {
         ${msgCaderno ? `<span class="peq"> · ${msgCaderno}</span>` : ''}</div>
       ${q.explicacao ? `<div class="explicacao"><div class="rot">Explicação</div>${md(q.explicacao)}</div>` : ''}
       ${q.referencia ? `<div class="ref">📖 ${esc(q.referencia)}</div>` : ''}
+      ${respostasProntas(q)}
       <div class="duvida">${linkDuvida(q)}</div>
       <div class="botoes fixo-baixo"><button class="btn prim bloco" data-a="proxima">${sessao.i + 1 < total ? 'Próxima' : 'Ver resultado'}</button></div>`;
   } else if (q.tipo === 'discursiva') {
@@ -378,6 +379,7 @@ export function revisaoItem(q, r) {
   }
   if (q.explicacao) corpo += `<div class="explicacao"><div class="rot">Explicação</div>${md(q.explicacao)}</div>`;
   if (q.referencia) corpo += `<div class="ref">📖 ${esc(q.referencia)}</div>`;
+  corpo += respostasProntas(q);
   corpo += `<div class="duvida">${linkDuvida(q)}</div>`;
   return corpo;
 }

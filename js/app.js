@@ -1,7 +1,7 @@
 // App: inicialização, roteador, tela inicial, atalhos de teclado, dicas de gráfico e service worker.
 
 import { S, carregarTudo, getMeta } from './db.js';
-import { C, carregarConteudo } from './content.js';
+import { C, carregarConteudo, moduloEscolhido } from './content.js';
 import { renderConfig, renderQuiz, renderErros, errosParaHoje, errosPendentes, teclaQuiz } from './quiz.js';
 import { renderCards, iniciarCards, contarDevidos, teclaCards } from './cards.js';
 import { renderProvas, provasFuturas, resetEdicaoProva } from './calendar.js';
@@ -9,7 +9,8 @@ import { renderPainel, sequencia, feitosHoje } from './stats.js';
 import { renderBiblioteca, renderTema } from './biblioteca.js';
 import { atualizarProtegido } from './protegido.js';
 import { iniciarSync, aoSincronizar } from './sync.js';
-import { renderDuvidas } from './duvidas.js';
+import { renderDuvidas, ehDono, reportar } from './duvidas.js';
+import { renderBoasVindas, renderGerar, precisaBoasVindas } from './colegas.js';
 import { renderCriar, renderFerramentas, aplicarTema } from './ferramentas.js';
 import { esc, diasAte, rotuloDias, fmtData, plural, rota, toast } from './util.js';
 
@@ -35,7 +36,7 @@ function renderInicio(root) {
   root.innerHTML = `
     <div class="cabecalho"><h1>${saud}!</h1><p>${fmtData(Date.now(), { weekday: 'long', day: '2-digit', month: 'long' })}${seq ? ` · 🔥 ${plural(seq, 'dia seguido', 'dias seguidos')}` : ''}${hoje.q + hoje.c ? ` · hoje: ${hoje.c} cards, ${hoje.q} questões` : ''}</p></div>
     ${banner}
-    ${vazio && !C.erroCarga ? `<div class="cartao vazio"><div class="grande">📚</div><p>Nenhum conteúdo carregado ainda.</p><p class="peq">Mande seus arquivos para o Claude gerar pacotes de questões e flashcards, ou crie os seus em <a href="#/criar">Criar</a>.</p></div>` : ''}
+    ${vazio && !C.erroCarga ? `<div class="cartao vazio"><div class="grande">📚</div><p>${moduloEscolhido() ? `Ainda não há conteúdo do ${esc(moduloEscolhido())} aqui.` : 'Nenhum conteúdo carregado ainda.'}</p><p class="peq">Crie o seu a partir das aulas em <a href="#/gerar">Criar pacote com o Claude</a>${moduloEscolhido() ? `, ou troque o módulo em <a href="#/ferramentas">Ferramentas</a>` : ''}.</p></div>` : ''}
     ${prox ? (() => { const d = diasAte(prox.data); return `
       <a class="cartao item-link" href="#/provas" style="padding:14px 16px">
         <span class="linha" style="flex-wrap:nowrap"><span class="contagem ${d <= 7 ? 'urg' : ''}"><b>${d === 0 ? 'Hoje' : d}</b><small>${d === 0 ? '' : d === 1 ? 'dia' : 'dias'}</small></span>
@@ -85,12 +86,16 @@ const ROTAS = {
   '/criar': [renderCriar, null],
   '/ferramentas': [renderFerramentas, null],
   '/duvidas': [renderDuvidas, null],
+  '/bem-vindo': [renderBoasVindas, null],
+  '/gerar': [renderGerar, null],
 };
-const TITULOS = { '/': 'Início', '/biblioteca': 'Biblioteca', '/tema': 'Tema', '/questoes': 'Questões', '/quiz': 'Questões', '/cards': 'Flashcards', '/erros': 'Caderno de erros', '/provas': 'Provas', '/painel': 'Painel', '/criar': 'Criar', '/ferramentas': 'Ferramentas', '/duvidas': 'Tira-dúvidas' };
+const TITULOS = { '/': 'Início', '/biblioteca': 'Biblioteca', '/tema': 'Tema', '/questoes': 'Questões', '/quiz': 'Questões', '/cards': 'Flashcards', '/erros': 'Caderno de erros', '/provas': 'Provas', '/painel': 'Painel', '/criar': 'Criar', '/ferramentas': 'Ferramentas', '/duvidas': 'Tira-dúvidas', '/bem-vindo': 'Bem-vindo', '/gerar': 'Criar pacote com o Claude' };
 
 let rotaAtual = null;
 function navegar() {
-  const caminho = (location.hash.slice(1) || '/').split('?')[0] || '/';
+  let caminho = (location.hash.slice(1) || '/').split('?')[0] || '/';
+  if (!['/bem-vindo', '/gerar'].includes(caminho) && precisaBoasVindas()) caminho = '/bem-vindo';
+  document.body.classList.toggle('dono', ehDono());
   const [fn, aba] = ROTAS[caminho] || ROTAS['/'];
   if (caminho !== rotaAtual) { if (caminho === '/provas') resetEdicaoProva(); window.scrollTo(0, 0); }
   rotaAtual = caminho;
@@ -109,6 +114,15 @@ document.addEventListener('keydown', e => {
   else if (rotaAtual === '/cards' && teclaCards(e, tela)) e.preventDefault();
   else if (rotaAtual === '/cards' && e.key === ' ' && !e.target.matches('input, textarea')) e.preventDefault();
 });
+
+// "Reportar erro" (questões e cards): compartilha o id do item.
+document.addEventListener('click', e => {
+  const b = e.target.closest?.('[data-reportar]');
+  if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  const item = C.Q.get(b.dataset.reportar) || C.K.get(b.dataset.reportar);
+  if (item) reportar(item);
+}, true);
 
 // Toque/clique numa figura amplia (e reduz de novo).
 document.addEventListener('click', e => {

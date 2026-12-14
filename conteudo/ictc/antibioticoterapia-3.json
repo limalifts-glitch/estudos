@@ -32,7 +32,12 @@
       ],
       "explicacao": "Profilaxia é de **curta duração** (dose única/até 24 h); manter \"até tirar o dreno\" é um dos erros mais comuns.",
       "dificuldade": "facil",
-      "referencia": "Aula de Princípios de antibióticos em cirurgia (ICTC UFPE, 2026)"
+      "referencia": "Aula de Princípios de antibióticos em cirurgia (ICTC UFPE, 2026)",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**, então as outras três são princípios verdadeiros de Keighley:\n- **Nível tecidual na incisão:** correto; o antibiótico tem de já estar no tecido quando a contaminação acontece.\n- **Cobrir a flora provável:** correto; pele (estafilococo) na cirurgia limpa, entéricos e anaeróbios no cólon.\n- **Só quando o risco/gravidade justificam:** correto; cirurgia limpa sem prótese, em geral, dispensa.\n\nA errada é **manter até tirar dreno ou cateter**: a profilaxia é de **curta duração**.",
+        "zero": "1. **Profilaxia** = antibiótico para *evitar* infecção do sítio cirúrgico, não para tratar.\n2. A contaminação acontece **na incisão**, então o antibiótico entra **antes** (na indução, até 60 min antes).\n3. Ele precisa cobrir as bactérias **daquele sítio**.\n4. Depois que a ferida fecha, não há mais contaminação a prevenir: **dose única ou até 24 h**.\n5. Dreno e cateter **não** são motivo para prolongar.",
+        "banca": "A banca troca **curta** por **prolongada** (\"manter até a retirada dos drenos\", \"manter por 7 dias\") e **antes** por **depois** (\"iniciar após a incisão\"). Se a frase alonga a profilaxia ou a começa depois do corte, está errada."
+      }
     },
     {
       "id": "q02",
@@ -58,7 +63,12 @@
       ],
       "explicacao": "Cefazolina cobre > 50% das cirurgias. 3ª geração **não** é superior na profilaxia; aminoglicosídeos são nefro/ototóxicos; a dose depende de peso, distribuição e ligação proteica.",
       "dificuldade": "facil",
-      "referencia": "Aula de Princípios de antibióticos em cirurgia (ICTC UFPE, 2026)"
+      "referencia": "Aula de Princípios de antibióticos em cirurgia (ICTC UFPE, 2026)",
+      "duvidas": {
+        "erradas": "- **3ª geração é mais eficaz que a 1ª:** errado; na profilaxia **não** é superior e ainda seleciona resistência.\n- **Aminoglicosídeo como 1ª escolha pela baixa toxicidade:** errado duas vezes; não é 1ª escolha e é **nefro e ototóxico**.\n- **Dose independe do peso:** errado; a dose depende de **peso**, distribuição e ligação proteica (obeso precisa de dose maior).",
+        "zero": "1. A maioria das cirurgias contamina com **flora da pele** (estafilococo, estreptococo).\n2. A **cefazolina** (cefalosporina de 1ª geração) cobre bem essa flora, é barata e pouco tóxica.\n3. Por isso ela serve para **mais da metade** das cirurgias.\n4. Antibióticos mais \"fortes\" não ajudam na profilaxia e aumentam resistência.\n5. A dose é ajustada ao **peso** do paciente.",
+        "banca": "Troca de **1ª** por **3ª geração** (\"a 3ª geração é a de escolha\") e de **depende** por **independe** do peso. Também pode trocar \"mais da metade\" por \"minoria\" das cirurgias."
+      }
     },
     {
       "id": "q03",
@@ -70,28 +80,53 @@
         {
           "tipo": "certo_errado",
           "enunciado": "O cloranfenicol pode causar aplasia de medula óssea.",
-          "resposta": true
+          "resposta": true,
+          "duvidas": {
+            "erradas": "**Certo.** O cloranfenicol pode causar **aplasia de medula** (idiossincrásica, grave) além da supressão medular dose-dependente.",
+            "zero": "1. Cloranfenicol é um antibiótico **bacteriostático** antigo.\n2. Seu efeito adverso famoso é na **medula óssea**.\n3. Pode ser dose-dependente (reversível) ou **aplasia** (rara e grave).\n4. Por isso quase não é usado hoje.",
+            "banca": "Trocaria **medula óssea** por outro órgão (\"ototoxicidade\", \"nefrotoxicidade\", que são dos aminoglicosídeos)."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Aminoglicosídeos são nefrotóxicos e ototóxicos.",
-          "resposta": true
+          "resposta": true,
+          "duvidas": {
+            "erradas": "**Certo.** Aminoglicosídeos (gentamicina, amicacina) são **nefrotóxicos e ototóxicos**.",
+            "zero": "1. Aminoglicosídeos agem contra gram-negativos.\n2. Acumulam no **rim** e na **orelha interna**.\n3. Por isso causam **nefro e ototoxicidade**.\n4. Exigem ajuste de dose pela função renal.",
+            "banca": "Pode trocar **aminoglicosídeo** por **cefalosporina** ou dizer que são \"de baixa toxicidade\"."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Cefalosporinas IV podem causar tromboflebite no local da infusão.",
-          "resposta": true
+          "resposta": true,
+          "duvidas": {
+            "erradas": "**Certo.** A infusão venosa de cefalosporinas pode irritar a veia e causar **tromboflebite** no local.",
+            "zero": "1. Antibiótico IV passa pela veia periférica.\n2. Algumas drogas irritam o endotélio.\n3. Resultado: inflamação e trombo local, a **tromboflebite**.\n4. É um efeito local, não sistêmico.",
+            "banca": "Pode trocar **tromboflebite** por um efeito de outra classe (aplasia, ototoxicidade) ou trocar a via (\"por via oral\")."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "β-lactâmico associado a aminoglicosídeo é exemplo clássico de antagonismo.",
           "resposta": false,
-          "explicacao": "É **sinergismo**. Antagonismo: β-lactâmico + bacteriostático (tetraciclina, cloranfenicol)."
+          "explicacao": "É **sinergismo**. Antagonismo: β-lactâmico + bacteriostático (tetraciclina, cloranfenicol).",
+          "duvidas": {
+            "erradas": "**Errado.** β-lactâmico + aminoglicosídeo é o exemplo clássico de **sinergismo**: o β-lactâmico danifica a parede e facilita a entrada do aminoglicosídeo.",
+            "zero": "1. **Sinergismo**: a associação faz mais que a soma dos dois.\n2. **Antagonismo**: um atrapalha o outro.\n3. β-lactâmico age em bactéria que **está crescendo**.\n4. Um **bacteriostático** (tetraciclina, cloranfenicol) para o crescimento, então atrapalha o β-lactâmico: antagonismo.\n5. Já o aminoglicosídeo entra melhor com a parede lesada: sinergismo.",
+            "banca": "É exatamente a troca **sinergismo ↔ antagonismo**. Lembre: β-lactâmico + **aminoglicosídeo** = sinergismo; β-lactâmico + **bacteriostático** = antagonismo."
+          }
         },
         {
           "tipo": "certo_errado",
           "enunciado": "Drogas de excreção renal exigem ajuste de dose na insuficiência renal.",
-          "resposta": true
+          "resposta": true,
+          "duvidas": {
+            "erradas": "**Certo.** Droga eliminada pelo rim se acumula na insuficiência renal, então a dose ou o intervalo precisam de ajuste.",
+            "zero": "1. Cada droga sai do corpo por uma via (rim ou fígado).\n2. Se a via está doente, a droga acumula.\n3. Acúmulo = mais efeito tóxico.\n4. Por isso, rim ruim → **ajustar** droga de excreção renal.",
+            "banca": "Pode trocar **renal** por **hepática** (\"drogas de excreção renal exigem ajuste na insuficiência hepática\") ou dizer que \"não exigem ajuste\"."
+          }
         }
       ],
       "dificuldade": "medio",
@@ -121,7 +156,12 @@
       ],
       "explicacao": "Abscesso localizado drenado em paciente estável e cirurgia orificial proctológica dispensam antibiótico.",
       "dificuldade": "medio",
-      "referencia": "Aula de Princípios de antibióticos em cirurgia (ICTC UFPE, 2026)"
+      "referencia": "Aula de Princípios de antibióticos em cirurgia (ICTC UFPE, 2026)",
+      "duvidas": {
+        "erradas": "- **Neutropênico com peritonite:** precisa de antibiótico; é infecção grave em imunodeprimido.\n- **Cirurgia limpa com prótese:** precisa de **profilaxia**, porque infecção de prótese é catastrófica.\n- **Colectomia eletiva:** cirurgia potencialmente contaminada/contaminada do cólon; precisa de profilaxia.\n\nSó o **abscesso localizado já drenado em paciente estável** dispensa antibiótico.",
+        "zero": "1. Antibiótico serve para **prevenir** (profilaxia) ou **tratar** infecção que se espalha.\n2. Um **abscesso** é uma coleção fechada: o tratamento é **drenar**.\n3. Depois de drenado, se o paciente está **estável** e não há celulite extensa, o antibiótico não acrescenta.\n4. Já imunodepressão, prótese e cólon aumentam o risco, então pedem antibiótico.",
+        "banca": "Troca **não está indicado** por **está indicado**, ou tira as palavras **estável** e **localizado** (abscesso com celulite ou sepse precisa de antibiótico)."
+      }
     },
     {
       "id": "q05",
@@ -147,7 +187,12 @@
       ],
       "explicacao": "Flora hospitalar/MRSA: **vancomicina**, que exige infusão lenta e começa até **2 h antes**.",
       "dificuldade": "medio",
-      "referencia": "Aula de Princípios de antibióticos em cirurgia (ICTC UFPE, 2026)"
+      "referencia": "Aula de Princípios de antibióticos em cirurgia (ICTC UFPE, 2026)",
+      "duvidas": {
+        "erradas": "- **Cefazolina:** não cobre **MRSA**, que é a flora de quem está internado há semanas e usou antibiótico.\n- **Não fazer profilaxia:** errado; o risco é até maior.\n- **Ciprofloxacino oral na véspera:** via e momento errados; a profilaxia é **IV**, perto da incisão.",
+        "zero": "1. Quem fica internado e usa antibiótico passa a carregar **flora hospitalar**, inclusive **MRSA**.\n2. A cefazolina não pega MRSA.\n3. A droga para MRSA é a **vancomicina**.\n4. Ela precisa de **infusão lenta** (cerca de 1 h ou mais).\n5. Por isso começa **até 2 h antes** da incisão, e não na indução.",
+        "banca": "Troca **2 h** por **30 min** ou \"na indução\" (vale para a cefazolina, não para a vancomicina) e **vancomicina** por **cefazolina**."
+      }
     }
   ],
   "flashcards": [

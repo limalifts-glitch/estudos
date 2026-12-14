@@ -416,3 +416,14 @@ details.pronta > summary::before { content: "›"; flex: none; width: 1em; font-
 details.pronta[open] > summary::before { transform: rotate(90deg); }
 details.pronta > summary small { display: block; font-weight: 400; color: var(--muted); font-size: .8rem; margin-bottom: 2px; }
 details.pronta > .roteiro-txt { padding: 12px 16px 16px; border-top: 1px solid var(--border); }
+
+/* Colegas: o que só funciona na conta do dono some para os outros */
+.so-dono { display: none !important; }
+body.dono .so-dono { display: inline-grid !important; }
+/* Respostas prontas do tira-dúvidas dentro da questão */
+.prontas-q { margin-top: 12px; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+.prontas-q > .rot { font-weight: 700; font-size: .85rem; color: var(--text-2); padding: 10px 14px 4px; }
+.prontas-q details.pronta + details.pronta { border-top: 1px solid var(--border); }
+.prontas-q details.pronta > summary { padding: 10px 14px; font-weight: 500; }
+.prontas-q details.pronta > .roteiro-txt { padding: 4px 14px 12px; border-top: 0; }
+.duvida { display: flex; flex-wrap: wrap; gap: 8px; }

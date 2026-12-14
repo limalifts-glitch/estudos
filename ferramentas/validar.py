@@ -109,6 +109,10 @@ def validar_pacote(p):
         imagem_ok(q.get('imagem'), loc, E)
         if q.get('dificuldade') is not None and q['dificuldade'] not in DIFS:
             W.append(f'{loc}: dificuldade desconhecida.')
+        for x in (q.get('subquestoes') or []) if q['tipo'] == 'caso_clinico' else [q]:
+            d = x.get('duvidas') if isinstance(x, dict) else None
+            if d is not None and not (isinstance(d, dict) and set(d) <= {'erradas', 'zero', 'banca'} and all(s(v) for v in d.values())):
+                W.append(f'{loc}: "duvidas" deve ter só textos em erradas, zero e banca.')
         tem_comentario = any(isinstance(a, dict) and s(a.get('comentario')) for a in q.get('alternativas') or [])
         if q['tipo'] in ('multipla', 'certo_errado') and not s(q.get('explicacao')) and not tem_comentario:
             W.append(f'{loc}: sem explicação nem comentários.')

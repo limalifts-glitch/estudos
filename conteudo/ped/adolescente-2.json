@@ -36,7 +36,12 @@
         "prova SCA"
       ],
       "dificuldade": "facil",
-      "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)"
+      "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas)",
+      "duvidas": {
+        "erradas": "- **Questões legais do exame:** não é o objetivo; o exame físico, inclusive, deve ter **acompanhante**.\n- **Reduzir o tempo:** não; a consulta em dois momentos costuma ser **mais longa**.\n- **Substituir a conversa com os pais:** não; os pais participam do **primeiro** momento.",
+        "zero": "1. A consulta do adolescente tem **dois momentos**: com a família e a sós.\n2. Com a família: queixa, antecedentes, contexto.\n3. A sós: temas sensíveis (sexualidade, drogas, violência, humor).\n4. O adolescente só fala disso se confiar no **sigilo**.\n5. Isso respeita a **autonomia** que ele está construindo.",
+        "banca": "Pode trocar **autonomia** por \"obrigação legal\" ou dizer que o momento a sós **substitui** a família. Também troca \"sigilo\" por \"sigilo absoluto\" (o sigilo é quebrado quando há risco)."
+      }
     },
     {
       "id": "b02",
@@ -66,7 +71,12 @@
         "prova SCA"
       ],
       "dificuldade": "medio",
-      "referencia": "P2 de SCA, turma 154 (gabarito tipo 1)"
+      "referencia": "P2 de SCA, turma 154 (gabarito tipo 1)",
+      "duvidas": {
+        "erradas": "Religião/espiritualidade, ideação suicida e uso de eletrônicos **são** temas do momento a sós (roteiro HEEADSSS: casa, escola, atividades, drogas, sexualidade, **suicídio**/humor, segurança, espiritualidade, telas).",
+        "zero": "1. No **primeiro momento**, o acompanhante conta a história: gestação, parto, **antecedentes perinatais**, vacinas.\n2. No **momento a sós**, o foco é a vida atual do adolescente.\n3. Ele responde sobre escola, amigos, telas, drogas, sexualidade, humor e espiritualidade.\n4. Antecedente perinatal o adolescente nem saberia contar.",
+        "banca": "Inverte quem informa: \"antecedentes perinatais devem ser perguntados ao adolescente a sós\" (errado) ou tira **ideação suicida** do roteiro (ela sempre deve ser perguntada)."
+      }
     },
     {
       "id": "b03",
@@ -96,7 +106,12 @@
         "prova SCA"
       ],
       "dificuldade": "medio",
-      "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas). Descrições reconstruídas: o relato só diz que a resposta era \"tudo 4\"."
+      "referencia": "P2 de SCA, turma 157 (relato de alunos; alternativas reconstruídas). Descrições reconstruídas: o relato só diz que a resposta era \"tudo 4\".",
+      "duvidas": {
+        "erradas": "- **M3P3/G3P3:** M3 é mama e aréola crescendo **sem separação de contorno**; P3 é pelo escuro e encaracolado sobre o púbis, ainda escasso.\n- **M5P4/G4P5:** M5 é mama adulta, a aréola **volta** ao contorno; P5 é pelo que **atinge a face interna das coxas**.\n- **M4P3/G3P4:** mistura estágios; o enunciado descreve tudo em 4.",
+        "zero": "1. **Mama**: M2 broto → M3 cresce junto → **M4 aréola e papila formam segunda saliência** → M5 aréola volta ao contorno.\n2. **Pelos**: P2 finos → P3 escuros e encaracolados → **P4 tipo adulto, sem chegar às coxas** → P5 chega às coxas.\n3. A descrição bate com **M4 e P4**.\n4. O menino estava \"nas mesmas fases\": **G4P4**.",
+        "banca": "A banca troca o detalhe que separa 4 de 5: \"**acima** do contorno\" (M4) ↔ \"**no** contorno\" (M5) e \"**sem** atingir as coxas\" (P4) ↔ \"**atinge** as coxas\" (P5)."
+      }
     },
     {
       "id": "q01",
@@ -125,7 +140,12 @@
         "questão da aula"
       ],
       "dificuldade": "facil",
-      "referencia": "Aula de Semiologia do adolescente (SCA UFPE, 2026)"
+      "referencia": "Aula de Semiologia do adolescente (SCA UFPE, 2026)",
+      "duvidas": {
+        "erradas": "A questão pede a **INCORRETA**; as outras são verdadeiras:\n- **Direito de ser atendido sozinho:** correto (ECA e Código de Ética).\n- **Quebra do sigilo com risco:** correto; risco de vida para ele ou terceiros quebra o sigilo.\n- **Acompanhante e outro profissional no exame físico:** correto; protege paciente e médico.",
+        "zero": "1. Há duas definições de adolescência.\n2. **OMS: 10 a 19 anos.**\n3. **ECA (Brasil): 12 a 18 anos.**\n4. A questão atribuiu à OMS a faixa do ECA, por isso está incorreta.",
+        "banca": "A troca clássica é entre as faixas: **OMS 10–19** ↔ **ECA 12–18**. Também pode trocar \"independentemente da idade\" por \"só acima de 14 anos\"."
+      }
     }
   ],
   "flashcards": [

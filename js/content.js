@@ -1,6 +1,6 @@
 // Conteúdo: carrega pacotes (site + locais), valida e monta índices.
 
-import { S } from './db.js';
+import { S, getMeta } from './db.js';
 import { normalizar } from './util.js';
 
 export const TIPOS_Q = ['multipla', 'certo_errado', 'caso_clinico', 'discursiva'];
@@ -67,6 +67,9 @@ export function validarPacote(p) {
     } else validarQ(q, loc, E, false);
     if (q.dificuldade != null && !DIFS.includes(q.dificuldade)) W.push(`${loc}: dificuldade "${q.dificuldade}" desconhecida (use facil, medio ou dificil).`);
     if (q.tags != null && !(Array.isArray(q.tags) && q.tags.every(str))) W.push(`${loc}: "tags" deve ser uma lista de textos.`);
+    for (const x of q.tipo === 'caso_clinico' && Array.isArray(q.subquestoes) ? q.subquestoes : [q]) {
+      if (x?.duvidas != null && (typeof x.duvidas !== 'object' || Array.isArray(x.duvidas) || !Object.values(x.duvidas).every(str))) W.push(`${loc}: "duvidas" deve ser um objeto com textos (erradas, zero, banca).`);
+    }
   });
   if (Array.isArray(cs)) cs.forEach((c, i) => {
     const loc = `Flashcard ${i + 1}${c && c.id ? ` ("${c.id}")` : ''}`;
@@ -171,6 +174,7 @@ function pickQ(q) {
     gabarito: q.gabarito || '',
     explicacao: q.explicacao || '',
     fixarOrdem: q.fixarOrdem === true,
+    duvidas: q.duvidas && typeof q.duvidas === 'object' ? q.duvidas : null,
   };
 }
 
@@ -181,7 +185,9 @@ function limpar() {
 // Reconstrói índices a partir do que já foi baixado + pacotes locais (sem rede).
 export function reconstruir() {
   limpar();
-  for (const { p, arquivo } of C.brutos) adicionar(p, 'site', arquivo);
+  // Módulo escolhido pelo aluno: o conteúdo do site de outros módulos fica escondido (pacotes locais aparecem sempre).
+  const mod = moduloEscolhido();
+  for (const { p, arquivo } of C.brutos) if (!mod || !p?.modulo || p.modulo === mod) adicionar(p, 'site', arquivo);
   for (const reg of S.custom.values()) {
     if (reg.excluido || !reg.pacote) continue;
     adicionar(reg.pacote, 'local', null);
@@ -244,6 +250,16 @@ export function todosCards() { return [...C.K.values()]; }
 export function materias() { return [...C.arvore.keys()]; }
 export function temasDe(m) { return C.arvore.has(m) ? [...C.arvore.get(m).keys()] : []; }
 export function chaveTema(m, t) { return `${m}|${t}`; }
+// '' = todos os módulos. Um módulo sem conteúdo no site (ex.: 'M7') mostra só os pacotes locais.
+export function moduloEscolhido() { return getMeta('modulo', '') || ''; }
+
+// Módulos que têm conteúdo publicado no site (mesmo os escondidos pelo filtro).
+export function modulosDoSite() {
+  const s = new Set();
+  for (const { p } of C.brutos) if (p?.modulo) s.add(p.modulo);
+  return [...s].sort((a, b) => a.localeCompare(b, 'pt-BR', { numeric: true }));
+}
+
 export function modulos() {
   const s = new Set();
   for (const p of C.packs.values()) if (p.modulo) s.add(p.modulo);
